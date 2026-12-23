@@ -1,0 +1,149 @@
+{
+  "id": 146,
+  "slug": "ancho-banda-entrante-nvr-cuantas-camaras-4k-soporta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Ancho de Banda Entrante de un NVR: Por Qué Importa con Cámaras 4K",
+  "metaDescription": "Cómo comprobar el límite en Mbps (ej. 80 Mbps vs 160 Mbps) antes de añadir cámaras 4K o 16MP Dual y evitar pérdidas de conexión.",
+  "primaryKeyword": "ancho banda entrante nvr cuantas camaras 4k soporta",
+  "secondaryKeywords": [
+    "ancho banda entrante nvr cuantas camaras 4k soporta guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Incoming Bandwidth: 80–320 Mbps",
+    "storageSpec": "Bitrate 4K: 6–12 Mbps + Substream",
+    "connectivitySpec": "NVR PoE 8/16 canales · RJ45 Gigabit"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1250,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ancho de banda entrante (Incoming Bandwidth) de un NVR indica el flujo máximo de datos en Mbps que el grabador puede recibir simultáneamente de todas las cámaras conectadas. Un NVR básico de 80 Mbps soporta sin problemas 8 cámaras 2K o unas 6 cámaras 4K a 8 Mbps, pero se saturará si conectas 8 cámaras 4K al máximo bitrate o modelos panorámicos 16MP Dual, provocando cortes de vídeo y fallos de grabación.",
+  "sections": [
+    {
+      "id": "que-es-ancho-banda-entrante-nvr",
+      "heading": "Qué es el ancho de banda entrante y en qué se diferencia de los canales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un grabador NVR de 8 o 16 canales, el número de canales solo indica cuántas cámaras puede gestionar la interfaz. El límite real de procesamiento de red viene marcado por dos cifras de su hoja técnica: el ancho de banda entrante (Incoming Bandwidth) y el ancho de banda saliente (Outgoing Bandwidth).",
+        "El ancho de banda entrante es la suma total de megabits por segundo (Mbps) que todas las cámaras envían hacia el grabador de forma simultánea: tanto el flujo principal (Main Stream en 4K o 2K para grabar en el disco duro) como el flujo secundario (Substream para la vista previa en cuadrícula o envío al móvil). Si sobrepasas ese techo, el procesador de red del NVR descarta paquetes y verás cámaras desconectándose aleatoriamente o pantalla negra en la salida HDMI."
+      ],
+      "bullets": [
+        "<strong>Incoming Bandwidth:</strong> capacidad total de recepción de vídeo desde todas las cámaras IP.",
+        "<strong>Outgoing Bandwidth:</strong> capacidad de envío hacia monitores remotos, app móvil o software VMS.",
+        "<strong>Regla de seguridad:</strong> deja siempre un 15 % o 20 % de margen libre respecto al límite máximo del fabricante."
+      ]
+    },
+    {
+      "id": "calculo-practico-camaras-4k-y-dual",
+      "heading": "Cuántos Mbps consume una cámara 4K, una 12MP o una Dual 16MP",
+      "level": 2,
+      "paragraphs": [
+        "Una cámara IP 1080p en H.265 apenas consume 2 o 3 Mbps, por lo que casi cualquier NVR antiguo puede manejar 8 o 16 unidades sin despeinarse. Sin embargo, las cámaras 4K (8 MP) suelen trabajar entre 6 y 10 Mbps en su flujo principal (más 0,5–1 Mbps del substream), y las cámaras panorámicas de doble lente (como modelos Duo 4K o 16MP) pueden exigir entre 10 y 16 Mbps por unidad.",
+        "Si además conectas cámaras de distintos fabricantes mediante protocolo ONVIF sin optimizar el códec a H.265, el bitrate en H.264 puede duplicarse fácilmente. Si estás planificando una instalación cableada nueva, te conviene revisar nuestra guía sobre <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a> y comparar los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "table": {
+        "caption": "Capacidad real de cámaras según el ancho de banda entrante del NVR",
+        "headers": [
+          "Ancho de banda del NVR",
+          "Cámaras 2K (4 Mbps)",
+          "Cámaras 4K (8 Mbps)",
+          "Cámaras Dual 16MP (12 Mbps)"
+        ],
+        "rows": [
+          [
+            "60 Mbps (NVR básico 4–8 ch)",
+            "Hasta 12 cámaras (en 8 ch)",
+            "5 – 6 cámaras",
+            "3 – 4 cámaras"
+          ],
+          [
+            "80 Mbps (NVR estándar 8 ch)",
+            "8 cámaras al máximo",
+            "7 – 8 cámaras (ajustando bitrate)",
+            "5 cámaras"
+          ],
+          [
+            "160 Mbps (NVR medio 16 ch)",
+            "16 cámaras holgadas",
+            "15 – 16 cámaras",
+            "10 – 11 cámaras"
+          ],
+          [
+            "256 – 320 Mbps (NVR Pro)",
+            "16–32 cámaras sin límite",
+            "24–32 cámaras 4K",
+            "16–20 cámaras Dual"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuello-de-botella-puerto-lan-100mbps",
+      "heading": "El cuello de botella oculto: puertos LAN de 100 Mbps frente a Gigabit",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios conectan sus cámaras a un switch PoE externo y luego enlazan ese switch al puerto uplink del NVR con un único cable de red. Si el puerto LAN principal del NVR económico es Fast Ethernet (10/100 Mbps) en lugar de Gigabit (1000 Mbps), el límite físico de ese puerto te restringirá a unos 90–94 Mbps reales aunque el grabador diga soportar 16 canales.",
+        "De forma similar, los puertos PoE traseros integrados en el NVR suelen ser de 100 Mbps cada uno (más que sobrado para una sola cámara por puerto), pero el enlace interno hacia la CPU debe ser suficiente para sumar todos los canales. Si dudas entre un grabador dedicado o un equipo analógico actualizado, consulta la <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a> y nuestra comparativa de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu NVR de 8 canales tiene 80 Mbps de ancho de banda entrante y quieres añadir 8 cámaras 4K, baja el bitrate máximo de cada cámara de 10 Mbps a 6 Mbps en H.265. Mantendrás gran nitidez, evitarás saturar el NVR y ganarás un 40 % más de días en el disco duro."
+      }
+    },
+    {
+      "id": "impacto-en-almacenamiento-y-disco-duro",
+      "heading": "Relación directa entre el bitrate entrante y los días de disco duro",
+      "level": 2,
+      "paragraphs": [
+        "El ancho de banda entrante no solo afecta a la estabilidad de la red; también define cuánto espacio necesitas en el disco duro SATA del grabador. Un flujo constante de 80 Mbps entre todas las cámaras equivale a 10 MB por segundo escribiéndose sin pausa en el disco duro, es decir, unos 864 GB cada 24 horas.",
+        "Para calcular con precisión cuántos terabytes necesitas según el bitrate que vas a configurar en cada cámara, introduce tus parámetros en la <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>. Además, recuerda que escribir flujos cercanos a 80–160 Mbps de forma continua exige discos duros CMR específicos de videovigilancia capaces de gestionar múltiples flujos simultáneos sin latencia."
+      ],
+      "bullets": [
+        "<strong>40 Mbps totales constantes:</strong> ~432 GB/día (un disco de 4 TB graba unos 8,5 días).",
+        "<strong>80 Mbps totales constantes:</strong> ~864 GB/día (un disco de 4 TB graba unos 4,2 días).",
+        "<strong>Grabación VBR (bitrate variable):</strong> reduce el consumo real entre un 25 % y un 40 % en horas sin movimiento."
+      ]
+    },
+    {
+      "id": "sintomas-de-saturacion-y-soluciones",
+      "heading": "Síntomas de saturación de ancho de banda y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un NVR supera su ancho de banda entrante, los síntomas suelen confundirse con cables defectuosos: una o dos cámaras muestran el mensaje 'Sin recursos' o 'Red desconectada', la vista en directo en el monitor HDMI va a tirones, o la línea de tiempo presenta huecos de varios segundos justo cuando hay mucho movimiento en varias cámaras a la vez (momento en que el bitrate VBR sube de golpe).",
+        "La solución inmediata consiste en pasar todas las cámaras de H.264 a H.265, fijar un límite de bitrate máximo (Max Bitrate) de 5–6 Mbps en escenas secundarias como pasillos o jardines traseros, y reducir la tasa de fotogramas de 25/30 fps a 15 o 20 fps, una fluidez más que suficiente para videovigilancia residencial y comercial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un NVR de 8 canales puede soportar 8 cámaras 4K sin problemas?",
+      "answer": "Depende de su ancho de banda entrante. Si el NVR ofrece 80 Mbps o más y cada cámara 4K está configurada en H.265 a 6–8 Mbps, funcionará sin problemas. Si el NVR es antiguo y tiene 40 o 60 Mbps entrantes, tendrás que bajar la resolución o el bitrate de varias cámaras."
+    },
+    {
+      "question": "¿Qué pasa si conecto una cámara de 12 MP o 16 MP Dual a un NVR estándar?",
+      "answer": "Muchas cámaras de doble lente o 12 MP superan los 10–14 Mbps de consumo. Comprueba siempre que el NVR admita esa resolución de decodificación en su ficha técnica y que la suma de todas las cámaras no rebase el 85 % del ancho de banda entrante total."
+    },
+    {
+      "question": "¿El ancho de banda entrante afecta al rendimiento de mi internet de casa?",
+      "answer": "No. El tráfico entre las cámaras IP y el NVR viaja exclusivamente por tu red local (cables Ethernet o switch PoE). Solo consumes tu conexión a internet de subida cuando abres la app en el móvil desde fuera de casa para ver las cámaras en directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

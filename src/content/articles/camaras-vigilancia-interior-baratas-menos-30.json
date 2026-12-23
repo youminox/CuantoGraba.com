@@ -1,0 +1,336 @@
+{
+  "id": 241,
+  "slug": "camaras-vigilancia-interior-baratas-menos-30",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-interior",
+  "title": "Mejores Cámaras de Vigilancia Interior Baratas (< 30 €/$)",
+  "metaDescription": "Comparativa de las cámaras Wi-Fi económicas mejor valoradas en Amazon por debajo de 30 €/$ que permiten grabación en microSD sin cuotas mensuales.",
+  "primaryKeyword": "camaras vigilancia interior baratas menos de 30 euros",
+  "secondaryKeywords": [
+    "camaras vigilancia interior baratas menos de 30 euros amazon",
+    "camaras vigilancia interior baratas menos de 30 euros espana",
+    "tp-link tapo c200 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C200",
+    "TP-Link Tapo C210",
+    "EZVIZ C6N",
+    "Imou Ranger 2",
+    "Blink Mini 2"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p Full HD a 2K · H.264 / H.265",
+    "storageSpec": "microSD hasta 512 GB · 15–45 días",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Sin cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 30 €/$, las mejores cámaras de vigilancia interior sin cuotas son la TP-Link Tapo C210 (2K y soporte microSD hasta 512 GB), la Tapo C200 (1080p, la más vendida), la Imou Ranger 2 y la EZVIZ C6N. Todas incluyen giro motorizado de 360°, visión nocturna infrarroja y grabación continua 24/7 en tarjeta microSD sin suscripción obligatoria.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores cámaras de vigilancia interior baratas por debajo de 30 €/$",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento local",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo C210",
+        "2K 3MP (2304x1296)",
+        "microSD hasta 512 GB + RTSP/ONVIF",
+        "Sí",
+        "Mejor relación calidad-precio general"
+      ],
+      [
+        "TP-Link Tapo C200",
+        "1080p Full HD",
+        "microSD hasta 512 GB + RTSP/ONVIF",
+        "Sí",
+        "Presupuesto mínimo fiable (20-24 €)"
+      ],
+      [
+        "Imou Ranger 2",
+        "1080p / 2K 4MP",
+        "microSD hasta 256 GB + modo privacidad",
+        "Sí",
+        "Seguimiento de mascotas y privacidad"
+      ],
+      [
+        "EZVIZ C6N",
+        "1080p Full HD",
+        "microSD hasta 256 GB + RTSP",
+        "Sí",
+        "Cobertura rápida de habitaciones"
+      ],
+      [
+        "Blink Mini 2",
+        "1080p Full HD",
+        "USB en Sync Module 2 (sin microSD)",
+        "Con Sync Module 2",
+        "Ecosistema Alexa y uso fijo compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C210",
+      "badge": "🏆 Mejor Calidad-Precio < 30 €",
+      "bestFor": "Quienes buscan máxima nitidez 2K (3 MP) y soporte para tarjetas microSD de gran capacidad por unos 25-28 €",
+      "resolutionSpec": "2K 3MP (2304x1296) · H.264",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Enchufe DC",
+      "priceRange": "24–29 € / $",
+      "keySpecs": [
+        "Giro horizontal 360° y vertical 114° silencioso",
+        "Ranura microSD de hasta 512 GB",
+        "Detección local de personas y llanto de bebé",
+        "Compatible con Alexa, Google Home y NVR vía RTSP"
+      ],
+      "pros": [
+        "Resolución 2K claramente más nítida que los modelos 1080p",
+        "App Tapo rápida, estable y sin publicidad intrusiva",
+        "Admite hasta 512 GB (más de un mes continuo 24/7)"
+      ],
+      "cons": [
+        "Solo se conecta a Wi-Fi 2.4 GHz",
+        "No tiene escudo físico motorizado para tapar la lente"
+      ],
+      "analysis": "La TP-Link Tapo C210 es el punto dulce absoluto en el segmento económico de Amazon. Por apenas 4 o 5 euros más que los modelos básicos de 1080p, ofrece un sensor de 3 megapíxeles (2304x1296) que marca la diferencia real al hacer zoom digital sobre rostros o comprobar qué está mordiendo tu mascota en el salón. Su motorización de 360 grados en horizontal y 114 grados en vertical es muy silenciosa, evitando despertar a un bebé si la mueves desde el móvil de madrugada. En visión nocturna alcanza hasta 9 metros mediante LEDs infrarrojos de 850 nm con buen contraste en habitaciones medianas. Su ranura oculta bajo la lente admite tarjetas microSD de hasta 512 GB tras actualizar el firmware, lo que permite almacenar entre 12 y 16 días de grabación continua 24/7 en 128 GB o más de dos meses en 512 GB. Además, la detección de movimiento, personas y llanto de bebé funciona en local de forma gratuita y es compatible con protocolo RTSP/ONVIF para integrarla en un grabador NVR o Home Assistant sin pagar cuotas mensuales.",
+      "queryES": "TP-Link Tapo C210 camara",
+      "queryUS": "TP-Link Tapo C210 camera"
+    },
+    {
+      "name": "TP-Link Tapo C200",
+      "badge": "💶 Súper Ventas Económica",
+      "bestFor": "Presupuestos muy ajustados que necesitan vigilar varias habitaciones por unos 20 € por cámara",
+      "resolutionSpec": "1080p Full HD · IR 850 nm (9 m)",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Enchufe DC",
+      "priceRange": "19–24 € / $",
+      "keySpecs": [
+        "Motorización 360° horizontal y 114° vertical",
+        "Audio bidireccional y alarma sonora integrada",
+        "Soporte microSD hasta 512 GB",
+        "Montaje sobremesa o en techo (base incluida)"
+      ],
+      "pros": [
+        "Precio imbatible en ofertas de Amazon (baja de 20 € con frecuencia)",
+        "Muy fiable para vigilancia de bebés, mascotas o entradas",
+        "Misma app sólida y compatibilidad RTSP que sus hermanas mayores"
+      ],
+      "cons": [
+        "Sensor 1080p con menor detalle en estancias grandes",
+        "Lente algo estrecha si la colocas muy pegada a una esquina"
+      ],
+      "analysis": "La TP-Link Tapo C200 lleva años liderando las ventas de cámaras de interior baratas porque cumple exactamente lo que promete sin obligar a pagar cuotas ni suscripciones ocultas. Con su resolución Full HD 1080p y visión nocturna infrarroja de hasta 9 metros, cubre sin problemas dormitorios, pasillos, recibidores o pequeños comercios. Su motor interno permite patrullar 360 grados y fijar puntos predefinidos para volver siempre a vigilar la puerta principal con un toque. Al generar un flujo de datos más ligero que los modelos 2K o 3K (alrededor de 1 a 1,5 Mbps en H.264), una tarjeta microSD High Endurance de 64 GB rinde aproximadamente 9 a 12 días de grabación continua 24/7, y una de 128 GB alcanza tres semanas completas antes de sobrescribir. También mantiene compatibilidad RTSP y ONVIF para usuarios avanzados. Si quieres equipar tres o cuatro estancias con el menor gasto posible manteniendo una app estable y rápida, sigue siendo la referencia más segura del mercado.",
+      "queryES": "TP-Link Tapo C200",
+      "queryUS": "TP-Link Tapo C200"
+    },
+    {
+      "name": "Imou Ranger 2 (1080p / 2K)",
+      "badge": "🐾 Mejor Seguimiento y Privacidad",
+      "bestFor": "Dueños de mascotas que quieren seguimiento automático fluido y máscara física de privacidad en la app",
+      "resolutionSpec": "1080p Full HD (versión 4MP suele rondar 29 €)",
+      "storageSpec": "microSD hasta 256 GB + NVR/ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Puerto Ethernet RJ45",
+      "priceRange": "24–29 € / $",
+      "keySpecs": [
+        "Modo privacidad que oculta físicamente la lente hacia dentro",
+        "Seguimiento inteligente Smart Tracking de movimiento",
+        "Incluye puerto Ethernet RJ45 además de Wi-Fi",
+        "Detección de sonidos anómalos (llanto o rotura)"
+      ],
+      "pros": [
+        "Ocultación física de la lente con un toque en la app",
+        "Puerto de red cableado RJ45 poco común en este rango de precio",
+        "Sirena integrada disuasoria"
+      ],
+      "cons": [
+        "App Imou Life algo más cargada de avisos de nube opcional",
+        "Límite oficial de microSD en 256 GB"
+      ],
+      "analysis": "Fabricada bajo el paraguas tecnológico de Dahua, la Imou Ranger 2 aporta dos extras difíciles de ver por debajo de 30 euros: un puerto Ethernet RJ45 en la parte trasera (ideal si llega mala señal Wi-Fi al cuarto o prefieres cable de red estable) y un modo de privacidad real que gira el objetivo hacia abajo dentro de la carcasa para que nadie en casa se sienta observado cuando llegas del trabajo. Su algoritmo de seguimiento automático Smart Tracking sigue de forma fluida a personas o mascotas por toda la habitación y dispara alertas acústicas ante ruidos anómalos como el llanto de un bebé o la rotura de un cristal. En almacenamiento, graba 24/7 o por movimiento en tarjetas microSD de hasta 256 GB, o directamente hacia un grabador NVR compatible con ONVIF sin suscripción. La única pega frente a Tapo es una aplicación algo más insistente con los banners de su nube opcional.",
+      "queryES": "Imou Ranger 2 camara",
+      "queryUS": "Imou Ranger 2 security camera"
+    },
+    {
+      "name": "EZVIZ C6N",
+      "badge": "🔄 Alternativa Clásica 360°",
+      "bestFor": "Usuarios del ecosistema EZVIZ que buscan una cámara compacta motorizada con puerto Ethernet y modo reposo",
+      "resolutionSpec": "1080p Full HD · IR inteligente 10 m",
+      "storageSpec": "microSD hasta 256 GB + EZVIZ NVR",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Puerto RJ45",
+      "priceRange": "23–28 € / $",
+      "keySpecs": [
+        "Infrarrojos inteligentes que evitan sobreexposición cercana",
+        "Seguimiento inteligente 360°",
+        "Modo reposo para detener grabación y ocultar lente",
+        "Puerto Ethernet trasero"
+      ],
+      "pros": [
+        "Buena gestión de infrarrojos si hay muebles cerca de la lente",
+        "Compatible con cable de red además de Wi-Fi",
+        "Sencilla de configurar en menos de 3 minutos"
+      ],
+      "cons": [
+        "Resolución limitada a 1080p en la versión < 30 €",
+        "Cable de alimentación Micro-USB algo corto"
+      ],
+      "analysis": "La EZVIZ C6N es la equivalente directa de Hikvision frente a la Tapo C200 y la Imou Ranger 2 en el catálogo económico. Destaca especialmente por su sistema Smart IR, una regulación automática de potencia que reduce la intensidad de los LEDs infrarrojos cuando alguien se acerca a menos de un metro de la lente, evitando el típico rostro quemado en blanco puro que sufren otras cámaras baratas en pasillos estrechos. También incluye modo de reposo motorizado para ocultar el objetivo, seguimiento inteligente de movimiento 360 grados y puerto Ethernet RJ45 trasero por si necesitas conectarla por cable al router. Mantiene grabación local gratuita y continua en tarjetas microSD de hasta 256 GB sin exigir cuotas mensuales, aunque su cable de alimentación Micro-USB incluido es algo corto si el enchufe queda lejos.",
+      "queryES": "EZVIZ C6N camara",
+      "queryUS": "EZVIZ C6N security camera"
+    },
+    {
+      "name": "Blink Mini 2",
+      "badge": "📦 Mejor Fija Compacta Alexa",
+      "bestFor": "Quienes ya tienen un Echo Show o un Blink Sync Module 2 y prefieren una cámara fija diminuta con foco LED",
+      "resolutionSpec": "1080p Full HD · 143° campo de visión",
+      "storageSpec": "Requiere Sync Module 2 + USB (sin microSD)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · USB-C (apto exterior con adaptador)",
+      "priceRange": "25–30 € / $ (en oferta)",
+      "keySpecs": [
+        "Campo de visión ultra amplio de 143° sin motor",
+        "Foco LED integrado para visión nocturna en color",
+        "Integración nativa instantánea con Alexa y Echo Show",
+        "Resistencia IP65 si se usa con el cable exterior oficial"
+      ],
+      "pros": [
+        "Tamaño minúsculo fácil de esconder en estanterías",
+        "Ángulo de 143° que cubre casi toda la habitación sin girar",
+        "Incluye luz nocturna en color"
+      ],
+      "cons": [
+        "No tiene ranura microSD propia: sin suscripción exige Sync Module 2",
+        "No permite grabación continua 24/7, solo clips por movimiento"
+      ],
+      "analysis": "La Blink Mini 2 es una cámara fija muy compacta de Amazon que suele bajar de los 30 euros en promociones puntuales. Su gran punto fuerte es la integración directa con pantallas Echo Show de Alexa y su foco LED integrado para grabar en color por la noche, además de ofrecer un campo de visión amplio de 143 grados que abarca una habitación pequeña sin necesitar motores. Incluso resiste lluvia ligera si adquieres su adaptador USB-C de exterior. Sin embargo, en términos de grabación sin cuotas tiene un matiz clave que debes conocer antes de comprarla: no lleva ranura para tarjeta microSD. Para guardar clips gratis en local debes vincularla obligatoriamente a un Blink Sync Module 2 con memoria USB dentro de casa, y aun así solo grabará clips cortos por movimiento, nunca grabación continua 24/7.",
+      "queryES": "Blink Mini 2 camara",
+      "queryUS": "Blink Mini 2 camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-recortan-camaras-menos-30-euros",
+      "heading": "Qué sacrifican las cámaras de menos de 30 euros (y qué no debes aceptar)",
+      "level": 2,
+      "paragraphs": [
+        "Bajar de la barrera de los 30 euros en una cámara IP de interior implica compromisos lógicos de hardware: casi todas prescinden del Wi-Fi de 5 GHz (funcionan solo en 2.4 GHz), utilizan carcasas plásticas ligeras y montan sensores de 1080p o 2K básicos sin HDR avanzado para contraluces extremos frente a ventanales.",
+        "Sin embargo, hay tres funciones que sí debes exigir incluso en gama económica: ranura física para tarjeta microSD con grabación en bucle sin suscripción, detección de personas para evitar falsas alarmas por sombras y visión nocturna infrarroja nítida. Para ver modelos superiores si tu presupuesto sube a 45-60 €, consulta nuestra guía de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi de interior</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Desconfía de cámaras baratas de marcas desconocidas en Amazon que no mencionan soporte microSD claro o que te obligan a pagar nube desde el primer mes. Apuesta siempre por Tapo, Imou o EZVIZ si quieres grabación local gratuita garantizada."
+      }
+    },
+    {
+      "id": "cuantos-dias-graba-microsd-camara-barata",
+      "heading": "Cuántos días graban en microSD sin pagar suscripción",
+      "level": 2,
+      "paragraphs": [
+        "El coste real de una cámara barata se dispara si acabas pagando 4 euros al mes de nube (48 €/año, casi el doble de lo que costó la cámara). Comprando una microSD High Endurance de 64 GB o 128 GB por unos 12-16 euros amortizas la inversión en tres meses.",
+        "En una cámara 1080p como la Tapo C200 o la EZVIZ C6N, una tarjeta de 128 GB ofrece entre 18 y 24 días de vídeo continuo 24/7. En la Tapo C210 (2K), esa misma tarjeta ronda los 12 a 16 días en 24/7, o varios meses completos si grabas solo eventos. Calcula tu caso exacto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Retención estimada en tarjetas microSD para cámaras económicas 1080p vs 2K",
+        "headers": [
+          "Capacidad microSD",
+          "Cámara 1080p (24/7)",
+          "Cámara 2K (24/7)",
+          "Grabación solo por movimiento"
+        ],
+        "rows": [
+          [
+            "64 GB",
+            "9 a 12 días",
+            "6 a 8 días",
+            "3 a 5 meses"
+          ],
+          [
+            "128 GB",
+            "18 a 24 días",
+            "12 a 16 días",
+            "6 a 10 meses"
+          ],
+          [
+            "256 GB",
+            "36 a 48 días",
+            "24 a 32 días",
+            "Más de 1 año"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "colocacion-y-usos-bebes-mascotas",
+      "heading": "Dónde colocar una cámara económica para bebés, mascotas o entradas",
+      "level": 2,
+      "paragraphs": [
+        "Como las cámaras de menos de 30 euros suelen tener un ángulo de lente horizontal algo más estrecho (alrededor de 85° a 105° en los modelos motorizados), la ubicación es clave para no dejar ángulos muertos. Colócala en una esquina elevada a unos 2 metros del suelo aprovechando el giro de 360° para barrer toda la estancia; consulta nuestra guía sobre <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>. Si la instalas boca abajo en el techo utilizando el soporte de plástico incluido en la caja, recuerda activar la opción de inversión de imagen 180 grados dentro de los ajustes de pantalla de la app para que los controles de movimiento no queden invertidos.",
+        "Si vas a usarla para vigilar a tu perro o a un bebé, revisa nuestras recomendaciones específicas de <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">cámaras para vigilar mascotas y bebés</a>, y recuerda que si apuntas hacia la calle a través de una ventana por la noche deberás desactivar los LEDs infrarrojos siguiendo los pasos de <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cómo evitar reflejos detrás de un cristal</a>."
+      ],
+      "bullets": [
+        "<strong>Evita estanterías profundas:</strong> si pones la cámara al fondo de una balda, la madera bloqueará el ángulo inferior y provocará rebote infrarrojo blanco por la noche.",
+        "<strong>Apaga el LED frontal:</strong> desactiva el piloto verde o azul de estado en la app si la cámara está en un dormitorio para no molestar al dormir."
+      ]
+    },
+    {
+      "id": "privacidad-y-consumo-electrico-continuo",
+      "heading": "Privacidad digital, puerto RTSP y consumo eléctrico real 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Que una cámara cueste 25 euros no significa que debas descuidar la seguridad de tu red doméstica. Activa siempre la verificación en dos pasos (2FA) en tu cuenta de Tapo, Imou o EZVIZ, actualiza el firmware el primer día y utiliza una contraseña única. Si te preocupa que la cámara esté grabando mientras haces vida normal en el salón, modelos como la Imou Ranger 2 o la EZVIZ C6N permiten ocultar físicamente la lente hacia dentro con un solo toque en la aplicación, o bien puedes conectar la cámara a un enchufe inteligente programado para cortarle la corriente cuando llegas a casa.",
+        "En cuanto al gasto en la factura de la luz, mantener una de estas cámaras enchufada las 24 horas del día consume entre 2,5 y 4 vatios de media (menos de 3 kWh al mes, unos 0,45 € mensuales). Además, el soporte RTSP y ONVIF en Tapo, Imou y EZVIZ te permite evolucionar tu sistema en el futuro sin tirar las cámaras: si algún día compras un grabador NVR o montas un NAS Synology, podrás enviar el flujo de vídeo local directamente al disco duro del grabador."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-comprar-camara-barata",
+      "heading": "Errores frecuentes al comprar una cámara Wi-Fi económica en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El primer error habitual al buscar una cámara por debajo de 30 euros consiste en fijarse únicamente en la cifra de megapíxeles anunciada por marcas genéricas sin soporte en Europa o Latinoamérica. Muchos modelos de marca blanca prometen vídeo 4K o 5MP en el título del anuncio, pero utilizan sensores interpolados de baja luminosidad que de noche apenas distinguen un rostro a tres metros y dependen de aplicaciones inestables llenas de publicidad que bloquean la reproducción de la tarjeta microSD tras treinta días de prueba.",
+        "El segundo fallo frecuente es combinar una buena cámara económica como la Tapo C210, la Tapo C200 o la Imou Ranger 2 con una tarjeta microSD estándar vieja que tenías guardada de un teléfono móvil. Bajo grabación continua las 24 horas del día, una memoria normal suele entrar en modo de solo lectura o provocar errores de formato al cabo de cuatro a ocho meses. Invertir unos doce euros en una microSD High Endurance de 64 GB o 128 GB alarga la vida útil de la instalación varios años y evita que la cámara deje de guardar eventos justo cuando sales de vacaciones.",
+        "Por último, revisa siempre la longitud del cable de alimentación y la calidad de la señal Wi-Fi en la esquina elegida antes de taladrar el soporte en la pared o el techo. Si la cámara recibe menos de dos barras en 2.4 GHz, la carga del directo desde el móvil será lenta y las notificaciones de movimiento llegarán con varios segundos de retraso. En esos casos, optar por la Imou Ranger 2 o la EZVIZ C6N para conectarlas por cable Ethernet RJ45 resuelve cualquier corte inalámbrico de forma definitiva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la mejor cámara de interior por menos de 30 euros",
+    "paragraphs": [
+      "Si quieres la compra más equilibrada sin complicarte, elige la TP-Link Tapo C210: ofrece resolución 2K real, admite tarjetas microSD de hasta 512 GB, permite protocolo RTSP para grabadores NVR y mantiene un precio por debajo de los 30 euros casi todo el año. Si el presupuesto es ultra ajustado y vas a instalar varias unidades en una segunda vivienda, la Tapo C200 por unos 20 euros sigue siendo imbatible.",
+      "Por otro lado, si tu prioridad es ocultar físicamente la lente cuando estás en casa o conectar la cámara por cable Ethernet porque el Wi-Fi llega débil a esa habitación, decántate por la Imou Ranger 2 o la EZVIZ C6N, ambas con puerto RJ45 trasero. Evita la Blink Mini 2 si no tienes ya un Sync Module 2, ya que sin ese módulo o suscripción no podrás guardar clips en local."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cámaras baratas de menos de 30 euros graban sin internet?",
+      "answer": "Sí, modelos como Tapo C200, Tapo C210, Imou Ranger 2 y EZVIZ C6N siguen grabando en la tarjeta microSD aunque se caiga el router o la conexión a internet, siempre que tengan corriente eléctrica."
+    },
+    {
+      "question": "¿Vienen con la tarjeta microSD incluida en la caja?",
+      "answer": "No, ninguna de estas cámaras incluye tarjeta microSD de serie. Deberás comprar aparte una tarjeta microSD clase 10 o High Endurance de 64 GB o 128 GB."
+    },
+    {
+      "question": "¿Es obligatorio pagar la nube en Tapo, Imou o EZVIZ?",
+      "answer": "No. Las tres marcas promocionan sus planes de nube en la app, pero puedes ignorarlos por completo y usar todas las funciones de grabación, alertas y reproducción desde la tarjeta microSD de forma gratuita."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

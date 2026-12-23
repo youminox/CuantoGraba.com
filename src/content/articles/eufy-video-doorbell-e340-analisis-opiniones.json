@@ -1,0 +1,250 @@
+{
+  "id": 24,
+  "slug": "eufy-video-doorbell-e340-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "timbres-video-mirillas",
+  "title": "Eufy Video Doorbell E340: Análisis Doble Cámara Paquetes",
+  "metaDescription": "Probamos el timbre Eufy E340 sin suscripción: lente 2K frontal + cámara inferior para paquetes en el suelo, batería extraíble y enlace con HomeBase 3.",
+  "primaryKeyword": "eufy video doorbell e340 analisis opiniones",
+  "secondaryKeywords": [
+    "eufy video doorbell e340 analisis opiniones amazon",
+    "eufy video doorbell e340 analisis opiniones espana",
+    "eufy video doorbell e340 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Video Doorbell E340",
+    "Reolink Video Doorbell WiFi",
+    "Ring Battery Doorbell Plus"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K Frontal + 1080p Inferior · Doble lente",
+    "storageSpec": "8 GB eMMC internos + HomeBase 3 (hasta 16 TB)",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Batería extraíble o cableado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1888,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Eufy Video Doorbell E340 destaca por su doble cámara simultánea (2K frontal para rostros y 1080p orientada al felpudo para vigilar paquetes), 8 GB de memoria interna sin cuotas mensuales y batería extraíble compatible con cableado de timbre tradicional. Es ideal para chalets o portales particulares, aunque si buscas grabación continua 24/7 con RTSP/ONVIF conviene optar por el Reolink Video Doorbell.",
+  "comparisonTable": {
+    "caption": "Comparativa del Eufy E340 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Resolución y Lentes",
+      "Almacenamiento Local",
+      "Cuotas",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Eufy Video Doorbell E340",
+        "2K frontal + 1080p inferior",
+        "8 GB eMMC internos o HomeBase 3",
+        "No (0 €/mes)",
+        "Batería extraíble o 8–24V AC"
+      ],
+      [
+        "Reolink Video Doorbell WiFi",
+        "2K+ (5MP) lente única 180°",
+        "microSD hasta 256 GB + NVR/RTSP",
+        "No (0 €/mes)",
+        "Cableado 12–24V AC/DC"
+      ],
+      [
+        "Ring Battery Doorbell Plus",
+        "1536p HD+ lente única 150°x150°",
+        "Solo en la nube (sin memoria local)",
+        "Sí (desde 3,99 €/mes)",
+        "Batería extraíble o cableado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "🏆 Mejor Doble Cámara Sin Cuotas",
+      "bestFor": "Viviendas que reciben paquetes frecuentes y quieren cero cuotas mensuales",
+      "resolutionSpec": "2K (2048x1536) frontal + 1080p inferior · Focos LED dobles",
+      "storageSpec": "8 GB eMMC integrados (hasta 60 días de eventos) + HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 6.500 mAh o cableado 8–24V",
+      "priceRange": "150–180 € / $",
+      "keySpecs": [
+        "Doble cámara sincronizada sin punto ciego en el felpudo",
+        "Doble foco LED frontal para visión nocturna en color hasta 5 metros",
+        "Batería de liberación rápida intercambiable",
+        "Detección de paquetes, personas y reconocimiento facial con HomeBase 3"
+      ],
+      "pros": [
+        "Elimina por completo el ángulo muerto inferior donde dejan las cajas",
+        "8 GB de almacenamiento interno incluidos de serie sin suscripción",
+        "Instalación flexible a batería o aprovechando el transformador del timbre antiguo"
+      ],
+      "cons": [
+        "No graba 24/7 ni siquiera cableado; funciona por detección de eventos",
+        "No incluye timbre interior (Chime) en el paquete básico ni soporta RTSP"
+      ],
+      "analysis": "El Eufy Video Doorbell E340 resuelve el problema clásico de los timbres convencionales: cuando el repartidor se acerca demasiado o deja una caja pegada a la pared, las cámaras de lente única cortan la parte inferior. Al integrar un segundo sensor dedicado mirando hacia abajo y dos focos LED cálidos, ofrece una vista combinada en la aplicación donde ves tanto la cara de la visita como el paquete en el suelo, incluso de noche a todo color. Su memoria eMMC de 8 GB almacena entre 45 y 60 días de eventos diarios (unas 25–30 detecciones de 20 segundos al día) sin pagar un céntimo a Eufy. Si ya tienes o añades una HomeBase 3 (S380), el almacenamiento sube hasta 16 TB mediante disco duro o SSD de 2,5 pulgadas y desbloqueas BionicMind para reconocimiento facial local. Con batería extraíble de 6.500 mAh rinde entre 2 y 4 meses según tráfico, y si lo conectas a un transformador de 8–24V AC mantienes la carga constante y habilitas el pre-buffer de 3 segundos antes del movimiento.",
+      "queryES": "Eufy Video Doorbell E340 amazon",
+      "queryUS": "Eufy Video Doorbell E340 dual camera"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi",
+      "badge": "🎥 Mejor para Grabación 24/7 y NVR",
+      "bestFor": "Quienes tienen cableado y buscan grabación continua en microSD o NVR",
+      "resolutionSpec": "2K+ 5MP (2560x1920) · 180° diagonal",
+      "storageSpec": "microSD hasta 256 GB + NVR/NAS/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4/5 GHz · Alimentación 12–24V",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Incluye timbre interior (Chime) inalámbrico en la caja",
+        "Soporta grabación continua 24/7 en tarjeta microSD o grabador NVR",
+        "Compatible con ONVIF, RTSP y Home Assistant",
+        "Wi-Fi de doble banda 2,4 y 5 GHz"
+      ],
+      "pros": [
+        "Permite grabación 24/7 real sin depender de eventos PIR",
+        "Precio notablemente más bajo e incluye Chime interior",
+        "Integración abierta con servidores locales y NVR"
+      ],
+      "cons": [
+        "Requiere instalación cableada obligatoria (no tiene batería)",
+        "No cuenta con segunda lente inferior para paquetes muy pegados a la puerta"
+      ],
+      "analysis": "Si dispones de cables de alimentación en el punto del timbre y tu prioridad es no perder ni un segundo entre eventos, el Reolink Video Doorbell WiFi es la alternativa técnica más sólida al Eufy E340. Su sensor de 5 megapíxeles en formato 4:3 ofrece más nitidez vertical que los sensores 16:9 tradicionales, aunque sin llegar al ángulo directo hacia el suelo de una segunda cámara. Donde arrasa es en almacenamiento: admite tarjetas microSD de hasta 256 GB para grabar de forma ininterrumpida 24/7 (unos 5 a 7 días continuos en 5MP H.264) o enviar el flujo RTSP a un NVR doméstico, algo imposible en el ecosistema cerrado de Eufy.",
+      "queryES": "Reolink Video Doorbell WiFi amazon",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Ring Battery Doorbell Plus",
+      "badge": "🗣️ Integración Alexa",
+      "bestFor": "Hogares con pantallas Echo Show que aceptan suscripción en la nube",
+      "resolutionSpec": "1536p HD+ · Formato cuadrado 1:1 (150°x150°)",
+      "storageSpec": "Solo nube Ring Protect (sin memoria local)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería extraíble",
+      "priceRange": "140–160 € / $",
+      "keySpecs": [
+        "Vista de cuerpo entero gracias al formato 1:1",
+        "Anuncio automático y vídeo en vivo en Amazon Echo Show",
+        "Respuestas rápidas pregrabadas",
+        "Batería de liberación rápida compatible con placa solar"
+      ],
+      "pros": [
+        "Integración inmediata con dispositivos Amazon Alexa",
+        "Sensor cuadrado muy bien aprovechado para ver paquetes a media distancia",
+        "App muy pulida y estable"
+      ],
+      "cons": [
+        "Sin suscripción de pago no guarda ni un solo vídeo para revisar después",
+        "Más caro a largo plazo por la cuota mensual obligatoria"
+      ],
+      "analysis": "El Ring Battery Doorbell Plus intenta compensar la ausencia de segunda cámara con una lente cuadrada 1:1 de 1536p que capta desde la cabeza de la visita hasta el suelo frente a la puerta. Su punto fuerte es la fluidez con altavoces y pantallas Echo Show. Sin embargo, para quienes buscan independencia financiera y privacidad local, tiene una desventaja determinante: carece de memoria interna o ranura microSD. Si no pagas el plan Ring Protect, solo podrás ver el directo cuando suene el timbre, pero no consultar qué ocurrió hace una hora.",
+      "queryES": "Ring Battery Doorbell Plus amazon",
+      "queryUS": "Ring Battery Doorbell Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-camara-paquetes-funcionamiento",
+      "heading": "Cómo funciona la doble cámara del Eufy E340 y la detección de paquetes",
+      "level": 2,
+      "paragraphs": [
+        "El Eufy E340 monta dos módulos ópticos independientes en un chasis vertical ligeramente más alto que un timbre estándar (150 mm). La cámara principal de 2K apunta al frente con un campo de visión de 160 grados para encuadrar rostros y el acceso exterior, mientras que la lente inferior de 1080p está inclinada hacia abajo para cubrir el felpudo y los primeros centímetros junto a la pared.",
+        "En la aplicación Eufy Security ambas señales aparecen apiladas o en modo imagen dentro de imagen (PiP), sin costuras artificiales ni deformación extrema de ojo de pez. Cuando el algoritmo detecta una caja en la zona inferior, envía una alerta específica de entrega y vuelve a avisar si alguien recoge el paquete. Para comparar este enfoque con otros formatos del mercado, consulta nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a>."
+      ],
+      "bullets": [
+        "<strong>Visión nocturna en color:</strong> los dos LED cálidos frontales se encienden al detectar movimiento a menos de 4 metros, iluminando tanto la cara como la etiqueta del paquete.",
+        "<strong>Cuña de inclinación:</strong> la caja incluye una cuña angular de 15 grados para orientar el timbre si está montado en una pared perpendicular a la puerta."
+      ]
+    },
+    {
+      "id": "almacenamiento-emmc-homebase-3",
+      "heading": "Almacenamiento sin cuotas: 8 GB internos frente a Eufy HomeBase 3",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, el Eufy E340 integra 8 GB de memoria flash eMMC cifrada dentro del propio timbre. Como solo graba clips cuando el radar y el sensor PIR confirman movimiento o al pulsar el botón, esos 8 GB rinden mucho más de lo que parece: con un flujo combinado en H.265 de unos 2–3 Mbps entre ambas lentes, cada clip de 20 segundos ocupa alrededor de 6 MB.",
+        "Esto permite conservar más de 1.100 eventos en memoria antes de que empiece el borrado circular. Sin embargo, al estar la memoria dentro del timbre exterior, si alguien arrancara el dispositivo de la pared se llevaría físicamente los clips locales. Conectar el E340 a una centralita Eufy HomeBase 3 (S380) soluciona ese riesgo al guardar el vídeo dentro de casa y ampliar el espacio hasta 16 TB. Puedes estimar cuánto espacio extra necesitarías según tus cámaras con la <a href=\"/calculadora/\">calculadora de CuantoGraba</a>."
+      ],
+      "table": {
+        "caption": "Capacidad de historial del Eufy E340 según almacenamiento",
+        "headers": [
+          "Configuración",
+          "Espacio útil",
+          "20 eventos/día (~120 MB)",
+          "50 eventos/día (~300 MB)"
+        ],
+        "rows": [
+          [
+            "8 GB eMMC internos (de serie)",
+            "~6,5 GB",
+            "~54 días",
+            "~21 días"
+          ],
+          [
+            "HomeBase 3 + SSD 1 TB",
+            "~930 GB",
+            "Varios años",
+            "Varios años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bateria-vs-cableado-instalacion",
+      "heading": "Batería extraíble o cableado de timbre antiguo: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "La batería de 6.500 mAh del Eufy E340 se extrae por la parte inferior usando el pin metálico incluido, sin desatornillar el soporte de la pared. En una entrada con unas 15 detecciones diarias y sin activar la visión nocturna en color permanente, ronda los 75–90 días de autonomía por carga. Contar con una segunda batería de repuesto evita dejar la puerta desprotegida durante las 5 horas que tarda en recargarse por USB-C.",
+        "Si ya tienes un timbre tradicional cableado, puedes conectar el E340 a los hilos existentes siempre que el transformador entregue entre 8 y 24V AC (mínimo 10VA). En ese modo, la batería actúa como respaldo y se activa el pre-roll de 3 segundos previos al evento. Tienes el paso a paso eléctrico detallado en nuestra guía sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>."
+      ],
+      "callout": {
+        "label": "Aviso de Instalación",
+        "text": "Si conectas el Eufy E340 a los cables de un timbre mecánico antiguo de dos hilos y no suena la campana interior, recuerda usar el cable puente (jumper) incluido en el transformador o desactivar el timbre mecánico en la app para que el E340 reciba toda la corriente."
+      }
+    },
+    {
+      "id": "eufy-e340-vs-reolink-doorbell",
+      "heading": "Eufy E340 vs. Reolink Video Doorbell: cuándo elegir cada uno",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambos depende de dos factores: si tienes cables en la puerta y si necesitas grabación continua 24/7. El Eufy E340 es imbatible en instalaciones sin cableado y en entradas donde dejan paquetes en el suelo gracias a su segunda cámara inferior y sus LED cálidos.",
+        "Por el contrario, si tienes cableado fijo y prefieres grabar de forma continua las 24 horas en una microSD de 256 GB o en un grabador NVR estándar sin depender de sensores de movimiento, revisa nuestro <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">análisis del Reolink Video Doorbell PoE y Wi-Fi</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Eufy Video Doorbell E340",
+    "paragraphs": [
+      "El primer punto es la ubicación legal de tu puerta: el Eufy E340 está pensado para viviendas unifamiliares, chalets o accesos privados donde la cámara apunta a tu porche o parcela. Si vives en un piso y la puerta da a un rellano compartido, verifica primero la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de videoporteros en comunidades de vecinos</a> para evitar denuncias por captar la vía o puerta ajena. El segundo aspecto es el sonido interior: el E340 no trae campana interior (Chime) en la caja básica, por lo que dependerás de notificaciones en el móvil, altavoces Alexa/Google o de adquirir el Eufy Minibase Chime por separado.",
+      "Por último, evalúa la cobertura Wi-Fi de 2,4 GHz en el exterior de la puerta. Los marcos metálicos y las paredes gruesas de ladrillo reducen drásticamente la velocidad de subida, provocando retrasos al contestar llamadas. Si tu router queda lejos, añadir una HomeBase 3 cerca de la entrada no solo mejora la estabilidad del enlace inalámbrico, sino que traslada las grabaciones al interior de la vivienda y amplía la capacidad de almacenamiento para otras cámaras Eufy que instales en el futuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Eufy Video Doorbell E340 necesita suscripción mensual para grabar?",
+      "answer": "No. Incluye 8 GB de memoria interna eMMC suficientes para guardar entre 45 y 60 días de eventos sin pagar cuotas. Opcionalmente puedes conectarlo a una HomeBase 3 para almacenar en un disco duro o SSD local dentro de casa."
+    },
+    {
+      "question": "¿Graba las 24 horas seguidas si lo conecto por cable?",
+      "answer": "No. Aunque lo conectes a un transformador de 8–24V AC, el Eufy E340 solo graba clips por detección de movimiento o pulsación del timbre, añadiendo únicamente un pre-buffer de 3 segundos previos al evento."
+    },
+    {
+      "question": "¿Funciona el Eufy E340 con Alexa y Google Home?",
+      "answer": "Sí, es compatible con Amazon Alexa y Google Assistant. Puedes configurar anuncios de voz cuando alguien pulse el timbre y ver la transmisión en directo en pantallas Echo Show o Google Nest Hub."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

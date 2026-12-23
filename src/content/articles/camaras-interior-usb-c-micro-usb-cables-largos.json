@@ -1,0 +1,142 @@
+{
+  "id": 204,
+  "slug": "camaras-interior-usb-c-micro-usb-cables-largos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cables USB Largos para Cámaras: Cómo Evitar Caídas de Voltaje",
+  "metaDescription": "Por qué un cable barato de 10 metros reinicia tu cámara al activar los infrarrojos de noche y qué calibre AWG (20/22 AWG) necesitas realmente.",
+  "primaryKeyword": "cable usb largo camara seguridad caida voltaje",
+  "secondaryKeywords": [
+    "cable usb largo camara seguridad caida voltaje guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "5V DC · Calibre 20–22 AWG",
+    "storageSpec": "Evita reinicios y error SD",
+    "connectivitySpec": "USB-C / Micro-USB hasta 10 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cables USB largos de 8 o 10 metros con hilos finos (28 AWG) sufren una fuerte caída de tensión a 5V DC: la cámara funciona de día, pero se reinicia o corrompe la microSD al encender los LED infrarrojos de noche. Para tiradas de 5 a 10 metros necesitas cables de alimentación gruesos de calibre 20 AWG o 22 AWG y un adaptador de al menos 5V 2A.",
+  "sections": [
+    {
+      "id": "por-que-se-reinicia-de-noche",
+      "heading": "Por qué tu cámara funciona de día y se apaga al anochecer",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los problemas más desconcertantes al montar una cámara interior en una estantería alta o cerca del techo usando un alargador USB de 10 metros es que durante todo el día graba perfecto, pero al caer la noche entra en un bucle infinito de reinicios o muestra desconexión Wi-Fi.",
+        "La explicación es pura física eléctrica. La mayoría de cámaras interiores modernas (Xiaomi, Eufy, Aqara, Tapo C120) funcionan a apenas 5 voltios. De día consumen unos 350–450 mA (alrededor de 2W); al anochecer, el motor del filtro IR-Cut hace clic y se encienden los LED infrarrojos, disparando el consumo a 900–1,300 mA. Si el cable es largo y fino, la resistencia del cobre hace que a la cámara le lleguen solo 4.1V o 4.2V en ese pico, cayendo por debajo del mínimo para mantener el procesador encendido."
+      ],
+      "bullets": [
+        "<strong>Síntoma clásico nocturno:</strong> Escuchas el 'clic' del filtro infrarrojo cada 10 segundos porque la cámara arranca, intenta encender el IR, cae el voltaje y se reinicia.",
+        "<strong>Daño colateral en la microSD:</strong> Los microcortes de energía justo durante la escritura suelen corromper los archivos de vídeo en la tarjeta."
+      ]
+    },
+    {
+      "id": "tabla-calibre-awg-y-longitud",
+      "heading": "Calibre AWG recomendado según la longitud del cable USB",
+      "level": 2,
+      "paragraphs": [
+        "En electricidad, un número AWG (American Wire Gauge) más bajo indica un cable de cobre más grueso y con menor resistencia. Los cables baratos de móvil suelen usar hilos de alimentación de 28 AWG o 26 AWG pensados para 1 metro; a 10 metros pierden más de un voltio entero bajo carga.",
+        "Consulta en la tabla inferior qué calibre real debes buscar en las especificaciones del cable antes de comprarlo para tu cámara."
+      ],
+      "table": {
+        "caption": "Caída de tensión aproximada a 5V DC (carga de 1A) según longitud y calibre AWG",
+        "headers": [
+          "Longitud del cable",
+          "Calibre 28 AWG (barato)",
+          "Calibre 22 AWG (bueno)",
+          "Calibre 20 AWG (óptimo)"
+        ],
+        "rows": [
+          [
+            "2 metros (estándar caja)",
+            "4.57 V (aceptable)",
+            "4.89 V (excelente)",
+            "4.93 V (excelente)"
+          ],
+          [
+            "5 metros",
+            "3.93 V (falla / reinicios)",
+            "4.73 V (estable)",
+            "4.83 V (muy estable)"
+          ],
+          [
+            "8 metros",
+            "3.29 V (no enciende)",
+            "4.57 V (justo con IR/motor)",
+            "4.73 V (estable)"
+          ],
+          [
+            "10 metros",
+            "2.86 V (inviable)",
+            "4.47 V (límite en giro PTZ)",
+            "4.66 V (recomendado)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alargador-230v-vs-usb-largo",
+      "heading": "Alternativa profesional: alargar el enchufe de 230V o usar PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas cubrir más de 10 metros desde el enchufe más cercano hasta el punto donde vas a colocar una de las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a>, la opción más limpia no es empalmar dos cables USB de 5 metros (cada conector USB intermedio añade resistencia extra). Lo ideal es llevar un cable plano de 230V hasta un enchufe cercano y usar allí el cable corto de 2 metros incluido con la cámara.",
+        "También recuerda comprobar qué voltaje usa tu cámara antes de comprar cables: mientras Xiaomi y Eufy usan USB-C o Micro-USB de 5V, modelos como la Tapo C200 o C225 utilizan alimentadores de barril DC de 9V (donde la caída de tensión en 10 metros se nota mucho menos que a 5V). Si estás planificando la ubicación exacta de montaje, revisa <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a> y evita orientarla contra cristales como detallamos en <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">reflejos nocturnos detrás de un cristal</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara solo se reinicia cuando gira el motor 360° de noche (pico máximo de consumo), cambia el cargador de 5V 1A por uno bueno de 5V 2A o 2.4A: muchos adaptadores baratos caen a 4.7V ya en la propia salida antes de entrar al cable."
+      }
+    },
+    {
+      "id": "cables-solo-carga-vs-datos",
+      "heading": "Cables de solo alimentación (2 hilos) frente a cables de datos",
+      "level": 2,
+      "paragraphs": [
+        "Para alimentar una cámara de vigilancia fija o motorizada no necesitas que el cable USB transfiera datos a alta velocidad. De hecho, los cables largos específicos para CCTV suelen eliminar los dos hilos finos de datos (D+ y D-) y dedicar todo el grosor de la funda a dos hilos gruesos de cobre puro de 20 AWG para positivo y negativo.",
+        "Esta construcción reduce las pérdidas eléctricas manteniendo el cable flexible y fácil de ocultar por un rodapié o canaleta adhesiva blanca."
+      ]
+    },
+    {
+      "id": "impacto-en-microsd-y-grabacion",
+      "heading": "Por qué una mala alimentación acorta la vida de la tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "Las fluctuaciones de voltaje por debajo de 4.5V no solo reinician el Wi-Fi: provocan errores de escritura en el lector de tarjetas microSD, dejando bloques de vídeo corruptos justo cuando la cámara activa los infrarrojos. Mantener una alimentación estable te asegura conservar íntegros todos los días calculados en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Si buscas modelos estables para vigilar habitaciones infantiles, consulta <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos cables alargadores USB de 5 metros para llegar a 10 metros?",
+      "answer": "No es recomendable. Cada unión USB-A hembra/macho introduce resistencia de contacto y caída de tensión adicional. Es mucho mejor comprar un único cable continuo de 10 metros con calibre grueso 20 AWG."
+    },
+    {
+      "question": "¿Sirve un cargador de móvil con carga rápida (Quick Charge / PD) para la cámara?",
+      "answer": "Sí, pero la cámara solo negociará 5V estándar (no activará 9V ni 12V), por lo que el cable sigue teniendo la misma importancia. Lo positivo de usar un cargador bueno de 5V 2A/3A es que mantiene los 5.1V estables en origen."
+    },
+    {
+      "question": "¿Qué hago si mi cámara usa conector redondo DC de 9V o 12V?",
+      "answer": "En ese caso existen cables alargadores DC macho-hembra de 5.5×2.1 mm de hasta 10 metros. Al trabajar a 9V o 12V en lugar de 5V, la corriente (amperios) es menor y la caída de voltaje resulta mucho menos problemática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

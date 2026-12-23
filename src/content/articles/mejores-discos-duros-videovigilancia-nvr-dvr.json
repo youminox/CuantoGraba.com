@@ -1,0 +1,338 @@
+{
+  "id": 17,
+  "slug": "mejores-discos-duros-videovigilancia-nvr-dvr",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Mejores Discos Duros para Videovigilancia NVR y DVR 24/7",
+  "metaDescription": "Comparativa definitiva de discos duros CMR 24/7 para cámaras de seguridad: WD Purple, WD Purple Pro, Seagate SkyHawk, SkyHawk AI y Toshiba S300.",
+  "primaryKeyword": "mejores discos duros videovigilancia nvr dvr",
+  "secondaryKeywords": [
+    "mejores discos duros videovigilancia nvr dvr amazon",
+    "mejores discos duros videovigilancia nvr dvr espana",
+    "wd purple 4tb opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "WD Purple 4TB",
+    "Seagate SkyHawk 4TB",
+    "WD Purple Pro 8TB",
+    "Seagate SkyHawk AI 8TB",
+    "Toshiba S300 Surveillance 4TB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Hasta 64 flujos HD / 4K",
+    "storageSpec": "CMR 24/7 · 1 TB a 22 TB",
+    "connectivitySpec": "SATA 6 Gb/s · 180–550 TB/año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "13 min de lectura",
+  "wordCount": 2658,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-discos-duros-videovigilancia-nvr-dvr.webp",
+  "imageAlt": "Dos discos duros internos de 3,5 pulgadas para videovigilancia sobre mesa de pruebas ESD junto a cables SATA",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Para un grabador NVR o DVR doméstico de 4 a 8 cámaras, el WD Purple de 4 TB (modelo WD42PURZ) y el Seagate SkyHawk de 4 TB (ST4000VX016) son las opciones más equilibradas por su grabación magnética convencional (CMR), bajo consumo y soporte para trabajo continuo 24/7. Si superas las 8 cámaras 4K o usas analítica de IA en un NVR multibahía, da el salto a WD Purple Pro o SkyHawk AI de 8 TB.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores discos duros CMR para NVR y DVR 24/7",
+    "headers": [
+      "Modelo",
+      "Capacidad / Caché",
+      "Carga anual (WRL)",
+      "Tecnología / RPM",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "WD Purple (WD42PURZ)",
+        "4 TB / 256 MB",
+        "180 TB/año",
+        "CMR · 5400 RPM",
+        "NVR/DVR domésticos 1–8 cámaras"
+      ],
+      [
+        "Seagate SkyHawk (ST4000VX016)",
+        "4 TB / 256 MB",
+        "180 TB/año",
+        "CMR · 5400 RPM",
+        "Grabadores silenciosos con ImagePerfect"
+      ],
+      [
+        "WD Purple Pro (WD8001PURP)",
+        "8 TB / 256 MB",
+        "550 TB/año",
+        "CMR · 7200 RPM",
+        "NVR multibahía + IA y 16–64 cámaras"
+      ],
+      [
+        "Seagate SkyHawk AI (ST8000VE001)",
+        "8 TB / 256 MB",
+        "550 TB/año",
+        "CMR · 7200 RPM",
+        "NVR con reconocimiento facial/matrículas"
+      ],
+      [
+        "Toshiba S300 Surveillance",
+        "4 TB / 128–256 MB",
+        "180 TB/año",
+        "CMR · 5400 RPM",
+        "Alternativa económica fiable 24/7"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Purple 4TB",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "NVR y DVR domésticos de 4 a 8 cámaras",
+      "resolutionSpec": "Hasta 64 flujos HD simultáneos",
+      "storageSpec": "4 TB CMR · 256 MB caché · 180 TB/año",
+      "connectivitySpec": "SATA III 6 Gb/s · 3,5 pulgadas",
+      "priceRange": "105–125 € / $",
+      "keySpecs": [
+        "Firmware AllFrame 4K anti-pérdida de fotogramas",
+        "Consumo en lectura/escritura de solo 4,7 W",
+        "Velocidad de giro de 5400 RPM ultra silenciosa",
+        "Garantía limitada de 3 años y MTBF de 1 millón de horas"
+      ],
+      "pros": [
+        "Temperaturas muy contenidas incluso en NVR sin ventilador",
+        "Excelente estabilidad en escritura continua 24/7 sin cortes",
+        "Amplia compatibilidad probada con Hikvision, Dahua, Reolink y TP-Link"
+      ],
+      "cons": [
+        "Limitado a 180 TB/año frente a los 550 TB/año de la gama Pro",
+        "Velocidad sostenida de ~175 MB/s, suficiente para vídeo pero justa para copias masivas"
+      ],
+      "analysis": "El Western Digital WD Purple de 4 TB (referencia WD42PURZ o WD43PURZ) sigue siendo el estándar de facto para instalaciones residenciales y pequeños comercios. A diferencia de un disco de escritorio convencional, su firmware AllFrame prioriza las operaciones de escritura secuencial de múltiples flujos de vídeo mediante comandos ATA Streaming, evitando que un microcorte o una lectura simultánea provoque saltos de fotogramas en la línea temporal. Con 4 cámaras 2K (4 MP) comprimidas en H.265 a 2048 kbps cada una, este disco ofrece aproximadamente 40 a 45 días de grabación continua las 24 horas antes de sobrescribir el primer día. Su giro a 5400 RPM mantiene el ruido por debajo de 26 dBA y el consumo eléctrico ronda los 4,7 W, un punto decisivo si el grabador está en un salón o armario cerrado sin ventilación forzada.",
+      "queryES": "WD Purple 4TB WD42PURZ disco duro videovigilancia amazon",
+      "queryUS": "WD Purple 4TB surveillance hard drive"
+    },
+    {
+      "name": "Seagate SkyHawk 4TB",
+      "badge": "⚡ Mejor Gestión de Flujos",
+      "bestFor": "Grabadores domésticos y oficinas con acceso remoto frecuente",
+      "resolutionSpec": "Hasta 64 cámaras HD + flujos de audio",
+      "storageSpec": "4 TB CMR · 256 MB caché · 180 TB/año",
+      "connectivitySpec": "SATA III 6 Gb/s · SkyHawk Health Management",
+      "priceRange": "100–120 € / $",
+      "keySpecs": [
+        "Firmware ImagePerfect optimizado para 90 % escritura / 10 % lectura",
+        "Sensores de vibración rotacional (RV) integrados desde 4 TB",
+        "Monitorización preventiva SkyHawk Health Management",
+        "Incluye 3 años de servicios Rescue Data Recovery en muchos lotes"
+      ],
+      "pros": [
+        "Excelente equilibrio térmico y acústico en chasis compactos",
+        "Recuperación de datos Rescue incluida de serie en Europa y EE. UU.",
+        "Rendimiento muy sólido cuando se revisan grabaciones mientras se sigue grabando"
+      ],
+      "cons": [
+        "Ligero zumbido mecánico algo más perceptible que en el WD Purple en reposo",
+        "La función Health Management requiere NVR compatibles como Synology o Hikvision recientes"
+      ],
+      "analysis": "El Seagate SkyHawk de 4 TB (ST4000VX016) compite cara a cara con el WD Purple y destaca por dos bazas técnicas muy claras: la presencia de sensores de vibración rotacional (RV) en capacidades medias y el servicio de recuperación de datos Rescue incluido durante tres años. Su firmware ImagePerfect está calibrado para un ciclo de trabajo donde el 90 % del tiempo el disco recibe flujos de vídeo entrantes y el 10 % restante responde a consultas desde la app móvil o exportaciones de clips. En pruebas reales con un NVR de 8 canales grabando 6 cámaras 4K en H.265+, el SkyHawk mantiene tasas constantes sin buffering y ofrece unos 24 días de historial continuo. Además, su temperatura operativa raramente supera los 41 °C en cajas de plástico cerradas.",
+      "queryES": "Seagate SkyHawk 4TB ST4000VX016 amazon",
+      "queryUS": "Seagate SkyHawk 4TB surveillance hard drive"
+    },
+    {
+      "name": "WD Purple Pro 8TB",
+      "badge": "🚀 Mejor para NVR Multibahía e IA",
+      "bestFor": "Sistemas de 8 a 32 cámaras 4K o servidores Frigate/Blue Iris",
+      "resolutionSpec": "64 cámaras HD + 32 flujos de IA",
+      "storageSpec": "8 TB CMR · 256 MB caché · 550 TB/año",
+      "connectivitySpec": "SATA III 6 Gb/s · 7200 RPM · Sensores RV",
+      "priceRange": "210–250 € / $",
+      "keySpecs": [
+        "Carga de trabajo empresarial de 550 TB/año (el triple que la gama base)",
+        "Tecnología AllFrame AI para análisis en tiempo real y aprendizaje profundo",
+        "Velocidad de giro de 7200 RPM con tasas sostenidas superiores a 245 MB/s",
+        "Garantía ampliada de 5 años y MTBF de 2,5 millones de horas"
+      ],
+      "pros": [
+        "Diseñado para soportar hasta 16 o más bahías en rack con vibración compartida",
+        "Garantía de 5 años y fiabilidad de nivel empresarial",
+        "Maneja sin cuellos de botella grabación 4K masiva + búsqueda inteligente"
+      ],
+      "cons": [
+        "Más ruidoso y caliente (7200 RPM, ~8,5 W en carga) que un disco de 5400 RPM",
+        "Coste por terabyte superior si solo tienes 4 cámaras domésticas"
+      ],
+      "analysis": "Cuando pasas de un grabador básico de 4 cámaras a un NVR de 16 canales, un servidor NAS con Surveillance Station o una instalación con cámaras 4K a alto bitrate, los discos de 180 TB/año pueden quedarse cortos de margen térmico y mecánico. El WD Purple Pro de 8 TB (WD8001PURP) hereda la arquitectura empresarial de Western Digital con 7200 RPM, sensores avanzados de vibración y un límite de carga anual de 550 TB/año. Eso significa que puedes grabar 12 cámaras 4K continuamente y realizar búsquedas de eventos con IA (personas, vehículos, lectura de matrículas LPR) sin saturar la caché. En 8 TB caben más de 40 días de grabación continua para 8 cámaras 4K en H.265. Su única contrapartida es un mayor nivel sonoro, por lo que conviene ubicar el NVR fuera de dormitorios.",
+      "queryES": "WD Purple Pro 8TB WD8001PURP amazon",
+      "queryUS": "WD Purple Pro 8TB surveillance hard drive"
+    },
+    {
+      "name": "Seagate SkyHawk AI 8TB",
+      "badge": "🧠 Especializado en Analítica IA",
+      "bestFor": "Grabadores con detección avanzada y múltiples usuarios simultáneos",
+      "resolutionSpec": "64 flujos HD + 32 flujos IA",
+      "storageSpec": "8 TB CMR · 256 MB caché · 550 TB/año",
+      "connectivitySpec": "SATA III 6 Gb/s · ImagePerfect AI",
+      "priceRange": "205–245 € / $",
+      "keySpecs": [
+        "Firmware ImagePerfect AI con cero fotogramas perdidos bajo carga mixta",
+        "Soporte para 32 flujos adicionales de metadatos de inteligencia artificial",
+        "Clasificación de carga de 550 TB/año y 5 años de garantía",
+        "Incluye 3 años de Seagate Rescue Data Recovery"
+      ],
+      "pros": [
+        "Latencia muy baja al reproducir líneas temporales con decenas de eventos IA",
+        "Soporta chasis de hasta 16+ bahías gracias a sus sensores RV",
+        "Excelente relación prestaciones/precio frente a discos NAS equivalentes"
+      ],
+      "cons": [
+        "Consumo eléctrico cercano a 8–9 W en picos de escritura",
+        "Genera más vibración en carcasas de plástico ligeras sin silentblocks"
+      ],
+      "analysis": "El Seagate SkyHawk AI de 8 TB (ST8000VE001) está pensado para escenarios donde el grabador no se limita a guardar vídeo pasivamente, sino que indexa metadatos en tiempo real: cruce de línea, intrusión, atributos de vestimenta o reconocimiento facial. Mientras la escritura de vídeo es puramente secuencial, la base de datos de analítica exige lecturas y escrituras aleatorias constantes. El firmware ImagePerfect AI gestiona ambas colas sin penalizar la captura de fotogramas. Con 8 TB y una tasa de fallo anualizada (AFR) del 0,35 %, ofrece tranquilidad para comercios, naves y viviendas grandes con 10 a 16 cámaras PoE. Si buscas un disco duradero para un Reolink RLN16-410 o un Synology DVA, es una compra maestra.",
+      "queryES": "Seagate SkyHawk AI 8TB ST8000VE001 amazon",
+      "queryUS": "Seagate SkyHawk AI 8TB surveillance hard drive"
+    },
+    {
+      "name": "Toshiba S300 Surveillance 4TB",
+      "badge": "💶 Mejor Opción Económica",
+      "bestFor": "Presupuestos ajustados en grabadores DVR/NVR de 4 a 8 canales",
+      "resolutionSpec": "Hasta 64 cámaras HD",
+      "storageSpec": "4 TB CMR · 128–256 MB caché · 180 TB/año",
+      "connectivitySpec": "SATA III 6 Gb/s · 5400 RPM",
+      "priceRange": "92–110 € / $",
+      "keySpecs": [
+        "Grabación magnética convencional (CMR) certificada para 24/7",
+        "Tecnología Dynamic Cache para optimizar lectura y escritura en tiempo real",
+        "Sensores de vibración rotacional (RV) integrados",
+        "Temperatura operativa certificada de 0 °C a 70 °C"
+      ],
+      "pros": [
+        "Suele costar entre un 10 % y un 15 % menos que WD Purple y SkyHawk",
+        "Muy tolerante a picos térmicos en grabadores metálicos sin ventilador",
+        "Funcionamiento silencioso a 5400 RPM apto para uso doméstico"
+      ],
+      "cons": [
+        "No incluye servicio de recuperación de datos gratuito como Seagate",
+        "Menor presencia en listas de compatibilidad oficiales de marcas chinas económicas"
+      ],
+      "analysis": "El Toshiba S300 Surveillance de 4 TB es el gran tapado del sector y una alternativa muy seria cuando el presupuesto manda. A pesar de ser algo más económico que sus dos grandes rivales, mantiene tecnología CMR genuina (esencial comprobar que sea el modelo S300 estándar CMR y no variantes antiguas), una carga nominal de 180 TB/año y sensores de vibración rotacional. Su sistema Dynamic Cache asigna dinámicamente la memoria intermedia entre los flujos entrantes y las peticiones de reproducción para evitar cuellos de botella. En un grabador DVR analógico HD o un NVR de 4 a 8 cámaras 1080p/2K, entrega entre 38 y 55 días de retención continua con una fiabilidad contrastada y temperaturas contenidas.",
+      "queryES": "Toshiba S300 Surveillance 4TB disco duro amazon",
+      "queryUS": "Toshiba S300 4TB surveillance hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-disco-pc-en-nvr",
+      "heading": "Por qué nunca debes instalar un disco duro de PC o SMR en un NVR",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al montar un kit de videovigilancia sin disco duro es aprovechar un HDD de ordenador de sobremesa (como un Seagate Barracuda o un WD Blue) para ahorrar treinta euros. Los discos de PC están diseñados para ciclos de trabajo de unas 8 horas diarias con ráfagas cortas de lectura/escritura y una carga anual de apenas 55 TB/año. En un grabador NVR o DVR encendido las 24 horas, ese disco supera su límite mecánico en pocos meses, sufre errores de realineación térmica y acaba corrompiendo el índice de grabaciones justo cuando necesitas recuperar un incidente.",
+        "Igual de crítico es evitar los discos con grabación magnética con tejas (SMR). En un disco SMR las pistas se solapan parcialmente para aumentar la densidad, lo que obliga a reescribir pistas adyacentes cuando el grabador sobreescribe vídeo antiguo de forma cíclica. Esto provoca caídas bruscas de velocidad y cortes en la grabación. Si quieres profundizar en esta diferencia técnica, consulta nuestra guía sobre <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros de videovigilancia</a>."
+      ],
+      "bullets": [
+        "<strong>Ciclo de trabajo 24/7:</strong> Los discos de vigilancia soportan entre 180 TB/año (gama estándar) y 550 TB/año (gama Pro/AI).",
+        "<strong>Comandos ATA Streaming:</strong> Permiten priorizar el flujo continuo de vídeo sobre la corrección de errores prolongada para no perder segundos clave.",
+        "<strong>Tolerancia térmica:</strong> Un NVR suele carecer de flujo de aire; los discos de vigilancia trabajan estables hasta 65–70 °C."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de comprar en Amazon, verifica siempre la referencia exacta del fabricante (por ejemplo WD42PURZ o ST4000VX016) y huye de discos reacondicionados sin garantía oficial para sistemas de seguridad críticos."
+      }
+    },
+    {
+      "id": "capacidad-real-dias-de-grabacion",
+      "heading": "Qué capacidad elegir: 2 TB, 4 TB u 8 TB según tus cámaras",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la capacidad adecuada evita tanto quedarte con solo tres días de historial como pagar de más por espacio que nunca aprovecharás. Como regla práctica, una cámara 2K (4 MP) en códec H.265 a un bitrate estándar de 2048 kbps consume unos 22 GB al día grabando en continuo las 24 horas. Una cámara 4K (8 MP) a 4096 kbps sube a unos 43 GB diarios. Si además tienes un sistema de 4 cámaras, necesitarás casi 175 GB al día en 4K o unos 88 GB diarios en 2K.",
+        "Puedes calcular la cifra exacta para tu número de cámaras, resolución y horas de grabación diarias en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras de seguridad</a>, o revisar los tiempos reales por capacidad en el artículo <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB, 2 TB, 4 TB y 8 TB</a>. En la práctica, el punto dulce actual en relación precio/terabyte es 4 TB para hogares y 8 TB para comercios o viviendas con cámaras 4K."
+      ],
+      "table": {
+        "caption": "Días aproximados de grabación continua 24/7 en H.265 según capacidad y cámaras",
+        "headers": [
+          "Configuración",
+          "2 TB (1,81 TB útil)",
+          "4 TB (3,63 TB útil)",
+          "8 TB (7,27 TB útil)"
+        ],
+        "rows": [
+          [
+            "4 cámaras 1080p (1536 kbps)",
+            "~28 días",
+            "~56 días",
+            "~113 días"
+          ],
+          [
+            "4 cámaras 2K 4MP (2048 kbps)",
+            "~21 días",
+            "~42 días",
+            "~85 días"
+          ],
+          [
+            "4 cámaras 4K 8MP (4096 kbps)",
+            "~10 días",
+            "~21 días",
+            "~42 días"
+          ],
+          [
+            "8 cámaras 4K 8MP (4096 kbps)",
+            "~5 días",
+            "~10 días",
+            "~21 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-gama-estandar-vs-pro-ai",
+      "heading": "WD Purple vs Seagate SkyHawk y cuándo saltar a la gama Pro o AI",
+      "level": 2,
+      "paragraphs": [
+        "En capacidades de 2 TB a 6 TB para grabadores de una sola bahía, las diferencias de rendimiento bruto entre Western Digital y Seagate son mínimas, aunque existen matices en sonoridad, sensores RV y garantía de recuperación de datos que analizamos a fondo en nuestra comparativa <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>.",
+        "El salto a WD Purple Pro o Seagate SkyHawk AI cobra sentido cuando el NVR tiene 2 o más bahías (por la vibración compartida entre discos), cuando superas las 8 cámaras de alta resolución o cuando ejecutas software de analítica inteligente como Frigate, Synology DVA o grabadores con detección facial. En esos entornos, los 7200 RPM y los 550 TB/año marcan la diferencia en longevidad."
+      ],
+      "bullets": [
+        "<strong>NVR 4–8 canales doméstico:</strong> 5400 RPM (WD Purple / SkyHawk / S300) por menor ruido y calor.",
+        "<strong>NVR 16–32 canales o NAS multibahía:</strong> 7200 RPM (WD Purple Pro / SkyHawk AI) por sensores RV avanzados y 5 años de garantía.",
+        "<strong>¿Usas Eufy HomeBase 3?</strong> Necesitas formato de 2,5 pulgadas (HDD o SSD SATA), no 3,5 pulgadas. Revisa nuestra guía de <a href=\"/mejores-discos-duros-ssd-eufy-homebase-3/\">mejores discos duros y SSD para Eufy HomeBase 3</a>."
+      ]
+    },
+    {
+      "id": "instalacion-formateo-y-salud-smart",
+      "heading": "Claves de instalación, formateo y mantenimiento preventivo",
+      "level": 2,
+      "paragraphs": [
+        "Al recibir el disco duro, manipúlalo siempre por los bordes metálicos evitando tocar la placa electrónica inferior. Fíjalo al chasis del NVR con los cuatro tornillos suministrados (sin apretarlos en exceso para no deformar las gomas antivibración) y conecta tanto el cable SATA de datos como el de alimentación asegurándote de que queden firmes.",
+        "Nada más encender el grabador, entra en el menú de Almacenamiento e inicializa o formatea el disco desde el propio NVR/DVR; nunca lo formatees previamente en Windows como NTFS, ya que la mayoría de grabadores utilizan sistemas de archivos propietarios optimizados para escritura circular sin fragmentación. Activa también la sobrescritura automática y revisa cada seis meses los parámetros S.M.A.R.T. (sectores reasignados y temperatura) desde la interfaz web del equipo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el disco duro ideal para tu NVR o DVR según tu instalación",
+    "paragraphs": [
+      "Lo primero que debes confirmar antes de pulsar el botón de compra es el formato físico y el límite de capacidad que admite tu grabador. La inmensa mayoría de NVR y DVR de sobremesa usan bahías de 3,5 pulgadas, pero existen grabadores mini muy compactos y bases como Eufy HomeBase 3 que solo aceptan unidades de 2,5 pulgadas. Asimismo, grabadores antiguos de hace más de ocho años pueden estar limitados por firmware a discos de 4 TB o 6 TB como máximo; revisa la ficha técnica de tu equipo si planeas instalar una unidad de 8 TB o superior.",
+      "El segundo criterio es el equilibrio entre días de retención y nivel de ruido. En España, la normativa de videovigilancia establece por norma general un máximo de 30 días de conservación de imágenes en entornos con incidencia hacia terceros o comercios, por lo que calcular el tamaño para obtener entre 20 y 30 días reales es óptimo. Si el NVR va instalado en el salón o cerca de un dormitorio, prioriza siempre modelos de 5400 RPM como el WD Purple o el Seagate SkyHawk de 4 TB frente a los de 7200 RPM, y acompaña el equipo de un pequeño SAI para evitar que los microcortes eléctricos dañen las cabezas lectoras durante la escritura continua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un disco duro externo USB en un NVR o DVR?",
+      "answer": "No para grabación continua 24/7. La mayoría de grabadores NVR y DVR solo utilizan los puertos USB para conectar el ratón o exportar copias de seguridad puntuales en pendrive, pero exigen un disco interno SATA de 3,5 pulgadas para almacenar los flujos de vídeo principales."
+    },
+    {
+      "question": "¿Cuánto dura realmente un disco duro WD Purple o SkyHawk funcionando 24/7?",
+      "answer": "En condiciones térmicas normales (por debajo de 45–50 °C) y protegido frente a cortes bruscos de luz con un SAI, un disco de videovigilancia CMR suele durar entre 4 y 6 años de funcionamiento ininterrumpido antes de mostrar los primeros sectores reasignados."
+    },
+    {
+      "question": "¿Es mejor un SSD o un disco duro mecánico HDD para un grabador NVR?",
+      "answer": "Para un NVR convencional sigue siendo mucho más recomendable un HDD CMR como WD Purple o SkyHawk. Los SSD de consumo sufren un desgaste acelerado de sus celdas NAND al sobrescribir vídeo 24/7 y su coste por terabyte es entre tres y cuatro veces superior al de un disco mecánico de vigilancia."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "mejores-discos-duros-ssd-eufy-homebase-3"
+  ]
+}

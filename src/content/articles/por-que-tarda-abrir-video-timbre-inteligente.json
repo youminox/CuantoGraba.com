@@ -1,0 +1,144 @@
+{
+  "id": 52,
+  "slug": "por-que-tarda-abrir-video-timbre-inteligente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Por Qué Tarda en Abrir el Vídeo Cuando Llaman al Timbre (y Solución)",
+  "metaDescription": "Cómo reducir la latencia de 8 segundos a menos de 2 mejorando la señal Wi-Fi en la puerta exterior y desactivando el ahorro extremo.",
+  "primaryKeyword": "solucionar retraso latencia timbre con camara wifi",
+  "secondaryKeywords": [
+    "solucionar retraso latencia timbre con camara wifi guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Latencia objetivo: < 2 seg",
+    "storageSpec": "Sub Stream fluido en directo",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · RSSI > -65 dBm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando llaman al timbre y el vídeo tarda entre 6 y 12 segundos en abrirse, el problema casi siempre se debe a tres factores: una señal Wi-Fi débil atravesando la puerta exterior (por debajo de -70 dBm), el tiempo de despertar de un timbre a batería o las restricciones de ahorro de batería de Android/iOS que retrasan la notificación push. Mejorando la cobertura con un punto de acceso cercano, usando la banda de 2,4 GHz y ajustando la app, puedes bajar la espera a menos de 2 segundos.",
+  "sections": [
+    {
+      "id": "causa-1-atenuacion-wifi-en-puerta-exterior",
+      "heading": "1. La puerta blindada y los muros bloquean el Wi-Fi (RSSI por debajo de -70 dBm)",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno de la lentitud al abrir el directo es físico: el timbre suele estar instalado en el lado exterior de una puerta acorazada con chapa de acero o en una fachada de hormigón, mientras que el router está en el salón a diez metros de distancia. Aunque tu móvil marque cobertura aceptable en el pasillo, al otro lado de la puerta la señal puede caer a -75 dBm o -82 dBm.",
+        "Con una señal tan pobre, el timbre sufre pérdidas continuas de paquetes y necesita varios segundos de negociación para establecer el túnel de vídeo P2P con tu teléfono. Entra en los ajustes de red de la aplicación de tu timbre y busca el valor RSSI (intensidad de señal en dBm): si está entre -50 y -65 dBm la conexión será rápida; si supera los -72 dBm, necesitas acercar un nodo Mesh o un repetidor Wi-Fi a un enchufe cercano al recibidor."
+      ],
+      "table": {
+        "caption": "Diagnóstico de latencia según intensidad de señal Wi-Fi (RSSI) en la puerta",
+        "headers": [
+          "Nivel de señal (RSSI)",
+          "Calidad del enlace",
+          "Tiempo típico al abrir vídeo",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "-45 a -60 dBm",
+            "Excelente",
+            "1 – 2 segundos",
+            "Ninguna, enlace óptimo"
+          ],
+          [
+            "-61 a -69 dBm",
+            "Aceptable",
+            "2 – 4 segundos",
+            "Usar banda 2,4 GHz y Sub Stream fluido"
+          ],
+          [
+            "-70 a -78 dBm",
+            "Débil (con cortes)",
+            "5 – 10 segundos",
+            "Colocar repetidor o nodo Mesh en recibidor"
+          ],
+          [
+            "Peor que -79 dBm",
+            "Crítica",
+            "Fallo o >12 segundos",
+            "Imprescindible repetidor o cambiar a timbre PoE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causa-2-banda-5ghz-vs-24ghz",
+      "heading": "2. Estar conectado a la red Wi-Fi de 5 GHz en lugar de 2,4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Muchos timbres modernos son compatibles con Wi-Fi de doble banda (2,4 GHz y 5 GHz). Aunque la banda de 5 GHz ofrece mayor velocidad teórica cerca del router, tiene una capacidad muy inferior para atravesar paredes gruesas y puertas metálicas. Si tu router unifica ambas bandas bajo el mismo nombre (Band Steering), es frecuente que el timbre se enganche a 5 GHz con una señal agónica.",
+        "Separa el nombre de las redes o fuerza el timbre en la banda de 2,4 GHz (canales 1, 6 u 11 sin congestión). Para un flujo de vídeo de 2 a 4 Mbps la banda de 2,4 GHz va sobrada de velocidad y mantiene una conexión muchísimo más estable hacia el exterior."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu timbre tarda en abrir el vídeo cuando estás fuera de casa con datos móviles, activa el modo «Fluido / Sub Stream» por defecto en la app. Descargar el flujo 4K completo en 4G añade entre 2 y 4 segundos extra de búfer antes de mostrar el primer fotograma."
+      }
+    },
+    {
+      "id": "causa-3-ahorro-de-bateria-en-android-y-timbre",
+      "heading": "3. Ahorro de batería en el móvil y despertar del timbre inalámbrico",
+      "level": 2,
+      "paragraphs": [
+        "A veces el vídeo no tarda en cargar desde el timbre, sino que la notificación tarda cuatro segundos en llegar a tu bolsillo. Los sistemas de optimización de batería agresivos en teléfonos Xiaomi, Samsung, Oppo o Huawei congelan las aplicaciones en segundo plano y retrasan la recepción de alertas push hasta que desbloqueas la pantalla.",
+        "Para solucionarlo, entra en los ajustes de tu teléfono, busca la app del timbre (Reolink, Eufy, Ring, EZVIZ o Tapo) y marca «Sin restricciones» en el uso de batería y «Inicio automático» permitido. Por otro lado, si tu timbre funciona con batería interna, recuerda que ese retraso de 2 a 3 segundos forma parte de su diseño de reposo; si quieres respuesta instantánea, te conviene valorar los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi cableados o PoE</a>."
+      ],
+      "bullets": [
+        "<strong>Desactiva optimización de batería en la app:</strong> Evita que Android cierre el servicio de notificaciones push.",
+        "<strong>Activa llamadas VoIP / Rich Notifications:</strong> Algunos fabricantes permiten que el timbre suene en el móvil como una llamada entrante real en lugar de un aviso silencioso.",
+        "<strong>Comprueba la velocidad de subida de tu fibra:</strong> Si tienes ADSL o un router 4G lento con menos de 3 Mbps de subida, el vídeo se atascará al consultarlo desde fuera."
+      ]
+    },
+    {
+      "id": "causa-4-servidores-nube-vs-p2p-local",
+      "heading": "4. Retransmisión por servidores en la nube frente a conexión directa local",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estás dentro de casa conectado al mismo Wi-Fi, un buen timbre como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell</a> establece una conexión directa por red local (LAN) sin salir a internet, abriendo la imagen en menos de un segundo. Sin embargo, algunas marcas económicas fuerzan todo el tráfico a subir a servidores externos en Asia o Estados Unidos antes de volver a tu móvil, añadiendo una latencia artificial de 3 a 5 segundos incluso estando en el sofá.",
+        "Si tu timbre soporta protocolos locales como RTSP o integración con Home Assistant, o si puedes cablearlo mediante el cableado antiguo siguiendo nuestra guía de <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo al cableado antiguo</a>, reducirás drásticamente tanto el tiempo de apertura como la dependencia de servidores externos."
+      ]
+    },
+    {
+      "id": "resumen-rapido-de-mejora",
+      "heading": "Protocolo rápido en 5 minutos para acelerar tu timbre hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden lógico para diagnosticar y resolver el problema sin gastar dinero innecesariamente: primero, quita las restricciones de batería a la app en tu smartphone; segundo, cambia el timbre a la banda Wi-Fi de 2,4 GHz y selecciona calidad Fluida para la vista previa; tercero, mide el RSSI en la puerta y, si es peor que -70 dBm, reubica el router o añade un punto de acceso en el recibidor.",
+        "Por último, recuerda verificar que cualquier cambio de ubicación o ángulo siga respetando los criterios de la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirillas y timbres en comunidades de vecinos</a> si vives en un edificio de pisos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en casa abre rápido pero en la calle tarda mucho con 4G?",
+      "answer": "En casa la conexión viaja por tu red local y no depende de la velocidad de subida de tu router ni de la cobertura móvil. En la calle, el vídeo tiene que subir desde tu casa, atravesar el servidor P2P y bajar por 4G; bajar la calidad de vista en directo a Sub Stream (Fluido) suele resolverlo al instante."
+    },
+    {
+      "question": "¿Sirve un repetidor Wi-Fi enchufado al lado de la puerta de entrada?",
+      "answer": "Sí, siempre que el repetidor reciba buena señal del router principal (colócalo a medio camino entre el router y la puerta, no pegado a la puerta si ahí ya no llega señal). Un sistema Wi-Fi Mesh de doble o triple banda da resultados aún más estables que un repetidor barato."
+    },
+    {
+      "question": "¿Por qué el sonido llega antes o después que la imagen al hablar por el timbre?",
+      "answer": "Esa desincronización suele deberse a pérdida de paquetes Wi-Fi por interferencias en el canal de 2,4 GHz. Cambia el canal Wi-Fi de tu router manualmente al 1, 6 u 11 (el que esté menos saturado por tus vecinos) para estabilizar la latencia de audio y vídeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

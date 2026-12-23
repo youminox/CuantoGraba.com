@@ -1,0 +1,139 @@
+{
+  "id": 212,
+  "slug": "respuestas-rapidas-automaticas-timbre-repartidores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Configurar Respuestas Rápidas para Repartidores en tu Timbre",
+  "metaDescription": "Mensajes pregrabados y zonas de detección de paquetes para gestionar entregas cuando estás en una reunión o fuera de casa.",
+  "primaryKeyword": "configurar respuestas rapidas timbre repartidores",
+  "secondaryKeywords": [
+    "configurar respuestas rapidas timbre repartidores guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Audio bidireccional + Mensajes",
+    "storageSpec": "Clips de entrega en SD / Hub",
+    "connectivitySpec": "Zonas de detección de paquetes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1107,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar respuestas rápidas en tu timbre con vídeo te permite atender a mensajeros con un solo toque en la pantalla —sin encender el micrófono ni hablar en voz alta durante una reunión— o programar un mensaje automático tras 5–10 segundos de espera. Combina frases cortas y claras con zonas de detección de paquetes en el suelo para confirmar visualmente dónde dejan el envío y evitar falsas alertas por paso de peatones.",
+  "sections": [
+    {
+      "id": "como-funcionan-respuestas-rapidas-en-timbres",
+      "heading": "Respuestas rápidas manuales vs mensajes automáticos de ausencia",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> actuales integran dos modalidades de respuesta pregrabada. La primera son las respuestas rápidas interactivas: cuando alguien pulsa el timbre y abres la notificación, ves tres o cuatro botones en pantalla (por ejemplo: «Un momento, ahora salgo», «Por favor, deje el paquete junto a la puerta» o «No podemos atenderle ahora»). Al pulsar uno, el altavoz del timbre reproduce el audio al instante sin que tú tengas que hablar.",
+        "La segunda modalidad es el contestador automático por tiempo de espera (presente en modelos como Ring, Eufy y <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell</a>). Puedes programar que, si nadie responde en 5 o 10 segundos tras pulsar el botón, el timbre reproduzca automáticamente un mensaje grabado por ti con tu propia voz o una locución neutra."
+      ],
+      "bullets": [
+        "<strong>Ideal en teletrabajo:</strong> Contesta al repartidor con un clic mientras estás en videollamada sin interrumpir tu reunión.",
+        "<strong>Evita revelar casa vacía:</strong> En lugar de decir «No estamos en casa», usa frases neutras como «Ahora mismo no podemos abrir, déjelo en el buzón o buzón de paquetes».",
+        "<strong>Audio claro:</strong> Graba mensajes personalizados en una habitación silenciosa hablando a 20 cm del micrófono del móvil."
+      ]
+    },
+    {
+      "id": "ejemplos-mensajes-efectivos-por-vivienda",
+      "heading": "Qué mensajes funcionan mejor en pisos frente a chalets",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente es grabar mensajes demasiado largos de 15 segundos que el repartidor no termina de escuchar porque ya se está dando la vuelta. El mensaje óptimo dura entre 3 y 5 segundos y da una instrucción concreta desde la primera palabra.",
+        "Ten en cuenta también el entorno de tu puerta: en un edificio de pisos recuerda revisar la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirillas y timbres en comunidades de vecinos</a> para evitar que el volumen excesivo del altavoz moleste en el rellano o que la grabación capte conversaciones ajenas."
+      ],
+      "table": {
+        "caption": "Guiones recomendados según situación y tipo de vivienda",
+        "headers": [
+          "Situación",
+          "Mensaje recomendado (3–5 seg)",
+          "Cuándo activarlo"
+        ],
+        "rows": [
+          [
+            "Entrega en chalet con jardín",
+            "«Gracias, por favor deje el paquete detrás de la columna derecha.»",
+            "Modo automático tras 5 s o respuesta rápida"
+          ],
+          [
+            "Entrega en piso / edificio",
+            "«Hola, ahora no podemos abrir, entréguelo al vecino del 2ºB o déjelo en el punto de recogida.»",
+            "Respuesta rápida manual al ver quién llama"
+          ],
+          [
+            "En reunión / teletrabajo",
+            "«Un segundo, estamos ocupados; por favor déjelo en la puerta, gracias.»",
+            "Botón rápido en notificación"
+          ],
+          [
+            "Comerciales / puerta fría",
+            "«No estamos interesados, muchas gracias.»",
+            "Botón rápido sin activar vídeo bidireccional"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configurar-zonas-de-deteccion-de-paquetes",
+      "heading": "Cómo ajustar las zonas de detección para vigilar paquetes en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Si pides al mensajero que deje la caja junto a la puerta, necesitas saber al instante si alguien se acerca después a recogerla. Dibuja una zona de actividad específica en la parte inferior del encuadre (sobre el felpudo o el porche) y activa la detección de «Paquete» si tu timbre dispone de IA local o doble lente inferior.",
+        "Al mismo tiempo, excluye la acera pública o el paso del ascensor dibujando zonas de exclusión en la mitad superior. Eso reduce drásticamente las notificaciones falsas y ahorra batería y espacio en la tarjeta microSD. Si estás evaluando pasar cables para mejorar la respuesta y evitar retrasos al hablar, consulta <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo conectar un timbre con vídeo al cableado del timbre antiguo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu timbre permite programar horarios para las respuestas automáticas, activa el contestador de paquetería únicamente en horario laboral (de 09:00 a 19:00) y desactívalo por la noche para no emitir locuciones automáticas si alguien llama por error de madrugada."
+      }
+    },
+    {
+      "id": "impacto-en-almacenamiento-y-latencia",
+      "heading": "Cómo influyen estos clips en tu almacenamiento local",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que se dispara una respuesta rápida o una alerta de paquete, el timbre guarda un clip de entre 15 y 45 segundos con audio incluido. En un hogar que recibe entre 5 y 15 alertas semanales de paquetería, el consumo adicional es mínimo (apenas unos 150 a 300 MB al mes en H.265), por lo que una tarjeta microSD de 64 GB o 128 GB retendrá meses de entregas sin esfuerzo. Puedes estimar tu consumo exacto según la resolución de tu timbre y el número de eventos diarios en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Si tu timbre está alimentado por cable o PoE y además tienes activa la grabación continua 24/7, los mensajes automáticos no añaden peso extra al disco duro o tarjeta, ya que ese tramo ya se estaba grabando de forma ininterrumpida. Únicamente conviene marcar esos eventos de entrega en la línea temporal para localizar rápidamente a qué hora exacta depositó el mensajero la caja."
+      ]
+    },
+    {
+      "id": "buenas-practicas-de-seguridad",
+      "heading": "Consejos de privacidad y seguridad al usar mensajes automáticos",
+      "level": 2,
+      "paragraphs": [
+        "Nunca configures un mensaje automático que indique claramente que la vivienda está vacía durante días («Estamos de vacaciones hasta el lunes») ni des códigos de acceso a buzones inteligentes en una locución que cualquiera pueda escuchar desde la calle. Utiliza siempre instrucciones neutras y verifica en directo por la cámara que el paquete ha quedado en un lugar discreto fuera de la vista directa desde la acera.",
+        "Asimismo, ajusta el volumen del altavoz exterior a un nivel moderado (entre el 60 % y el 75 %) para que el repartidor te oiga con claridad sin resonar en todo el rellano o molestar a los vecinos en horas de descanso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito pagar suscripción en la nube para usar respuestas rápidas?",
+      "answer": "Depende de la marca. En Reolink, Eufy y TP-Link Tapo las respuestas rápidas y mensajes personalizados son 100 % gratuitos sin suscripción. En marcas como Ring o Google Nest, algunas funciones automáticas avanzadas o el historial de clips sí requieren plan de pago."
+    },
+    {
+      "question": "¿Puedo grabar respuestas rápidas con mi propia voz?",
+      "answer": "Sí, la mayoría de apps actuales (como Reolink, Tapo o Eufy) permiten grabar clips de voz personalizados de 5 a 15 segundos directamente desde el micrófono de tu móvil además de traer locuciones predefinidas de fábrica."
+    },
+    {
+      "question": "¿Funcionan las respuestas rápidas si el timbre funciona con batería?",
+      "answer": "Sí funcionan, aunque al igual que el vídeo en directo, en un timbre a batería puede haber un retraso de 2 a 4 segundos desde que pulsas el botón en la app hasta que el altavoz reproduce el mensaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

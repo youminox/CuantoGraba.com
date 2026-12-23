@@ -1,0 +1,138 @@
+{
+  "id": 208,
+  "slug": "que-pasa-si-roban-camara-bateria-con-microsd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Qué Pasa si te Roban la Cámara con la Tarjeta MicroSD Dentro",
+  "metaDescription": "Cómo proteger tus evidencias usando estaciones base dentro de casa (HomeBase/Hub), respaldo FTP/nube de eventos o altura antirrobo.",
+  "primaryKeyword": "que pasa si roban camara seguridad con microsd",
+  "secondaryKeywords": [
+    "que pasa si roban camara seguridad con microsd guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Seguridad de Evidencias",
+    "storageSpec": "Hub interno vs Nube vs FTP",
+    "connectivitySpec": "Cámaras Batería, Solares y 4G"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 959,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si un intruso arranca y se lleva una cámara con tarjeta microSD dentro, pierdes todas las grabaciones locales salvo que hayas configurado un respaldo externo. Para evitarlo sin pagar cuotas caras, utiliza cámaras que guarden en una estación base (Hub/HomeBase) dentro de casa, activa la subida de eventos por FTP/NAS o instala la cámara a más de 3 metros de altura.",
+  "sections": [
+    {
+      "id": "riesgo-real-microsd-en-camara",
+      "heading": "El punto débil de las cámaras a batería y 4G con microSD local",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras a batería y solares sin cables son comodísimas de instalar en cinco minutos con dos tornillos o un soporte magnético. Pero esa misma facilidad de montaje las convierte en un blanco sencillo si se colocan a la altura de la mano junto a una puerta o un jardín: un intruso cubierto con una capucha puede descolgarla de un tirón y llevarse la tarjeta microSD con el vídeo de su propia cara.",
+        "Además, incluso aunque recuperaras la cámara después, si el ladrón la formatea en un ordenador la tarjeta queda vacía (aunque en marcas como Eufy o Tapo los vídeos en microSD están vinculados a tu cuenta y no pueden reproducirse directamente en un PC sin la app, tampoco podrás recuperarlos tú si pierdes físicamente la tarjeta)."
+      ]
+    },
+    {
+      "id": "soluciones-para-no-perder-videos",
+      "heading": "4 formas reales de proteger las grabaciones frente al robo de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta renunciar a la grabación sin cuotas para proteger tus pruebas. Según el tipo de cámara que tengas instalada en tu vivienda o finca, puedes aplicar una de las cuatro estrategias comparadas en la tabla inferior."
+      ],
+      "table": {
+        "caption": "Métodos de protección de grabaciones ante el robo físico de la cámara",
+        "headers": [
+          "Método de respaldo",
+          "¿Requiere cuotas?",
+          "Seguridad ante robo",
+          "Compatibilidad habitual"
+        ],
+        "rows": [
+          [
+            "Estación Base / Hub interior (HomeBase 3, Tapo H200)",
+            "No (100% local)",
+            "Muy alta (vídeo dentro de casa)",
+            "Eufy, TP-Link Tapo (batería), Arlo"
+          ],
+          [
+            "Subida automática por FTP / NAS",
+            "No (servidor propio)",
+            "Alta (copia inmediata)",
+            "Reolink, cámaras PoE/Wi-Fi cableadas"
+          ],
+          [
+            "Nube opcional de eventos",
+            "Sí (2–5 €/mes aprox.)",
+            "Máxima (en servidor externo)",
+            "Tapo Care, EZVIZ Cloud, Ring, Reolink Cloud"
+          ],
+          [
+            "Notificación push con foto + eMMC oculto",
+            "No",
+            "Media (guardas captura en móvil)",
+            "Casi todas las cámaras Wi-Fi y 4G"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hub-interior-en-camaras-bateria",
+      "heading": "La mejor opción sin cuotas: grabar en un Hub dentro de casa",
+      "level": 2,
+      "paragraphs": [
+        "Ecosistemas como Eufy (con su HomeBase 3) o TP-Link Tapo (con el Hub H200) separan la cámara de la memoria. La cámara exterior solo lleva los sensores y la batería, mientras que los clips de vídeo se transmiten por radiofrecuencia/Wi-Fi directamente hacia la centralita enchufada en el salón junto al router.",
+        "Si un ladrón arranca la cámara del jardín y la tira al suelo o se la lleva, todo el vídeo hasta ese último segundo ya está guardado a buen recaudo dentro de la vivienda. Puedes ver qué modelos solares soportan este sistema en nuestras <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y calcular el espacio necesario en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Activa siempre las 'Notificaciones con captura instantánea' (Rich Notifications) en tu teléfono. Aunque el intruso destruya la cámara dos segundos después, la foto del momento exacto de la detección ya habrá quedado descargada en la memoria caché de tu móvil."
+      }
+    },
+    {
+      "id": "que-hacer-en-fincas-con-camara-4g",
+      "heading": "Qué hacer en fincas aisladas con cámaras 4G SIM sin vivienda",
+      "level": 2,
+      "paragraphs": [
+        "En una parcela de campo o caseta sin router Wi-Fi donde usas una de las <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>, no puedes poner una HomeBase en casa. Aquí la clave es la altura física de instalación (mínimo a 3.2 o 3.5 metros con soporte atornillado, nunca soporte magnético) y, si el riesgo de intrusión es alto, activar la subida de eventos a la nube básica o el envío automático de capturas por correo electrónico (SMTP) en cada alerta.",
+        "Ten en cuenta que la batería durará algo menos si la cámara sube clips por 4G; revisa cómo optimizarlo en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara realmente</a> y <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a>."
+      ]
+    },
+    {
+      "id": "montaje-antirrobo-y-angulo-cruzado",
+      "heading": "Trucos de montaje: tornillos de seguridad y cámaras cruzadas",
+      "level": 2,
+      "paragraphs": [
+        "Si instalas dos o más cámaras alrededor de una vivienda, oriéntalas de forma cruzada: que la cámara B vigile la pared donde está colgada la cámara A. Así cualquier intento de acercarse con una escalera o un palo para golpear una cámara quedará grabado íntegramente por la otra.",
+        "Sustituye también los soportes magnéticos rápidos en zonas bajas por bases metálicas atornilladas con tornillos de seguridad Torx inviolables, obligando al intruso a perder tiempo y exponerse más segundos frente a la lente. Recuerda además ocultar la tarjeta microSD bajo su tapa atornillada y nunca dejar la cámara en un punto accesible sin escalera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si alguien roba mi cámara puede ver mis vídeos sacando la microSD en un PC?",
+      "answer": "Depende de la marca. Marcas como Eufy cifran los archivos localmente y Tapo/EZVIZ pueden exigir contraseña o formato propietario, pero en cámaras genéricas los archivos MP4 se leen directamente en cualquier ordenador. Además, el problema principal es que tú pierdes la prueba."
+    },
+    {
+      "question": "¿Puedo hacer que la cámara guarde en la microSD y a la vez en la nube o NAS?",
+      "answer": "Sí. En cámaras con soporte RTSP/FTP (como Reolink) puedes grabar en la microSD y enviar copia por FTP a un servidor externo, y en Tapo o EZVIZ puedes combinar microSD gratuita con un plan económico en la nube para eventos."
+    },
+    {
+      "question": "¿A qué altura mínima debo colocar una cámara exterior para evitar robos?",
+      "answer": "Lo ideal es situarla entre 2.8 y 3.5 metros del suelo: queda fuera del alcance de un brazo estirado o un palo corto, pero todavía permite un ángulo facial útil para identificar rostros a 4 o 5 metros de distancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

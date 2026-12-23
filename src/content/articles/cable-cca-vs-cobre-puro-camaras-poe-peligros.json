@@ -1,0 +1,148 @@
+{
+  "id": 64,
+  "slug": "cable-cca-vs-cobre-puro-camaras-poe-peligros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cable CCA vs 100% Cobre Puro en PoE: Por Qué Se Reinician",
+  "metaDescription": "Por qué el aluminio recubierto de cobre (CCA) provoca caídas de voltaje peligrosas, calor y fallos en cámaras PoE a partir de 25 metros.",
+  "primaryKeyword": "cable ethernet cca vs cobre puro camaras poe",
+  "secondaryKeywords": [
+    "cable ethernet cca vs cobre puro camaras poe guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Conductividad: 100% Cobre vs Aluminio CCA",
+    "storageSpec": "Estabilidad PoE 802.3af / 802.3at",
+    "connectivitySpec": "Cat5e / Cat6 · Calibre 23–24 AWG"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras PoE se reinician con cable CCA (aluminio recubierto de cobre) porque el aluminio tiene una resistencia eléctrica un 55 % mayor que el cobre puro. A partir de 25 o 40 metros, esa resistencia provoca una caída de voltaje severa cuando la cámara enciende sus LEDs infrarrojos nocturnos, haciendo que la tensión caiga por debajo del mínimo operativo y el sistema se apague en bucle.",
+  "sections": [
+    {
+      "id": "que-es-el-cable-cca-y-por-que-es-mas-barato",
+      "heading": "Qué es exactamente el cable CCA y por qué inunda las tiendas online",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas bobinas de 100 o 305 metros de cable de red Cat5e o Cat6 para instalar cámaras de seguridad, es habitual encontrar diferencias de precio del doble o el triple entre dos rollos aparentemente idénticos. El motivo casi siempre está en el núcleo metálico de los ocho hilos interiores: el cable barato está fabricado con <strong>CCA (Copper Clad Aluminum)</strong>, es decir, un núcleo de aluminio recubierto con una capa microscópica de cobre.",
+        "Para transmitir únicamente datos a corta distancia (por ejemplo, conectar un ordenador al router a 3 metros), el efecto pelicular permite que la señal viaje por la fina capa exterior de cobre sin problemas aparentes. Sin embargo, la normativa oficial TIA/EIA e ISO/IEC prohíbe explícitamente el uso de CCA en cables certificados Cat5e y Cat6, y mucho menos para transportar corriente continua mediante Power over Ethernet (PoE)."
+      ],
+      "bullets": [
+        "<strong>Menor conductividad eléctrica:</strong> el aluminio ofrece un 55 % más de resistencia al paso de la corriente continua que el cobre recocido sólido.",
+        "<strong>Fragilidad mecánica:</strong> al crimpar conectores RJ45 o doblar el cable en esquinas y canaletas, los hilos de aluminio se parten con mucha facilidad.",
+        "<strong>Oxidación prematura:</strong> si entra humedad en una toma exterior, el aluminio se oxida formando un polvo blanco no conductor mucho más rápido que el cobre."
+      ]
+    },
+    {
+      "id": "fisica-de-los-reinicios-nocturnos-en-camaras-poe",
+      "heading": "La física detrás de los reinicios nocturnos a partir de 25 metros",
+      "level": 2,
+      "paragraphs": [
+        "El síntoma más desconcertante para quien instala una cámara PoE con cable CCA es que durante todo el día la imagen se ve nítida y estable en el NVR, pero al caer la noche la cámara desaparece y reaparece cada pocos segundos. Esto ocurre por la ley de Ohm aplicada a la alimentación PoE.",
+        "De día, una cámara IP fija consume apenas 3 o 4 W. Con esa baja intensidad, el cable CCA pierde pocos voltios. En el instante en que anochece y el sensor activa los LEDs infrarrojos o los focos blancos, el consumo salta a 9–12 W (o 20 W en una PTZ). La corriente (amperios) se multiplica, la caída de tensión en el aluminio se dispara y, en lugar de llegar 44–48 V a la cámara, llegan 34 V. La fuente interna de la cámara se protege apagándose, los LEDs se desconectan, el voltaje vuelve a subir y la cámara arranca de nuevo en un bucle infinito. Si además tu switch tiene el <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE Budget ajustado</a>, el problema se agrava."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre cable Ethernet 100 % Cobre Puro y cable CCA en instalaciones PoE",
+        "headers": [
+          "Propiedad técnica",
+          "100 % Cobre Puro (Bare Copper)",
+          "CCA (Aluminio recubierto de cobre)"
+        ],
+        "rows": [
+          [
+            "Resistencia en 100 metros (24 AWG)",
+            "~9,3 ohmios por conductor",
+            "~14,5 a 16 ohmios por conductor"
+          ],
+          [
+            "Alcance fiable en PoE 802.3af/at",
+            "Hasta 100 metros sin problemas",
+            "Frecuentes fallos a partir de 25–45 metros"
+          ],
+          [
+            "Generación de calor en tiradas PoE",
+            "Mínima y segura",
+            "Alta; riesgo de sobrecalentamiento en mazos"
+          ],
+          [
+            "Resistencia al crimpado RJ45",
+            "Alta; mantiene la presión en las cuchillas",
+            "Baja; se deforma por fluencia y genera falsos contactos"
+          ],
+          [
+            "Cumplimiento estándar TIA-568",
+            "Sí (certificable)",
+            "No (prohibido por la normativa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligros-calor-y-falsos-contactos-rj45",
+      "heading": "Calentamiento en mazos de cables y falsos contactos en el conector RJ45",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de perder grabaciones nocturnas, el cable CCA supone un riesgo térmico en instalaciones con varias cámaras. La potencia que no llega a la cámara debido a la resistencia del aluminio se disipa directamente en forma de calor a lo largo del cable (efecto Joule). Cuando pasas seis o diez cables juntos por el mismo tubo corrugado hacia un <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE</a>, la temperatura acumulada reblandece el aislante PVC.",
+        "Otro punto crítico es la terminación del conector RJ45. El aluminio sufre un fenómeno llamado «fluencia en frío»: con los cambios de temperatura entre el invierno y el verano, el metal cede ligeramente bajo la presión de las cuchillas metálicas del conector RJ45, creando micro-arcos, oxidación y fallos intermitentes de enlace que te obligan a recrimpar las puntas cada año."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Desconfía de las descripciones engañosas que dicen «Cat6 Copper» o «Cable de cobre» sin especificar «100% Bare Copper» o «OFC» (Oxygen-Free Copper). Muchos vendedores llaman cobre al CCA porque lleva un baño exterior cobrizo."
+      }
+    },
+    {
+      "id": "como-identificar-cable-cca-en-30-segundos",
+      "heading": "Cómo comprobar en 30 segundos si tu bobina es CCA o cobre puro",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una bobina o un latiguillo en casa y sospechas que puede ser CCA antes de pasarlo por las paredes, puedes salir de dudas con tres pruebas caseras muy rápidas que no requieren aparatos de laboratorio:",
+        "En primer lugar, pela un par de centímetros de un hilo individual y <strong>raspa la superficie suavemente con un cúter</strong> o una cuchilla. Si es 100 % cobre puro, el metal seguirá siendo rojizo hasta el centro; si es CCA, en cuanto levantes la finísima película exterior verás aparecer el núcleo blanco plateado del aluminio. También puedes fijarte en el corte transversal frontal con buena luz o usar un mechero: el cobre se pone al rojo y tarda en fundirse, mientras que el aluminio se funde y cae en gotas en apenas un par de segundos."
+      ],
+      "bullets": [
+        "<strong>Peso de la bobina:</strong> una caja de 305 metros de cable Cat6 100 % cobre pesa entre 12 y 14 kg; una bobina CCA del mismo metraje apenas pesa 7 u 8 kg.",
+        "<strong>Prueba de flexibilidad:</strong> dobla un hilo pelado hacia adelante y hacia atrás 5 veces; el aluminio se quiebra mucho antes que el cobre recocido."
+      ]
+    },
+    {
+      "id": "que-cable-comprar-para-tiradas-largas-y-respaldo",
+      "heading": "Qué especificaciones exigir al comprar cable para tus cámaras PoE",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar que tus cámaras graben de forma ininterrumpida durante años sin caídas de voltaje, compra siempre cable etiquetado como <strong>100 % Cobre Puro (Solid Bare Copper)</strong>, preferiblemente de calibre <strong>23 AWG</strong> en Cat6 (o 24 AWG como mínimo en Cat5e). Si el cable va a discurrir por fachadas expuestas al sol o a la lluvia, elige cubierta exterior negra de polietileno (PE) resistente a los rayos UV, ya que la cubierta gris de PVC estándar se agrieta en dos veranos.",
+        "Con un buen cableado de cobre puro aprovecharás sin problemas los 100 metros oficiales de PoE, reducirás el desperdicio energético si alimentas tu red con un <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">SAI para cámaras sin luz</a> (puedes estimar su duración en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI</a>) y te asegurarás de que cada segundo calculado en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> quede registrado en tu NVR sin huecos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cable CCA si la cámara PoE está a menos de 10 metros?",
+      "answer": "En tiradas muy cortas de 5 a 10 metros con una cámara fija de bajo consumo (6–8 W), el cable CCA suele funcionar porque la caída de tensión total es pequeña. Aun así, sigue siendo más frágil al crimpar los conectores RJ45 y se oxida antes si hay humedad."
+    },
+    {
+      "question": "¿Es mejor cable Cat5e de cobre puro o Cat6 CCA para cámaras PoE?",
+      "answer": "Siempre es infinitamente mejor un Cat5e de 100 % cobre puro que un Cat6 CCA. Las cámaras IP consumen poco ancho de banda (4–12 Mbps), por lo que no necesitan las frecuencias de Cat6, pero sí exigen la baja resistencia eléctrica del cobre para transportar los 48 V PoE."
+    },
+    {
+      "question": "¿Cómo sé si una cámara ya instalada falla por culpa de un cable CCA?",
+      "answer": "La prueba definitiva es desconectar la cámara de la fachada y probarla directamente junto al switch PoE o NVR con un latiguillo corto de cobre de 1 metro. Si junto al switch deja de reiniciarse por la noche, el culpable es el cable largo de CCA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

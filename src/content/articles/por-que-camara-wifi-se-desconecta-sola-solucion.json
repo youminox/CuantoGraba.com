@@ -1,0 +1,138 @@
+{
+  "id": 188,
+  "slug": "por-que-camara-wifi-se-desconecta-sola-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Por Qué una Cámara Wi-Fi se Desconecta Sola y Cómo Solucionarlo",
+  "metaDescription": "Diagnóstico paso a paso de caídas intermitentes: saturación en 2.4 GHz, IP dinámica DHCP, cambio de canales automáticos y fuentes USB con voltaje bajo.",
+  "primaryKeyword": "por que camara wifi se desconecta sola solucion",
+  "secondaryKeywords": [
+    "por que camara wifi se desconecta sola solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Diagnóstico Wi-Fi 2.4 GHz · DHCP · Alimentación USB",
+    "storageSpec": "Evita huecos de grabación en microSD y NVR",
+    "connectivitySpec": "Tapo, EZVIZ, Xiaomi, Reolink e Imou"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1119,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara Wi-Fi se desconecta sola casi siempre por cuatro causas técnicas: el router cambia automáticamente de canal o fusiona las bandas de 2,4 y 5 GHz (Band Steering), la concesión de IP dinámica (DHCP) caduca sin reconectar, hay saturación de señal de vecinos en 2,4 GHz o estás usando un cable USB largo/cargador de móvil barato que provoca caídas de voltaje. Fijar el canal Wi-Fi, asignar IP estática y usar la fuente original resuelve el 90 % de los casos.",
+  "sections": [
+    {
+      "id": "band-steering-canales-automaticos",
+      "heading": "El culpable número uno: Band Steering y cambio automático de canal en el router",
+      "level": 2,
+      "paragraphs": [
+        "Los routers modernos de fibra óptica suelen venir configurados de fábrica con un único nombre de red (SSID) para las bandas de 2,4 GHz y 5 GHz, además de selección automática de canal. Cuando el router detecta interferencias de un vecino o intenta mover dispositivos entre bandas mediante Band Steering, muchas cámaras domésticas —que solo entienden 2,4 GHz— pierden el enlace y se quedan en 'Offline' hasta que las desenchufas.",
+        "La solución definitiva es entrar en la configuración del router y <strong>fijar un canal fijo en 2,4 GHz</strong> (elige el canal 1, el 6 o el 11, nunca los intermedios) y, si persisten los cortes, separar el nombre de la red 2,4 GHz del de 5 GHz (o crear una red IoT dedicada de 2,4 GHz). Esto estabiliza de inmediato las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">cámaras de seguridad Wi-Fi interior</a>."
+      ],
+      "bullets": [
+        "<strong>Canales recomendados:</strong> usa exclusivamente 1, 6 u 11 en ancho de banda de 20 MHz (evita 40 MHz en pisos con muchos vecinos).",
+        "<strong>IP estática (Reserva DHCP):</strong> asigna una IP fija a la dirección MAC de cada cámara en tu router para evitar conflictos al renovar la concesión cada 24 horas."
+      ]
+    },
+    {
+      "id": "cables-usb-largos-fuentes-baratas",
+      "heading": "Cables USB largos y cargadores débiles: caídas silenciosas por voltaje",
+      "level": 2,
+      "paragraphs": [
+        "Otro fallo muy frecuente ocurre cuando ocultas o alargas el cable de corriente de una cámara interior sustituyendo el cable corto original por un alargador USB genérico de 5 o 10 metros, o usando un cargador antiguo de 5V/1A. Cuando cae la noche y la cámara enciende sus LED infrarrojos —o cuando gira el motor PTZ—, el consumo sube de golpe y la caída de tensión por el cable largo hace que el chip Wi-Fi se reinicie.",
+        "Si ves que la cámara se desconecta justo al atardecer o al moverla desde el móvil, vuelve a probarla con el adaptador y cable originales junto a un enchufe cercano. Si necesitas llevarla lejos, utiliza un alargador de corriente de 230V hasta el enchufe de la cámara o cable USB de sección gruesa (20AWG). Puedes revisar qué modelos toleran mejor el uso continuo en <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el momento en que se cae la cámara Wi-Fi",
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Se desconecta al anochecer o al girar",
+            "Caída de voltaje por cable largo o fuente débil",
+            "Usar fuente original 5V/2A o 9V/12V y cable corto"
+          ],
+          [
+            "Se cae a la misma hora cada 24h",
+            "Renovación DHCP o reinicio programado",
+            "Fijar Reserva DHCP (IP estática) en router"
+          ],
+          [
+            "Se cae de forma aleatoria en horas punta",
+            "Saturación de vecinos o Band Steering 5 GHz",
+            "Fijar canal 1/6/11 (20 MHz) y separar red 2,4 GHz"
+          ],
+          [
+            "Pierde Wi-Fi pero sigue grabando en SD",
+            "Pérdida de enlace internet/router o RSSI bajo",
+            "Mejorar cobertura (RSSI mejor que -65 dBm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "intensidad-senal-rssi-retrasos",
+      "heading": "Cómo comprobar la señal real (RSSI) y evitar puntos muertos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas aplicaciones (como TP-Link Tapo en Ajustes > Información del dispositivo) muestran la potencia de señal Wi-Fi en dBm (RSSI). Una señal de -45 dBm a -60 dBm es excelente; entre -65 y -75 dBm es aceptable pero puede sufrir cortes si alguien pasa por medio o se enciende un microondas; por debajo de -78 dBm la cámara se desconectará constantemente.",
+        "Al ubicar la cámara, evita colocarla pegada a espejos, electrodomésticos metálicos, peceras o detrás de un televisor, ya que bloquean la radiofrecuencia de 2,4 GHz. Consulta nuestras pautas de ubicación en <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a> y <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cómo poner una cámara detrás de un cristal sin reflejos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu router permite programar un reinicio automático semanal de la propia cámara (función disponible en Tapo y Reolink, por ejemplo los domingos a las 04:00 AM), actívalo: limpia la memoria caché del módulo Wi-Fi y previene bloqueos tras semanas encendida."
+      }
+    },
+    {
+      "id": "graba-la-camara-si-se-va-el-wifi",
+      "heading": "¿Sigue grabando la tarjeta microSD cuando se desconecta el Wi-Fi?",
+      "level": 2,
+      "paragraphs": [
+        "Esta es una duda muy habitual: si el problema es una caída del router o de la fibra óptica, la mayoría de cámaras domésticas con tarjeta microSD (Tapo, Reolink, EZVIZ) continúan grabando en la tarjeta local siempre que mantengan la corriente eléctrica. Sin embargo, si la desconexión se debe a un reinicio eléctrico de la cámara o a un fallo del adaptador USB, dejará un hueco en el historial.",
+        "Además, ten en cuenta que sin conexión NTP a internet durante varios días, algunas cámaras económicas pueden perder la hora exacta tras un apagón. Para calcular cuántos días conserva tu tarjeta entre reinicios, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-a-cable-ethernet-o-mesh",
+      "heading": "Solución definitiva si la casa tiene muros gruesos o mucha interferencia",
+      "level": 2,
+      "paragraphs": [
+        "Si tras fijar el canal 2,4 GHz, asignar IP estática y verificar la fuente de alimentación la cámara sigue cayéndose por distancia o paredes de hormigón, no insistas con repetidores de enchufe baratos que reducen el ancho de banda a la mitad.",
+        "La solución limpia es añadir un nodo Mesh conectado por cable Ethernet en esa planta o elegir una cámara que cuente con puerto RJ45 Ethernet en la base para conectarla directamente por cable y olvidarte para siempre de la inestabilidad inalámbrica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cámara Wi-Fi solo se desconecta cuando se hace de noche?",
+      "answer": "Al activarse los LED infrarrojos nocturnos aumenta el consumo eléctrico de la cámara. Si estás usando un cable USB largo de mala calidad o un cargador de pocos amperios, el voltaje cae y provoca que el chip Wi-Fi se reinicie."
+    },
+    {
+      "question": "¿Mejora la estabilidad cambiar la cámara a Wi-Fi de 5 GHz?",
+      "answer": "Solo si la cámara es compatible con 5 GHz y está en la misma habitación que el router. La banda de 5 GHz tiene menos interferencias de vecinos, pero atraviesa mucho peor las paredes que la de 2,4 GHz."
+    },
+    {
+      "question": "¿Puedo ver si la tarjeta microSD está causando los reinicios de la cámara?",
+      "answer": "Sí. Una tarjeta microSD dañada o falsificada puede bloquear el firmware y reiniciar la cámara. Prueba a retirar la tarjeta durante 24 horas: si la cámara deja de desconectarse, sustitúyela por una High Endurance."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

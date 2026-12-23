@@ -1,0 +1,255 @@
+{
+  "id": 133,
+  "slug": "eufy-solocam-s220-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Eufy SoloCam S220: Análisis Solar Integrada 2K y Opiniones",
+  "metaDescription": "Evaluamos la Eufy SoloCam S220 con placa solar en la carcasa: instalación en 5 minutos sin cables, 8 GB integrados sin cuotas y límites de eventos.",
+  "primaryKeyword": "eufy solocam s220 analisis opiniones",
+  "secondaryKeywords": [
+    "eufy solocam s220 analisis opiniones amazon",
+    "eufy solocam s220 analisis opiniones espana",
+    "eufy solocam s220 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy SoloCam S220",
+    "TP-Link Tapo C410 KIT",
+    "TP-Link Tapo C425 KIT"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K QHD (2304x1296) · Apertura F1.6 · H.264",
+    "storageSpec": "8 GB eMMC integrados · Sin cuotas ni microSD",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Panel solar integrado 0.9W"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 1965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eufy SoloCam S220 destaca por integrar un pequeño panel solar de 0,9W directamente sobre la parte superior de la cámara, eliminando cables externos y permitiendo montarla en cinco minutos con un solo soporte. Graba clips de eventos en 2K dentro de sus 8 GB de memoria interna eMMC sin cuotas mensuales, aunque no admite tarjetas microSD ni grabación continua 24/7.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Eufy SoloCam S220 frente a kits solares con panel independiente",
+    "headers": [
+      "Modelo",
+      "Resolución y Óptica",
+      "Almacenamiento",
+      "Sistema Solar",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Eufy SoloCam S220",
+        "2K (2304x1296) · F1.6 · 135°",
+        "8 GB internos eMMC (HomeBase 3 opcional)",
+        "Integrado en carcasa (0,9W)",
+        "Fachadas soleadas sin cablear nada"
+      ],
+      [
+        "TP-Link Tapo C410 KIT",
+        "2K (2304x1296) · F1.65",
+        "microSD hasta 512 GB",
+        "Panel externo Tapo A201 (cable 4 m)",
+        "Lugares sombreados con sol a distancia"
+      ],
+      [
+        "TP-Link Tapo C425 KIT",
+        "2K QHD (2560x1440) · 150°",
+        "microSD hasta 512 GB · Base magnética",
+        "Panel externo desmontable/cableado",
+        "Mayor batería (10.000 mAh) y ángulo amplio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy SoloCam S220",
+      "badge": "🏆 Análisis Principal · Todo en Uno",
+      "bestFor": "Instalaciones rápidas en paredes con sol directo donde no quieres colgar un panel separado ni cables a la vista",
+      "resolutionSpec": "2K (2304x1296) · Apertura F1.6 · Campo 135°",
+      "storageSpec": "8 GB eMMC integrados (cifrado local) + Compatible HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 6500 mAh + Panel solar 0,9W integrado",
+      "priceRange": "80–105 € / $",
+      "keySpecs": [
+        "Diseño compacto todo-en-uno con placa solar superior de 0,9W",
+        "Memoria interna eMMC de 8 GB inaccesible físicamente si roban la cámara",
+        "Detección local por IA de personas con alertas instantáneas sin nube",
+        "Certificación IP67 resistente a lluvia intensa, polvo y heladas"
+      ],
+      "pros": [
+        "Instalación limpia en 5 minutos con un único soporte atornillado",
+        "Cero cuotas mensuales y compatibilidad con Eufy HomeBase 3",
+        "Excelente nitidez 2K de día y apertura F1.6 luminosa de noche"
+      ],
+      "cons": [
+        "Al tener el panel integrado, no puedes poner la cámara bajo un tejado con sombra",
+        "Memoria fija de 8 GB no ampliable mediante microSD (solo vía HomeBase 3)"
+      ],
+      "analysis": "La Eufy SoloCam S220 apuesta por la máxima simplicidad estética: el panel solar forma parte del techo de la propia cámara, evitando el clásico cable USB-C colgando por la fachada. Según datos de Eufy, con apenas 3 horas diarias de sol directo mantiene la batería cargada de forma indefinida en escenarios domésticos normales de unos 10 a 20 eventos diarios. Su óptica 2K con gran apertura F1.6 ofrece imágenes limpias hasta unos 8-10 metros, aunque de noche recurre a infrarrojos en blanco y negro al carecer de foco LED blanco disuasorio. El punto más particular es su almacenamiento: incorpora 8 GB de memoria eMMC soldada en placa, suficiente para guardar entre 1 y 3 meses de clips cortos por movimiento (de 10 a 60 segundos), pero sin ranura microSD. Si un ladrón arranca la cámara no podrá leer los vídeos en un ordenador gracias al cifrado, aunque perderás la unidad salvo que la vincules a una HomeBase 3 en el interior de casa.",
+      "queryES": "Eufy SoloCam S220 amazon",
+      "queryUS": "Eufy SoloCam S220 solar security camera"
+    },
+    {
+      "name": "TP-Link Tapo C410 KIT",
+      "badge": "💶 Alternativa con Panel Separado",
+      "bestFor": "Porches cubiertos donde la cámara va en sombra pero hay sol a pocos metros",
+      "resolutionSpec": "2K (2304x1296) · Visión nocturna a color con focos",
+      "storageSpec": "microSD hasta 512 GB + Tapo Care opcional",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Panel solar independiente con cable de 4 m",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Panel solar independiente orientable con cable estanco de 4 metros",
+        "Ranura microSD de hasta 512 GB para años de clips por eventos",
+        "Focos LED integrados para visión nocturna en color",
+        "Resistencia exterior IP65"
+      ],
+      "pros": [
+        "Permite instalar la cámara bajo techo y sacar el panel al sol",
+        "Admite tarjetas microSD enormes de hasta 512 GB y suele costar menos"
+      ],
+      "cons": [
+        "Requiere taladrar dos soportes distintos y ocultar el cable de conexión",
+        "La carcasa es algo menos compacta que la de la Eufy S220"
+      ],
+      "analysis": "El kit TP-Link Tapo C410 KIT resuelve el principal límite físico de la Eufy SoloCam S220: la ubicación obligatoria al sol. Al separar el panel solar mediante un cable USB-C resistente al agua de 4 metros, puedes esconder la cámara bajo un porche o alero protegido de la lluvia y colocar únicamente la placa fotovoltaica en la esquina más soleada del tejado. Además, incluye focos LED blancos para grabar en color por la noche y acepta tarjetas microSD de hasta 512 GB, lo que multiplica por sesenta la capacidad interna de la Eufy. A cambio, la instalación exige fijar dos piezas y recoger el cable sobrante en la fachada.",
+      "queryES": "TP-Link Tapo C410 KIT solar amazon",
+      "queryUS": "TP-Link Tapo C410 solar camera kit"
+    },
+    {
+      "name": "TP-Link Tapo C425 KIT",
+      "badge": "🔋 Mayor Batería y Ángulo 150°",
+      "bestFor": "Zonas con muchos pasos diarios o inviernos nublados que exigen gran reserva de batería",
+      "resolutionSpec": "2K QHD (2560x1440) · Gran angular 150° · Starlight",
+      "storageSpec": "microSD hasta 512 GB + Tapo Care opcional",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 10.000 mAh + Panel solar",
+      "priceRange": "100–125 € / $",
+      "keySpecs": [
+        "Batería interna de 10.000 mAh (casi el doble que la competencia media)",
+        "Base magnética versátil y panel solar acoplable o separado",
+        "Sensor Starlight de 4MP con ángulo ultra amplio de 150°",
+        "Certificación IP66 frente a agua y polvo"
+      ],
+      "pros": [
+        "Autonomía sobresaliente incluso tras semanas enteras sin sol en invierno",
+        "Mayor resolución (4MP reales) y ángulo de visión más abierto"
+      ],
+      "cons": [
+        "Su base magnética es muy cómoda pero menos segura si se coloca a baja altura",
+        "Precio ligeramente superior al de la Eufy SoloCam S220"
+      ],
+      "analysis": "La TP-Link Tapo C425 KIT sube el listón tanto en óptica como en autonomía pura. Con una batería de 10.000 mAh frente a los 6.500 mAh de la Eufy S220, soporta mucho mejor rachas largas de días nublados o zonas de paso frecuente donde el sensor PIR se activa decenas de veces al día. Su sensor 2K QHD de 4 megapíxeles abarca 150° en diagonal, cubriendo jardines anchos con una sola cámara, y ofrece visión nocturna en color gracias a la tecnología Starlight apoyada por focos integrados. Es una opción muy equilibrada si te preocupa que el invierno reduzca la carga solar.",
+      "queryES": "TP-Link Tapo C425 KIT amazon",
+      "queryUS": "TP-Link Tapo C425 solar security camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "panel-solar-integrado-rendimiento-real",
+      "heading": "Panel solar integrado de 0,9W: dónde rinde bien y dónde se queda corto",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento de venta de la Eufy SoloCam S220 es olvidarse de cables colgando gracias a su placa monocristalina superior de 0,9 vatios. En España y gran parte de Latinoamérica, si la cámara recibe al menos dos o tres horas de sol directo al mediodía orientada al sur (en el hemisferio norte) o al norte (en el hemisferio sur), la generación eléctrica compensa sin problemas el consumo en reposo y unas 15 grabaciones diarias de 20 segundos.",
+        "Sin embargo, al estar pegada al cuerpo de la cámara, cualquier alero, árbol o pérgola que proyecte sombra permanente sobre la carcasa anulará la carga solar. Si tienes dudas sobre cómo cambia la radiación en los meses fríos, revisa nuestra guía sobre <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de tu cámara en invierno</a>. Además, si la colocas en una entrada muy transitada que dispara 80 alertas diarias, la batería de 6.500 mAh irá bajando lentamente y tendrás que recargarla por USB-C cada pocos meses."
+      ],
+      "bullets": [
+        "<strong>Orientación óptima:</strong> fachada abierta sin tejadillos superiores que bloqueen el sol vertical.",
+        "<strong>Carga auxiliar:</strong> puerto USB-C trasero protegido por tapón de goma para recarga rápida si pasa semanas a la sombra.",
+        "<strong>Duración sin sol:</strong> con batería al 100% y sin sol alguno, aguanta entre 2 y 3 meses en uso moderado."
+      ]
+    },
+    {
+      "id": "almacenamiento-8gb-emmc-limites-eventos",
+      "heading": "Almacenamiento de 8 GB eMMC y límites de grabación por eventos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las cámaras cableadas, la Eufy SoloCam S220 nunca graba de forma continua 24/7; como explicamos en nuestro análisis sobre <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a>, mantener el sensor y el Wi-Fi encendidos sin parar agotaría la batería en menos de dos días. La S220 permanece en reposo profundo y despierta en menos de un segundo cuando el sensor PIR detecta calor en movimiento.",
+        "Cada clip grabado se guarda en sus 8 GB de memoria interna eMMC. Calculando un peso medio de 3 a 5 MB por clip de 15-20 segundos en 2K, caben entre 1.500 y 2.200 vídeos antes de que el sistema sobrescriba los más antiguos. Esto equivale a unos 2 a 3 meses de historial en una vivienda habitual, y puedes estimar tu caso exacto en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Si buscas mayor capacidad o respaldo dentro de casa, puedes vincularla a una Eufy HomeBase 3."
+      ],
+      "table": {
+        "caption": "Estimación de historial en los 8 GB internos de la Eufy SoloCam S220",
+        "headers": [
+          "Actividad diaria",
+          "Duración media por clip",
+          "Consumo diario aproximado",
+          "Historial en 8 GB internos"
+        ],
+        "rows": [
+          [
+            "Bajo (10 eventos/día)",
+            "15 segundos",
+            "~35 MB / día",
+            "~220 días (más de 7 meses)"
+          ],
+          [
+            "Medio (25 eventos/día)",
+            "20 segundos",
+            "~110 MB / día",
+            "~70 días (más de 2 meses)"
+          ],
+          [
+            "Alto (60 eventos/día)",
+            "30 segundos",
+            "~360 MB / día",
+            "~21 días (3 semanas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calidad-2k-deteccion-ia-noche",
+      "heading": "Calidad de vídeo 2K, apertura F1.6 y detección de personas",
+      "level": 2,
+      "paragraphs": [
+        "Con una resolución de 2304x1296 píxeles y lente de apertura F1.6, la S220 ofrece imágenes diurnas nítidas y con buen rango dinámico para distinguir caras hasta unos 8 metros de distancia. Al anochecer, activa sus LEDs infrarrojos de 850 nm para ofrecer visión nocturna en blanco y negro limpia y sin artefactos, suficiente para controlar patios, puertas traseras o accesos de garaje.",
+        "Es importante saber que este modelo concreto no incluye foco LED blanco ni sirena de gran potencia, priorizando el bajo consumo energético para que el pequeño panel de 0,9W sea suficiente. Su inteligencia artificial integrada procesa en la propia cámara si el movimiento corresponde a una persona, reduciendo notablemente las alertas falsas por mascotas pequeñas o ramas en movimiento."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Configura las zonas de actividad en la app de Eufy para excluir aceras o carreteras con tráfico constante. Aunque el algoritmo descarte coches, el sensor PIR seguirá despertando la cámara constantemente y drenará la batería mucho antes."
+      }
+    },
+    {
+      "id": "comparativa-uso-ecosistema-eufy",
+      "heading": "Cuándo conviene comprarla sola o dentro del ecosistema HomeBase",
+      "level": 2,
+      "paragraphs": [
+        "La palabra 'SoloCam' indica precisamente que funciona de forma autónoma conectada directamente a tu router Wi-Fi de 2.4 GHz sin necesitar ningún puente adicional. Para vigilar una puerta trasera, un balcón o una caseta de jardín es más que suficiente y mantiene el coste contenido.",
+        "No obstante, si planeas instalar varias cámaras alrededor de un chalet o te preocupa que alguien arranque la unidad de la pared, emparejarla con una Eufy HomeBase 3 traslada las grabaciones a un disco duro o SSD interno dentro de casa y añade reconocimiento facial BionicMind. Si quieres comparar más opciones autónomas antes de decidir, visita nuestra guía de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> o valora modelos con datos móviles en <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras de seguridad 4G con tarjeta SIM</a> si no tienes Wi-Fi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre la Eufy SoloCam S220 y un kit con panel separado",
+    "paragraphs": [
+      "La regla práctica para acertar con la Eufy SoloCam S220 es observar la fachada durante un día soleado antes de comprar. Si el punto exacto donde vas a atornillar la cámara recibe luz solar directa al menos tres horas al día y no queda tapado por un tejadillo o canalón, su diseño compacto sin cables externos es imbatible por limpieza estética y rapidez de montaje.",
+      "Por el contrario, si necesitas esconder la cámara bajo un porche cubierto, orientarla hacia el norte o instalarla en una zona con frecuentes semanas grises, te dará mejor resultado un kit con panel solar independiente conectado por cable de 3 o 4 metros (como los TP-Link Tapo C410 o C425). También ten en cuenta que sus 8 GB internos están pensados exclusivamente para clips por movimiento; si buscas historial continuo 24/7 debes descartar cámaras solares y optar por alimentación eléctrica constante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Eufy SoloCam S220 puede grabar de forma continua 24/7?",
+      "answer": "No. Al funcionar con batería y un panel solar compacto de 0,9W, solo graba clips de vídeo cuando su sensor de movimiento detecta actividad. Los modelos a batería no soportan grabación continua 24/7 porque agotarían la carga en pocas horas."
+    },
+    {
+      "question": "¿Qué ocurre si un ladrón arranca la cámara de la pared?",
+      "answer": "Los vídeos almacenados en los 8 GB internos están cifrados y vinculados a tu cuenta, por lo que nadie podrá leerlos conectando la cámara a un PC. Sin embargo, perderás el historial salvo que la tengas vinculada a una HomeBase 3 dentro de casa."
+    },
+    {
+      "question": "¿Funciona con Alexa, Google Assistant y Wi-Fi de 5 GHz?",
+      "answer": "Es compatible con Alexa y Google Assistant para ver el directo en pantallas inteligentes, pero únicamente se conecta a redes Wi-Fi de 2.4 GHz para lograr mayor alcance en exteriores y menor consumo eléctrico."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

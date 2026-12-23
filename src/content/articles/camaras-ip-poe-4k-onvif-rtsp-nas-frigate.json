@@ -1,0 +1,312 @@
+{
+  "id": 215,
+  "slug": "camaras-ip-poe-4k-onvif-rtsp-nas-frigate",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Mejores Cámaras IP PoE 4K con ONVIF y RTSP (NAS y Frigate)",
+  "metaDescription": "Selección de cámaras cableadas abiertas compatibles con Synology Surveillance Station, Frigate NVR, Blue Iris y Home Assistant sin depender de nubes.",
+  "primaryKeyword": "camaras ip poe 4k onvif rtsp nas frigate",
+  "secondaryKeywords": [
+    "camaras ip poe 4k onvif rtsp nas frigate amazon",
+    "camaras ip poe 4k onvif rtsp nas frigate espana",
+    "reolink rlc-810a opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink RLC-810A",
+    "Reolink RLC-820A",
+    "Reolink CX810",
+    "ANNKE C800",
+    "Amcrest UltraHD 4K PoE"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K UHD 8 MP · H.264 / H.265",
+    "storageSpec": "NAS / Frigate / Blue Iris / SD",
+    "connectivitySpec": "PoE 802.3af · ONVIF S/T · RTSP"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "10 min de lectura",
+  "wordCount": 1987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si montas tu propio grabador en un NAS Synology, Frigate NVR, Blue Iris o Home Assistant, necesitas cámaras PoE 4K con flujos RTSP estables y perfil ONVIF abierto. La Reolink RLC-810A (formato bullet) y la RLC-820A (formato torreta) lideran por su facilidad de integración y precio, mientras que la Reolink CX810 aporta visión nocturna ColorX F1.0 y las ANNKE C800 / Amcrest UltraHD destacan en compatibilidad pura con H.264 para Frigate.",
+  "comparisonTable": {
+    "caption": "Comparativa de cámaras IP PoE 4K abiertas para NAS, Frigate y Blue Iris",
+    "headers": [
+      "Modelo",
+      "Formato y Óptica",
+      "Códec / Flujos RTSP",
+      "Visión nocturna",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink RLC-810A",
+        "Bullet metálica IP66 · 4 mm",
+        "H.265 (Main) + H.264 (Sub)",
+        "IR 850 nm hasta 30 m",
+        "Fachadas abiertas + Home Assistant"
+      ],
+      [
+        "Reolink RLC-820A",
+        "Torreta IP66 · 4 mm",
+        "H.265 (Main) + H.264 (Sub)",
+        "IR 850 nm hasta 30 m",
+        "Porches y techos (menos telarañas)"
+      ],
+      [
+        "Reolink CX810",
+        "Bullet IP67 · ColorX F1.0",
+        "H.265 (Main) + H.264 (Sub)",
+        "Color nocturno real F1.0",
+        "Calles con poca luz sin infrarrojos"
+      ],
+      [
+        "ANNKE C800",
+        "Torreta IP67 · 2,8 mm (102°)",
+        "H.264 / H.265 seleccionable",
+        "IR EXIR 2.0 hasta 30 m",
+        "Frigate / Blue Iris (H.264 nativo)"
+      ],
+      [
+        "Amcrest UltraHD 4K PoE",
+        "Torreta / Bullet IP67 · 2,8 mm",
+        "H.264 / H.265 seleccionable",
+        "Starlight IR 30 m",
+        "Compatibilidad máxima ONVIF / Dahua OEM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink RLC-810A",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Synology Surveillance Station, Home Assistant y NVR abiertos",
+      "resolutionSpec": "4K UHD (3840 × 2160) · 25 fps",
+      "storageSpec": "microSD 256 GB + RTSP / ONVIF / FTP",
+      "connectivitySpec": "PoE 802.3af · Carcasa aluminio IP66",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Integración oficial certificada en Home Assistant y Synology",
+        "Soporta RTSP, RTMP, ONVIF y HTTP con puertos configurables",
+        "Detección local en cámara de personas, vehículos y mascotas",
+        "Carcasa metálica IP66 con micrófono integrado"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en 4K real con cuerpo de aluminio",
+        "Doble respaldo: puedes grabar en NAS por RTSP y tener microSD dentro de la cámara",
+        "Comunidad enorme con guías exactas para Frigate y Blue Iris"
+      ],
+      "cons": [
+        "El Main Stream 4K emite únicamente en H.265 (puede requerir transcodificación en navegadores antiguos sin WebRTC)",
+        "En firmwares antiguos había que activar RTSP/ONVIF manualmente desde el cliente PC"
+      ],
+      "analysis": "La Reolink RLC-810A es la cámara PoE 4K más popular entre usuarios domésticos que montan su propio servidor de grabación sin depender de grabadores cerrados. Aunque por defecto viene pensada para la app Reolink, basta con entrar en los ajustes de red y activar los puertos RTSP y ONVIF para integrarla en cuestión de segundos en Synology Surveillance Station, Blue Iris o Frigate. Su flujo secundario (Sub Stream) emite en H.264 a 640 × 360, ideal para alimentar el detector de objetos Coral/OpenVINO de Frigate consumiendo mínima CPU, mientras grabas el flujo principal 4K en H.265 directamente al disco duro del NAS.",
+      "queryES": "Reolink RLC-810A amazon",
+      "queryUS": "Reolink RLC-810A 4K PoE"
+    },
+    {
+      "name": "Reolink RLC-820A",
+      "badge": "🏠 Mejor Formato Torreta",
+      "bestFor": "Techos de porches, garajes y aleros donde una bullet sobresale demasiado",
+      "resolutionSpec": "4K UHD (3840 × 2160) · 25 fps",
+      "storageSpec": "microSD 256 GB + RTSP / ONVIF",
+      "connectivitySpec": "PoE 802.3af · IP66",
+      "priceRange": "78–98 € / $",
+      "keySpecs": [
+        "Misma electrónica 4K y protocolos abiertos que la RLC-810A",
+        "Formato torreta compacto muy discreto en techos",
+        "Menor acumulación de telarañas frente a la lente por diseño",
+        "Soporte completo para Home Assistant y NAS"
+      ],
+      "pros": [
+        "Estética más limpia en viviendas y mayor resistencia a golpes accidentales",
+        "Misma facilidad de configuración RTSP/ONVIF que la RLC-810A",
+        "Incluye micrófono integrado y ranura microSD de respaldo"
+      ],
+      "cons": [
+        "Lente de 4 mm (87° horizontales), algo más cerrada que cámaras de 2,8 mm",
+        "Main Stream fijo en H.265"
+      ],
+      "analysis": "La Reolink RLC-820A comparte exactamente el mismo sensor 4K, procesador y compatibilidad RTSP/ONVIF que la RLC-810A, pero alojados en un chasis tipo torreta (turret). Si vas a atornillar la cámara en el techo de un porche o bajo un voladizo, el formato torreta evita que la cámara cuelgue como un cilindro largo y resulta más difícil de desorientar con un palo. Al igual que su hermana bullet, funciona sin cuotas con cualquier NAS o servidor Frigate.",
+      "queryES": "Reolink RLC-820A amazon",
+      "queryUS": "Reolink RLC-820A 4K PoE turret"
+    },
+    {
+      "name": "Reolink CX810",
+      "badge": "🌙 Mejor Visión Nocturna ColorX 4K",
+      "bestFor": "Exteriores con poca luz ambiental donde buscas color 4K real",
+      "resolutionSpec": "4K UHD (8 MP) · ColorX F1.0 · 25 fps",
+      "storageSpec": "microSD 256 GB + RTSP / ONVIF",
+      "connectivitySpec": "PoE 802.3af · IP67",
+      "priceRange": "110–135 € / $",
+      "keySpecs": [
+        "Sensor grande 1/1.8\" con apertura F1.0 ColorX en resolución 4K",
+        "Sin LEDs infrarrojos: graba en color natural con luz residual",
+        "Protección superior IP67 y foco cálido regulable de apoyo",
+        "Compatible con ONVIF, RTSP, Synology y Frigate"
+      ],
+      "pros": [
+        "Nitidez nocturna en color muy superior a cualquier cámara IR convencional",
+        "No atrae insectos hacia la lente por la noche",
+        "Certificación IP67 de estanqueidad total"
+      ],
+      "cons": [
+        "En oscuridad 100 % absoluta (0 lux) necesita encender su foco integrado",
+        "Cuesta alrededor de 35 euros más que la RLC-810A"
+      ],
+      "analysis": "La Reolink CX810 lleva la óptica F1.0 ColorX al formato 4K PoE abierto. Si alimentas un servidor Frigate o Synology y te frustra que por la noche las cámaras infrarrojas conviertan los coches y la ropa en siluetas grises difíciles de distinguir, la CX810 entrega un flujo RTSP nocturno en color real con mínima luz de farola. Esto mejora tanto la utilidad de las pruebas como la precisión de los modelos de visión artificial.",
+      "queryES": "Reolink CX810 ColorX 4K PoE amazon",
+      "queryUS": "Reolink CX810 4K ColorX PoE"
+    },
+    {
+      "name": "ANNKE C800",
+      "badge": "⚙️ Mejor H.264 Nativo para Frigate",
+      "bestFor": "Servidores Frigate NVR y Blue Iris que prefieren códec H.264 seleccionable",
+      "resolutionSpec": "4K UHD (8 MP) · Sensor Sony · 2,8 mm (102°)",
+      "storageSpec": "microSD 256 GB + ONVIF / RTSP",
+      "connectivitySpec": "PoE 802.3af · Carcasa metálica IP67",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Permite elegir entre H.264, H.264+, H.265 y H.265+ en el Main Stream",
+        "Gran angular amplio de 102° (lente de 2,8 mm) con sensor Sony",
+        "Carcasa metálica robusta con grado IP67",
+        "Hardware basado en arquitectura Hikvision OEM de alta estabilidad"
+      ],
+      "pros": [
+        "Poder seleccionar H.264 en 4K evita problemas de compatibilidad en navegadores con Frigate",
+        "Ángulo más abierto (102°) que las Reolink de 4 mm (87°)",
+        "Precio muy competitivo para una torreta metálica IP67"
+      ],
+      "cons": [
+        "Interfaz web antigua que requiere navegador compatible o configuración inicial cuidadosa",
+        "Detección inteligente integrada más básica que en Reolink"
+      ],
+      "analysis": "La ANNKE C800 es una vieja conocida de la comunidad de Frigate NVR y Blue Iris por una razón técnica muy concreta: su firmware permite seleccionar libremente H.264 en el flujo principal 4K. Mientras que las cámaras que fuerzan H.265 pueden requerir recodificación o dar pantalla negra en ciertos navegadores web, la ANNKE C800 entrega un flujo RTSP estándar que se reproduce al instante en cualquier cliente, con un gran angular de 102° y carcasa metálica IP67.",
+      "queryES": "ANNKE C800 4K PoE camara amazon",
+      "queryUS": "ANNKE C800 4K PoE turret"
+    },
+    {
+      "name": "Amcrest UltraHD 4K PoE",
+      "badge": "🛠️ Máxima Compatibilidad ONVIF",
+      "bestFor": "Blue Iris, Synology y entornos profesionales multi-marca",
+      "resolutionSpec": "4K UHD (8 MP) · 2,8 mm (105°) · Starlight",
+      "storageSpec": "microSD 256 GB + NAS / FTP / RTSP",
+      "connectivitySpec": "PoE 802.3af · Metal IP67",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Basada en plataforma Dahua OEM con implementación ONVIF impecable",
+        "Configuración completa de I-Frame, CBR/VBR y H.264/H.265 por flujo",
+        "Sensor Starlight de 8 MP con buen rendimiento con poca luz",
+        "Carcasa de aluminio resistente a la intemperie IP67"
+      ],
+      "pros": [
+        "Control granular total sobre los parámetros de vídeo y keyframe para Blue Iris/Frigate",
+        "Funciona totalmente aislada de internet sin requerir app ni cuenta en la nube",
+        "Amplio ángulo de 105° en 2,8 mm"
+      ],
+      "cons": [
+        "Menos conocida en tiendas físicas españolas (disponible principalmente online)",
+        "Estética industrial sencilla"
+      ],
+      "analysis": "Amcrest utiliza hardware Dahua con firmware limpio enfocado al mercado abierto, lo que la convierte en una favorita histórica para Blue Iris y Synology Surveillance Station. Su principal virtud frente a cámaras de consumo es la libertad total de configuración: puedes activar la cámara directamente por navegador web en tu red local sin crear ninguna cuenta en la nube, ajustar manualmente el intervalo de fotogramas clave (I-Frame) y elegir H.264 o H.265 en cada flujo RTSP.",
+      "queryES": "Amcrest UltraHD 4K PoE IP camera amazon",
+      "queryUS": "Amcrest 4K PoE IP camera IP8M"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exigir-a-una-camara-para-nas-o-frigate",
+      "heading": "Qué necesita una cámara PoE para funcionar bien en Frigate, Synology o Blue Iris",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cámaras PoE del mercado son abiertas. Muchas cámaras económicas de kits cerrados o marcas orientadas exclusivamente a la nube bloquean el acceso RTSP o no implementan correctamente el estándar ONVIF Profile S, obligándote a usar únicamente su grabador propietario o su aplicación móvil.",
+        "Para trabajar con soltura en un servidor propio, la cámara debe ofrecer dos flujos RTSP simultáneos (Main Stream 4K para grabar y Sub Stream ligero en H.264 para que la IA detecte personas y coches sin saturar el procesador), control manual del intervalo de keyframes (I-Frame) y funcionamiento 100 % local sin requerir conexión a internet. Si aún estás planificando el cableado, consulta <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ],
+      "bullets": [
+        "<strong>Doble flujo RTSP:</strong> Imprescindible en Frigate para analizar el Sub Stream en la TPU/GPU y grabar el Main Stream sin recodificar.",
+        "<strong>Aislamiento en VLAN:</strong> Estas 5 cámaras funcionan en una red local sin acceso a internet una vez configurada la hora NTP.",
+        "<strong>Compatibilidad ONVIF:</strong> Facilita el descubrimiento automático en Synology Surveillance Station y en los <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>."
+      ]
+    },
+    {
+      "id": "h264-vs-h265-en-servidores-propios",
+      "heading": "H.264 vs H.265 en NAS y Frigate: compatibilidad frente a espacio",
+      "level": 2,
+      "paragraphs": [
+        "En un grabador NVR físico convencional siempre recomendamos H.265 porque ahorra entre un 40 % y un 50 % de espacio en el disco duro. Sin embargo, cuando montas Frigate NVR o visualizas grabaciones desde el navegador web del ordenador, los flujos H.265 pueden exigir decodificación por hardware específica en el navegador o Safari/Chrome recientes.",
+        "Modelos como la ANNKE C800 o la Amcrest UltraHD te permiten alternar entre H.264 y H.265 según prefieras compatibilidad universal o máximo ahorro de terabytes. En cambio, en las Reolink 4K el flujo principal es H.265 y el secundario H.264. Calcula cuánto disco duro necesitarás en tu NAS según el códec elegido usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Consumo diario por cámara 4K en NAS/Frigate según códec (24/7)",
+        "headers": [
+          "Códec configurado",
+          "Bitrate recomendado (4K)",
+          "Consumo diario (1 cámara)",
+          "Compatibilidad web / Frigate"
+        ],
+        "rows": [
+          [
+            "H.264 (ANNKE / Amcrest)",
+            "6144 – 8192 kbps",
+            "~64 – 86 GB/día",
+            "Universal (cualquier navegador)"
+          ],
+          [
+            "H.265 (Reolink / todas)",
+            "4096 kbps",
+            "~43 GB/día",
+            "Excelente con WebRTC / apps nativas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-nvr-dedicado-vs-nas",
+      "heading": "NAS con Frigate/Synology vs NVR PoE dedicado",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de elegir cámaras abiertas como estas es que nunca quedas atrapado en un ecosistema. Si hoy las conectas a un NAS Synology o a un mini PC con Frigate y mañana prefieres pasar a uno de los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>, podrás reutilizar todas las cámaras sin cambiar un solo cable.",
+        "Si todavía dudas entre montar un sistema IP moderno o aprovechar una instalación coaxial antigua, revisa nuestra comparativa sobre <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En Synology Surveillance Station recuerda que solo incluye 2 licencias de cámara gratuitas de fábrica (cada licencia adicional cuesta unos 50–55 €). Si vas a montar 4 o más cámaras y no quieres pagar licencias, Frigate NVR (gratuito y código abierto) o un NVR físico dedicado salen mucho más rentables."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tus cámaras PoE 4K para un servidor doméstico sin cuotas",
+    "paragraphs": [
+      "El primer criterio es decidir qué software va a recibir el vídeo. Si utilizas Home Assistant combinado con Frigate NVR en un mini PC, la ANNKE C800 y la Amcrest UltraHD simplifican mucho la configuración inicial gracias a poder fijar H.264 y el intervalo de keyframes directamente en su interfaz web. Si prefieres una instalación híbrida —con app móvil pulida para la familia y conexión paralela a NAS o Home Assistant—, la Reolink RLC-810A (o la RLC-820A en formato torreta) ofrece la integración más cómoda del mercado.",
+      "Por último, presta atención al ángulo de visión (2,8 mm frente a 4 mm) y al hardware de almacenamiento del servidor. Una lente de 2,8 mm (102°–105°) abarca más patio de cerca, mientras que una de 4 mm (87°) concentra los píxeles de 4K a mayor distancia. Y sea cual sea la cámara elegida, graba siempre sobre discos duros CMR de videovigilancia (como WD Purple o Seagate SkyHawk) en lugar de saturar el SSD principal del sistema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar cámaras Reolink en Frigate o Synology sin darles acceso a internet?",
+      "answer": "Sí. Una vez activados los puertos RTSP/ONVIF en la configuración inicial de red, puedes bloquear la salida a internet de la cámara en tu router o meterlas en una VLAN aislada y seguirán grabando en Frigate, Blue Iris o Synology al 100 %."
+    },
+    {
+      "question": "¿Necesito tarjetas microSD dentro de las cámaras si ya graban en mi NAS?",
+      "answer": "No es obligatorio, pero añadir una tarjeta microSD de 64 GB o 128 GB en cada cámara actúa como respaldo local en caso de que el servidor NAS se reinicie por una actualización o sufra una caída temporal."
+    },
+    {
+      "question": "¿Qué cable Ethernet necesito para alimentar estas cámaras PoE 4K?",
+      "answer": "Cualquier cable de red Cat5e o Cat6 de cobre 100 % puro (evita cables CCA de aluminio bañado en cobre). Un único cable de hasta 100 metros llevará datos y energía desde tu switch PoE 802.3af."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

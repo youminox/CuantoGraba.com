@@ -1,0 +1,146 @@
+{
+  "id": 194,
+  "slug": "inhibidores-wifi-camaras-seguridad-mitos-realidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Inhibidores Wi-Fi y Cámaras de Seguridad: Realidad y Cómo Protegerte",
+  "metaDescription": "Qué puede bloquear un inhibidor de 2.4 GHz barato, por qué las cámaras PoE cableadas son inmunes y cómo responde la grabación local microSD.",
+  "primaryKeyword": "inhibidores wifi camaras seguridad proteccion",
+  "secondaryKeywords": [
+    "inhibidores wifi camaras seguridad proteccion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Inhibición RF (2.4 / 5 GHz) vs Cableado PoE",
+    "storageSpec": "Grabación autónoma en microSD / NVR",
+    "connectivitySpec": "Seguridad perimetral anti-jamming"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un inhibidor Wi-Fi barato o un ataque de desautenticación puede desconectar temporalmente una cámara Wi-Fi del router e impedir que te lleguen alertas al móvil o que suba vídeos a la nube, pero NO apaga la cámara ni detiene la grabación local en su tarjeta microSD. Para lograr inmunidad total frente a inhibidores de radiofrecuencia, la única solución física real es instalar cámaras cableadas por Ethernet PoE conectadas a un NVR local.",
+  "sections": [
+    {
+      "id": "como-atacan-las-camaras-wifi-deauth-vs-jammer",
+      "heading": "Ataques de desautenticación vs inhibidores de señal: qué ocurre realmente",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha alarma comercial en torno a los inhibidores de frecuencia (jammers), pero conviene separar la realidad técnica de los mitos de marketing. En el ámbito doméstico, un intruso ni siquiera necesita un inhibidor de radiofrecuencia ilegal de alta potencia para tumbar una cámara Wi-Fi básica: muchas cámaras que operan exclusivamente en 2.4 GHz con protocolo antiguo son vulnerables a un simple ataque de desautenticación (deauth) ejecutado desde un microcontrolador de bolsillo de 5 euros.",
+        "Tanto un inhibidor de ruido electromagnético en la banda de 2.4 GHz/5 GHz como un ataque deauth cortan la comunicación inalámbrica entre la cámara y tu router. Como consecuencia inmediata, la cámara aparece «Desconectada» en tu teléfono, no recibirás notificaciones push de movimiento y, si la cámara dependía exclusivamente de la nube para almacenar los clips, no se guardará absolutamente nada durante el ataque."
+      ],
+      "bullets": [
+        "<strong>Alcance limitado:</strong> los inhibidores portátiles suelen cubrir entre 10 y 30 metros a través de tabiques; no bloquean toda una manzana.",
+        "<strong>Las bandas de 5 GHz y WPA3 ayudan, pero no blindan:</strong> el estándar WPA3 protege contra paquetes falsos de desautenticación, aunque sigue siendo vulnerable a ruido bruto de radiofrecuencia."
+      ]
+    },
+    {
+      "id": "como-responde-la-grabacion-local-microsd-sin-internet",
+      "heading": "Qué pasa con la tarjeta microSD cuando cortan el Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto clave que mucha gente desconoce: casi todas las cámaras IP Wi-Fi con ranura física (TP-Link Tapo, Reolink, EZVIZ, Imou, Xiaomi) graban de forma autónoma en su tarjeta microSD interna aunque el Wi-Fi haya caído. Mientras la cámara siga recibiendo electricidad por su enchufe o batería, el procesador de vídeo sigue codificando en H.265 y escribiendo en la tarjeta.",
+        "El único riesgo en este escenario es físico: si la cámara está instalada a baja altura dentro o fuera de casa y el intruso la arranca o se lleva la tarjeta microSD, perderás la prueba. Por eso, en cámaras Wi-Fi con microSD es fundamental colocarlas a una altura mínima de 2,5–3 metros fuera del alcance manual y asegurarse de que la grabación continua o por movimiento esté configurada en local, calculando los días de retención en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Comportamiento de cada arquitectura de videovigilancia frente a un inhibidor Wi-Fi / 4G",
+        "headers": [
+          "Tipo de sistema de cámaras",
+          "Grabación durante inhibición",
+          "Alertas al móvil en tiempo real",
+          "Vulnerabilidad física"
+        ],
+        "rows": [
+          [
+            "Wi-Fi solo en la nube (sin microSD)",
+            "Se detiene por completo (0 segundos)",
+            "No llegan",
+            "Muy alta"
+          ],
+          [
+            "Wi-Fi con tarjeta microSD local",
+            "Continúa grabando en la tarjeta",
+            "No llegan (mientras dure el corte)",
+            "Media (si roban la cámara, pierdes la SD)"
+          ],
+          [
+            "Cámara 4G LTE con microSD",
+            "Continúa grabando en la tarjeta",
+            "Solo si el inhibidor no cubre bandas 4G",
+            "Media"
+          ],
+          [
+            "Cámara PoE cableada + NVR local",
+            "Continúa grabando al 100 % en el disco del NVR",
+            "Llegan si el router/fibra no están inhibidos",
+            "Mínima (el disco está oculto dentro de casa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-sistema-poe-con-nvr-es-inmune",
+      "heading": "Por qué las cámaras PoE cableadas con NVR local son inmunes a inhibidores",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas seguridad real sin puntos débiles inalámbricos, la arquitectura cableada es imbatible. En un sistema con <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">cámaras Power over Ethernet (PoE)</a>, tanto la señal de vídeo como la electricidad viajan blindadas por el interior de un cable Ethernet de cobre conectado directamente a un grabador NVR situado dentro de un armario o cuarto técnico de la vivienda.",
+        "Ningún inhibidor Wi-Fi ni 4G del mundo puede interferir en un cable de par trenzado Ethernet. Incluso si alguien cortara el cable de fibra óptica en el cajetín exterior de la calle para dejarte sin Internet, el NVR seguirá grabando todas las cámaras en su disco duro interno sin perder ni un fotograma. Puedes ver sistemas completos de este tipo en nuestra guía de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a> o elegir centralita en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Para blindar por completo un sistema PoE + NVR contra sabotajes externos, conecta el NVR y el switch PoE a un SAI (UPS) en el interior de la vivienda. Así, aunque salten los plomos o corten la luz desde el contador exterior, el sistema seguirá grabando en silencio durante horas."
+      }
+    },
+    {
+      "id": "medidas-practicas-si-no-puedes-pasar-cable",
+      "heading": "Cómo protegerte si en tu vivienda solo puedes usar cámaras Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Si vives de alquiler o te resulta imposible tirar cableado Ethernet hasta el grabador, puedes elevar muchísimo la resistencia de tu sistema inalámbrico combinando buenas prácticas:",
+        "En primer lugar, prioriza cámaras que ofrezcan almacenamiento local en microSD y nunca dependas únicamente de la nube. En segundo lugar, si tu router y tu cámara soportan <strong>WPA3</strong> y banda de <strong>5 GHz</strong>, actívalos para esquivar herramientas de desautenticación antiguas de 2.4 GHz. Por último, si dispones de un <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">grabador NVR o DVR</a> o un servidor NAS en casa, activa la grabación dual (microSD + NVR cuando haya red) y configura alertas de «Cámara desconectada» (heartbeat) para enterarte al instante si un equipo deja de responder."
+      ],
+      "bullets": [
+        "<strong>No uses nombres de red obvios:</strong> evita llamar a tu Wi-Fi «CamarasCasa» o dejar el SSID predeterminado del fabricante.",
+        "<strong>Combina con alarma cableada o Dual-Path:</strong> las alarmas profesionales avisan por doble vía (fibra + GSM/4G con detección de inhibición)."
+      ]
+    },
+    {
+      "id": "resumen-arquitectura-anti-sabotaje",
+      "heading": "Conclusión técnica: el triángulo eléctrico, físico y de almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "La seguridad de una grabación depende de tres eslabones: alimentación eléctrica estable, transmisión protegida y almacenamiento a salvo de robos. Las cámaras Wi-Fi económicas cumplen bien para disuasión y vigilancia cotidiana gracias a su microSD autónoma, pero frente a intrusos preparados que porten inhibidores o arranquen equipos, la combinación de cámaras PoE cableadas en altura, disco duro dentro de un NVR oculto y respaldo eléctrico mediante SAI sigue siendo el estándar profesional insuperable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un inhibidor Wi-Fi borra lo que ya está grabado en la tarjeta microSD?",
+      "answer": "No. Un inhibidor solo emite ruido electromagnético en el aire para bloquear las comunicaciones inalámbricas. No puede acceder ni borrar los archivos guardados en la tarjeta microSD ni impedir que la cámara siga grabando en ella."
+    },
+    {
+      "question": "¿Las cámaras con cable Ethernet PoE pueden sufrir interferencias de un inhibidor?",
+      "answer": "No. Los datos viajan por cobre trenzado dentro del cable Ethernet directamente hasta el switch o grabador NVR, por lo que son completamente inmunes a inhibidores Wi-Fi, Bluetooth o 4G."
+    },
+    {
+      "question": "¿Cómo puedo saber si alguien está intentando inhibir el Wi-Fi de mis cámaras?",
+      "answer": "La señal más clara es que varias cámaras Wi-Fi situadas en distintas zonas de la casa se desconecten exactamente en el mismo minuto y vuelvan a conectarse juntas rato después, sin que se haya ido la luz ni haya caído la fibra óptica del router."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

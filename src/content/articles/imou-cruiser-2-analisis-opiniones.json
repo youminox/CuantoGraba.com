@@ -1,0 +1,241 @@
+{
+  "id": 163,
+  "slug": "imou-cruiser-2-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Imou Cruiser 2 (3MP y 5MP): Análisis Exterior Wi-Fi 6",
+  "metaDescription": "Evaluamos la Imou Cruiser 2 de exterior: conectividad Wi-Fi 6, algoritmos IMOU SENSE para personas y coches, IP66 y compatibilidad ONVIF.",
+  "primaryKeyword": "imou cruiser 2 analisis opiniones",
+  "secondaryKeywords": [
+    "imou cruiser 2 analisis opiniones amazon",
+    "imou cruiser 2 analisis opiniones espana",
+    "imou cruiser 2 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Imou Cruiser 2",
+    "TP-Link Tapo C520WS",
+    "EZVIZ H8c Pro 2K"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "3MP (2K) o 5MP (3K) · PTZ 360°",
+    "storageSpec": "microSD hasta 256 GB + ONVIF/NVR",
+    "connectivitySpec": "Wi-Fi 6 (2.4 GHz) + Ethernet · IP66"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Imou Cruiser 2 (disponible en versiones 3MP 2K y 5MP 3K) es una de las cámaras exteriores motorizadas más equilibradas para fachadas con señal inalámbrica media gracias a su chip Wi-Fi 6 y doble antena externa. Incorpora detección IA IMOU SENSE para personas y vehículos sin cuotas, focos LED con sirena de 110 dB, resistencia IP66 y soporte ONVIF/RTSP para grabar en NVR o microSD de hasta 256 GB.",
+  "comparisonTable": {
+    "caption": "Imou Cruiser 2 frente a TP-Link Tapo C520WS y EZVIZ H8c Pro",
+    "headers": [
+      "Modelo",
+      "Resolución y Óptica",
+      "Conectividad",
+      "Almacenamiento sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Imou Cruiser 2 (5MP)",
+        "3K 5MP (2880×1620) · PTZ 340°",
+        "Wi-Fi 6 (2.4 GHz) + Puerto RJ45",
+        "microSD 256 GB + ONVIF/RTSP",
+        "Fachadas alejadas del router Wi-Fi 6"
+      ],
+      [
+        "TP-Link Tapo C520WS",
+        "2K QHD 4MP · Starlight F1.6",
+        "Wi-Fi 2.4 GHz + Puerto RJ45",
+        "microSD hasta 512 GB + ONVIF",
+        "Máxima luz nocturna y 512 GB SD"
+      ],
+      [
+        "EZVIZ H8c Pro 2K",
+        "2K 3MP/4MP · PTZ 350°",
+        "Wi-Fi 2.4 GHz + Puerto RJ45",
+        "microSD hasta 512 GB + ONVIF",
+        "Uso sencillo y detección humana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Imou Cruiser 2",
+      "badge": "📡 Mejor Wi-Fi 6 Exterior",
+      "bestFor": "Jardines, patios y entradas que requieren giro 360° y alcance Wi-Fi",
+      "resolutionSpec": "3MP (2304×1296) o 5MP (2880×1620) · H.265",
+      "storageSpec": "microSD hasta 256 GB · NVR Dahua/Imou · ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 6 (IEEE 802.11ax 2.4 GHz) + Ethernet RJ45",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Algoritmo IMOU SENSE para personas y vehículos con seguimiento IA",
+        "Cuatro modos nocturnos con focos LED blancos + IR 30 m",
+        "Sirena disuasoria integrada de 110 dB y audio bidireccional",
+        "Protección exterior certificada IP66 con doble antena"
+      ],
+      "pros": [
+        "El chip Wi-Fi 6 mejora la estabilidad y reduce latencia en exteriores",
+        "Soporta ONVIF y RTSP para integrarse en grabadores NVR de terceros",
+        "Versión de 5 MP muy nítida con compresión H.265 eficiente"
+      ],
+      "cons": [
+        "El soporte de microSD se detiene en 256 GB (Tapo/EZVIZ llegan a 512 GB)",
+        "Requiere enchufe cercano (cable de alimentación DC incluido)"
+      ],
+      "analysis": "Fabricada por la división de consumo de Dahua, la Imou Cruiser 2 traslada algoritmos de análisis de vídeo muy maduros (IMOU SENSE) a una cámara exterior motorizada asequible. Su mayor punto fuerte frente a rivales directos es la incorporación de Wi-Fi 6 en la banda de 2,4 GHz junto a dos antenas externas orientables, lo que aporta mayor tolerancia a interferencias en fachadas alejadas del router, además de conservar un puerto Ethernet RJ45 por si prefieres cablearla. La versión de 5 megapíxeles (2880×1620) ofrece un nivel de detalle excelente tanto de día como con su modo de visión nocturna inteligente en color, que mantiene los infrarrojos en reposo y enciende los focos LED solo cuando detecta una persona. En una microSD de 256 GB grabando 24/7 en H.265 a 4 Mbps retiene unos 5,5 días continuos sin pagar cuotas.",
+      "queryES": "Imou Cruiser 2 5MP camara exterior",
+      "queryUS": "Imou Cruiser 2 5MP outdoor WiFi 6 camera"
+    },
+    {
+      "name": "TP-Link Tapo C520WS",
+      "badge": "🌙 Mejor Starlight y 512 GB",
+      "bestFor": "Zonas muy oscuras y usuarios que graban semanas en microSD",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · Sensor Starlight F1.6",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Ethernet RJ45",
+      "priceRange": "58–72 € / $",
+      "keySpecs": [
+        "Sensor Starlight F1.6 muy luminoso sin necesidad de foco constante",
+        "Ranura microSD de hasta 512 GB",
+        "Detección gratuita de personas, mascotas y vehículos",
+        "Alarma sonora y luminosa personalizable"
+      ],
+      "pros": [
+        "Doble capacidad de almacenamiento local (hasta 512 GB)",
+        "Mejor rendimiento en penumbra sin encender focos blancos",
+        "App Tapo muy intuitiva y fluida para uso familiar"
+      ],
+      "cons": [
+        "No incluye Wi-Fi 6 (usa Wi-Fi 4 estándar en 2,4 GHz)",
+        "Resolución 4 MP ligeramente inferior a la Cruiser 2 de 5 MP"
+      ],
+      "analysis": "La TP-Link Tapo C520WS compite cuerpo a cuerpo con la Imou Cruiser 2 por el mismo segmento de precio. Aunque la Imou gana en conectividad Wi-Fi 6 y en resolución bruta en su modelo de 5 MP, la Tapo C520WS contraataca con una lente Starlight F1.6 más luminosa que ve en color con menos luz ambiental y con soporte para tarjetas microSD de hasta 512 GB, duplicando los días de grabación continua local.",
+      "queryES": "TP-Link Tapo C520WS camara exterior",
+      "queryUS": "TP-Link Tapo C520WS 2K QHD outdoor"
+    },
+    {
+      "name": "EZVIZ H8c Pro 2K",
+      "badge": "🛡️ Alternativa Clásica Robusta",
+      "bestFor": "Usuarios del ecosistema EZVIZ que buscan giro rápido",
+      "resolutionSpec": "2K+ 4MP (2560×1440) · PTZ 350°",
+      "storageSpec": "microSD hasta 512 GB + NVR EZVIZ / ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Ethernet RJ45",
+      "priceRange": "60–80 € / $",
+      "keySpecs": [
+        "Seguimiento automático con zoom digital y retorno a punto fijo",
+        "Carcasa resistente a intemperie con protección IP65/IP66",
+        "Detección de silueta humana y vehículos",
+        "Botón de llamada bidireccional y sirena"
+      ],
+      "pros": [
+        "Admite tarjetas microSD de hasta 512 GB",
+        "Regresa automáticamente al punto de vigilancia principal tras seguir a alguien",
+        "Buena calidad constructiva y soporte de pared o techo"
+      ],
+      "cons": [
+        "Algunas funciones de la app insisten demasiado en promocionar su nube",
+        "Sin Wi-Fi 6"
+      ],
+      "analysis": "La EZVIZ H8c Pro 2K es la tercera gran opción motorizada para exteriores con cable de corriente. Ofrece 4 megapíxeles reales, retorno automático a la posición preestablecida tras realizar un seguimiento y soporte de hasta 512 GB en microSD. Frente a la Imou Cruiser 2, su principal desventaja es la ausencia de Wi-Fi 6 y una interfaz móvil algo más cargada de banners hacia su servicio en la nube EZVIZ CloudPlay.",
+      "queryES": "EZVIZ H8c Pro 2K camara exterior",
+      "queryUS": "EZVIZ H8c Pro 2K outdoor pan tilt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "wifi-6-y-imou-sense",
+      "heading": "Qué aporta realmente el Wi-Fi 6 y el algoritmo IMOU SENSE en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras exteriores motorizadas sufren microcortes cuando se colocan tras muros gruesos de ladrillo u hormigón. La Imou Cruiser 2 integra un módulo Wi-Fi 6 (802.11ax) operando en 2,4 GHz, la banda con mayor penetración física. Aunque 2,4 GHz no busca velocidades extremas, el estándar Wi-Fi 6 mejora la eficiencia frente a redes vecinas congestionadas y reduce los saltos de vídeo en directo.",
+        "Por su parte, el chip IMOU SENSE procesa localmente el reconocimiento de personas y vehículos con una precisión muy superior a la detección clásica por movimiento de píxeles, evitando falsas alarmas por ramas o lluvia. Si buscas otras opciones fijas o motorizadas, revisa <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras con foco LED y sirena</a>."
+      ],
+      "bullets": [
+        "<strong>3MP vs 5MP:</strong> La versión de 5 MP cuesta apenas 10–15 € más que la de 3 MP y aporta un 66% más de píxeles útiles al hacer zoom.",
+        "<strong>Puerto RJ45 incluido:</strong> Si tienes cable de red cerca, puedes conectarla por Ethernet olvidándote del Wi-Fi."
+      ]
+    },
+    {
+      "id": "cuanto-graba-imou-cruiser-2",
+      "heading": "Cuántos días graba en microSD de 128 GB o 256 GB (3MP vs 5MP)",
+      "level": 2,
+      "paragraphs": [
+        "La Imou Cruiser 2 utiliza el códec H.265 de alta eficiencia, lo que reduce casi a la mitad el tamaño de archivo frente al antiguo H.264. En la versión de 5 MP (3K), el flujo continuo ronda los 4 Mbps (unos 43 GB al día), mientras que en la versión de 3 MP (2K) se sitúa en torno a 2,5 Mbps (unos 27 GB al día).",
+        "Con una tarjeta microSD de 256 GB (unos 236 GB útiles), la versión de 5 MP graba alrededor de 5,5 días continuos 24/7, o más de tres meses si la configuras únicamente para grabar detecciones por IA. Calcula exactamente tu escenario en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Días reales de grabación en Imou Cruiser 2 según versión y tarjeta microSD (H.265)",
+        "headers": [
+          "Versión Imou Cruiser 2",
+          "Bitrate medio 24/7",
+          "microSD 128 GB (24/7)",
+          "microSD 256 GB (24/7)"
+        ],
+        "rows": [
+          [
+            "Imou Cruiser 2 (3MP / 2K)",
+            "~2,5 Mbps (~27 GB/día)",
+            "~4,3 días",
+            "~8,7 días"
+          ],
+          [
+            "Imou Cruiser 2 (5MP / 3K)",
+            "~4,0 Mbps (~43 GB/día)",
+            "~2,7 días",
+            "~5,5 días"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Aunque la Imou Cruiser 2 incluye puerto Ethernet RJ45 en la manguera de cables, NO es compatible con PoE nativo; debes alimentarla siempre con su adaptador de corriente de 12V DC o usar un divisor (splitter) PoE activo de 48V a 12V."
+      }
+    },
+    {
+      "id": "proteccion-ip66-y-vision-nocturna",
+      "heading": "Resistencia IP66, visión nocturna en color y soporte ONVIF",
+      "level": 2,
+      "paragraphs": [
+        "La carcasa de la Cruiser 2 cuenta con certificación IP66, preparada para soportar lluvia intensa y polvo en exteriores sin necesidad de estar bajo un techo profundo. Puedes consultar qué exige exactamente esta norma en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>.",
+        "De noche ofrece cuatro modos configurables: infrarrojos discretos en blanco y negro, foco LED continuo en color, modo inteligente (IR en reposo y foco al detectar persona) y visión nocturna apagada. Revisa qué modo conviene más a tu fachada en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR vs Starlight vs ColorX</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir la Imou Cruiser 2 de 5 MP",
+    "paragraphs": [
+      "La Imou Cruiser 2 en su versión de 5 MP es una apuesta excelente si necesitas vigilar un patio ancho o una entrada desde una sola cámara motorizada de 360°, tienes un router Wi-Fi 6 y valoras la compatibilidad abierta ONVIF/RTSP para conectarla en el futuro a un grabador NVR o NAS sin depender de suscripciones.",
+      "Solo te recomendaríamos mirar hacia su competidora directa, la TP-Link Tapo C520WS, si necesitas grabar 24/7 durante más de diez días seguidos directamente en microSD (aprovechando los 512 GB que admite Tapo) o si buscas mayor sensibilidad nocturna sin encender el foco blanco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Imou Cruiser 2 gira sola siguiendo a las personas o solo se mueve manualmente?",
+      "answer": "Dispone de seguimiento inteligente automático (Smart Tracking): cuando detecta una persona en movimiento, la cámara gira horizontal y verticalmente para mantenerla centrada en el plano y, tras unos segundos sin actividad, regresa sola al punto de vigilancia inicial."
+    },
+    {
+      "question": "¿Hace falta pagar la nube Imou Protect para usar la cámara?",
+      "answer": "No es obligatorio en absoluto. Si insertas una tarjeta microSD (hasta 256 GB) o la conectas por ONVIF/RTSP a un grabador NVR, todas las funciones de grabación, detección IA de personas/vehículos, sirena y notificaciones al móvil son 100% gratuitas."
+    },
+    {
+      "question": "¿Cuánto mide el cable de alimentación que viene en la caja de la Imou Cruiser 2?",
+      "answer": "El adaptador de corriente de 12V incluido trae un cable de aproximadamente 3 metros de longitud. Si tu enchufe interior está más lejos, puedes usar un cable alargador DC estándar de 12V (conector 5,5×2,1 mm) sin perder cobertura."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

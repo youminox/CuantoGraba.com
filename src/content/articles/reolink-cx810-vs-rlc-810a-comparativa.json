@@ -1,0 +1,211 @@
+{
+  "id": 305,
+  "slug": "reolink-cx810-vs-rlc-810a-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Reolink CX810 vs RLC-810A: ColorX F1.0 frente a Infrarrojos",
+  "metaDescription": "Enfrentamos Reolink CX810 ColorX y RLC-810A IR en resolución 4K PoE: visibilidad en oscuridad urbana, oscuridad total (0 lux) y tamaño de archivo.",
+  "primaryKeyword": "reolink cx810 vs rlc-810a comparativa",
+  "secondaryKeywords": [
+    "reolink cx810 vs rlc-810a comparativa amazon",
+    "reolink cx810 vs rlc-810a comparativa espana",
+    "reolink cx810 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink CX810",
+    "Reolink RLC-810A"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K UHD (8 MP) · H.265 · PoE",
+    "storageSpec": "microSD 256 GB + NVR / ONVIF",
+    "connectivitySpec": "ColorX F1.0 vs IR 850 nm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1395,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la Reolink CX810 como la RLC-810A son cámaras PoE 4K (8 MP) con carcasa metálica y grabación 24/7 sin cuotas, pero resuelven la noche de forma opuesta. Elige la Reolink CX810 si tu calle o jardín tiene algo de alumbrado público o luz de cortesía y quieres grabar en color real sin reflejos infrarrojos ni insectos; elige la Reolink RLC-810A si vigilas un terreno completamente a oscuras (0 lux) donde no quieres encender focos blancos que delaten la cámara.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Reolink CX810 (ColorX) vs Reolink RLC-810A (Infrarrojos)",
+    "headers": [
+      "Parámetro",
+      "Reolink CX810",
+      "Reolink RLC-810A",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Resolución y Códec",
+        "4K UHD (3840×2160) · H.265",
+        "4K UHD (3840×2160) · H.265",
+        "Empate"
+      ],
+      [
+        "Sensor y Apertura",
+        "1/1.8\" grande · F1.0",
+        "1/2.49\" estándar · F2.0",
+        "Reolink CX810"
+      ],
+      [
+        "Visión nocturna con farola",
+        "Color real natural sin focos",
+        "Blanco y negro (IR 850 nm)",
+        "Reolink CX810"
+      ],
+      [
+        "Visión en oscuridad 0 lux",
+        "Enciende foco cálido (3000K)",
+        "IR invisible discreto hasta 30 m",
+        "Reolink RLC-810A"
+      ],
+      [
+        "Atracción de insectos/arañas",
+        "Casi nula (sin LEDs IR)",
+        "Alta alrededor del anillo IR",
+        "Reolink CX810"
+      ],
+      [
+        "Audio y disuasión",
+        "Audio bidireccional + foco + sirena",
+        "Solo micrófono (sin altavoz)",
+        "Reolink CX810"
+      ],
+      [
+        "Protección exterior",
+        "IP67",
+        "IP66",
+        "Reolink CX810"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink CX810",
+      "badge": "🌙 Mejor Visión Nocturna ColorX",
+      "bestFor": "Calles residenciales, porches y garajes con mínima luz ambiental",
+      "resolutionSpec": "4K UHD (8 MP) · Sensor 1/1.8\" F1.0 · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR / ONVIF / RTSP",
+      "connectivitySpec": "PoE 802.3af · IP67 · Audio bidireccional",
+      "priceRange": "110–135 € / $",
+      "keySpecs": [
+        "Lente F1.0 ColorX capaz de captar 4 veces más luz que F2.0",
+        "Foco cálido de 3000K regulable solo para oscuridad absoluta o disuasión",
+        "Altavoz integrado para hablar por el móvil o disparar sirena",
+        "Certificación IP67 de estanqueidad total frente a lluvia intensa"
+      ],
+      "pros": [
+        "Graba en color real por la noche sin deslumbrar matrículas reflectantes",
+        "No atrae polillas ni arañas frente a la lente al no tener infrarrojos",
+        "Incluye audio bidireccional y sirena (la RLC-810A solo tiene micrófono)"
+      ],
+      "cons": [
+        "Cuesta entre 30 y 40 € más que la RLC-810A",
+        "En oscuridad 100 % total (campo cerrado sin luna) necesita encender su luz cálida"
+      ],
+      "analysis": "La Reolink CX810 representa la nueva generación de cámaras PoE 4K enfocadas en eliminar el blanco y negro nocturno. Su sensor de 1/1.8 pulgadas combinado con una apertura F1.0 recoge tanta luz residual de una farola lejana que mantiene el color de coches, prendas y rostros sin ruido excesivo. Al no emitir radiación infrarroja de 850 nm, resuelve dos problemas clásicos de las cámaras bullet: las matrículas de los coches no salen quemadas en blanco y los mosquitos nocturnos dejan de volar delante del cristal disparando alertas. Además, añade altavoz bidireccional y sirena, manteniendo exactamente el mismo consumo de almacenamiento 4K en H.265 (~43 GB/día a 4096 kbps).",
+      "queryES": "Reolink CX810 ColorX PoE amazon",
+      "queryUS": "Reolink CX810 4K ColorX PoE"
+    },
+    {
+      "name": "Reolink RLC-810A",
+      "badge": "💶 Mejor Relación Calidad-Precio",
+      "bestFor": "Fincas oscuras (0 lux) y presupuestos ajustados con varias cámaras",
+      "resolutionSpec": "4K UHD (8 MP) · Lente 4 mm F2.0 · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR / ONVIF / RTSP",
+      "connectivitySpec": "PoE 802.3af · IP66 · Micrófono integrado",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "18 LEDs infrarrojos de 850 nm con alcance nocturno de hasta 30 metros",
+        "Detección inteligente local de personas, vehículos y mascotas",
+        "Carcasa metálica compacta IP66 con micrófono integrado",
+        "Compatibilidad total con kits NVR Reolink, Synology y Frigate"
+      ],
+      "pros": [
+        "Ve hasta 30 metros en oscuridad 100 % absoluta sin encender ningún foco blanco",
+        "Entre 30 y 40 € más barata por unidad (gran ahorro en kits de 4–8 cámaras)",
+        "Cuerpo más corto y discreto en fachadas"
+      ],
+      "cons": [
+        "De noche graba únicamente en blanco y negro (pierdes el color de ropa y coches)",
+        "Sin altavoz integrado ni sirena disuasoria"
+      ],
+      "analysis": "La Reolink RLC-810A sigue siendo la superventas de Reolink por su fiabilidad y precio imbatible. De día ofrece prácticamente la misma nitidez 4K que la CX810, y por la noche recurre a sus 18 LEDs infrarrojos de 850 nm para iluminar hasta 30 metros en blanco y negro incluso dentro de una nave cerrada o en un campo sin farolas. Es la opción ideal cuando necesitas cubrir muchos metros de perímetro oscuro sin llamar la atención con focos blancos, o cuando montas un sistema de 4 a 8 cámaras PoE y quieres mantener el presupuesto controlado.",
+      "queryES": "Reolink RLC-810A amazon",
+      "queryUS": "Reolink RLC-810A 4K PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-en-calle-urbana-vs-campo-oscuro",
+      "heading": "Calle con farolas vs finca a 0 lux: dónde gana cada tecnología",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre la CX810 y la RLC-810A depende casi por completo de la luz ambiental disponible en tu propiedad por la noche. En entornos urbanos, urbanizaciones o entradas de garaje donde siempre llega algo de luz de farolas, escaparates o luna, la CX810 aprovecha su lente F1.0 para ofrecer una imagen nocturna en color sorprendentemente clara, permitiéndote distinguir si un coche es azul o gris oscuro.",
+        "En cambio, si colocas la cámara en una parcela agrícola aislada, un almacén cerrado o un patio interior sin nada de luz, la CX810 tendrá que encender sus LEDs cálidos integrados para poder ver (delatando su ubicación), mientras que la RLC-810A trabajará en silencio visual gracias a sus infrarrojos de 850 nm hasta 30 metros. Recuerda revisar <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a> si es tu primera instalación cableada."
+      ],
+      "bullets": [
+        "<strong>¿Hay farolas cerca?</strong> Gana la CX810 por color real, cero reflejos en matrículas y cero insectos.",
+        "<strong>¿Oscuridad total sin vecinos?</strong> Gana la RLC-810A por alcance IR de 30 metros sin focos blancos.",
+        "<strong>¿Necesitas hablar al intruso?</strong> Solo la CX810 incluye altavoz y sirena; la RLC-810A solo graba audio."
+      ]
+    },
+    {
+      "id": "tamano-de-archivo-y-almacenamiento",
+      "heading": "Consumo de disco duro y microSD: ¿ocupa más el color nocturno?",
+      "level": 2,
+      "paragraphs": [
+        "Ambas cámaras utilizan el códec H.265 en su flujo principal 4K con un bitrate configurable entre 2048 y 8192 kbps (4096 kbps por defecto). En escenas con tasa de bits constante (CBR), ambas consumen exactamente lo mismo: unos 43 GB diarios en grabación continua 24/7.",
+        "Sin embargo, en modo VBR (bitrate variable), una cámara infrarroja con ruido digital en la oscuridad o insectos volando frente a la lente puede generar archivos nocturnos algo más pesados que la CX810 en color limpio. Puedes calcular los días exactos en microSD de 256 GB o en uno de los <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a> usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si montas un sistema de 4 cámaras PoE, la combinación más inteligente es instalar una Reolink CX810 en la entrada principal (donde hay luz de portal y aprovechas el audio bidireccional y color de matrículas) y tres RLC-810A en los laterales traseros más oscuros."
+      }
+    },
+    {
+      "id": "compatibilidad-nvr-y-kits-poe",
+      "heading": "Compatibilidad con NVR Reolink, Frigate y otros sistemas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la CX810 como la RLC-810A son 100 % compatibles con los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a> de Reolink, así como con estándares RTSP y ONVIF para integrarse en Home Assistant, Frigate o Synology. Si aún estás decidiendo entre tecnología IP moderna y sistemas coaxiales antiguos, consulta <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>.",
+        "En cuanto a la instalación física, ambas utilizan alimentación estándar PoE 802.3af (<12 W) con un único cable Cat5e o Cat6 de cobre puro, por lo que puedes intercambiarlas en el futuro sin modificar el cableado ni el switch PoE. Además, las dos ofrecen detección local gratuita en cámara diferenciando personas, vehículos y mascotas sin depender de servidores externos ni cuotas mensuales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Reolink CX810 y Reolink RLC-810A",
+    "paragraphs": [
+      "Pagar los 30–40 euros adicionales que cuesta la Reolink CX810 merece totalmente la pena si la cámara apunta hacia una calle iluminada, un porche o una rampa de garaje: obtendrás vídeo nocturno en color real muy útil para identificar ropa y vehículos, evitarás las molestas telas de araña frente a los infrarrojos y ganarás altavoz bidireccional y protección IP67.",
+      "Reserva la Reolink RLC-810A para zonas de oscuridad total donde no quieras que un foco blanco se encienda de madrugada, o cuando necesites equipar muchas posiciones perimetrales con un presupuesto ajustado manteniendo la misma nitidez diurna de 8 megapíxeles. En ambos casos, recuerda utilizar cable Ethernet de cobre puro Cat5e o Cat6 y calcular los terabytes necesarios en tu grabador NVR para retener al menos dos o tres semanas de historial continuo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Reolink CX810 tiene infrarrojos si apago el foco LED?",
+      "answer": "No. La CX810 carece por completo de LEDs infrarrojos; si la escena está a 0 lux absolutos y desactivas su foco cálido, la imagen se verá negra."
+    },
+    {
+      "question": "¿Funcionan ambas con el mismo cable Ethernet PoE?",
+      "answer": "Sí, ambas cumplen el estándar IEEE 802.3af (<12 W) y se conectan con un único cable Cat5e o Cat6 a cualquier switch PoE o NVR Reolink."
+    },
+    {
+      "question": "¿Cuál de las dos lee mejor las matrículas de noche?",
+      "answer": "Si los coches llevan las luces encendidas o hay algo de alumbrado, la CX810 evita el deslumbramiento blanco que provocan los LEDs infrarrojos de la RLC-810A sobre la pintura reflectante de la matrícula."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

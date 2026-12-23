@@ -1,0 +1,137 @@
+{
+  "id": 156,
+  "slug": "aislar-camaras-seguridad-red-invitados-vlan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Aislar Cámaras de Seguridad en una Red de Invitados o VLAN",
+  "metaDescription": "Protege tus ordenadores y datos bancarios separando el tráfico de tus cámaras IoT de tu red doméstica principal sin perder el acceso desde la app.",
+  "primaryKeyword": "aislar camaras ip red invitados vlan router",
+  "secondaryKeywords": [
+    "aislar camaras ip red invitados vlan router guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Red IoT / Invitados / VLAN",
+    "storageSpec": "microSD local + Nube o NVR",
+    "connectivitySpec": "Aislamiento L2/L3 · Wi-Fi 2.4 GHz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aislar tus cámaras de seguridad de tus ordenadores y móviles personales debes conectarlas a la red Wi-Fi de Invitados (2.4 GHz) de tu router con el aislamiento de clientes activado, o crear una VLAN específica para dispositivos IoT. Así las cámaras mantienen salida a internet para enviarte alertas a la app, pero tienen bloqueado cualquier acceso hacia tu red principal.",
+  "sections": [
+    {
+      "id": "por-que-aislar-camaras-iot-de-tu-red-principal",
+      "heading": "Por qué separar tus cámaras IP de tus ordenadores y NAS personales",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras Wi-Fi domésticas y muchos dispositivos domóticos IoT reciben menos actualizaciones de seguridad que un teléfono o un ordenador, y a menudo mantienen puertos abiertos o conexiones hacia servidores en la nube. Si una cámara conectada a tu red Wi-Fi principal sufre una vulnerabilidad o alguien manipula físicamente una cámara exterior para acceder al cable o a las credenciales guardadas, podría intentar escanear otros equipos de tu misma subred.",
+        "Al aislar las cámaras en una red separada (Red de Invitados o VLAN IoT), levantas un cortafuegos interno dentro de tu propia casa: aunque una cámara fuera comprometida, sería incapaz de ver tu portátil de trabajo, tus copias de seguridad o tu teléfono móvil."
+      ],
+      "bullets": [
+        "<strong>Cero coste adicional:</strong> Prácticamente cualquier router de operadora o sistema Mesh moderno incluye una Red de Invitados gratuita.",
+        "<strong>Ventaja extra en 2.4 GHz:</strong> Muchas cámaras económicas solo aceptan 2.4 GHz; dedicar la red de invitados exclusivamente a 2.4 GHz evita problemas de emparejamiento."
+      ]
+    },
+    {
+      "id": "red-de-invitados-vs-vlan-avanzada",
+      "heading": "Red de Invitados del router vs VLAN profesional: qué método usar",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas conocimientos avanzados de redes para mejorar drásticamente tu privacidad. La vía rápida consiste en activar la Red Wi-Fi de Invitados en tu router actual; la vía avanzada (usando routers ASUS Pro, UniFi, TP-Link Omada o MikroTik) consiste en crear una VLAN independiente con reglas de firewall personalizadas.",
+        "Si estás eligiendo cámaras nuevas para casa, puedes revisar qué modelos ofrecen mejor cifrado y control local en nuestra guía de las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> y en las <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ],
+      "table": {
+        "caption": "Comparativa entre aislar cámaras en Red de Invitados vs VLAN IoT",
+        "headers": [
+          "Método de aislamiento",
+          "Dificultad",
+          "Compatibilidad RTSP / NAS",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "Red Wi-Fi de Invitados (Router estándar)",
+            "Muy baja (2 minutos)",
+            "No (bloquea tráfico local hacia NAS/PC)",
+            "Cámaras Tapo/EZVIZ con microSD y app móvil"
+          ],
+          [
+            "VLAN IoT con reglas Firewall (Omada/UniFi)",
+            "Media / Alta",
+            "Sí (permite abrir solo el puerto RTSP al NVR)",
+            "Sistemas con Home Assistant, Frigate o NVR"
+          ],
+          [
+            "Subred física sin salida a Internet",
+            "Media",
+            "Sí (requiere VPN para ver desde fuera)",
+            "Máxima privacidad sin ninguna nube"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas la Red de Invitados de tu router para tus cámaras, verifica que la casilla 'Permitir acceso a la intranet / red local' esté DESACTIVADA (Aislamiento AP activado). De lo contrario, seguirán pudiendo comunicarse con tus ordenadores."
+      }
+    },
+    {
+      "id": "como-configurar-red-invitados-paso-a-paso",
+      "heading": "Cómo configurar la Red de Invitados paso a paso sin perder la app",
+      "level": 2,
+      "paragraphs": [
+        "Entra en la dirección IP de tu router (habitualmente 192.168.1.1 o 192.168.0.1), ve al apartado Wi-Fi > Red de Invitados (Guest Network), crea un nombre específico como 'Casa_IoT' con banda exclusiva de 2.4 GHz y pon una contraseña larga distinta a la de tu red principal. Asegúrate de marcar la opción de aislamiento de clientes y dejar activado únicamente el acceso a internet.",
+        "Después, reinicia tus cámaras o cambia su Wi-Fi desde la app vinculándolas a esta nueva red. ¿Seguirás viendo las cámaras desde tu móvil cuando estés conectado al Wi-Fi principal de casa? Sí, en modelos basados en nube (Tapo, EZVIZ, Eufy, Reolink) el flujo pasará por internet de forma cifrada, aunque ten en cuenta que ya no funcionará la reproducción directa por RTSP/ONVIF en tu PC local salvo que uses una VLAN."
+      ]
+    },
+    {
+      "id": "que-pasa-si-usas-nvr-nas-o-home-assistant",
+      "heading": "Cómo hacerlo si grabas en un NAS o Home Assistant (Reglas VLAN)",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una red de invitados cerrada, tu NAS Synology o tu servidor Home Assistant (situados en la red principal) no podrán conectarse a las cámaras para grabar sus flujos RTSP. Para resolverlo, necesitas un router compatible con VLANs (como TP-Link Omada, Ubiquiti UniFi o Asuswrt-Merlin).",
+        "En ese escenario, creas una VLAN 20 para las cámaras y añades dos reglas sencillas en el firewall: la VLAN principal puede iniciar conexiones hacia la VLAN 20 (para que tu NVR o PC pueda leer el flujo RTSP), pero la VLAN 20 tiene estrictamente prohibido iniciar conexiones hacia la VLAN principal (bloqueando cualquier intento de ataque desde las cámaras hacia tu red). Además, puedes añadir una regla opcional que bloquee la salida a internet de la VLAN 20 si usas acceso remoto mediante VPN WireGuard desde tu móvil."
+      ]
+    },
+    {
+      "id": "privacidad-fisica-y-almacenamiento",
+      "heading": "Medidas complementarias: ubicación, contraseñas y retención",
+      "level": 2,
+      "paragraphs": [
+        "Aislar la red es una barrera digital excelente, pero conviene acompañarla de buenas prácticas básicas: activa siempre la autenticación en dos pasos (2FA) en la cuenta de tu app de cámaras, cambia las contraseñas por defecto de RTSP/ONVIF y coloca los equipos respetando la privacidad interior como detallamos en <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara de seguridad interior sin puntos ciegos</a> y <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">por qué una cámara detrás de un cristal se ve blanca de noche</a>.",
+        "Por último, si vas a grabar localmente en cada cámara aislada dentro de la red de invitados, calcula cuántos días guarda tu tarjeta microSD en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Seguiré recibiendo alertas en el móvil si pongo las cámaras en la red de invitados?",
+      "answer": "Sí. Siempre que la red de invitados tenga salida a internet habilitada, las cámaras enviarán notificaciones push y subirán sus avisos a la app exactamente igual que en la red principal, pero sin poder ver tus ordenadores ni tu NAS."
+    },
+    {
+      "question": "¿Pierdo la grabación local en tarjeta microSD al usar la red de invitados?",
+      "answer": "No. La cámara sigue grabando en su tarjeta microSD interna con total normalidad y podrás revisar los clips desde la aplicación de tu teléfono móvil en cualquier momento."
+    },
+    {
+      "question": "¿Afecta a la velocidad de descarga del vídeo usar una red de invitados?",
+      "answer": "En la mayoría de routers domésticos el ancho de banda es idéntico, aunque algunos modelos antiguos limitan por defecto la velocidad de la red de invitados (por ejemplo a 10 Mbps); revisa en los ajustes de tu router que no haya limitación de ancho de banda activada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 97,
+  "slug": "xiaomi-smart-camera-c300-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-interior",
+  "title": "Xiaomi Smart Camera C300: Análisis 2K 360° y Opiniones",
+  "metaDescription": "Evaluamos la Xiaomi Smart Camera C300 2K en Mi Home: apertura F1.4, compresión H.265, días reales de grabación en microSD y copia en NAS local.",
+  "primaryKeyword": "xiaomi smart camera c300 analisis opiniones",
+  "secondaryKeywords": [
+    "xiaomi smart camera c300 analisis opiniones amazon",
+    "xiaomi smart camera c300 analisis opiniones espana",
+    "xiaomi smart camera c300 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Smart Camera C300",
+    "Xiaomi Smart Camera C400",
+    "TP-Link Tapo C210"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K (2304 × 1296) · F1.4",
+    "storageSpec": "microSD 256 GB + Copia NAS",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Mi Home · 360°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "10 min de lectura",
+  "wordCount": 1926,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Xiaomi Smart Camera C300 es una de las cámaras de interior motorizadas 360° más completas en su rango de precio gracias a su lente luminosa F1.4 (capaz de mantener el color en penumbra mucho más tiempo), su compresión H.265 y la posibilidad única de hacer copias automáticas en un NAS local por SMB sin pagar suscripciones. Su punto débil es la ausencia de RTSP estándar y el Wi-Fi limitado a 2,4 GHz.",
+  "comparisonTable": {
+    "caption": "Xiaomi Smart Camera C300 frente a sus rivales directos de interior",
+    "headers": [
+      "Modelo",
+      "Resolución y Óptica",
+      "Almacenamiento local",
+      "Wi-Fi / Protocolos",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Xiaomi Smart Camera C300",
+        "2K 3 MP (2304×1296) · F1.4",
+        "microSD hasta 256 GB + NAS SMB",
+        "Wi-Fi 2.4 GHz (Sin RTSP)",
+        "Usuarios Mi Home con NAS doméstico"
+      ],
+      [
+        "Xiaomi Smart Camera C400",
+        "2.5K 4 MP (2560×1440) · F1.4",
+        "microSD hasta 256 GB + NAS SMB",
+        "Wi-Fi 2.4/5 GHz (Sin RTSP)",
+        "Mejor alcance Wi-Fi en 5 GHz y detalle"
+      ],
+      [
+        "TP-Link Tapo C210",
+        "2K 3 MP (2304×1296) · F2.0",
+        "microSD hasta 512 GB",
+        "Wi-Fi 2.4 GHz + RTSP/ONVIF",
+        "Integración con NVR, Frigate o VLC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Smart Camera C300",
+      "badge": "🏆 Protagonista del Análisis",
+      "bestFor": "Hogares con ecosistema Xiaomi Mi Home y copia automática en NAS",
+      "resolutionSpec": "2K (2304 × 1296) · Apertura F1.4 · H.265",
+      "storageSpec": "microSD hasta 256 GB + Backup en NAS (SMB)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Micro-USB 5V/2A",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Lente 6P de gran apertura F1.4 para escenas con poca luz",
+        "Rotación motorizada silenciosa 360° horizontal y 108° vertical",
+        "Detección de personas por IA local sin cuotas mensuales",
+        "Copia de seguridad automática de microSD a NAS por red local"
+      ],
+      "pros": [
+        "Visión nocturna en color con luz residual muy superior a cámaras F2.0",
+        "Función nativa de volcado a NAS (Synology, QNAP o carpeta compartida SMB)",
+        "Incluye chip de seguridad MJA1 integrado en hardware"
+      ],
+      "cons": [
+        "No incluye enchufe adaptador USB en la caja en las últimas versiones europeas (solo cable)",
+        "Sin soporte RTSP ni ONVIF para grabadores NVR genéricos"
+      ],
+      "analysis": "La Xiaomi Smart Camera C300 destaca frente a la competencia económica por dos detalles técnicos poco habituales en cámaras de 35 euros. El primero es su objetivo de seis elementos con apertura F1.4: deja pasar casi el doble de luz que una lente F2.0 estándar, lo que le permite conservar una imagen en color limpia al atardecer o en pasillos con luz tenue antes de conmutar a los infrarrojos de 940 nm invisibles (que no emiten ese punto rojo molesto en dormitorios). El segundo es la compresión H.265 combinada con la copia automática en NAS: desde la app Xiaomi Home puedes programar que la cámara vuelque los vídeos de la microSD a un disco compartido SMB en tu red local. En grabación continua 24/7 en H.265, una microSD de 128 GB retiene alrededor de 14 a 18 días de vídeo, cifra excelente frente a cámaras H.264. Como pega, exige un cargador USB de 5 V / 2 A que ya no siempre viene en la caja y no ofrece RTSP para NVR.",
+      "queryES": "Xiaomi Smart Camera C300 amazon",
+      "queryUS": "Xiaomi Smart Camera C300 2K"
+    },
+    {
+      "name": "Xiaomi Smart Camera C400",
+      "badge": "📶 Mejor Conectividad Dual-Band",
+      "bestFor": "Salones con Wi-Fi 2.4 GHz saturado o necesidad de 2.5K",
+      "resolutionSpec": "2.5K 4 MP (2560 × 1440) · F1.4 · H.265",
+      "storageSpec": "microSD hasta 256 GB + NAS SMB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz y 5 GHz",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Sensor de 4 MP (2.5K) con mayor nitidez al ampliar digitalmente",
+        "Wi-Fi de doble banda 2,4 GHz y 5 GHz para menor latencia",
+        "Altavoz de mayor diámetro para audio bidireccional más claro",
+        "Misma integración con NAS SMB y detección humana local"
+      ],
+      "pros": [
+        "Salto de nitidez real a 2.5K respecto a los 3 MP de la C300",
+        "Wi-Fi de 5 GHz evita interferencias en bloques de pisos densos",
+        "Mantiene los infrarrojos invisibles de 940 nm"
+      ],
+      "cons": [
+        "Aproximadamente un 30 % más cara que la C300",
+        "Tampoco dispone de RTSP/ONVIF nativo"
+      ],
+      "analysis": "La Xiaomi Smart Camera C400 es la evolución directa de la C300 y resuelve su mayor limitación de conectividad al añadir soporte para redes Wi-Fi de 5 GHz. En edificios con decenas de redes vecinas saturando la banda de 2,4 GHz, la C400 mantiene una reproducción de clips y vista en directo mucho más fluida. Además, sube la resolución de 3 MP a 4 MP (2560 × 1440), manteniendo la excelente apertura F1.4 y los infrarrojos invisibles de 940 nm. En cuanto a almacenamiento, consume en torno a un 20 % más de espacio que la C300 (unos 11 a 14 días en microSD de 128 GB en grabación continua H.265), conservando intacta la valiosa función de volcado automático a NAS.",
+      "queryES": "Xiaomi Smart Camera C400 amazon",
+      "queryUS": "Xiaomi Smart Camera C400 2.5K"
+    },
+    {
+      "name": "TP-Link Tapo C210",
+      "badge": "🔌 Mejor Alternativa con RTSP",
+      "bestFor": "Quienes buscan conectar la cámara a un NVR, Frigate o Home Assistant",
+      "resolutionSpec": "2K 3 MP (2304 × 1296) · H.264",
+      "storageSpec": "microSD hasta 512 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · RTSP y ONVIF",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Compatible con protocolos abiertos RTSP y ONVIF Profile S",
+        "Admite tarjetas microSD de hasta 512 GB",
+        "Incluye adaptador de corriente en la caja",
+        "App Tapo muy rápida y estable en España"
+      ],
+      "pros": [
+        "Funciona sin problemas con grabadores NVR, Synology y Home Assistant",
+        "Suele ser más económica que la C300 e incluye cargador de pared",
+        "Soporte oficial de tarjetas de hasta 512 GB"
+      ],
+      "cons": [
+        "Usa códec H.264 (ocupa casi el doble en microSD que el H.265 de Xiaomi)",
+        "Los LEDs infrarrojos de 850 nm emiten un ligero brillo rojo visible de noche"
+      ],
+      "analysis": "La TP-Link Tapo C210 es la rival natural de la Xiaomi C300 y la elección recomendada si valoras la compatibilidad abierta por encima de la integración en Mi Home. Aunque iguala la resolución de 3 MP, la Tapo C210 permite activar una cuenta local para emitir por RTSP y ONVIF hacia cualquier NVR o servidor doméstico, algo imposible en la Xiaomi C300 sin modificar firmware. A cambio, utiliza compresión H.264 en lugar de H.265, lo que reduce los días de grabación por gigabyte (aunque lo compensa admitiendo microSD de hasta 512 GB), y su lente F2.0 cambia antes al modo infrarrojo nocturno.",
+      "queryES": "TP-Link Tapo C210 amazon",
+      "queryUS": "TP-Link Tapo C210 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-imagen-f14-y-vision-nocturna",
+      "heading": "Lente F1.4 y visión nocturna invisible de 940 nm en interiores",
+      "level": 2,
+      "paragraphs": [
+        "En una cámara de interior, la diferencia entre ver una mancha gris borrosa o distinguir una cara con poca luz no depende solo de los megapíxeles, sino de cuánta luz entra por el objetivo. La apertura F1.4 de la Xiaomi Smart Camera C300 permite capturar imágenes en color nítidas incluso cuando solo entra la farola por la ventana o queda encendida una lámpara de pasillo.",
+        "Cuando la oscuridad es total, la cámara activa sus LEDs infrarrojos de 940 nm. A diferencia de los infrarrojos clásicos de 850 nm que brillan con un aro rojo visible en la oscuridad, los de 940 nm son completamente invisibles al ojo humano, evitando desvelar a bebés o mascotas y pasando desapercibidos en estanterías. Recuerda evitar apuntar la cámara directamente a través de una ventana cerrada; si necesitas vigilar el exterior desde dentro, revisa nuestra guía sobre <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara de seguridad detrás de un cristal y reflejos nocturnos</a>."
+      ],
+      "bullets": [
+        "<strong>Resolución 2K (2304 × 1296):</strong> 3 megapíxeles reales, un 44 % más de definición que el estándar 1080p.",
+        "<strong>Infrarrojos 940 nm:</strong> Cero resplandor rojo molesto durante la noche.",
+        "<strong>Rotación 360°:</strong> Cobertura panorámica completa siguiendo movimiento o mediante puntos predefinidos."
+      ]
+    },
+    {
+      "id": "almacenamiento-microsd-y-copia-nas",
+      "heading": "Días reales de grabación en microSD y cómo usar la copia en NAS",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a que la Xiaomi C300 codifica en H.265 de forma nativa, el consumo de espacio en la tarjeta microSD es muy contenido. En nuestras pruebas de bitrate medio (alrededor de 800 a 1100 kbps en escenas domésticas normales), la cámara consume entre 8 GB y 11 GB diarios grabando las 24 horas en continuo. Si además configuras la cámara para grabar únicamente cuando detecta movimiento o personas, una tarjeta de 64 GB puede superar fácilmente los dos meses de historial.",
+        "Una función estrella de Xiaomi Home es el almacenamiento en NAS local mediante protocolo SMB. Puedes configurar la cámara para que cada hora o cada día copie automáticamente los vídeos grabados en la microSD hacia una carpeta compartida de tu NAS Synology, QNAP o un disco conectado al router. De ese modo, incluso si un intruso desenchufa la cámara y se lleva la tarjeta SD, conservarás la copia de seguridad intacta dentro de tu red."
+      ],
+      "table": {
+        "caption": "Días estimados de grabación de la Xiaomi Smart Camera C300 (H.265)",
+        "headers": [
+          "Capacidad microSD",
+          "Grabación continua 24/7",
+          "Solo por detección (aprox. 2 h/día)"
+        ],
+        "rows": [
+          [
+            "32 GB",
+            "~3 – 4 días",
+            "~35 – 45 días"
+          ],
+          [
+            "64 GB",
+            "~6 – 8 días",
+            "~70 – 90 días"
+          ],
+          [
+            "128 GB",
+            "~13 – 16 días",
+            "> 4 meses"
+          ],
+          [
+            "256 GB",
+            "~26 – 32 días",
+            "> 8 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-y-privacidad-fisica",
+      "heading": "Colocación en techo o estantería, máscara física y puntos ciegos",
+      "level": 2,
+      "paragraphs": [
+        "La Xiaomi C300 incluye una base giratoria sencilla que permite apoyarla sobre un mueble o atornillarla boca abajo en el techo (basta con activar «Girar imagen 180°» en los ajustes de Mi Home). Si quieres cubrir todo un salón sin dejar zonas muertas justo debajo de la lente, consulta nuestras recomendaciones sobre <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>.",
+        "En materia de privacidad doméstica, la app permite programar horarios de suspensión física (la lente gira hacia abajo ocultándose parcialmente dentro de la carcasa) o apagar la cámara mediante rutinas de automatización cuando tu móvil se conecta al Wi-Fi de casa."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Para activar la copia en NAS en Xiaomi Home necesitas tener insertada primero una tarjeta microSD funcional en la cámara (la C300 usa la tarjeta como búfer antes de subir los archivos al NAS por SMBv1/SMBv2)."
+      }
+    },
+    {
+      "id": "comparativa-frente-a-competencia",
+      "heading": "Dónde queda frente a las mejores cámaras de interior del mercado",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas una cámara sencilla para vigilar mascotas, bebés o la entrada del piso sin cuotas mensuales, la C300 ofrece una calidad óptica superior a la media de su precio. Puedes compararla con otros modelos destacados en nuestra guía de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi de interior</a> o en el ranking específico de <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>.",
+        "Por el contrario, si planeas centralizar varias cámaras en un grabador NVR físico o en Home Assistant mediante RTSP, descarta la Xiaomi C300 y elige una alternativa compatible con estándares abiertos como la TP-Link Tapo C210."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Xiaomi Smart Camera C300 encaja en tu casa",
+    "paragraphs": [
+      "La Xiaomi Smart Camera C300 es una compra redonda si ya utilizas la aplicación Xiaomi Home para otros dispositivos del hogar (como robots aspiradores, bombillas o sensores) y buscas una cámara discreta para estancias interiores con poca luz. Su apertura F1.4 y el códec H.265 hacen que rinda muy por encima de cámaras 1080p más antiguas, y la posibilidad de respaldar clips en un NAS doméstico sin pagar suscripciones a la nube añade una capa de seguridad real.",
+      "Antes de comprarla, ten presentes dos detalles prácticos: primero, asegúrate de tener un cargador USB de pared de 5 V y 2 A en casa (las unidades recientes vendidas en Europa incluyen el cable Micro-USB pero prescinden del adaptador de enchufe por normativa ecológica). Segundo, acompáñala siempre de una tarjeta microSD High Endurance de 128 GB o 256 GB si vas a activar la grabación continua 24/7, y comprueba la capacidad exacta que necesitas en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito pagar suscripción en la nube para usar la Xiaomi Smart Camera C300?",
+      "answer": "No. La cámara funciona de forma gratuita con una tarjeta microSD (hasta 256 GB) y también permite guardar copias automáticas en un NAS local por red Wi-Fi. La detección de personas por IA también es gratuita y se ejecuta sin cuotas mensuales."
+    },
+    {
+      "question": "¿La Xiaomi C300 funciona con Alexa y Google Home?",
+      "answer": "Sí, es compatible tanto con Amazon Alexa (por ejemplo, para ver el vídeo en un Echo Show) como con Google Assistant / Google Nest Hub vinculando tu cuenta de Xiaomi Home."
+    },
+    {
+      "question": "¿Puedo ver la Xiaomi Smart Camera C300 en un grabador NVR o en VLC por RTSP?",
+      "answer": "No de forma nativa. Xiaomi deshabilitó el protocolo RTSP y ONVIF en la C300; solo puede verse desde la app Xiaomi Home o respaldar grabaciones hacia una carpeta compartida SMB/NAS."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

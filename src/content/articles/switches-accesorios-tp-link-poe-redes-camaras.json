@@ -1,0 +1,255 @@
+{
+  "id": 207,
+  "slug": "switches-accesorios-tp-link-poe-redes-camaras",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "energia-poe-accesorios",
+  "title": "Switches e Inyectores TP-Link PoE para Cámaras IP: Guía",
+  "metaDescription": "Comparativa de la gama profesional económica de TP-Link (TL-SG1005P, TL-SG108PE, TL-SG1008MP e inyectores TL-PoE160S) para redes de videovigilancia.",
+  "primaryKeyword": "switches tp-link poe redes camaras vigilancia",
+  "secondaryKeywords": [
+    "switches tp-link poe redes camaras vigilancia amazon",
+    "switches tp-link poe redes camaras vigilancia espana",
+    "tp-link tl-sg1005p opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1005P",
+    "TP-Link TL-SG108PE",
+    "TP-Link TL-SG1008MP",
+    "TP-Link TL-PoE160S"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Gigabit · PoE+ 802.3af/at",
+    "storageSpec": "PoE Budget 30W a 153W",
+    "connectivitySpec": "Plug & Play · Chasis metálico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1583,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-SG1005P (65W, 4 puertos PoE+ silencioso) es el mejor switch calidad-precio para conectar hasta 4 cámaras IP domésticas. Si tienes entre 5 y 8 cámaras PTZ con focos LED, elige el TL-SG1008MP (153W en 8 puertos PoE+); y si solo necesitas alimentar una cámara o timbre PoE aislado, basta con el inyector TP-Link TL-PoE160S.",
+  "comparisonTable": {
+    "caption": "Gama de switches e inyectores TP-Link PoE para sistemas de videovigilancia",
+    "headers": [
+      "Modelo TP-Link",
+      "Puertos PoE+ y Velocidad",
+      "Presupuesto PoE (Budget)",
+      "Sin cuotas / Ruido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG1005P",
+        "4 PoE+ + 1 Uplink · Gigabit",
+        "65 W totales (30W/puerto)",
+        "Sí · Sin ventilador (0 dB)",
+        "Hogar con 2 a 4 cámaras IP o NVR"
+      ],
+      [
+        "TP-Link TL-SG108PE",
+        "4 PoE+ + 4 normales · Gigabit",
+        "64 W · Gestionable (VLAN)",
+        "Sí · Sin ventilador (0 dB)",
+        "4 cámaras + PC/NAS/router en red separada"
+      ],
+      [
+        "TP-Link TL-SG1008MP",
+        "8 PoE+ · Gigabit · Rack 19\"",
+        "153 W totales (30W/puerto)",
+        "Sí · Ventilador silencioso",
+        "6 a 8 cámaras PoE+ con focos o PTZ"
+      ],
+      [
+        "TP-Link TL-PoE160S",
+        "1 puerto Inyector PoE+ · Gigabit",
+        "30 W (802.3af/at)",
+        "Sí · Cero ruido",
+        "1 cámara o timbre PoE suelto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P",
+      "badge": "🏆 Mejor Hogar (4 Cámaras)",
+      "bestFor": "Viviendas con 2 a 4 cámaras PoE (Reolink, Hikvision, Dahua) o un timbre PoE + router",
+      "resolutionSpec": "5 puertos Gigabit (4 puertos PoE+ 802.3af/at + 1 Uplink)",
+      "storageSpec": "PoE Budget de 65 W totales (hasta 30 W por puerto)",
+      "connectivitySpec": "Sin ventilador (0 dB) · Chasis metálico · Plug & Play",
+      "priceRange": "38–48 € / $",
+      "keySpecs": [
+        "65W totales: suficiente para 4 cámaras de hasta 15W cada una",
+        "Totalmente silencioso al disipar por carcasa metálica",
+        "Modo Extend (en revisiones recientes) hasta 250 m a 10 Mbps",
+        "Priorización automática de puertos si se supera el consumo"
+      ],
+      "pros": [
+        "Precio muy económico para ser Gigabit y PoE+ de 65W",
+        "Cero ruido eléctrico o de ventiladores en salones y despachos",
+        "Conectar y listo sin ninguna configuración de red"
+      ],
+      "cons": [
+        "Solo tiene 4 puertos PoE+ (si añades una 5ª cámara te quedas sin puertos)",
+        "No permite crear VLANs para aislar las cámaras del resto de la red"
+      ],
+      "analysis": "El TP-Link TL-SG1005P es el switch PoE más vendido de Amazon para videovigilancia doméstica por una razón sencilla: acierta en todo lo importante. Sus 4 puertos PoE+ entregan hasta 30W individuales bajo el estándar 802.3af/at y suman un presupuesto global de 65W, dejando un margen holgado para cuatro cámaras IP 4K nocturnas con infrarrojos o focos LED encendidos (que suelen consumir entre 7W y 12W cada una). Al no tener ventilador, es completamente mudo y puede colocarse encima de una estantería junto al router. El 5º puerto libre sirve de enlace (uplink) hacia el router o hacia un grabador NVR externo.",
+      "queryES": "TP-Link TL-SG1005P switch PoE amazon",
+      "queryUS": "TP-Link TL-SG1005P 5-port PoE switch"
+    },
+    {
+      "name": "TP-Link TL-SG108PE",
+      "badge": "🔒 Mejor con VLANs (4 PoE + 4)",
+      "bestFor": "Usuarios avanzados que quieren aislar 4 cámaras en una VLAN y conectar NAS/NVR en los otros 4 puertos",
+      "resolutionSpec": "8 puertos Gigabit (4 PoE+ + 4 estándar)",
+      "storageSpec": "PoE Budget de 64 W · Easy Smart (VLAN/QoS)",
+      "connectivitySpec": "Sin ventilador (0 dB) · Reinicio automático PoE",
+      "priceRange": "50–65 € / $",
+      "keySpecs": [
+        "Gestión web ligera para crear VLANs de seguridad",
+        "PoE Auto Recovery: reinicia la cámara sola si deja de responder al ping",
+        "4 puertos PoE+ (64W) + 4 puertos normales para NVR, NAS y PC",
+        "Chasis metálico sin ventiladores"
+      ],
+      "pros": [
+        "Permite aislar las cámaras IP de internet y del Wi-Fi de invitados",
+        "Función PoE Auto Recovery que resucita cámaras colgadas automáticamente",
+        "Mismo silencio absoluto (0 dB) que el modelo de 5 puertos"
+      ],
+      "cons": [
+        "Sigue teniendo solo 4 puertos con alimentación PoE",
+        "La interfaz web es básica comparada con gamas Omada"
+      ],
+      "analysis": "A nivel de alimentación PoE, el TL-SG108PE ofrece prácticamente lo mismo que el TL-SG1005P (4 puertos PoE+ con 64W totales). Sin embargo, añade dos ventajas muy útiles en videovigilancia: cuatro puertos Gigabit adicionales sin PoE para conectar directamente tu grabador NVR, servidor NAS y router en el mismo equipo, y gestión Easy Smart. Con ella puedes configurar la función PoE Auto Recovery para que el switch corte y vuelva a dar corriente automáticamente a un puerto si una cámara exterior se queda congelada.",
+      "queryES": "TP-Link TL-SG108PE switch PoE amazon",
+      "queryUS": "TP-Link TL-SG108PE 8-port PoE switch"
+    },
+    {
+      "name": "TP-Link TL-SG1008MP",
+      "badge": "🏢 Mejor para 6–8 Cámaras",
+      "bestFor": "Instalaciones grandes de hasta 8 cámaras PoE+, domos PTZ motorizados o armarios rack 19\"",
+      "resolutionSpec": "8 puertos Gigabit PoE+ (802.3af/at)",
+      "storageSpec": "PoE Budget de 153 W totales (hasta 30W/puerto)",
+      "connectivitySpec": "Montaje sobremesa o Rack 19\" · Ventilador",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Todos sus 8 puertos entregan PoE+ hasta 30W cada uno",
+        "Presupuesto masivo de 153W para mover 8 cámaras exigentes a la vez",
+        "Incluye orejas metálicas para atornillar en armario rack",
+        "Protección frente a sobrecargas eléctricas"
+      ],
+      "pros": [
+        "No te quedas corto de vatios ni conectando 8 cámaras PTZ nocturnas",
+        "Fuente de alimentación interna integrada (sin ladrillo externo)",
+        "Excelente relación potencia-precio para 8 canales"
+      ],
+      "cons": [
+        "Incluye ventilador interno que genera un zumbido constante (no apto para dormitorios)",
+        "No dispone de puerto Uplink adicional separado (si conectas 7 cámaras usas el 8º para el router/NVR)"
+      ],
+      "analysis": "Cuando pasas de 4 a 8 cámaras exteriores —especialmente si combinan visión nocturna con focos LED o rotación motorizada PTZ— los switches baratos de 60W se quedan sin energía y apagan las cámaras de noche. El TP-Link TL-SG1008MP resuelve ese problema con un presupuesto de 153W repartidos en sus 8 puertos PoE+. Es un equipo robusto pensado para ir en un trastero, garaje o armario rack gracias a su ventilador interno.",
+      "queryES": "TP-Link TL-SG1008MP switch PoE 153W amazon",
+      "queryUS": "TP-Link TL-SG1008MP 8-port PoE+ switch"
+    },
+    {
+      "name": "TP-Link TL-PoE160S",
+      "badge": "🔌 Mejor Inyector Individual",
+      "bestFor": "Añadir una única cámara PoE o un timbre PoE sin comprar un switch completo",
+      "resolutionSpec": "1 puerto Gigabit datos + 1 puerto Gigabit PoE+",
+      "storageSpec": "Hasta 30 W (802.3af/at)",
+      "connectivitySpec": "Enchufe directo · Alcance 100 m",
+      "priceRange": "18–24 € / $",
+      "keySpecs": [
+        "Negociación automática PoE (no quema equipos que no sean PoE)",
+        "Entrega hasta 30W para cámaras PTZ o puntos de acceso Wi-Fi",
+        "Fuente de alimentación interna en el propio módulo compacto",
+        "Puertos Gigabit para no limitar la red"
+      ],
+      "pros": [
+        "Solución mínima y barata cuando solo tienes 1 cámara cableada",
+        "Ocupa muy poco espacio junto al router",
+        "Compatible con splitters PoE de 12V o 5V"
+      ],
+      "cons": [
+        "Si en unos meses pones una segunda cámara ya sale más caro que comprar el TL-SG1005P"
+      ],
+      "analysis": "Si solo vas a instalar un timbre con vídeo PoE en la puerta o una cámara exterior en el jardín y ya tienes puertos libres en el router de tu operadora, el inyector TP-Link TL-PoE160S te ahorra comprar un switch entero. Conectas un cable corto del router al inyector y sacas el cable largo de hasta 100 metros hacia la cámara con datos y hasta 30W de potencia.",
+      "queryES": "TP-Link TL-PoE160S inyector PoE amazon",
+      "queryUS": "TP-Link TL-PoE160S PoE+ injector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calcular-poe-budget",
+      "heading": "Cómo calcular el PoE Budget para que no se apaguen las cámaras de noche",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar un switch PoE es contar solo el número de puertos e ignorar el presupuesto total de vatios (PoE Budget). Una cámara IP fija estándar suele consumir 4W de día, pero al encender sus infrarrojos o focos LED por la noche sube a 10W o 12W. Si compras un switch de 8 puertos con solo 55W totales y conectas 6 cámaras nocturnas de 11W (66W), el switch desconectará el puerto de menor prioridad al caer el sol.",
+        "Para calcular con precisión tus necesidades de vatios y estándares IEEE, lee nuestra guía sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE Budget</a>. También puedes explorar otros modelos sin ventilador en <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a>."
+      ]
+    },
+    {
+      "id": "respaldar-switch-poe-con-sai",
+      "heading": "Cómo proteger tu switch TP-Link PoE frente a cortes de luz",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de centralizar todas tus cámaras en un switch TP-Link PoE es que solo necesitas un único punto de respaldo eléctrico para que todas sigan funcionando durante un apagón. Si enchufas el switch PoE, el router y el NVR a un SAI de 230V AC, mantendrás la vigilancia activa aunque corten la luz de la vivienda.",
+        "Puedes calcular cuántas horas exactas aguantará tu instalación en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI con router y NVR</a> y ver modelos recomendados en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y UPS para cámaras sin luz</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Para tiradas largas de cable Ethernet hacia cámaras PoE exteriores usa siempre cable Cat5e o Cat6 de cobre 100% puro (CU). Evita los cables baratos de aluminio bañado en cobre (CCA), ya que se calientan y pierden voltaje en PoE."
+      }
+    },
+    {
+      "id": "gigabit-vs-fast-ethernet",
+      "heading": "Switches TP-Link Gigabit vs 10/100 Mbps en videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una cámara 4K consume apenas 4–8 Mbps, elegir un switch Gigabit como el TL-SG1005P en lugar de su hermano antiguo 10/100 Mbps (TL-SF1005P) cuesta solo unos euros más y evita cuellos de botella en el puerto Uplink cuando conectas un grabador NVR o descargas grabaciones largas desde un NAS."
+      ]
+    },
+    {
+      "id": "garantia-y-proteccion-picos",
+      "heading": "Protección contra sobretensiones y garantía TP-Link",
+      "level": 2,
+      "paragraphs": [
+        "Los switches metálicos de la gama profesional económica de TP-Link (TL-SG) suelen incluir garantía limitada de por vida o de 5 años según región, además de disipación pasiva muy robusta. Si tiras cables hacia muros exteriores, es buena práctica conectar el switch a una regleta o SAI con protección contra picos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál de estos equipos TP-Link PoE elegir según tu instalación",
+    "paragraphs": [
+      "Si estás montando entre 2 y 4 cámaras PoE en casa y quieres cero ruido, el TP-Link TL-SG1005P es la compra más sensata y económica. Si además quieres separar las cámaras en una red VLAN privada o contar con puertos extra sin PoE para el NVR y el NAS, da el pequeño salto al TL-SG108PE.",
+      "Reserva el TL-SG1008MP de 153W para instalaciones de 6 a 8 cámaras en garajes o armarios rack donde el ruido del ventilador no moleste, y quédate con el inyector TL-PoE160S si únicamente necesitas dar corriente y datos a una sola cámara o timbre PoE."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un dispositivo que NO sea PoE (como un ordenador o NVR) al TL-SG1005P?",
+      "answer": "Sí, sin ningún peligro. Los switches TP-Link PoE activos (802.3af/at) detectan automáticamente si el equipo conectado admite PoE antes de enviar los 48V; si conectas un PC o un NVR, solo enviará datos."
+    },
+    {
+      "question": "¿El TL-SG1005P hace ruido o lleva ventilador?",
+      "answer": "No lleva ventilador (fanless), por lo que es totalmente silencioso (0 dB) y perfecto para colocarlo en un salón, pasillo o despacho junto al router."
+    },
+    {
+      "question": "¿Cuántas cámaras 4K soporta realmente el TL-SG1005P?",
+      "answer": "Soporta hasta 4 cámaras 4K simultáneas sin ningún problema tanto en ancho de banda (cada cámara usa ~6 Mbps de los 1,000 Mbps del puerto) como en energía (65W totales para 4 cámaras de ~8–12W cada una)."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

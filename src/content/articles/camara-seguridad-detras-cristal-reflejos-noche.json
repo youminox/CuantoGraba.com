@@ -1,0 +1,143 @@
+{
+  "id": 34,
+  "slug": "camara-seguridad-detras-cristal-reflejos-noche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Por Qué una Cámara Detrás de un Cristal se Ve Blanca de Noche",
+  "metaDescription": "Explicación técnica del rebote infrarrojo en ventanas y cómo configurar el modo noche, apagar LEDs IR o usar sensores Starlight para ver a través del vidrio.",
+  "primaryKeyword": "camara seguridad detras de cristal reflejos noche",
+  "secondaryKeywords": [
+    "camara seguridad detras de cristal reflejos noche guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Sensores Starlight / ColorX F1.0–F1.6",
+    "storageSpec": "microSD 64–256 GB · Sin cuotas",
+    "connectivitySpec": "Wi-Fi interior · Modo IR Off"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1173,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara de seguridad colocada detrás de un cristal se ve completamente blanca de noche porque sus LEDs infrarrojos (IR) de 850 nm rebotan directamente contra la superficie del vidrio y ciegan el sensor óptico. Para ver a través de la ventana sin reflejos debes entrar en los ajustes de la app, desactivar la iluminación infrarroja y aprovechar un sensor Starlight con luz exterior o instalar un foco IR en el exterior.",
+  "sections": [
+    {
+      "id": "fisica-del-rebote-infrarrojo-en-vidrio",
+      "heading": "La física del problema: por qué el cristal actúa como un espejo infrarrojo",
+      "level": 2,
+      "paragraphs": [
+        "Durante las horas de sol, el cristal de una ventana deja pasar la luz visible casi sin pérdidas y la cámara interior ofrece una imagen nítida de tu coche aparcado o de la terraza. Sin embargo, cuando oscurece, el sensor de luminosidad de la cámara interpreta que no hay luz suficiente y activa automáticamente el anillo de diodos LED infrarrojos que rodea la lente.",
+        "Aunque el ojo humano apenas percibe un tenue brillo rojizo en esos LEDs de 850 nm, para el vidrio de la ventana —especialmente si es doble acristalamiento Climalit con cámara de aire o lámina bajo emisiva— la radiación infrarroja funciona como una linterna potente apuntada contra un espejo. El 90% de esa luz rebota de vuelta hacia el objetivo, saturando la exposición automática y convirtiendo la pantalla en una nube blanca impenetrable."
+      ],
+      "bullets": [
+        "<strong>Cristales dobles y triples:</strong> Multiplican los reflejos internos entre cada capa de vidrio, empeorando el deslumbramiento.",
+        "<strong>Luz interior encendida:</strong> Aunque apagues el infrarrojo, si enciendes la lámpara del salón verás el reflejo de tu propia habitación sobre el cristal."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-para-ver-atraves-cristal",
+      "heading": "4 soluciones reales para vigilar por la ventana sin reflejos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas cambiar de casa ni taladrar la fachada si sabes cómo configurar la óptica. La primera medida inmediata en modelos modernos (como Tapo, EZVIZ o Reolink) es entrar en Ajustes de vídeo > Visión nocturna y desactivar los LEDs infrarrojos manteniendo el modo día o el modo color de alta sensibilidad. Si en la calle hay una farola cercana, un sensor Starlight o ColorX verá el exterior perfectamente en color sin ningún rebote.",
+        "Si necesitas elegir un equipo pensado para este truco, revisa las opciones con sensores luminosos en nuestra selección de las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a>, o consulta también qué modelos funcionan mejor para estancias con luz tenue en las <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ],
+      "table": {
+        "caption": "Efectividad de las soluciones para cámaras detrás de un cristal por la noche",
+        "headers": [
+          "Solución aplicada",
+          "Requisito previo",
+          "Calidad nocturna exterior",
+          "Limitación principal"
+        ],
+        "rows": [
+          [
+            "Apagar LEDs IR + Sensor Starlight",
+            "Farola o luz residual en la calle",
+            "Alta (color natural sin reflejos)",
+            "Inservible en oscuridad total (0 lux)"
+          ],
+          [
+            "Pegar la lente al vidrio con parasol de silicona",
+            "Cristal simple y cámara fija plana",
+            "Media (evita reflejos del salón)",
+            "No permite usar giro motorizado PTZ"
+          ],
+          [
+            "Foco LED exterior con sensor crepuscular",
+            "Enchufe o foco solar fuera de la ventana",
+            "Muy alta (imagen diurna al pasar alguien)",
+            "Requiere instalar un foco fuera"
+          ],
+          [
+            "Iluminador IR independiente en el exterior",
+            "Toma de corriente exterior 12V",
+            "Alta en blanco y negro (invisible)",
+            "La cámara interior debe tener IR Off"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Pega la lente de la cámara todo lo posible al cristal y rodea el cuerpo con una cartulina negra o un soporte de silicona específico para ventana. Así bloqueas los reflejos de las luces de tu propio salón."
+      }
+    },
+    {
+      "id": "deteccion-de-movimiento-atraves-de-cristal",
+      "heading": "Por qué falla la detección de movimiento detrás de una ventana",
+      "level": 2,
+      "paragraphs": [
+        "Existe un segundo problema técnico que pocos usuarios anticipan hasta que prueban la cámara en el alféizar: la diferencia entre detección por píxeles (cámaras enchufadas) y detección térmica PIR (cámaras a batería). El vidrio bloquea la radiación térmica infrarroja pasiva del cuerpo humano.",
+        "Por esa razón, una cámara inalámbrica a batería o solar colocada dentro de casa mirando por la ventana jamás despertará cuando pase una persona por el jardín: su sensor PIR no puede atravesar el cristal. En cambio, una cámara Wi-Fi enchufada a la corriente analiza continuamente los cambios de píxeles en la imagen y detectará movimiento humano a través del vidrio sin ningún problema durante el día (y de noche si tiene iluminación exterior)."
+      ]
+    },
+    {
+      "id": "configuracion-paso-a-paso-en-app",
+      "heading": "Cómo desactivar el infrarrojo en las marcas más comunes",
+      "level": 2,
+      "paragraphs": [
+        "En la aplicación TP-Link Tapo, accede a la rueda de configuración de la cámara > Vídeo y pantalla > Modo nocturno y selecciona 'Modo Día' (en lugar de Automático) o 'Modo Todo Color' si el modelo es Starlight sin foco automático. En EZVIZ, el ajuste suele encontrarse bajo Configuración > Imagen > Visión nocturna, donde puedes apagar el infrarrojo o fijar el perfil diurno.",
+        "Asegúrate también de desactivar cualquier LED de estado frontal (la luz azul o verde que indica que la cámara está grabando), ya que ese pequeño punto luminoso se reflejará en el cristal justo en mitad de la imagen nocturna. Si buscas optimizar dónde situar la cámara dentro de la habitación para evitar tanto reflejos como puntos ciegos, te recomendamos leer <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara de seguridad interior sin puntos ciegos</a>."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-consumo-al-grabar-calle",
+      "heading": "Cuidado con el almacenamiento si vigilas una calle transitada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando apuntas una cámara interior por la ventana hacia la calle, el número de activaciones por movimiento se multiplica respecto a un salón cerrado: faros de coches, peatones y sombras de árboles dispararán clips constantemente. Si grabas por eventos, conviene delimitar una zona de detección exclusiva dentro de tu propiedad (como tu porche o plaza de garaje) y excluir la vía pública.",
+        "Si además quieres saber cuántos días aguantará tu tarjeta microSD grabando en 1080p o 2K con ese ritmo de actividad, introduce tus datos en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>. Y si necesitas disimular el cable hasta el alféizar de la ventana, echa un vistazo a <a href=\"/como-ocultar-cables-camara-interior-estetica/\">cómo ocultar los cables de tus cámaras de interior de forma limpia</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las cámaras se ven blancas detrás de un cristal por la noche?",
+      "answer": "Sí, cualquier cámara que active sus LEDs infrarrojos integrados (850 nm o 940 nm) sufrirá rebote contra el vidrio y mostrará una imagen blanca. La única forma de evitarlo es desactivar los LEDs IR de la cámara y usar luz ambiental exterior o un foco externo."
+    },
+    {
+      "question": "¿Puedo usar una cámara a batería detrás de una ventana?",
+      "answer": "No es recomendable. Las cámaras a batería dependen de un sensor térmico PIR para despertar y grabar, y el cristal bloquea las ondas térmicas infrarrojas, por lo que la cámara no detectará movimiento a través de la ventana. Debes usar una cámara enchufada a la corriente."
+    },
+    {
+      "question": "¿Es legal apuntar una cámara desde mi ventana hacia la calle?",
+      "answer": "En España y la mayoría de países de la UE no está permitido grabar de forma continua la vía pública ni propiedades vecinas. Debes encuadrar únicamente tu zona privada (tu terraza, jardín o vehículo dentro de tu parcela) o aplicar máscaras de privacidad sobre la acera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "como-ocultar-cables-camara-interior-estetica"
+  ]
+}

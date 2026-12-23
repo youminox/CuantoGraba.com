@@ -1,0 +1,139 @@
+{
+  "id": 136,
+  "slug": "como-ver-videos-microsd-camara-en-pc-windows-mac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Ver y Exportar en PC o Mac los Vídeos de la MicroSD de tu Cámara",
+  "metaDescription": "Cómo leer carpetas por fecha, qué hacer con archivos .mp4 fragmentados o .dav/cifrados y cómo reproducir H.265 gratis con VLC.",
+  "primaryKeyword": "ver videos tarjeta microsd camara seguridad en pc",
+  "secondaryKeywords": [
+    "ver videos tarjeta microsd camara seguridad en pc guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Formatos .mp4, .mkv, .dav · Códec H.264 / H.265",
+    "storageSpec": "FAT32 / exFAT · Carpetas YYYYMMDD",
+    "connectivitySpec": "Lector USB 3.0 en Windows / macOS · VLC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver los vídeos de una microSD en Windows o Mac, apaga primero la cámara desde su app, extrae la tarjeta e insértala en un lector USB. La mayoría de marcas guardan archivos .mp4 organizados en carpetas por fecha (YYYYMMDD), reproducibles gratis con VLC Media Player (compatible con H.265), aunque algunos modelos de Tapo, Eufy o Hikvision cifran la tarjeta.",
+  "sections": [
+    {
+      "id": "paso-previo-extraccion-segura-microsd",
+      "heading": "Paso previo obligatorio: cómo extraer la microSD sin corromper los vídeos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al sacar la tarjeta de una cámara de vigilancia es hacerlo en caliente mientras está grabando. Si interrumpes una escritura activa, el archivo en curso quedará dañado e ilegible e incluso puedes corromper la tabla de particiones FAT32 o exFAT, haciendo que la cámara te pida formatear al volver a insertarla.",
+        "Antes de tocar la ranura, entra en la aplicación móvil de la cámara y utiliza la opción 'Expulsar tarjeta SD' o simplemente desenchufa la cámara de la corriente eléctrica durante cinco segundos. Si sueles sufrir avisos de tarjeta dañada o ilegible, te recomendamos revisar nuestra guía sobre <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara da error de tarjeta SD y cómo solucionarlo</a> y asegurarte de usar unidades duraderas como las de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance</a>."
+      ],
+      "bullets": [
+        "<strong>No aceptes formatear en Windows/Mac:</strong> si el sistema operativo dice 'Necesita formatear el disco para usarlo', pulsa Cancelar inmediatamente.",
+        "<strong>Usa un lector USB 3.0 fiable:</strong> los adaptadores SD antiguos o dañados generan errores de lectura en archivos H.265 pesados.",
+        "<strong>Trabaja sobre una copia:</strong> si el vídeo es una prueba de robo o incidente, copia la carpeta completa al escritorio antes de reproducir nada."
+      ]
+    },
+    {
+      "id": "estructura-carpetas-formatos-por-marca",
+      "heading": "Cómo organizan las carpetas y qué formato usa cada marca",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante estructura la tarjeta de forma ligeramente distinta, pero casi todos siguen una lógica cronológica por año, mes y día (por ejemplo, `20270126/08/` para las ocho de la mañana). Algunas cámaras crean clips continuos de 1 a 5 minutos, mientras que las de batería guardan exclusivamente segmentos de 10 a 60 segundos correspondientes a cada alerta.",
+        "Un caso especial muy habitual en España son las cámaras TP-Link Tapo y algunas EZVIZ o Eufy: cuando activas el cifrado de privacidad o formatos propietarios, los archivos aparecen con extensiones ocultas o bloques de datos binarios ilegibles fuera de la app oficial. En modelos Tapo antiguos o sin cifrado sí verás carpetas `.mp4` estándar, tal como detallamos en nuestra guía de <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD recomendadas para TP-Link Tapo</a>."
+      ],
+      "table": {
+        "caption": "Estructura de archivos y compatibilidad en PC/Mac según fabricante",
+        "headers": [
+          "Marca de cámara",
+          "Formato habitual",
+          "Lectura directa en PC/Mac",
+          "Alternativa si está cifrado"
+        ],
+        "rows": [
+          [
+            "Reolink / Imou / Xiaomi (sin cifrar)",
+            ".mp4 (H.264 o H.265)",
+            "Sí, carpetas por fecha YYYYMMDD",
+            "Reproductor VLC Media Player"
+          ],
+          [
+            "TP-Link Tapo / Kasa",
+            ".mp4 fragmentado o cifrado propietario",
+            "Solo en modelos sin cifrado activado",
+            "Exportar clips desde la app Tapo"
+          ],
+          [
+            "Dahua / Hikvision (y clones)",
+            ".dav o sistema de archivos propietario",
+            "No nativo en reproductores estándar",
+            "SmartPlayer (Dahua) o VSPlayer (Hikvision)"
+          ],
+          [
+            "Eufy (tarjetas en cámara o HomeBase)",
+            "Partición cifrada por hardware",
+            "No legible directamente en PC/Mac",
+            "Descargar vídeo MP4 desde la app Eufy"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reproducir-h265-vlc-windows-mac",
+      "heading": "Por qué se oye pero no se ve la imagen: cómo abrir H.265 gratis con VLC",
+      "level": 2,
+      "paragraphs": [
+        "Si abres un archivo `.mp4` de una cámara 2K o 4K en el Reproductor de Windows o en QuickTime de Mac y solo escuchas el audio con la pantalla en negro, no significa que el vídeo esté corrupto. El motivo es que la cámara graba con el códec de alta eficiencia H.265 (HEVC) para ahorrar hasta un 40% de espacio en la tarjeta, y Windows 10/11 no incluye ese códec gratis de fábrica.",
+        "La solución gratuita y segura en cualquier ordenador es instalar VLC Media Player (desde videolan.org). VLC incorpora decodificación nativa por hardware para H.265/HEVC sin tener que pagar por extensiones de la Microsoft Store. Además, si una cámara guarda clips de un minuto seguidos y quieres unir varias horas en un solo archivo para entregarlo a la policía o al seguro, herramientas gratuitas como LosslessCut permiten concatenar los `.mp4` en segundos sin recomprimir ni perder calidad."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara graba en archivos .dav (muy común en sistemas Dahua), no intentes renombrar la extensión a .mp4 porque fallará. Descarga gratis Dahua SmartPlayer, abre la carpeta y usa su botón 'Exportar a MP4' para convertir el fragmento manteniendo la marca de agua con fecha y hora."
+      }
+    },
+    {
+      "id": "alternativas-exportacion-sin-sacar-tarjeta",
+      "heading": "Cómo exportar horas enteras sin sacar la tarjeta de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Subirse a una escalera cada vez que necesitas descargar veinte minutos de grabación resulta poco práctico, especialmente en cámaras exteriores altas. La mayoría de aplicaciones móviles permiten descargar clips cortos, pero limitan la exportación a tramos de 1 a 5 minutos.",
+        "Para descargar bloques completos de forma cómoda desde el sofá, utiliza el cliente oficial de escritorio en Windows o Mac (por ejemplo, Reolink Client o iVMS-4200 en Hikvision) conectado por Wi-Fi o cable dentro de tu red local. También puedes configurar una copia en NAS o servidor FTP local si tu cámara lo admite, y estimar cuánto tiempo cabe en tu tarjeta actual con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisando <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a>."
+      ],
+      "bullets": [
+        "<strong>Descarga por red local:</strong> desde el software de escritorio en PC/Mac puedes marcar una franja de horas exacta y exportarla directamente en MP4.",
+        "<strong>Conserva la marca de tiempo:</strong> evita editar o reescalar el vídeo original si vas a presentarlo como prueba ante una aseguradora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi ordenador muestra la tarjeta microSD vacía si la app sí reproduce vídeos?",
+      "answer": "Algunas marcas como Tapo o Eufy formatean la tarjeta con un sistema de archivos propietario o cifrado oculto para que nadie pueda ver tus vídeos si roban la cámara. En esos casos, debes descargar los clips directamente desde la aplicación móvil."
+    },
+    {
+      "question": "¿Puedo borrar vídeos sueltos desde el PC y volver a meter la tarjeta en la cámara?",
+      "answer": "No es recomendable. Las cámaras mantienen una base de datos interna indexando cada archivo; si borras clips manualmente desde Windows o Mac, la cámara puede mostrar errores en la línea de tiempo. Es mejor dejar que sobrescriba en bucle o formatear desde la app."
+    },
+    {
+      "question": "¿Qué hago si Windows me pide formatear la microSD al conectarla?",
+      "answer": "Pulsa siempre Cancelar. Suele ocurrir porque la cámara usa formato Linux (ext4) o cifrado propietario que Windows no entiende, o por un fallo puntual de lectura. Si la cámara sí la lee en la app, el contenido está intacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

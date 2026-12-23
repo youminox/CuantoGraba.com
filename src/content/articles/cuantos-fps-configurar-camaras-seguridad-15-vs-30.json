@@ -1,0 +1,140 @@
+{
+  "id": 70,
+  "slug": "cuantos-fps-configurar-camaras-seguridad-15-vs-30",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cuántos FPS Configurar en Videovigilancia: 15 fps vs 25/30 fps",
+  "metaDescription": "Por qué 15 fotogramas por segundo ahorran hasta un 40% de disco duro manteniendo nitidez judicial y en qué escenarios sí necesitas 25–30 fps.",
+  "primaryKeyword": "cuantos fps configurar camaras seguridad 15 vs 30",
+  "secondaryKeywords": [
+    "cuantos fps configurar camaras seguridad 15 vs 30 guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "15 fps estándar · 25/30 fps alta velocidad",
+    "storageSpec": "Ahorro de hasta 35–40% en HDD/microSD",
+    "connectivitySpec": "NVR · DVR · Cámaras IP H.265"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En videovigilancia doméstica y comercial, configurar 15 fotogramas por segundo (fps) es el estándar óptimo porque reduce entre un 30% y un 40% el consumo de disco duro o microSD frente a 30 fps, manteniendo plena validez probatoria y fluidez suficiente para personas caminando. Solo necesitas 25 o 30 fps en accesos de vehículos en movimiento rápido, cajas registradoras o zonas de tráfico intenso.",
+  "sections": [
+    {
+      "id": "diferencia-visual-y-de-peso-15-vs-30-fps",
+      "heading": "Por qué 15 fps son el estándar profesional en NVR y cámaras IP",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas configuran sus cámaras al máximo de fotogramas posibles (25 fps en sistemas PAL europeos o 30 fps en NTSC) pensando que así verán con mayor claridad el rostro de un intruso. Sin embargo, los fotogramas por segundo (fps) no determinan la nitidez estática de cada imagen —eso depende de la resolución y la velocidad de obturación—, sino cuántas fotos se capturan cada segundo.",
+        "Una persona caminando a ritmo normal avanza apenas un metro por segundo. Capturar 15 fotografías cada segundo (una cada 66 milisegundos) ofrece un movimiento completamente comprensible y más que suficiente para identificar gestos, pasos y rostros sin saltos bruscos, mientras reduces drásticamente el bitrate necesario para mantener la calidad de compresión en el disco duro."
+      ],
+      "bullets": [
+        "<strong>No confundas fps con obturación (Shutter):</strong> Si una cara sale borrosa de noche al caminar, el problema es una velocidad de obturación lenta (ej. 1/15s), no tener pocos fps.",
+        "<strong>Más calidad por fotograma:</strong> Si limitas el bitrate de tu NVR a 4 Mbps, a 15 fps cada fotograma recibe el doble de información que a 30 fps."
+      ]
+    },
+    {
+      "id": "impacto-real-en-disco-duro-y-microsd",
+      "heading": "Cuánto espacio y días de grabación ahorras bajando de 30 a 15 fps",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los códecs modernos como H.265 aprovechan la similitud entre fotogramas consecutivos (por lo que pasar de 15 a 30 fps no siempre duplica exactamente el peso del archivo), el ahorro real medido en grabadores NVR oscila entre un 30% y un 40% de almacenamiento diario. En un sistema con 4 u 8 cámaras grabando 24/7, esa simple casilla en los ajustes supone ganar semanas enteras de historial.",
+        "Para calcular con exactitud cómo cambia tu retención en discos de 1 TB, 2 TB o 4 TB al ajustar los fps, consulta <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1TB a 8TB</a> o introduce tus propios valores en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ],
+      "table": {
+        "caption": "Impacto de configurar 15 fps vs 30 fps en 4 cámaras 4MP (2K) con H.265",
+        "headers": [
+          "Configuración",
+          "Bitrate recomendado / cámara",
+          "Consumo diario (4 cámaras)",
+          "Retención en HDD 2 TB"
+        ],
+        "rows": [
+          [
+            "10 fps (bajo tráfico)",
+            "1,5 Mbps",
+            "~65 GB / día",
+            "~30 días continuos"
+          ],
+          [
+            "15 fps (estándar óptimo)",
+            "2,2 Mbps",
+            "~95 GB / día",
+            "~21 días continuos"
+          ],
+          [
+            "25/30 fps (alta velocidad)",
+            "3,5 Mbps",
+            "~150 GB / día",
+            "~13 días continuos"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas discos duros específicos como los analizados en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>, bajar a 15 fps también reduce el ancho de banda de escritura simultánea y alivia la carga del procesador del NVR."
+      }
+    },
+    {
+      "id": "cuando-si-necesitas-25-o-30-fps",
+      "heading": "En qué 3 escenarios concretos sí conviene configurar 25 o 30 fps",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 15 fps cubren el 90% de las instalaciones domésticas (jardines, pasillos, entradas peatonales y oficinas), existen situaciones específicas donde el movimiento es tan veloz que bajar de 25 fps puede hacer perder el instante clave:",
+        "Primero, en cámaras enfocadas a la entrada o salida de vehículos en movimiento (por ejemplo, para leer matrículas a 30–50 km/h). Segundo, en cajas registradoras de comercios o mesas de conteo de dinero donde las manos se mueven muy rápido. Y tercero, en accesos de alta seguridad donde el reglamento sectorial exija grabación en tiempo real (25 fps en Europa)."
+      ],
+      "bullets": [
+        "<strong>Configuración mixta inteligente:</strong> En un NVR de 4 cámaras, pon a 25 fps únicamente la cámara de la puerta del garaje y deja las otras tres a 15 fps.",
+        "<strong>Cuida el disco duro:</strong> Recuerda elegir siempre unidades CMR de nuestra guía de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a> y evita unidades SMR lentas como explicamos en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros</a>."
+      ]
+    },
+    {
+      "id": "como-afecta-el-iframe-interval-gop",
+      "heading": "El ajuste olvidado junto a los FPS: el intervalo de I-Frame (Key Frame)",
+      "level": 2,
+      "paragraphs": [
+        "Al entrar en el menú de configuración de vídeo de una cámara IP o NVR, verás justo debajo de los FPS un parámetro llamado 'Intervalo de I-Frame' o GOP. El I-Frame es el fotograma completo de referencia que la cámara guarda cada cierto tiempo; los demás son solo diferencias respecto a ese fotograma.",
+        "Como regla de oro técnica, configura el intervalo de I-Frame igual o al doble de tus FPS (por ejemplo, si grabas a 15 fps, pon el I-Frame en 15 o 30). Si pones un I-Frame de 150 a 15 fps, ahorrarás algo más de espacio, pero la línea temporal tardará varios segundos en cargar al avanzar o retroceder vídeos."
+      ]
+    },
+    {
+      "id": "ahorro-en-red-y-ancho-de-banda-wifi",
+      "heading": "Ventaja extra en cámaras Wi-Fi: menos saturación de red",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del ahorro en gigabytes de disco duro o tarjeta microSD, reducir la tasa de fotogramas de 30 a 15 fps alivia enormemente el tráfico de tu red Wi-Fi si tienes varias cámaras inalámbricas transmitiendo hacia un grabador local o hacia la nube. Menos paquetes por segundo se traducen en menos microcortes y mayor estabilidad cuando ves varias cámaras en directo desde el móvil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal o válido ante un juez un vídeo de seguridad grabado a 15 fps?",
+      "answer": "Sí, totalmente válido. La inmensa mayoría de sistemas de videovigilancia comerciales y bancarios operan entre 12 y 15 fps para maximizar los días de retención exigidos por ley, ya que permite identificar perfectamente a las personas y los hechos."
+    },
+    {
+      "question": "¿Si bajo los FPS de 30 a 15 se verá borrosa la imagen de noche?",
+      "answer": "No. La nitidez de cada fotograma depende de la resolución del sensor, la iluminación y la velocidad de obturación (shutter), no de los FPS. De hecho, al reducir a la mitad los fotogramas, cada imagen dispone de más bitrate para comprimirse con menos artefactos."
+    },
+    {
+      "question": "¿Puedo configurar 15 fps en cámaras TP-Link Tapo o Reolink?",
+      "answer": "Sí. En Reolink puedes ajustar manualmente los FPS (15, 20, 25 o 30) tanto en el flujo principal como en el secundario desde la app o navegador. En Tapo la mayoría de modelos vienen fijados de fábrica a 15 fps precisamente para optimizar el espacio en microSD."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

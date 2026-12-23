@@ -1,0 +1,295 @@
+{
+  "id": 23,
+  "slug": "mejores-mirillas-digitales-camara-grabacion",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "timbres-video-mirillas",
+  "title": "Mejores Mirillas Digitales con Cámara y Grabación para Pisos",
+  "metaDescription": "Comparativa de las mejores mirillas digitales Wi-Fi con pantalla interior y grabación microSD para puertas de edificios: EZVIZ DP2C, CP4 y alternativas.",
+  "primaryKeyword": "mejores mirillas digitales camara grabacion",
+  "secondaryKeywords": [
+    "mejores mirillas digitales camara grabacion amazon",
+    "mejores mirillas digitales camara grabacion espana",
+    "ezviz dp2c opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ DP2C",
+    "EZVIZ CP4",
+    "Ayr Exitec Mirilla Digital",
+    "Yale Mirilla Digital"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p Full HD · Gran angular 155°–166°",
+    "storageSpec": "microSD hasta 512 GB · 15–45 días por eventos",
+    "connectivitySpec": "Wi-Fi 2.4 GHz / Pantalla LCD interior"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "11 min de lectura",
+  "wordCount": 2251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores mirillas digitales con cámara y grabación local sin cuotas son la EZVIZ CP4 (pantalla táctil de 4,3 pulgadas, 1080p y microSD de hasta 512 GB) y la EZVIZ DP2C como opción económica con detección PIR y batería de 4.600 mAh. Si prefieres un modelo sin Wi-Fi ni aplicación móvil por privacidad vecinal, la Ayr Exitec 756 con tarjeta microSD de 32 GB graba capturas automáticas al pulsar el timbre.",
+  "comparisonTable": {
+    "caption": "Comparativa de mirillas digitales con cámara y grabación local",
+    "headers": [
+      "Modelo",
+      "Resolución y Ángulo",
+      "Almacenamiento",
+      "Batería",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ CP4",
+        "1080p · 166°",
+        "microSD hasta 512 GB + Nube opcional",
+        "4.600 mAh (hasta 90 días)",
+        "Control remoto por app y pantalla táctil"
+      ],
+      [
+        "EZVIZ DP2C",
+        "1080p · 155°",
+        "microSD hasta 512 GB + Nube opcional",
+        "4.600 mAh (hasta 90 días)",
+        "Mejor relación calidad-precio con Wi-Fi"
+      ],
+      [
+        "Ayr Exitec 756",
+        "720p · 105°",
+        "microSD hasta 32 GB (incluida)",
+        "4 pilas AAA / Litio",
+        "Pisos sin Wi-Fi o personas mayores"
+      ],
+      [
+        "Yale Digital 4500",
+        "720p · 110°",
+        "Memoria interna / microSD 32 GB",
+        "4 pilas AAA",
+        "Uso básico con pantalla rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ DP2C",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Pisos con Wi-Fi que buscan avisos al móvil y grabación microSD sin cuotas",
+      "resolutionSpec": "1080p Full HD · Gran angular 155° · IR 5 m",
+      "storageSpec": "microSD hasta 512 GB (en pantalla interior)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh",
+      "priceRange": "120–145 € / $",
+      "keySpecs": [
+        "Pantalla interior LCD a color de 4,3 pulgadas",
+        "Sensor de movimiento PIR integrado en el botón exterior",
+        "Timbre electrónico integrado con tonos seleccionables",
+        "Ranura microSD en la base interior (protegida frente a robos)"
+      ],
+      "pros": [
+        "La tarjeta microSD queda dentro de casa, imposible de sustraer desde el rellano",
+        "Detección PIR fiable que evita falsas alarmas por cambios de luz en el pasillo",
+        "Batería recargable de 4.600 mAh con autonomía real de 60 a 90 días"
+      ],
+      "cons": [
+        "La pantalla interior no es táctil; se controla mediante un botón físico inferior",
+        "Solo funciona en banda Wi-Fi de 2,4 GHz"
+      ],
+      "analysis": "La EZVIZ DP2C resuelve el mayor punto débil de las cámaras exteriores en edificios: el almacenamiento queda alojado en la pantalla interior, de modo que si alguien manipula el módulo exterior no se lleva las grabaciones. Su sensor 1080p con angular de 155 grados cubre de cuerpo entero a quien llama a la puerta, incluso en rellanos estrechos con poca iluminación gracias a sus LED infrarrojos de hasta 5 metros. En grabación por eventos con H.265, una tarjeta microSD de 64 GB o 128 GB almacena entre 30 y 90 días de clips de 15 a 30 segundos sin pagar suscripción en la nube. El sensor PIR reduce drásticamente el consumo frente a la detección por píxeles: en un bloque con 10–15 detecciones diarias, la batería de 4.600 mAh aguanta en torno a dos meses y medio antes de pedir carga por USB.",
+      "queryES": "EZVIZ DP2C mirilla digital amazon",
+      "queryUS": "EZVIZ DP2C smart peephole camera"
+    },
+    {
+      "name": "EZVIZ CP4",
+      "badge": "🥇 Más Completa y Táctil",
+      "bestFor": "Usuarios que quieren pantalla táctil, 166° de visión y audio bidireccional nítido",
+      "resolutionSpec": "1080p Full HD · Gran angular 166° · IR 5 m",
+      "storageSpec": "microSD hasta 512 GB · H.265",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh USB-C",
+      "priceRange": "155–185 € / $",
+      "keySpecs": [
+        "Pantalla táctil IPS de 4,3 pulgadas para revisar clips desde la puerta",
+        "Detección inteligente de silueta humana + sensor PIR",
+        "Modificador de voz en llamadas para mayor privacidad",
+        "Compatible con puertas de 35 a 105 mm de grosor"
+      ],
+      "pros": [
+        "Pantalla táctil mucho más ágil para consultar el historial sin usar el móvil",
+        "Ángulo vertical y diagonal de 166° que permite ver paquetes en el felpudo",
+        "Puerto de carga USB-C moderno y soporte metálico robusto"
+      ],
+      "cons": [
+        "Precio superior al de la DP2C compartiendo la misma resolución 1080p",
+        "No admite Wi-Fi de 5 GHz"
+      ],
+      "analysis": "La EZVIZ CP4 evoluciona la plataforma de la DP2C incorporando una pantalla táctil de 4,3 pulgadas y una óptica ligeramente más abierta de 166 grados. Ese extra angular marca la diferencia cuando un repartidor deja una caja pegada al marco inferior de la puerta. Al igual que su hermana menor, guarda los clips en una tarjeta microSD de hasta 512 GB ubicada en el monitor interior y permite revisar las grabaciones directamente tocando la pantalla, algo muy práctico para convivientes que no llevan el móvil encima. Su algoritmo combina el sensor PIR con reconocimiento de forma humana, filtrando mascotas o corrientes de aire si la puerta da a un patio interior. Con 128 GB de memoria y unas 20 activaciones al día, ofrece más de dos meses de historial continuo antes de sobrescribir los eventos más antiguos.",
+      "queryES": "EZVIZ CP4 mirilla digital amazon",
+      "queryUS": "EZVIZ CP4 smart peephole"
+    },
+    {
+      "name": "Ayr Exitec Mirilla Digital 756",
+      "badge": "🔒 Sin Wi-Fi ni App",
+      "bestFor": "Comunidades estrictas o personas mayores que no quieren conexión a internet",
+      "resolutionSpec": "720p HD · Ángulo 105° · Visión nocturna IR",
+      "storageSpec": "microSD hasta 32 GB (captura foto/vídeo al tocar timbre)",
+      "connectivitySpec": "Sin Wi-Fi · 4 pilas AAA",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "No requiere router, aplicación móvil ni cuenta en la nube",
+        "Timbre integrado con grabación automática al pulsar el botón",
+        "Pantalla LCD de 4 pulgadas con encendido instantáneo",
+        "Instalación en orificios estándar de 14 a 22 mm"
+      ],
+      "pros": [
+        "Privacidad total al operar en circuito cerrado sin acceso desde internet",
+        "Encendido inmediato con un solo botón, ideal para personas mayores",
+        "Funciona con pilas AAA estándar fáciles de sustituir"
+      ],
+      "cons": [
+        "No envía notificaciones al teléfono cuando estás fuera de casa",
+        "No dispone de sensor PIR para grabar a quien merodea sin pulsar el timbre"
+      ],
+      "analysis": "La Ayr Exitec 756 es la referencia en España para quienes buscan una mirilla digital que cumpla con la estética clásica de una mirilla de latón o cromo y prescinda de conectividad Wi-Fi. Solo graba fotografías o clips breves de vídeo en su tarjeta microSD cuando alguien pulsa el timbre integrado o cuando el propietario presiona el botón de captura desde el interior. Esto simplifica enormemente el encaje en comunidades de vecinos exigentes, ya que no realiza vigilancia continua del rellano ni transmite imágenes por red. Su cámara de 720p con 105 grados ofrece nitidez suficiente para identificar rostros a uno o dos metros, aunque en pasillos totalmente a oscuros su infrarrojo tiene un alcance más modesto que el de los modelos de EZVIZ.",
+      "queryES": "Ayr Exitec 756 mirilla digital amazon",
+      "queryUS": "digital door viewer peephole camera microsd"
+    },
+    {
+      "name": "Yale Mirilla Digital DDV 4500",
+      "badge": "🚪 Instalación Ultra Rápida",
+      "bestFor": "Sustitución directa de mirilla tradicional sin taladrar ni configurar redes",
+      "resolutionSpec": "720p · Ángulo 110°",
+      "storageSpec": "Memoria interna + microSD hasta 32 GB",
+      "connectivitySpec": "Sin Wi-Fi · 4 pilas AAA",
+      "priceRange": "110–135 € / $",
+      "keySpecs": [
+        "Pantalla de 4 pulgadas con apagado automático a los 10 segundos",
+        "Botón de timbre integrado con captura de imagen",
+        "Acabado metálico resistente en el cilindro exterior",
+        "Compatible con puertas de 38 a 110 mm"
+      ],
+      "pros": [
+        "Marca consolidada en cerrajería con muy buen ajuste mecánico",
+        "Montaje en menos de 10 minutos sin herramientas eléctricas",
+        "Bajo consumo energético con pilas alcalinas o recargables"
+      ],
+      "cons": [
+        "Calidad de imagen inferior en baja luz frente a cámaras 1080p",
+        "Sin audio bidireccional ni visualización remota"
+      ],
+      "analysis": "La Yale DDV 4500 compite directamente en el segmento offline contra Ayr Exitec, destacando por la solidez de su cilindro mecánico y una tolerancia amplia para puertas blindadas o acorazadas de hasta 110 mm de grosor. Al pulsar el timbre exterior, guarda una fotografía o secuencia corta en la tarjeta microSD con marca de fecha y hora, permitiéndote revisar quién llamó mientras no estabas en casa al llegar y encender la pantalla. No cuenta con detección de movimiento PIR ni Wi-Fi, lo que prolonga la vida de las pilas hasta varios meses, pero limita su uso a registro de llamadas al timbre en lugar de videovigilancia activa del rellano.",
+      "queryES": "Yale mirilla digital grabacion amazon",
+      "queryUS": "Yale digital door viewer 4500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-mirilla-digital-timbre",
+      "heading": "Por qué elegir una mirilla digital frente a un timbre con cámara",
+      "level": 2,
+      "paragraphs": [
+        "En un edificio de viviendas, instalar un timbre exterior atornillado al marco suele chocar con la estética de la comunidad o requerir permisos de la junta de propietarios. Una mirilla digital sustituye exactamente el cilindro óptico existente en el centro de la hoja de la puerta, aprovechando el orificio de 14 a 26 milímetros sin hacer taladros nuevos ni pasar cables por la pared. Para entender los límites legales en rellanos compartidos, conviene revisar la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa sobre mirillas digitales y comunidades de vecinos</a>.",
+        "Además de la discreción estética, la arquitectura dividida de las mirillas digitales protege tus grabaciones: el módulo exterior solo contiene la lente, el botón y el sensor PIR, mientras que la batería y la ranura microSD permanecen dentro de la vivienda. Si buscas cobertura continua con cableado o alimentación permanente en una vivienda unifamiliar, los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">timbres con cámara Wi-Fi y videoporteros</a> ofrecen mayor resolución 2K y grabación 24/7."
+      ],
+      "bullets": [
+        "<strong>Orificio compatible:</strong> la mayoría admite agujeros de 14 a 50 mm; en puertas acorazadas antiguas mide el diámetro antes de comprar.",
+        "<strong>Grosor de puerta:</strong> verifica que el cable plano (FPC) y los tornillos cubran entre 35 y 110 mm."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu puerta tiene doble chapa metálica muy gruesa (más de 80 mm), asegúrate de que el paquete incluya tornillos largos M4 o compra varilla roscada a medida en ferretería para no forzar el soporte interior."
+      }
+    },
+    {
+      "id": "almacenamiento-dias-grabacion-mirillas",
+      "heading": "Cuánto graban realmente las mirillas con tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cámara PoE enchufada a la corriente, las mirillas digitales funcionan con batería y graban exclusivamente por eventos (detección PIR o pulsación del timbre) para no agotar la carga en dos días. Cada evento genera un clip MP4 de entre 10 y 30 segundos en 1080p con códec H.264 o H.265, lo que supone un peso medio de apenas 2 a 5 MB por aviso.",
+        "Esto significa que no necesitas tarjetas de 512 GB para tener un historial amplio: una microSD High Endurance de 64 GB o 128 GB basta para guardar meses de entradas y salidas antes de que se active la grabación cíclica. Puedes estimar el consumo exacto según tu flujo de visitas usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>."
+      ],
+      "table": {
+        "caption": "Días reales de historial en mirilla 1080p por eventos (clips de 20 s en H.265)",
+        "headers": [
+          "Capacidad microSD",
+          "10 eventos/día (~35 MB)",
+          "25 eventos/día (~88 MB)",
+          "50 eventos/día (~175 MB)"
+        ],
+        "rows": [
+          [
+            "32 GB (~29 GB útiles)",
+            "~820 días (más de 2 años)",
+            "~330 días",
+            "~165 días"
+          ],
+          [
+            "64 GB (~58 GB útiles)",
+            "~1.650 días",
+            "~660 días",
+            "~330 días"
+          ],
+          [
+            "128 GB (~117 GB útiles)",
+            "~3.300 días",
+            "~1.330 días",
+            "~660 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wi-fi-vs-offline-privacidad",
+      "heading": "Mirillas Wi-Fi vs. modelos sin conexión: qué conviene en un piso",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre una mirilla Wi-Fi (EZVIZ DP2C o CP4) y una offline (Ayr Exitec o Yale) depende de si quieres recibir videollamadas en el móvil cuando estás trabajando o viajando. Las mirillas Wi-Fi requieren buena cobertura de 2,4 GHz en el recibidor; si la puerta blindada atenúa la señal del router, el vídeo tardará en abrirse o consumirá más batería intentando reconectar.",
+        "Por otro lado, los modelos sin Wi-Fi eliminan cualquier riesgo de acceso remoto y suelen activar la pantalla interior en menos de un segundo al pulsar el botón. Si en tu edificio hay sensibilidad por las cámaras que graban el paso de vecinos, desactivar la detección automática PIR y grabar solo al pulsar el timbre reduce fricciones legales y maximiza la autonomía."
+      ],
+      "bullets": [
+        "<strong>Latencia de apertura:</strong> en Wi-Fi con señal débil, la notificación tarda entre 2 y 5 segundos en cargar la imagen en el móvil.",
+        "<strong>Autonomía real:</strong> en un pasillo con mucho tránsito vecinal, baja la sensibilidad del PIR o ajusta la distancia de detección a 1–1,5 metros."
+      ]
+    },
+    {
+      "id": "instalacion-cable-plano-bateria",
+      "heading": "Claves de instalación: cable plano FPC y cuidado de la batería",
+      "level": 2,
+      "paragraphs": [
+        "El componente más delicado de cualquier mirilla digital es el cable flexible plano (FPC) que une la cámara exterior con la pantalla interior atravesando el tubo de la puerta. Al introducirlo, nunca lo dobles en ángulo recto de 90 grados ni lo pellizques con los tornillos de fijación; una microfisura en esa cinta provoca pantalla en negro o fallos intermitentes de visión nocturna.",
+        "Para la carga en modelos de litio como EZVIZ DP2C o CP4, la pantalla interior se desliza hacia arriba para descolgarla del soporte metálico y llevarla junto a un cargador USB convencional de 5V/2A. Conviene usar una tarjeta microSD de grado Endurance formateada desde la propia aplicación para evitar bloqueos de escritura cuando la batería baja del 15 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la mejor mirilla digital según tu puerta y edificio",
+    "paragraphs": [
+      "Antes de comprar, retira la mirilla óptica actual con una moneda o destornillador plano y mide dos datos con exactitud: el diámetro del agujero (habitualmente entre 14 mm y 22 mm) y el grosor total de la hoja de la puerta, incluyendo molduras o chapas decorativas. Si tu puerta es blindada y supera los 80 mm de espesor, descarta modelos económicos que solo traen tornillos cortos hasta 70 mm. En rellanos con poca luz o temporizador de escalera que se apaga rápido, prioriza mirillas con LED infrarrojos reales de 850 nm o 940 nm (como la EZVIZ DP2C o CP4) para distinguir rostros a un metro sin deslumbrar.",
+      "Si valoras recibir avisos en tiempo real cuando llega un paquete o alguien merodea frente a la entrada, elige un modelo Wi-Fi con sensor PIR y ranura microSD en la pantalla interior para evitar cuotas mensuales. En cambio, si el piso pertenece a personas mayores que no manejan aplicaciones móviles o la comunidad restringe la grabación por movimiento en zonas comunes, una mirilla offline con captura al pulsar el timbre ofrece la mejor combinación de sencillez, privacidad y cero mantenimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner una mirilla digital con grabación sin permiso de la comunidad?",
+      "answer": "Sustituir la mirilla óptica sin alterar la estética de la puerta no suele requerir obra comunitaria, pero la grabación de zonas comunes sí está sujeta a normativa de protección de datos. Lo recomendable es grabar solo al pulsar el timbre o limitar el alcance del sensor PIR al mínimo frente a tu umbral."
+    },
+    {
+      "question": "¿Las mirillas EZVIZ DP2C y CP4 graban sin pagar suscripción?",
+      "answer": "Sí. Ambas incluyen ranura para tarjeta microSD de hasta 512 GB en la unidad interior. Puedes consultar todos los clips de vídeo desde la pantalla o desde la app EZVIZ sin contratar el servicio en la nube CloudPlay."
+    },
+    {
+      "question": "¿Cuánto dura la batería de una mirilla digital Wi-Fi?",
+      "answer": "Con una batería de 4.600 mAh y entre 10 y 15 activaciones diarias, la autonomía oscila entre 60 y 90 días. Si el sensor PIR se dispara constantemente por el paso de vecinos, la duración puede bajar a 3 o 4 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

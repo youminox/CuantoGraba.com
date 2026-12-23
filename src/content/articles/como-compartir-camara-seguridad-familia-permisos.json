@@ -1,0 +1,143 @@
+{
+  "id": 108,
+  "slug": "como-compartir-camara-seguridad-familia-permisos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Compartir tus Cámaras de Vigilancia con Varios Móviles",
+  "metaDescription": "Guía paso a paso para dar acceso seguro a familiares en Tapo, Mi Home, EZVIZ y Eufy usando cuentas invitadas y evitando compartir contraseñas maestras.",
+  "primaryKeyword": "compartir camara seguridad familia varios moviles",
+  "secondaryKeywords": [
+    "compartir camara seguridad familia varios moviles guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Multiusuario Tapo, EZVIZ, Eufy y Xiaomi Mi Home",
+    "storageSpec": "Control de acceso a grabaciones microSD y nube",
+    "connectivitySpec": "Cuentas invitadas con permisos granulares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1097,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para compartir una cámara de seguridad con varios móviles de forma segura, nunca entregues tu usuario y contraseña principal; en su lugar, pide a cada familiar que cree su propia cuenta gratuita en la app (Tapo, EZVIZ, Eufy o Mi Home) y envíales una invitación desde el menú 'Compartir dispositivo'. Así podrás limitar si solo pueden ver el directo o también borrar grabaciones y cambiar ajustes, y revocar su acceso en un clic.",
+  "sections": [
+    {
+      "id": "por-que-no-compartir-cuenta-principal",
+      "heading": "Por qué nunca debes iniciar sesión con la misma cuenta en varios móviles",
+      "level": 2,
+      "paragraphs": [
+        "El atajo más rápido que toman muchas familias es instalar la aplicación en el móvil de su pareja o hijos e iniciar sesión con el mismo correo y contraseña del propietario. Aunque funciona en algunas marcas, esta práctica provoca tres problemas inmediatos: muchas plataformas cierran la sesión anterior por seguridad al detectar dos dispositivos conectados simultáneamente, cualquiera puede borrar por accidente vídeos importantes de la tarjeta microSD o formatearla, y si alguien cambia de teléfono o se rompe una relación de alquiler, pierdes el control exclusivo.",
+        "Al utilizar la función nativa de dispositivos compartidos, el propietario mantiene el rol de administrador (único capaz de formatear almacenamiento o desvincular la cámara) mientras los invitados reciben permisos controlados. Esto es especialmente útil cuando vigilas habitaciones compartidas o mascotas con equipos de nuestra selección de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a>."
+      ],
+      "bullets": [
+        "<strong>Límite de visualizaciones simultáneas:</strong> la mayoría de cámaras Wi-Fi domésticas permiten entre 2 y 4 personas viendo el directo a la vez antes de saturar el procesador.",
+        "<strong>Regla de región:</strong> en marcas como Xiaomi o EZVIZ, la cuenta invitada debe estar registrada exactamente en el mismo país/servidor (ej. España) que la cuenta principal."
+      ]
+    },
+    {
+      "id": "paso-a-paso-tapo-ezviz-eufy-xiaomi",
+      "heading": "Cómo compartir cámara paso a paso en Tapo, EZVIZ, Eufy y Mi Home",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante cambia ligeramente el nombre del menú, el flujo es idéntico en los cuatro ecosistemas principales: el invitado descarga la app en su móvil y crea su cuenta propia, y el administrador introduce ese correo electrónico en la sección de compartir.",
+        "En <strong>TP-Link Tapo</strong>: abre la cámara, pulsa el icono de engranaje (Ajustes) > 'Compartir dispositivo' > añade el ID de TP-Link de tu familiar y elige entre permiso de 'Visualización' (solo directo) o 'Control' (mover PTZ y revisar tarjetas microSD). En <strong>EZVIZ</strong>: entra en Ajustes de la cámara > 'Compartir dispositivo' > introduce correo o teléfono y marca las casillas de 'Vista en vivo', 'Reproducción' o 'Audio'."
+      ],
+      "table": {
+        "caption": "Permisos disponibles y límite de usuarios según plataforma",
+        "headers": [
+          "Marca / App",
+          "Permisos configurables",
+          "Límite de invitados",
+          "Acceso a microSD"
+        ],
+        "rows": [
+          [
+            "TP-Link Tapo",
+            "Solo ver / Control completo",
+            "Hasta 5 cuentas",
+            "Configurable por perfil"
+          ],
+          [
+            "EZVIZ",
+            "Directo, reproducción, audio, alarma",
+            "Hasta 5 cuentas",
+            "Granular por casillas"
+          ],
+          [
+            "Eufy Security",
+            "Invitado (solo ver) / Administrador",
+            "Hasta 5 cuentas",
+            "Sí (según rol)"
+          ],
+          [
+            "Xiaomi Mi Home",
+            "Ver / Controlar dispositivo",
+            "Sin límite estricto (3–5 simultáneos)",
+            "Según permiso de control"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "permisos-en-eufy-y-xiaomi",
+      "heading": "Detalles clave en Eufy Security y Xiaomi Mi Home",
+      "level": 2,
+      "paragraphs": [
+        "En <strong>Eufy Security</strong> no se comparte cámara a cámara de forma suelta cuando usas una HomeBase, sino que vas al menú lateral 'Familia e invitados' > 'Invitar'. Puedes asignar el rol de 'Administrador' (pensado para tu pareja, con acceso total a la línea temporal y borrado) o el rol de 'Invitado' (ideal para cuidadores o familiares, que solo ven el directo y las alertas sin poder tocar configuraciones críticas).",
+        "En <strong>Xiaomi Mi Home</strong>, mantén pulsada la cámara en la pantalla inicial o entra en sus tres puntos > 'Compartir dispositivo' > 'Compartir con cuenta Xiaomi'. Ten en cuenta que si usas una cámara para <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">vigilar mascotas o bebés desde el móvil</a>, conviene desactivar el permiso de micrófono bidireccional para invitados ocasionales y evitar sustos innecesarios."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a compartir una cámara interior con un cuidador o familiar externo de forma temporal, activa el 'Modo Privacidad' o programa horarios de apagado automático de la lente cuando tú estés en casa para proteger tu intimidad."
+      }
+    },
+    {
+      "id": "que-pasa-con-almacenamiento-y-notificaciones",
+      "heading": "Notificaciones independientes y consumo de ancho de banda",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente es qué ocurre con las alertas de movimiento cuando hay tres móviles conectados: cada usuario puede activar o silenciar las notificaciones push en su propio teléfono sin afectar a los demás. Sin embargo, si el administrador activa el 'Modo En Casa' o 'Desarmar' en sistemas con alarma (como Eufy), ese cambio aplica a toda la vivienda.",
+        "Respecto al almacenamiento, compartir la cámara con más móviles no multiplica el espacio consumido en la tarjeta microSD ni en el NVR, ya que el vídeo se guarda una única vez. Lo que sí aumenta es el tráfico de subida de tu router si tres personas abren el vídeo 2K en directo al mismo tiempo desde la calle; para optimizar la cobertura y evitar cortes, revisa también <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a> y <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cómo evitar reflejos si grabas tras un cristal</a>."
+      ]
+    },
+    {
+      "id": "revocar-accesos-seguridad-2fa",
+      "heading": "Cómo revocar accesos y blindar la cuenta con verificación en dos pasos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya no necesites que un familiar o técnico tenga acceso, entra en el mismo apartado de 'Compartir dispositivo', pulsa sobre su correo y selecciona 'Dejar de compartir' o 'Eliminar'. La desconexión es instantánea y en menos de cinco segundos su aplicación dejará de mostrar el directo y el historial.",
+        "Como medida adicional, activa siempre la verificación en dos pasos (2FA) por correo o app autenticadora en la cuenta principal del administrador. Así, aunque alguien averigüe tu contraseña, no podrá iniciar sesión ni reenviar invitaciones a terceros. Y si quieres calcular cuántos días retiene tu tarjeta microSD antes de sobrescribirse, usa nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos móviles pueden ver una cámara Tapo o EZVIZ al mismo tiempo?",
+      "answer": "Aunque puedes compartir la cámara con hasta 5 cuentas invitadas, la mayoría de cámaras Wi-Fi domésticas permiten entre 2 y 4 transmisiones en directo simultáneas. Si se conectan más personas a la vez, la app mostrará un aviso de límite de usuarios alcanzado."
+    },
+    {
+      "question": "¿Pueden los invitados ver las grabaciones guardadas en la tarjeta microSD?",
+      "answer": "Sí, si el administrador les marca el permiso de 'Reproducción' o 'Control'. En cambio, si solo les das permiso de 'Visualización en vivo', únicamente verán el directo."
+    },
+    {
+      "question": "¿Por qué me da error al compartir la cámara con el correo de mi familiar?",
+      "answer": "El fallo más común es que el familiar aún no ha creado su cuenta en la aplicación o que la ha registrado seleccionando una región o país distinto al de tu cuenta principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

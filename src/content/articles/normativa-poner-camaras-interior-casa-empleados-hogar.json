@@ -1,0 +1,143 @@
+{
+  "id": 276,
+  "slug": "normativa-poner-camaras-interior-casa-empleados-hogar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Legalidad de Poner Cámaras Dentro de Casa con Empleados del Hogar",
+  "metaDescription": "Qué permite y qué prohíbe la normativa RGPD/AEPD al grabar en el interior de tu vivienda particular, obligación de aviso previo y espacios prohibidos.",
+  "primaryKeyword": "normativa camaras interior casa empleados hogar espana",
+  "secondaryKeywords": [
+    "normativa camaras interior casa empleados hogar espana guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "RGPD / LOPDGDD · Uso doméstico vs laboral",
+    "storageSpec": "Retención máxima recomendada: 30 días",
+    "connectivitySpec": "Proporcionalidad · Deber de información"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Es legal instalar cámaras de seguridad dentro de tu vivienda particular aunque trabajen en ella empleados del hogar o cuidadores, pero deja de ser «uso exclusivamente doméstico» y queda sujeto a la normativa de protección de datos (RGPD/AEPD). Debes informar de forma previa, expresa y clara a la persona trabajadora, no grabar nunca zonas íntimas (baños o dormitorios privados) y evitar la grabación continua de audio.",
+  "sections": [
+    {
+      "id": "cuando-aplica-rgpd-en-una-vivienda-particular",
+      "heading": "Por qué tener empleados del hogar cambia la normativa en tu propia casa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas una cámara en tu salón únicamente para vigilar tu casa cuando estás de viaje o controlar a tus mascotas, la ley española y europea considera que estás dentro de la «excepción doméstica o personal» del Reglamento General de Protección de Datos (RGPD). En ese escenario privado, no necesitas carteles ni cumplir obligaciones laborales.",
+        "Sin embargo, en el momento en que en la vivienda trabaja de forma habitual una persona contratada (limpieza, cuidado de niños, asistencia a personas mayores o jardinería), tu hogar pasa a ser también su <strong>centro de trabajo</strong>. A partir de ese instante, la Agencia Española de Protección de Datos (AEPD) y el Estatuto de los Trabajadores exigen respetar el derecho a la intimidad y el deber de información previa frente al empleado."
+      ],
+      "bullets": [
+        "<strong>¿Qué pasa con visitas puntuales?</strong> Un amigo o un fontanero puntual no convierte la casa en centro laboral, aunque por cortesía y privacidad conviene apagar o girar las cámaras interiores si no hay riesgo de seguridad.",
+        "<strong>Uso de privacidad física:</strong> modelos de nuestra selección de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras Wi-Fi de interior</a> con obturador físico facilitan desconectar la lente cuando no procede grabar."
+      ]
+    },
+    {
+      "id": "obligacion-informar-y-cartel-vs-aviso-escrito",
+      "heading": "Cómo informar correctamente al empleado del hogar para evitar sanciones",
+      "level": 2,
+      "paragraphs": [
+        "El requisito fundamental marcado por la LOPDGDD (artículo 89) y la jurisprudencia laboral es la transparencia: <strong>no puedes poner cámaras ocultas</strong> para vigilar el trabajo cotidiano de un empleado del hogar. Si grabas sin avisar previamente, las imágenes no solo serán nulas como prueba en un juicio laboral, sino que pueden acarrear sanciones económicas importantes por vulneración de derechos fundamentales.",
+        "Aunque en una casa particular no es obligatorio colgar un cartel amarillo de «Zona Videovigilada» en el salón como en una tienda, sí es obligatorio informar de manera expresa, clara y demostrable antes de empezar a grabar. La forma más limpia y segura es entregar una breve cláusula informativa por escrito (o adjunta al contrato) firmada por el trabajador indicando dónde están las cámaras y con qué finalidad de seguridad se usan."
+      ],
+      "table": {
+        "caption": "Qué está permitido y qué está prohibido al grabar dentro de casa con empleados",
+        "headers": [
+          "Aspecto de la instalación",
+          "Permitido (con aviso previo)",
+          "Prohibido / Sancionable"
+        ],
+        "rows": [
+          [
+            "Zonas de paso, salón, cocina, recibidor",
+            "Sí, enfocando accesos y estancias comunes",
+            "Cámaras ocultas en relojes, enchufes o sin aviso"
+          ],
+          [
+            "Cuartos de baño, aseos y vestidores",
+            "Nunca bajo ningún concepto",
+            "Prohibición absoluta (delito contra la intimidad)"
+          ],
+          [
+            "Dormitorio del empleado interno",
+            "Nunca",
+            "Prohibición absoluta en su espacio de descanso"
+          ],
+          [
+            "Grabación continua de audio/conversaciones",
+            "Solo en casos muy justificados y avisados",
+            "Grabar conversaciones privadas de forma indiscriminada"
+          ],
+          [
+            "Plazo de conservación en microSD/NVR",
+            "Máximo 30 días (salvo incidente denunciado)",
+            "Guardar vídeos meses o años sin motivo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "espacios-prohibidos-y-grabacion-de-audio",
+      "heading": "Espacios terminantemente prohibidos y el límite con el audio",
+      "level": 2,
+      "paragraphs": [
+        "Existen zonas dentro de la vivienda donde el derecho a la intimidad prevalece por encima de cualquier interés de seguridad: está terminantemente prohibido instalar cámaras en cuartos de baño, aseos o en el dormitorio asignado a una empleada interna. Incluso en el cuidado de bebés o personas mayores, si la cámara está en la habitación donde el cuidador se cambia de ropa o descansa, debe respetarse su privacidad.",
+        "Otro punto delicado que casi nadie configura es el <strong>micrófono</strong>. La mayoría de cámaras IP domésticas graban vídeo y audio a la vez por defecto. La AEPD considera desproporcionada la grabación sistemática de audio en el entorno laboral porque capta conversaciones privadas que nada tienen que ver con la seguridad física. Entra en los ajustes de tu cámara y desactiva la grabación de sonido en las estancias de trabajo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas cámaras para vigilar el cuidado de un bebé o de una persona dependiente (<a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">cámaras para bebés y mascotas</a>), coloca la cámara enfocando exclusivamente la cuna o la cama, informa por escrito al cuidador y desactiva el micrófono si no es imprescindible para detectar llantos."
+      }
+    },
+    {
+      "id": "plazo-retencion-30-dias-y-almacenamiento",
+      "heading": "Plazo máximo de conservación de grabaciones (30 días) y ajuste de microSD",
+      "level": 2,
+      "paragraphs": [
+        "La normativa española establece un plazo máximo de conservación de imágenes de videovigilancia de <strong>30 días</strong> desde su captación (salvo que exista un delito o incidente grave que obligue a bloquear y entregar un clip concreto a la policía o al juzgado). Por tanto, no debes acumular meses de archivos históricos en un disco duro o nube sin sobrescribir.",
+        "Por suerte, esto encaja perfectamente con la capacidad habitual de las tarjetas microSD de 64 GB, 128 GB o 256 GB con grabación cíclica en bucle activada, que suelen retener entre 7 y 20 días de vídeo continuo antes de borrar lo más antiguo automáticamente. Puedes verificar cuántos días exactos guarda tu tarjeta según resolución en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Si buscas consejos técnicos de encuadre sin invadir zonas privadas, revisa <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a> y evita errores clásicos como ponerla tras un cristal (<a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara detrás de un cristal y reflejos</a>)."
+      ]
+    },
+    {
+      "id": "excepcion-sospecha-fundada-de-delito",
+      "heading": "Qué ocurre si sospechas de un robo o maltrato en casa",
+      "level": 2,
+      "paragraphs": [
+        "Existe una duda jurídica muy frecuente: ¿es válido instalar una cámara temporal sin avisar si sospechas de un hurto o maltrato dentro de casa? Los tribunales españoles (siguiendo la doctrina del Tribunal Europeo de Derechos Humanos en el caso López Ribalda) han admitido excepcionalmente grabaciones puntuales sin aviso previo únicamente cuando existían <strong>sospechas previas razonables y fundadas</strong> de un ilícito grave, la medida era proporcional, limitada en el tiempo y enfocada solo al punto concreto del posible delito.",
+        "Aun así, esa vía excepcional siempre es objeto de debate judicial y nunca ampara mantener cámaras ocultas de forma permanente. La solución más segura, ética y legal es siempre informar por escrito desde el primer día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que colgar un cartel amarillo de «Zona Videovigilada» dentro de mi salón?",
+      "answer": "En una vivienda particular no es obligatorio colgar el cartel comercial homologado en la pared si entregas una hoja informativa escrita y firmada al empleado del hogar explicando la existencia, ubicación y finalidad de las cámaras. No obstante, colocar un pequeño distintivo visible en la entrada refuerza la transparencia."
+    },
+    {
+      "question": "¿Puedo mirar las cámaras desde el móvil en directo mientras trabaja la empleada?",
+      "answer": "Sí, si la persona trabajadora ha sido informada previamente de que las cámaras existen por motivos de seguridad. Lo que no es legal es utilizar las imágenes para acosar, controlar cada minuto de pausa o difundir clips en redes sociales o grupos de mensajería."
+    },
+    {
+      "question": "¿Esta normativa aplica también en México, Colombia, Argentina o Chile?",
+      "answer": "Aunque los detalles procedimentales varían (RGPD/AEPD rige en España y la UE), las leyes de protección de datos y privacidad laboral en México (LFPDPPP), Colombia (Ley 1581), Chile y Argentina coinciden en los mismos principios básicos: prohibido grabar baños o dormitorios privados y obligación de informar al trabajador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

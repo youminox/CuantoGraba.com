@@ -1,0 +1,160 @@
+{
+  "id": 59,
+  "slug": "como-formatear-microsd-128gb-256gb-fat32-exfat",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Formatear una MicroSD (FAT32 vs exFAT) para Cámaras de Seguridad",
+  "metaDescription": "Por qué conviene formatear siempre desde la propia app de la cámara y cómo usar herramientas FAT32 si un modelo antiguo no reconoce exFAT.",
+  "primaryKeyword": "formatear microsd 128gb 256gb fat32 exfat camara",
+  "secondaryKeywords": [
+    "formatear microsd 128gb 256gb fat32 exfat camara guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "H.264 / H.265 · Grabación en bucle",
+    "storageSpec": "microSD 32 GB a 512 GB · FAT32 / exFAT",
+    "connectivitySpec": "App móvil / Windows / macOS"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1596,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una cámara de seguridad, formatea siempre la microSD desde la propia aplicación del fabricante. Si tu cámara es antigua y rechaza tarjetas de 128 GB o 256 GB formateadas de fábrica en exFAT, Windows no te dejará elegir FAT32: necesitarás una utilidad gratuita como GUIFormat (FAT32 Format) con tamaño de unidad de asignación de 32 KB o 64 KB para que el firmware la reconozca sin errores.",
+  "sections": [
+    {
+      "id": "por-que-formatear-desde-la-app",
+      "heading": "Por qué debes formatear la microSD desde la app de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Cuando insertas una tarjeta nueva recién salida del blíster en una cámara IP Wi-Fi o PoE, muchos usuarios asumen que basta con que el sistema la detecte. Sin embargo, cada fabricante organiza el sistema de archivos interno de forma distinta. Marcas como TP-Link Tapo, Reolink, EZVIZ o Hikvision no se limitan a crear una carpeta vacía: generan índices binarios preasignados, bloques reservados para la grabación cíclica y archivos de base de datos donde registran las marcas de tiempo de cada evento de movimiento.",
+        "Al ejecutar el formateo desde la propia aplicación móvil o interfaz web de la cámara, el firmware aplica exactamente el sistema de archivos y el tamaño de clúster que su controlador de almacenamiento espera. Esto evita fragmentos huérfanos cuando la memoria se llena y tiene que sobrescribir los vídeos más antiguos. Si formateas en el ordenador y luego metes la tarjeta sin pasar por la app, es frecuente que la cámara muestre avisos intermitentes o detenga la grabación continua al llegar al primer ciclo de sobrescritura, como detallamos en nuestra guía sobre <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué una cámara da error de tarjeta SD y cómo solucionarlo</a>."
+      ],
+      "bullets": [
+        "<strong>Preasignación de bloques:</strong> algunas cámaras reservan todo el espacio libre en archivos contenedores fijos para evitar la fragmentación del sistema de archivos.",
+        "<strong>Tamaño de clúster optimizado:</strong> los vídeos en H.265 tienen flujos continuos; un clúster de 32 KB o 64 KB reduce la carga de escritura del procesador de la cámara.",
+        "<strong>Verificación de lectura/escritura:</strong> el formateo interno suele incluir una comprobación rápida de sectores antes de habilitar la grabación en bucle."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a reutilizar una microSD que estuvo en un teléfono móvil o una cámara de fotos, haz primero un formateo desde la app de la cámara de seguridad. Si la cámara no llega a detectarla, formatéala en el PC en FAT32 y vuelve a formatearla dentro de la propia cámara."
+      }
+    },
+    {
+      "id": "diferencias-fat32-vs-exfat-videovigilancia",
+      "heading": "Diferencias técnicas entre FAT32 y exFAT en videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "El estándar SD Association establece que las tarjetas SDHC (hasta 32 GB) vienen de fábrica en FAT32, mientras que las tarjetas SDXC (de 64 GB, 128 GB, 256 GB y 512 GB) vienen obligatoriamente formateadas en exFAT. Aunque exFAT es un sistema moderno que elimina el límite de 4 GB por archivo individual y soporta volúmenes de varios terabytes, requiere que el fabricante de la cámara haya pagado la licencia o implementado el controlador exFAT en su firmware Linux embebido.",
+        "En cámaras económicas, modelos antiguos o equipos con firmware basado en kernels antiguos, el sistema operativo solo monta particiones FAT32 (vfat). Por eso, al introducir una microSD de 128 GB recién comprada en exFAT, la cámara indica que la tarjeta está dañada o pide formatearla en bucle infinito sin conseguirlo. Conocer el comportamiento de ambos formatos te ahorrará devoluciones innecesarias y te permitirá aprovechar tarjetas de mayor capacidad, especialmente si ya calculaste tus necesidades en nuestra <a href=\"/calculadora/\">calculadora de días de grabación</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de archivos para tarjetas microSD en cámaras IP",
+        "headers": [
+          "Parámetro técnico",
+          "FAT32",
+          "exFAT",
+          "EXT4 (Linux nativo)"
+        ],
+        "rows": [
+          [
+            "Capacidad nativa en Windows",
+            "Hasta 32 GB (hasta 2 TB con apps)",
+            "Más de 32 GB hasta 128 PB",
+            "No compatible sin software extra"
+          ],
+          [
+            "Tamaño máximo por archivo",
+            "4 GB (suficiente para clips de 10–60 min)",
+            "Sin límite práctico (16 EB)",
+            "Hasta 16 TB"
+          ],
+          [
+            "Compatibilidad con cámaras antiguas",
+            "Muy alta (99 % de modelos)",
+            "Media (solo cámaras modernas)",
+            "Solo cámaras que reformatean en privado"
+          ],
+          [
+            "Tolerancia a cortes de luz",
+            "Media (requiere chkdsk ocasional)",
+            "Media-baja sin journaling",
+            "Alta (sistema con journaling)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limite-32gb-windows-como-saltarlo",
+      "heading": "El límite artificial de 32 GB en Windows y cómo saltarlo en 128 GB o 256 GB",
+      "level": 2,
+      "paragraphs": [
+        "Si insertas una microSD de 128 GB o 256 GB en un lector USB conectado a Windows 10 u 11 y haces clic derecho para formatear, verás que en el desplegable de sistema de archivos solo aparecen exFAT y NTFS. Microsoft impuso hace décadas un límite arbitrario de 32 GB en su asistente gráfico de formateo para FAT32, aunque la especificación técnica de FAT32 soporta particiones de hasta 2 TB sin ningún problema.",
+        "Nunca formatees una tarjeta microSD en NTFS para una cámara de seguridad: casi ninguna cámara IP doméstica incluye soporte de escritura para NTFS, y además el registro de transacciones de NTFS genera escrituras adicionales innecesarias en la memoria flash NAND. Para saltar esta restricción de Windows en tarjetas de 64 GB, 128 GB o 256 GB necesitas una herramienta ligera de terceros que escriba la tabla FAT32 directamente sobre la partición completa."
+      ],
+      "bullets": [
+        "<strong>GUIFormat (fat32format):</strong> es una utilidad gratuita, portable (no requiere instalación) y pesa menos de 100 KB. Permite formatear unidades de 64 GB a 512 GB en FAT32 en pocos segundos.",
+        "<strong>Rufus:</strong> herramienta muy conocida para crear USB arrancables que también incluye la opción de formatear como unidad no arrancable en Large FAT32.",
+        "<strong>Disk Utility en macOS:</strong> en Mac, la Utilidad de Discos nativa sí permite seleccionar «MS-DOS (FAT)» en tarjetas de 128 GB y 256 GB sin descargar programas adicionales."
+      ]
+    },
+    {
+      "id": "paso-a-paso-formatear-fat32-pc-mac",
+      "heading": "Paso a paso para formatear una microSD de 128 GB o 256 GB en FAT32",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar el proceso, asegúrate de utilizar un lector de tarjetas USB 3.0 fiable y evita adaptadores microSD-a-SD defectuosos que puedan cortar la conexión a mitad del proceso. Si la tarjeta contenía grabaciones previas que quieres conservar, cópialas primero a tu disco duro, ya que el formateo eliminará la tabla de asignación por completo.",
+        "En Windows con GUIFormat, sigue exactamente este orden para evitar errores de acceso denegado (que suelen ocurrir si tienes una ventana del Explorador de archivos abierta dentro de la tarjeta):"
+      ],
+      "bullets": [
+        "<strong>Paso 1:</strong> Cierra todas las ventanas del Explorador de Windows y cualquier programa que pueda estar leyendo la unidad.",
+        "<strong>Paso 2:</strong> Ejecuta GUIFormat como administrador y selecciona en el desplegable «Drive» la letra exacta asignada a tu microSD (verifica dos veces la letra para no borrar un disco externo).",
+        "<strong>Paso 3:</strong> En «Allocation unit size» (tamaño de unidad de asignación), selecciona <strong>32768 (32 KB)</strong> para tarjetas de 64 GB o 128 GB, o <strong>65536 (64 KB)</strong> para tarjetas de 256 GB.",
+        "<strong>Paso 4:</strong> Marca la casilla «Quick Format» (Formato rápido), escribe una etiqueta corta sin espacios (por ejemplo, CAMARA) y pulsa «Start».",
+        "<strong>Paso 5:</strong> Extrae la tarjeta de forma segura desde Windows, insértala en la cámara apagada (o siguiendo las instrucciones del fabricante) y comprueba en la app si ya reconoce la capacidad total."
+      ],
+      "callout": {
+        "label": "Advertencia sobre tarjetas de 256 GB y 512 GB",
+        "text": "Formatear en FAT32 soluciona problemas de sistema de archivos, pero no amplía el límite hardware del lector de la cámara. Si el fabricante especifica «máximo 128 GB», una tarjeta de 256 GB puede fallar al superar la mitad de su capacidad por limitaciones de direccionamiento LBA."
+      }
+    },
+    {
+      "id": "elegir-tarjeta-y-calcular-dias-reales",
+      "heading": "Qué tarjetas evitar y cómo comprobar los días reales de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Un formato correcto no salvará una tarjeta inadecuada para escritura continua 24/7. Las memorias estándar pensadas para fotografía o teléfonos móviles sufren un desgaste acelerado cuando graban vídeo sin descanso, degradando sus celdas flash en cuestión de meses y provocando sectores corruptos que la cámara interpreta como fallos de formato. Por eso conviene invertir en modelos específicos como los que analizamos en nuestra selección de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a>.",
+        "Si utilizas ecosistemas concretos con alta demanda de escritura en 2K QHD o 4K, revisa también la compatibilidad probada en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD recomendadas para cámaras TP-Link Tapo</a>. Una vez formateada y operativa, recuerda que una tarjeta de 128 GB ofrece alrededor de 10 a 14 días en Full HD o entre 5 y 7 días en 2K continuo, cifras que puedes afinar en nuestra comparativa sobre <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor FAT32 o exFAT para una cámara de seguridad?",
+      "answer": "Depende de la antigüedad y el firmware de tu cámara. Las cámaras modernas de marcas como Tapo, Reolink o EZVIZ soportan exFAT de forma nativa en tarjetas de 64 GB a 512 GB, lo que resulta más eficiente. Sin embargo, si tu cámara tiene varios años o no reconoce tarjetas grandes, FAT32 es la opción más compatible."
+    },
+    {
+      "question": "¿Por qué la app de mi cámara sigue pidiendo formatear la microSD después de hacerlo en el PC?",
+      "answer": "Muchas cámaras IP utilizan particiones privadas (a veces en EXT4) o requieren crear un archivo índice propio en la raíz de la tarjeta. Cuando la formateas en el PC, la cámara detecta que falta su estructura interna y solicita un formateo desde la app para inicializar los bloques de grabación cíclica."
+    },
+    {
+      "question": "¿Puedo perder grabaciones si elijo un tamaño de clúster equivocado al formatear?",
+      "answer": "No perderás grabaciones de golpe por usar 32 KB en lugar de 64 KB, pero un tamaño de clúster demasiado pequeño (como 4 KB) en tarjetas de 128 GB o 256 GB obliga al procesador de la cámara a gestionar millones de entradas en la tabla FAT, causando tirones en el vídeo y mayor desgaste de la memoria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

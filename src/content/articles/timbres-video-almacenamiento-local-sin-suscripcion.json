@@ -1,0 +1,282 @@
+{
+  "id": 169,
+  "slug": "timbres-video-almacenamiento-local-sin-suscripcion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "timbres-video-mirillas",
+  "title": "Mejores Timbres con Vídeo Sin Cuotas ni Suscripción Mensual",
+  "metaDescription": "Guía de videoporteros inteligentes que graban gratis en microSD, memoria interna o NVR doméstico sin obligarte a pagar 40–100 €/año de nube.",
+  "primaryKeyword": "timbres video almacenamiento local sin suscripcion",
+  "secondaryKeywords": [
+    "timbres video almacenamiento local sin suscripcion amazon",
+    "timbres video almacenamiento local sin suscripcion espana",
+    "reolink video doorbell poe/wifi opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink Video Doorbell PoE/WiFi",
+    "Eufy Video Doorbell E340",
+    "TP-Link Tapo D235",
+    "Aqara Smart Video Doorbell G4"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p a 2K+ 5MP · Cuerpo entero",
+    "storageSpec": "microSD / eMMC / NVR · 0 €/mes",
+    "connectivitySpec": "PoE, 12–24V o Batería recargable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores timbres con vídeo y almacenamiento local sin suscripción son el Reolink Video Doorbell (PoE o Wi-Fi) para grabación continua 24/7 en microSD o NVR, el Eufy Video Doorbell E340 con 8 GB internos y doble cámara para paquetes, el TP-Link Tapo D235 con batería de 10.000 mAh y microSD en el timbre interior, y el Aqara G4 para usuarios de Apple HomeKit.",
+  "comparisonTable": {
+    "caption": "Timbres con vídeo y almacenamiento local sin cuotas mensuales",
+    "headers": [
+      "Modelo",
+      "Dónde se guarda el vídeo",
+      "Grabación 24/7",
+      "Alimentación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink Video Doorbell",
+        "microSD 256 GB + NVR/NAS",
+        "Sí (24/7 + Pre-Roll 6s)",
+        "Cableado PoE o 12–24V",
+        "Máxima seguridad y cero cuotas"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "8 GB internos + HomeBase 3",
+        "No (solo eventos)",
+        "Batería o cable 8–24V",
+        "Paquetes sin obras ni tarjetas"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "microSD 512 GB (en Chime/timbre)",
+        "Solo si se cablea",
+        "Batería 10.000 mAh o cable",
+        "Autonomía larga sin cables"
+      ],
+      [
+        "Aqara Smart Doorbell G4",
+        "microSD 512 GB en Chime interior",
+        "Solo si se cablea",
+        "6 pilas AA o cable 12–24V",
+        "Archivo protegido dentro + HomeKit"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE/WiFi",
+      "badge": "🏆 Rey del Almacenamiento Local 24/7",
+      "bestFor": "Puertas con cable eléctrico o Ethernet que buscan grabación continua",
+      "resolutionSpec": "2K+ 5MP (2560×1920) · 20 fps",
+      "storageSpec": "microSD hasta 256 GB + NVR + RTSP/ONVIF/FTP",
+      "connectivitySpec": "PoE 802.3af o Wi-Fi Dual Band (12–24V)",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Grabación continua 24/7 real sin pagar suscripciones",
+        "Pre-grabación de 6 segundos previos al evento",
+        "Timbre interior (Chime) inalámbrico incluido en la caja",
+        "Detección inteligente de personas y visitantes gratis"
+      ],
+      "pros": [
+        "Único de su precio que graba 24/7 en NVR o microSD con soporte RTSP",
+        "Cero funciones bloqueadas tras muros de pago mensuales",
+        "Incluye Chime interior y cuña angular de serie"
+      ],
+      "cons": [
+        "Requiere cableado obligatorio (no tiene batería)",
+        "La tarjeta microSD va en el propio timbre exterior (conviene usar NVR o FTP)"
+      ],
+      "analysis": "El Reolink Video Doorbell es el referente absoluto cuando el objetivo es huir de las suscripciones mensuales y tener control total sobre las grabaciones. Al funcionar conectado por PoE o por dos cables de 12–24V, nunca entra en reposo: puedes configurarlo para grabar 24/7 en una microSD de 256 GB (~5,5 días continuos) o enviarlo directamente por red local a un grabador NVR doméstico con varios terabytes de historial. Además, incluye su propio timbre Chime enchufable y soporte completo para Home Assistant.",
+      "queryES": "Reolink Video Doorbell PoE WiFi timbre",
+      "queryUS": "Reolink Video Doorbell PoE WiFi"
+    },
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "📦 Mejor Memoria Interna + Doble Lente",
+      "bestFor": "Instalación sin cables con vigilancia de paquetes en el suelo",
+      "resolutionSpec": "2K frontal + 1080p inferior",
+      "storageSpec": "8 GB eMMC integrados + compatible HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería extraíble o cable",
+      "priceRange": "150–180 € / $",
+      "keySpecs": [
+        "8 GB de almacenamiento interno incluidos sin comprar microSD",
+        "Doble cámara para rostro y felpudo",
+        "Batería extraíble recargable de cambio rápido",
+        "Ampliable hasta 16 TB en local con HomeBase 3"
+      ],
+      "pros": [
+        "Listo para grabar nada más sacarlo de la caja sin tarjetas",
+        "Doble ángulo perfecto para evitar robos de paquetes",
+        "Cero cuotas con cifrado local de clips"
+      ],
+      "cons": [
+        "Si roban el timbre exterior y no usas HomeBase 3, pierdes los 8 GB internos",
+        "No graba 24/7 continuo"
+      ],
+      "analysis": "El Eufy Video Doorbell E340 elimina cualquier complicación inicial al integrar 8 GB de memoria flash cifrada directamente en su placa, suficientes para guardar meses de eventos de movimiento sin comprar tarjetas aparte ni pagar cuotas. Su doble cámara resuelve el punto ciego del suelo y, si en el futuro añades una centralita HomeBase 3 dentro de casa, todas las grabaciones pasan a almacenarse en el interior a salvo de manipulaciones.",
+      "queryES": "Eufy Video Doorbell E340 timbre",
+      "queryUS": "Eufy Security Video Doorbell E340"
+    },
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "🔋 Mejor Autonomía + Chime con SD",
+      "bestFor": "Puertas sin cables que buscan meses de batería y copia interior",
+      "resolutionSpec": "2K 5MP · 180° de cabeza a pies",
+      "storageSpec": "microSD hasta 512 GB (en el Chime interior o timbre)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 10.000 mAh o cable 8–24V",
+      "priceRange": "110–135 € / $",
+      "keySpecs": [
+        "Batería de 10.000 mAh con hasta 210 días de autonomía",
+        "Incluye timbre Chime interior con ranura microSD de 512 GB",
+        "Detección IA gratuita de personas, paquetes y vehículos",
+        "Ángulo vertical amplio de 180°"
+      ],
+      "pros": [
+        "Permite guardar la microSD dentro de casa en el Chime incluido",
+        "Batería enorme que reduce drásticamente las recargas",
+        "Admite grabación 24/7 si se conecta a cableado de 8–24V"
+      ],
+      "cons": [
+        "Para recargarlo hay que descolgar el timbre entero",
+        "No soporta Apple HomeKit"
+      ],
+      "analysis": "El TP-Link Tapo D235 aporta una solución brillantemente práctica para el almacenamiento sin cuotas: su timbre interior enchufable (Chime) incluye su propia ranura microSD de hasta 512 GB dentro de la vivienda. Sumado a una batería de 10.000 mAh y detección gratuita de paquetes y personas, es uno de los videoporteros inalámbricos más seguros y rentables del mercado.",
+      "queryES": "TP-Link Tapo D235 timbre 2k",
+      "queryUS": "TP-Link Tapo D235 2K video doorbell"
+    },
+    {
+      "name": "Aqara Smart Video Doorbell G4",
+      "badge": "🍎 Mejor Seguridad Física + HomeKit",
+      "bestFor": "Usuarios de Apple Home y quienes priorizan tarjeta en interior",
+      "resolutionSpec": "1080p Full HD · 162°",
+      "storageSpec": "microSD hasta 512 GB únicamente en el Chime interior",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · 6 pilas AA o cable 12–24V",
+      "priceRange": "100–125 € / $",
+      "keySpecs": [
+        "La microSD va protegida en el repetidor Chime dentro de casa",
+        "Reconocimiento facial local gratuito",
+        "Compatible oficial con Apple HomeKit Secure Video",
+        "Alimentación flexible con pilas AA o cable"
+      ],
+      "pros": [
+        "Imposible perder las grabaciones si arrancan el timbre de la fachada",
+        "Reconocimiento facial local sin pagar planes en la nube",
+        "Integración nativa impecable en iPhone y Apple TV"
+      ],
+      "cons": [
+        "Resolución 1080p inferior a los modelos 2K+ de la competencia",
+        "Las 6 pilas AA duran poco si hay mucho paso frente a la puerta"
+      ],
+      "analysis": "El Aqara G4 diseña su almacenamiento local pensando en el peor escenario posible: el robo del dispositivo exterior. Por eso la ranura para tarjetas microSD de hasta 512 GB no está en el timbre, sino dentro del repetidor Chime que enchufas en el pasillo de casa. Aunque su sensor se queda en 1080p, ofrece reconocimiento facial local sin cuotas y compatibilidad nativa con Apple HomeKit.",
+      "queryES": "Aqara Smart Video Doorbell G4",
+      "queryUS": "Aqara Smart Video Doorbell G4 HomeKit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-suscripciones-nube",
+      "heading": "Por qué evitar timbres que bloquean la grabación tras una cuota",
+      "level": 2,
+      "paragraphs": [
+        "Marcas populares como Ring, Blink o Google Nest venden timbres a precios atractivos en promociones, pero desactivan por completo el historial de vídeo si no pagas una suscripción mensual que oscila entre 40 € y 100 € al año. En apenas tres años acabas pagando en cuotas más dinero del que costó el timbre.",
+        "Optar por un videoportero con almacenamiento local en microSD, memoria interna o grabador NVR garantiza que tu historial de vídeo sea tuyo para siempre, sin depender de subidas de tarifas ni de servidores externos. Puedes comparar estos modelos con el resto del catálogo en <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a>."
+      ],
+      "bullets": [
+        "<strong>Ahorro a 5 años:</strong> Entre 200 € y 500 € ahorrados por vivienda frente a planes en la nube.",
+        "<strong>Privacidad real:</strong> Tus vídeos no se procesan ni almacenan en granjas de servidores de terceros."
+      ]
+    },
+    {
+      "id": "donde-guardar-video-timbre",
+      "heading": "Dónde se guarda el vídeo: en el timbre, en el Chime interior o en un NVR",
+      "level": 2,
+      "paragraphs": [
+        "No todos los almacenamientos locales ofrecen el mismo nivel de seguridad física. Guardar la tarjeta microSD dentro del timbre exterior (como hace por defecto el Reolink si no usas NVR) es cómodo, pero si alguien vandaliza o arranca el timbre podría llevarse la tarjeta.",
+        "Por eso destacan las arquitecturas que envían el vídeo dentro de casa: el Aqara G4 y el Tapo D235 guardan en la microSD del Chime enchufado en el pasillo, mientras que el Reolink permite grabar directamente en un NVR o servidor NAS. Revisa los detalles de la opción cableada en <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">análisis del Reolink Video Doorbell PoE y WiFi</a> y calcula los días de retención en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Nivel de seguridad y retención según ubicación del almacenamiento local",
+        "headers": [
+          "Ubicación del almacenamiento",
+          "Protección ante robo del timbre",
+          "Capacidad habitual",
+          "Modelos compatibles"
+        ],
+        "rows": [
+          [
+            "En el propio timbre exterior",
+            "Media (expuesto en fachada)",
+            "8 GB a 256 GB",
+            "Eufy E340, Reolink Doorbell"
+          ],
+          [
+            "En el Chime / Hub interior",
+            "Alta (protegido dentro de casa)",
+            "Hasta 512 GB / 16 TB",
+            "Tapo D235, Aqara G4, Eufy + HomeBase 3"
+          ],
+          [
+            "En grabador NVR / NAS local",
+            "Máxima (disco duro 24/7)",
+            "2 TB a 16 TB+",
+            "Reolink Video Doorbell PoE / WiFi"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas un timbre cableado en una vivienda unifamiliar, aprovecha los dos hilos de corriente del pulsador antiguo siguiendo nuestra guía de instalación y guarda siempre una copia en NVR o en el Chime interior."
+      }
+    },
+    {
+      "id": "instalacion-y-normativa-comunidad",
+      "heading": "Cableado existente y normativa legal antes de atornillar el timbre",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte por un modelo de batería o cableado, comprueba si detrás de tu pulsador actual hay dos cables de 12–24V siguiendo <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>.",
+        "Además, si vives en un piso o comunidad de propietarios donde el timbre apunta a un rellano común, respeta siempre la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirilla digital y timbre en comunidad de vecinos</a> aplicando zonas de privacidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu timbre con almacenamiento local sin cuotas",
+    "paragraphs": [
+      "El criterio principal es el cableado disponible en tu puerta: si tienes cable Ethernet o dos hilos de corriente de 12–24V, el Reolink Video Doorbell no tiene rival porque ofrece grabación 24/7 real, pre-grabación de 6 segundos, Chime incluido y compatibilidad NVR sin pagar un euro al mes.",
+      "Si no hay cables y necesitas batería recargable, elige el TP-Link Tapo D235 si quieres máxima autonomía (10.000 mAh) y tarjeta microSD protegida dentro de casa en el Chime; el Eufy E340 si recibes muchos paquetes y quieres doble cámara; o el Aqara G4 si tu hogar funciona con Apple HomeKit."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto duran grabando 256 GB o 512 GB en un timbre inteligente sin cuotas?",
+      "answer": "En modo grabación por eventos (clips de 20–30 segundos cuando alguien se acerca o llama), una tarjeta de 128 GB o 256 GB guarda entre 6 meses y más de 2 años de historial. En grabación continua 24/7 (disponible en el Reolink cableado), 256 GB almacenan unos 5,5 días completos."
+    },
+    {
+      "question": "¿Si se corta Internet sigue grabando un timbre con almacenamiento local?",
+      "answer": "Sí, en la mayoría de modelos con microSD o memoria interna (como Reolink y Eufy), si se cae la fibra óptica el timbre continúa guardando los eventos en su memoria local o en el NVR por red interna, aunque no recibirás notificaciones en el móvil hasta que vuelva la conexión."
+    },
+    {
+      "question": "¿Pierdo la detección de personas si no pago suscripción?",
+      "answer": "No en los cuatro modelos de esta lista. Tanto Reolink, Eufy, Tapo como Aqara procesan la inteligencia artificial para detectar personas (y paquetes o rostros según el modelo) directamente en el hardware del timbre de forma 100% gratuita."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

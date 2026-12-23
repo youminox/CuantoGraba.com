@@ -1,0 +1,153 @@
+{
+  "id": 56,
+  "slug": "bitrate-cbr-vs-vbr-camaras-seguridad-configuracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Bitrate CBR vs VBR en Cámaras IP: Qué Tasa Elegir en 1080p, 2K y 4K",
+  "metaDescription": "Cómo calcular la velocidad de bits óptima en kbps para no desperdiciar disco duro ni sufrir pixelado cuando alguien corre frente a la cámara.",
+  "primaryKeyword": "bitrate cbr vs vbr camaras seguridad configuracion",
+  "secondaryKeywords": [
+    "bitrate cbr vs vbr camaras seguridad configuracion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "CBR vs VBR · 1080p, 2K y 4K",
+    "storageSpec": "Control exacto de kbps/Mbps",
+    "connectivitySpec": "Evita pixelado y saturación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En videovigilancia doméstica y de comercios conviene usar VBR (bitrate variable) con calidad Media-Alta y un techo máximo bien definido: 2,048 kbps para 1080p, 4,096 kbps para 2K (4 MP) y 6,144–8,192 kbps para 4K en H.265. Así ahorras hasta un 40% de disco cuando no hay movimiento, pero evitas que las caras se pixelen cuando alguien cruza corriendo.",
+  "sections": [
+    {
+      "id": "que-es-cbr-y-vbr",
+      "heading": "Qué significan CBR y VBR en el menú de configuración de tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "El bitrate (tasa de bits, medido en kbps o Mbps) indica cuántos datos por segundo puede gastar la cámara para describir la imagen. Si pones un bitrate demasiado bajo, la cámara comprimirá en exceso y verás bloques cuadrados (macrobloques) en cuanto alguien se mueva rápido. Si lo pones demasiado alto, llenarás el disco duro del NVR en pocos días sin ganar nitidez apreciable.",
+        "En modo CBR (Constant Bitrate), la cámara consume exactamente los mismos kilobits por segundo las 24 horas, haya un pasillo vacío a las tres de la madrugada o diez personas entrando a mediodía. En modo VBR (Variable Bitrate), la cámara baja el consumo al mínimo cuando la escena está quieta y sube automáticamente hasta el límite máximo que hayas fijado en cuanto detecta movimiento complejo."
+      ],
+      "bullets": [
+        "<strong>CBR (Bitrate Constante):</strong> Garantiza un cálculo exacto de días de disco duro, pero desperdicia espacio de noche y puede pixelar escenas muy caóticas si el tope es justo.",
+        "<strong>VBR (Bitrate Variable):</strong> Optimiza el almacenamiento en escenas tranquilas y entrega calidad extra justo cuando ocurre algo importante."
+      ]
+    },
+    {
+      "id": "tabla-bitrate-recomendado-resolucion",
+      "heading": "Tabla de bitrate recomendado en kbps para 1080p, 2K y 4K",
+      "level": 2,
+      "paragraphs": [
+        "Estos valores están calibrados para una tasa estándar de 15 a 20 fotogramas por segundo. Si aumentas la cámara a 25 o 30 fps, conviene sumar un 20% adicional al límite máximo para que no aparezca desenfoque de compresión en movimientos rápidos.",
+        "Recuerda que cada 1,000 kbps (1 Mbps) sostenidos equivalen aproximadamente a 10.8 GB diarios. Puedes comprobar cuántos días exactos aguantará tu grabador con estos ajustes en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisar las tablas por terabytes en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1 TB a 8 TB</a>."
+      ],
+      "table": {
+        "caption": "Tasas de bitrate máximas recomendadas (15–20 fps) por resolución y códec",
+        "headers": [
+          "Resolución",
+          "H.264 (Máx. VBR / CBR)",
+          "H.265 (Máx. VBR / CBR)",
+          "Consumo típico VBR (H.265)"
+        ],
+        "rows": [
+          [
+            "720p (1 MP)",
+            "1,024 – 1,536 kbps",
+            "512 – 1,024 kbps",
+            "~5.5 GB/día"
+          ],
+          [
+            "1080p (2 MP)",
+            "2,048 – 3,072 kbps",
+            "1,024 – 2,048 kbps",
+            "~11 GB/día"
+          ],
+          [
+            "2K / QHD (4 MP)",
+            "4,096 – 6,144 kbps",
+            "2,048 – 4,096 kbps",
+            "~20 GB/día"
+          ],
+          [
+            "3K (5 MP)",
+            "6,144 kbps",
+            "3,072 – 4,096 kbps",
+            "~25 GB/día"
+          ],
+          [
+            "4K / UHD (8 MP)",
+            "8,192 – 12,288 kbps",
+            "4,096 – 8,192 kbps",
+            "~42 GB/día"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-usar-cbr-en-lugar-de-vbr",
+      "heading": "Cuándo conviene usar CBR en lugar de VBR",
+      "level": 2,
+      "paragraphs": [
+        "Aunque VBR es la opción ganadora en el 85% de las instalaciones domésticas y comerciales, existen dos escenarios técnicos donde CBR sigue siendo útil. El primero es en enlaces inalámbricos puente (antenas punto a punto) o conexiones de subida limitadas donde un pico repentino de VBR en cuatro cámaras a la vez saturaría el ancho de banda y cortaría la transmisión.",
+        "El segundo escenario son instalaciones profesionales con exigencia legal estricta de días mínimos de retención (por ejemplo, exactamente 30 días garantizados). Con CBR sabes al megabyte cuánto va a ocupar cada día pase lo que pase delante de la lente, sin sustos si un día hay obras o lluvia intensa durante 12 horas seguidas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si notas que tus grabaciones en VBR muestran bloques pixelados de noche por el ruido digital del sensor, sube el parámetro de Reducción de Ruido Digital (3D DNR) al 40–50% y fija el límite de VBR un escalón más arriba; así el compresor no malgasta bits intentando codificar el grano nocturno."
+      }
+    },
+    {
+      "id": "relacion-bitrate-disco-duro",
+      "heading": "Cómo afecta el bitrate al disco duro del NVR",
+      "level": 2,
+      "paragraphs": [
+        "El ancho de banda total de todas tus cámaras sumadas determina si tu grabador y tu disco duro trabajan holgados. Un NVR económico de 8 canales suele tener un límite de entrada de 60 a 80 Mbps. Si pones ocho cámaras 4K en CBR a 10 Mbps cada una, alcanzarás el límite del procesador del grabador y empezarás a sufrir cortes.",
+        "Además, mantener flujos constantes elevados exige discos de vigilancia fiables con escritura <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">CMR frente a SMR</a>. Si buscas renovar almacenamiento para soportar bitrates altos en 2K o 4K, consulta nuestras guías de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a> y la comparativa <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ],
+      "bullets": [
+        "<strong>Substream (flujo secundario):</strong> Configúralo en CBR a 256–512 kbps (640×480 o 640×360) para ver todas las cámaras rápido desde el móvil.",
+        "<strong>Intervalo de I-frame:</strong> Déjalo igual o al doble de tus fps (ejemplo: 15 fps -> I-frame cada 30) para equilibrar peso y búsqueda rápida."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-ajustar-bitrate",
+      "heading": "Errores frecuentes al ajustar el bitrate en cámaras IP",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy habitual es subir el bitrate a 8,192 kbps o más en cámaras Wi-Fi creyendo que así mejorará la imagen nocturna. En realidad, saturarás el canal inalámbrico de 2.4 GHz provocando microcortes en la grabación y retrasos al abrir la aplicación fuera de casa, sin conseguir que el sensor capte más luz.",
+        "Tampoco conviene fijar un bitrate mínimo artificialmente bajo en cámaras instaladas en exteriores con vegetación. Cuando hace viento, las hojas en movimiento disparan la demanda de datos del compresor; si el techo VBR es demasiado restrictivo, toda la escena se convertirá en un mosaico borroso justo cuando necesitas identificar una matrícula o un rostro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se pixela mi cámara 4K cuando alguien pasa rápido?",
+      "answer": "Suele ocurrir por tener un bitrate máximo demasiado bajo (por ejemplo 2,048 kbps en una cámara 4K) o por usar CBR insuficiente. Sube el bitrate máximo a 6,144–8,192 kbps en H.265 o cambia a VBR con calidad Alta para que disponga de margen en escenas rápidas."
+    },
+    {
+      "question": "¿Qué nivel de calidad elegir dentro de VBR (Baja, Media, Alta)?",
+      "answer": "La opción recomendada es Media o Alta (nivel 4 sobre 6 en Hikvision/Dahua). El nivel Más Alto dispara el consumo casi al nivel de CBR sin aportar detalle útil, mientras que el nivel Bajo suaviza demasiado los rostros."
+    },
+    {
+      "question": "¿El bitrate afecta a los datos que gasto viendo la cámara en el móvil?",
+      "answer": "Sí, pero solo si ves el flujo principal (Main Stream / HD). Si cambias la vista de la app al modo fluido o SD (Substream), la cámara te enviará un flujo secundario de apenas 300–500 kbps sin afectar a la calidad con la que graba en el disco duro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

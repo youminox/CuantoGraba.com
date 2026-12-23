@@ -1,0 +1,140 @@
+{
+  "id": 134,
+  "slug": "carga-trabajo-anual-180tb-550tb-mtbf-discos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Qué Significa Carga de Trabajo Anual (180 TB vs 550 TB/Año) y MTBF",
+  "metaDescription": "Cómo calcular cuántos terabytes escriben al año tus cámaras 4K para saber si basta un disco estándar 24/7 o necesitas gama Pro/AI.",
+  "primaryKeyword": "carga trabajo anual 180tb 550tb discos vigilancia",
+  "secondaryKeywords": [
+    "carga trabajo anual 180tb 550tb discos vigilancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Workload Rate: 180 TB vs 360 TB vs 550 TB/año",
+    "storageSpec": "MTBF: 1 millón a 2,5 millones de horas",
+    "connectivitySpec": "NVR/DVR 24/7 · Tecnología CMR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La carga de trabajo anual (Workload Rate Limit) indica cuántos terabytes puede escribir y leer un disco duro al año manteniendo su fiabilidad de fábrica: 180 TB/año en gamas domésticas 24/7 y hasta 550 TB/año en modelos Pro o AI. El MTBF (1 a 2,5 millones de horas) mide el tiempo medio estadístico entre fallos en condiciones de uso continuado.",
+  "sections": [
+    {
+      "id": "que-es-workload-rate-limit",
+      "heading": "Qué es la Carga de Trabajo Anual (Workload Rate Limit) en discos NVR",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas un disco duro doméstico de ordenador frente a unidades diseñadas para videovigilancia como WD Purple o Seagate SkyHawk, aparece un dato técnico decisivo en la ficha: la tasa de carga de trabajo anual (Workload Rate Limit), expresada en terabytes por año (TB/año). Un disco de escritorio corriente suele limitarse a apenas 55 TB/año porque está pensado para trabajar ocho horas diarias con pausas frecuentes.",
+        "En cambio, un grabador NVR o DVR escribe flujos de vídeo sin descanso las 24 horas del día, los 365 días del año. Los discos específicos de videovigilancia estándar están certificados para soportar 180 TB/año, mientras que sus versiones superiores (WD Purple Pro o Seagate SkyHawk AI) escalan hasta los 550 TB/año gracias a motores mejor refrigerados, sensores de vibración rotacional y tolerancias mecánicas preparadas para bahías múltiples."
+      ],
+      "bullets": [
+        "<strong>Disco de PC estándar (~55 TB/año):</strong> se degrada rápido y pierde garantía si se somete a escritura continua 24/7.",
+        "<strong>Vigilancia estándar (180 TB/año):</strong> diseñado para 1 a 8 bahías y sistemas domésticos o de pequeños comercios.",
+        "<strong>Vigilancia Pro / AI (550 TB/año):</strong> pensado para grabadores de 16 a 64 canales 4K con analítica de IA simultánea."
+      ]
+    },
+    {
+      "id": "como-calcular-terabytes-anuales-camaras",
+      "heading": "Cómo calcular cuántos TB al año escriben realmente tus cámaras",
+      "level": 2,
+      "paragraphs": [
+        "Calcular tu carga de trabajo anual real es muy sencillo con una fórmula directa. Toma el bitrate combinado de todas tus cámaras en megabits por segundo (Mbps), divídelo entre 8 para pasarlo a megabytes por segundo (MB/s), multiplícalo por 86.400 segundos al día y por 365 días. De forma abreviada: 1 Mbps continuo durante todo un año escribe aproximadamente 3,94 TB.",
+        "Así, un sistema doméstico con cuatro cámaras 2K a 3 Mbps cada una (12 Mbps totales) genera unos 47 TB al año, quedando muy holgado dentro del límite de 180 TB/año de un disco estándar. En cambio, un sistema con dieciséis cámaras 4K grabando a 6 Mbps cada una (96 Mbps totales) escribe casi 380 TB anuales, superando por completo un disco de 180 TB/año y exigiendo obligatoriamente una unidad Pro de 550 TB/año. Puedes comprobar tus cifras exactas en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ],
+      "table": {
+        "caption": "Terabytes escritos al año según número de cámaras y bitrate continuo 24/7",
+        "headers": [
+          "Configuración del sistema",
+          "Bitrate total",
+          "Escritura anual (TB/año)",
+          "Gama de disco recomendada"
+        ],
+        "rows": [
+          [
+            "4 cámaras 2K (3 Mbps c/u)",
+            "12 Mbps",
+            "~47 TB/año",
+            "Estándar 24/7 (180 TB/año)"
+          ],
+          [
+            "8 cámaras 4K (4 Mbps c/u)",
+            "32 Mbps",
+            "~126 TB/año",
+            "Estándar 24/7 (180 TB/año)"
+          ],
+          [
+            "12 cámaras 4K (5 Mbps c/u)",
+            "60 Mbps",
+            "~236 TB/año",
+            "Gama Pro / AI (550 TB/año)"
+          ],
+          [
+            "16 cámaras 4K (6 Mbps c/u)",
+            "96 Mbps",
+            "~378 TB/año",
+            "Gama Pro / AI (550 TB/año)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-significa-mtbf-realmente",
+      "heading": "Qué significa el MTBF (1 millón vs 2,5 millones de horas)",
+      "level": 2,
+      "paragraphs": [
+        "El MTBF (Mean Time Between Failures o tiempo medio entre fallos) suele generar confusión porque nadie va a tener un disco encendido un millón de horas (más de 114 años). Este parámetro es una métrica estadística obtenida en laboratorio al probar miles de unidades a la vez durante meses para estimar la tasa de fallos anuales (AFR).",
+        "Un MTBF de 1.000.000 de horas equivale a una tasa de fallo anual teórica cercana al 0,88%, mientras que un disco con MTBF de 2.000.000 o 2.500.000 de horas (habitual en las series WD Purple Pro y SkyHawk AI) reduce esa probabilidad estadística por debajo del 0,44% y suele acompañarse de 5 años de garantía frente a los 3 años de las gamas básicas. Para elegir el modelo concreto que mejor encaja en tu grabador, consulta nuestra comparativa de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Además de la carga anual y el MTBF, comprueba siempre que el disco utilice grabación magnética convencional (CMR). Los discos SMR se colapsan al sobrescribir bucles de vídeo 24/7, provocando saltos y pérdida de fotogramas."
+      }
+    },
+    {
+      "id": "diferencias-practicas-180tb-vs-550tb",
+      "heading": "Cuándo basta un disco de 180 TB/año y cuándo invertir en 550 TB/año",
+      "level": 2,
+      "paragraphs": [
+        "En el 90% de hogares, chalets y pequeños locales con grabadores de 4 u 8 canales, un disco estándar de 180 TB/año como el WD Purple clásico o el Seagate SkyHawk estándar cumple sobradamente y ofrece menor nivel sonoro y menor consumo eléctrico. Puedes ver sus diferencias cara a cara en nuestro análisis <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>.",
+        "Solo merece la pena pagar el sobrecoste de una unidad de 550 TB/año si superas los 150 TB de escritura anual, si instalas el disco en un NVR de 16 o 32 canales con varios discos girando juntos (donde los sensores RV de vibración evitan fallos en cadena), o si tu grabador ejecuta analítica pesada de reconocimiento facial y metadatos sobre muchos flujos simultáneos. Recuerda también revisar la <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">diferencia entre tecnología CMR y SMR</a> y calcular cuántos días de retención necesitas en nuestra guía sobre <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1TB a 8TB</a>."
+      ],
+      "bullets": [
+        "<strong>Elige 180 TB/año:</strong> si tienes entre 1 y 8 cámaras domésticas y buscas el mejor equilibrio precio-silencio.",
+        "<strong>Elige 550 TB/año:</strong> si manejas más de 10 cámaras 4K continuas, RAID multicapa o entornos comerciales exigentes.",
+        "<strong>Revisa la temperatura:</strong> mantener el disco por debajo de 45 °C alarga su vida útil mucho más que cualquier cifra teórica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se rompe automáticamente el disco si supero los 180 TB escritos en un año?",
+      "answer": "No deja de funcionar al llegar a esa cifra, pero sí aumentas el desgaste mecánico y el riesgo de sectores defectuosos. Además, los fabricantes pueden revisar los contadores S.M.A.R.T. si tramitas una garantía por fallo prematuro."
+    },
+    {
+      "question": "¿La lectura de grabaciones cuenta dentro de la carga de trabajo anual?",
+      "answer": "Sí. El Workload Rate Limit suma tanto los terabytes escritos por las cámaras como los terabytes leídos cuando reproduces vídeos desde el móvil, exportas clips o el NVR analiza fotogramas."
+    },
+    {
+      "question": "¿Un disco de 550 TB/año hace más ruido que uno de 180 TB/año?",
+      "answer": "Generalmente sí. Los discos Pro y AI suelen girar a 7.200 RPM (frente a 5.400 RPM en muchos modelos básicos) y usan rellenos de helio o actuadores más rápidos, generando algo más de vibración y temperatura en grabadores domésticos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

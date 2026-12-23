@@ -1,0 +1,138 @@
+{
+  "id": 138,
+  "slug": "consumo-electrico-sistema-nvr-poe-4-8-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Consumo Eléctrico Real de un Kit NVR PoE de 4 u 8 Cámaras 24/7",
+  "metaDescription": "Desglose en vatios del grabador, disco WD Purple y cámaras de día y con infrarrojos de noche, traducido a coste mensual en factura.",
+  "primaryKeyword": "consumo electrico kit nvr poe 4 8 camaras mes",
+  "secondaryKeywords": [
+    "consumo electrico kit nvr poe 4 8 camaras mes guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Kit 4 cámaras: ~28–36W · Kit 8 cámaras: ~45–60W",
+    "storageSpec": "Disco NVR 3,5\": ~4–6W continuos",
+    "connectivitySpec": "PoE 802.3af/at · Coste ~3 a 7 € / mes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un kit NVR PoE de 4 cámaras consume entre 28 y 36 vatios de media (unos 21 a 26 kWh al mes), mientras que un sistema de 8 cámaras ronda los 48 a 60 vatios (35 a 44 kWh al mes). Con un precio medio de la electricidad de 0,15 €/kWh, mantener la videovigilancia 24/7 cuesta entre 3,50 € y 6,60 € mensuales.",
+  "sections": [
+    {
+      "id": "desglose-vatios-nvr-disco-camaras",
+      "heading": "Desglose en vatios: qué consume el NVR, el disco duro y cada cámara",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas temen instalar un sistema cableado 24/7 pensando que disparará la factura de la luz como un ordenador de sobremesa antiguo. La realidad es muy distinta: los grabadores NVR actuales utilizan procesadores ARM de bajo consumo optimizados únicamente para decodificar y escribir vídeo, sin tarjetas gráficas ni fuentes sobredimensionadas.",
+        "Un grabador NVR de 8 canales en reposo (sin disco) consume apenas entre 6 y 9 vatios. A eso hay que sumar el disco duro de vigilancia de 3,5 pulgadas (como un WD Purple o Seagate SkyHawk), que añade unos 4,5 a 6 vatios de forma constante mientras gira. Por último, cada cámara PoE fija consume alrededor de 3,5 a 4,5 vatios durante el día, subiendo a 6-8 vatios por la noche cuando enciende sus LEDs infrarrojos. Si usas un switch externo en lugar de NVR con PoE integrado, revisa también las especificaciones de <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switches PoE silenciosos para cámaras IP</a>."
+      ],
+      "bullets": [
+        "<strong>NVR base (sin HDD):</strong> 6–9 W continuos.",
+        "<strong>Disco duro 3,5\" 5400 RPM:</strong> 4,5–5,5 W en escritura continua (los modelos de 7200 RPM Pro suben a ~7–8 W).",
+        "<strong>Cámara PoE fija (bala/domo):</strong> ~4 W de día / ~7 W de noche con IR encendidos.",
+        "<strong>Cámara PTZ motorizada o con foco LED:</strong> hasta 12–18 W en picos de movimiento o foco encendido."
+      ]
+    },
+    {
+      "id": "tabla-consumo-mensual-coste-factura",
+      "heading": "Cuánto cuesta al mes en la factura de la luz (4 vs 8 cámaras)",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el gasto mensual exacto multiplicamos la potencia media ponderada (12 horas de día sin IR y 12 horas de noche con IR) por 720 horas al mes y lo dividimos entre 1.000 para obtener los kilovatios-hora (kWh). Como referencia práctica, cada vatio encendido las 24 horas del día equivale a 0,72 kWh mensuales.",
+        "Incluso en sistemas completos de 8 cámaras grabando de forma ininterrumpida durante todo el mes, el impacto en la factura eléctrica suele ser inferior al de mantener un router antiguo o un decodificador de televisión encendido. Si además quieres proteger ese consumo frente a cortes de luz intencionados, puedes calcular la batería de respaldo necesaria en nuestra guía para <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">calcular la autonomía de un SAI/UPS para router y NVR</a>."
+      ],
+      "table": {
+        "caption": "Consumo eléctrico medio y coste mensual estimado (tarifa referencia 0,15 €/kWh)",
+        "headers": [
+          "Configuración 24/7",
+          "Consumo día / noche",
+          "Media 24h (incl. pérdidas fuente)",
+          "Energía al mes (kWh)",
+          "Coste mensual aprox."
+        ],
+        "rows": [
+          [
+            "NVR + 1 HDD + 4 cámaras fijas",
+            "~28 W / ~38 W",
+            "~33 W",
+            "~23,8 kWh",
+            "~3,55 € / mes"
+          ],
+          [
+            "NVR + 1 HDD + 8 cámaras fijas",
+            "~44 W / ~64 W",
+            "~54 W",
+            "~38,9 kWh",
+            "~5,85 € / mes"
+          ],
+          [
+            "NVR + 2 HDD + 8 cámaras (2 PTZ)",
+            "~55 W / ~82 W",
+            "~68 W",
+            "~49,0 kWh",
+            "~7,35 € / mes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-dia-noche-focos-led",
+      "heading": "Por qué sube el consumo por la noche: infrarrojos vs focos blancos",
+      "level": 2,
+      "paragraphs": [
+        "El mayor cambio de consumo dentro de un sistema PoE ocurre al caer el sol. Cuando el sensor crepuscular activa los diodos infrarrojos de 850 nm, cada cámara duplica prácticamente su demanda eléctrica respecto a las horas de luz solar. Si tienes cámaras con focos LED blancos de visión nocturna en color encendidos toda la noche de forma permanente, ese pico se mantiene fijo en lugar de activarse solo ante movimiento.",
+        "También es fundamental dimensionar correctamente el presupuesto total de potencia (PoE Budget) del grabador o switch para que no se reinicien las cámaras a medianoche cuando todas encienden los infrarrojos a la vez. Te explicamos cómo evitarlo en nuestro artículo técnico sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE Budget</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Configura las cámaras con foco blanco LED para que iluminen únicamente al detectar personas o vehículos, manteniendo visión nocturna infrarroja o Starlight el resto de la noche. Ahorrarás electricidad, reducirás la atracción de insectos hacia la lente y alargarás la vida útil de los LEDs."
+      }
+    },
+    {
+      "id": "como-reducir-consumo-proteger-corte-luz",
+      "heading": "Cómo optimizar el gasto y mantener el sistema vivo si salta la luz",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el consumo de 30 a 60 vatios es muy moderado, puedes afinarlo todavía más eligiendo discos duros de 5.400 RPM (consumen unos 2-3W menos que los de 7.200 RPM y generan menos calor), desactivando salidas HDMI si no hay ningún monitor conectado y evitando tener focos disuasorios encendidos sin necesidad.",
+        "Lo más importante desde el punto de vista de la seguridad es recordar que ese consumo tan bajo juega totalmente a tu favor ante un apagón: con un SAI doméstico económico de 600VA a 900VA puedes mantener funcionando el router, el NVR y cuatro u ocho cámaras PoE entre 30 y 90 minutos tras un corte eléctrico. Consulta qué modelos recomendamos en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS y switches PoE para cámaras sin luz</a> y estima también tu espacio en disco con la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "bullets": [
+        "<strong>Discos de bajas revoluciones:</strong> un WD Purple o SkyHawk de 5.400 RPM reduce tanto los vatios consumidos como la temperatura interna del grabador.",
+        "<strong>Cableado corto y de calidad:</strong> utiliza cable de cobre puro (100% cobre, nunca CCA de aluminio bañado) para evitar pérdidas de voltaje y calentamiento innecesario en tiradas PoE largas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Consume menos un sistema NVR con 4 cámaras que 4 cámaras Wi-Fi enchufadas por separado?",
+      "answer": "El consumo es muy similar, aunque el kit PoE suele ser ligeramente más eficiente porque centraliza la conversión eléctrica en una única fuente de alimentación de calidad, evitando las pérdidas de cuatro transformadores individuales de 5V o 12V."
+    },
+    {
+      "question": "¿Consume menos electricidad el NVR si grabo solo por detección de movimiento en lugar de 24/7?",
+      "answer": "La diferencia es mínima (apenas 1 o 2 vatios menos en el disco duro). Las cámaras siguen procesando vídeo en tiempo real para detectar movimiento y el disco suele mantenerse girando para responder al instante."
+    },
+    {
+      "question": "¿Cuántos vatios necesita un SAI para aguantar 1 hora con un NVR de 4 cámaras?",
+      "answer": "Dado que el sistema consume unos 33W de media (unos 45W junto al router de fibra), un SAI estándar de 600VA/360W con una batería de 12V 7Ah o 9Ah suele ofrecer entre 45 y 75 minutos de respaldo real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

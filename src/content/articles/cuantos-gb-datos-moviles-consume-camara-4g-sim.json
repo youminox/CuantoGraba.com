@@ -1,0 +1,148 @@
+{
+  "id": 96,
+  "slug": "cuantos-gb-datos-moviles-consume-camara-4g-sim",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cuántos GB de Datos Móviles Consume al Mes una Cámara 4G SIM",
+  "metaDescription": "Cálculo realista en MB/día y GB/mes en reposo, notificaciones push, streaming 1080p vs 4K y descarga de clips en fincas sin Wi-Fi.",
+  "primaryKeyword": "cuantos datos moviles consume camara seguridad 4g",
+  "secondaryKeywords": [
+    "cuantos datos moviles consume camara seguridad 4g guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "4G LTE SIM · Sin Wi-Fi",
+    "storageSpec": "1 GB a 15 GB/mes típicos",
+    "connectivitySpec": "Reposo vs Directo 1080p/2K/4K"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1031,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara de seguridad 4G con tarjeta SIM que graba en su microSD local consume entre 1 y 3 GB de datos móviles al mes en un uso normal (reposo en la red, notificaciones push y unos minutos diarios viendo el directo en el móvil). Sin embargo, si ves el vídeo en directo en 2K/4K durante 20 minutos cada día, el consumo puede dispararse por encima de 15 a 30 GB mensuales.",
+  "sections": [
+    {
+      "id": "mito-grabacion-vs-visualizacion",
+      "heading": "El error clave: la cámara 4G no gasta datos mientras graba en microSD",
+      "level": 2,
+      "paragraphs": [
+        "La primera duda al instalar una cámara 4G en una finca, caseta de aperos o nave sin internet es pensar que gastará cientos de gigabytes al mes por estar vigilando las 24 horas. En realidad, las cámaras 4G graban los clips de detección directamente en su tarjeta microSD interna, sin enviar vídeo por la red móvil mientras nadie está mirando.",
+        "Mientras la cámara está en espera (standby) manteniendo el enlace con la antena 4G para responder cuando abras la app, apenas intercambia paquetes de control (keep-alive) que suponen entre 5 y 15 MB diarios (menos de 500 MB al mes). El gasto real de tu tarifa SIM se produce únicamente en tres momentos: al enviar notificaciones con foto en miniatura, al abrir el vídeo en directo y al descargar clips desde la microSD hacia tu teléfono."
+      ]
+    },
+    {
+      "id": "tabla-consumo-mensual-4g",
+      "heading": "Consumo realista en MB/día y GB/mes según tu hábito de uso",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular qué tarifa prepago o multiSIM contratar, debes fijarte en la resolución a la que reproduces el vídeo en el móvil (Flujo principal HD/2K/4K frente al modo fluido SD) y cuántos minutos al mes te conectas. La tabla inferior refleja consumos reales medidos en cámaras 4G LTE estándar."
+      ],
+      "table": {
+        "caption": "Consumo mensual estimado de datos móviles en una cámara 4G SIM",
+        "headers": [
+          "Escenario de uso mensual",
+          "Calidad de visualización",
+          "Consumo por minuto (directo)",
+          "Total aproximado al mes"
+        ],
+        "rows": [
+          [
+            "Solo reposo + 10 alertas/día",
+            "Miniaturas push (sin abrir vídeo)",
+            "—",
+            "0.4 – 0.8 GB / mes"
+          ],
+          [
+            "Uso ligero (2 min/día en directo)",
+            "Modo Fluido / SD (480p)",
+            "~3 – 4 MB/min",
+            "0.8 – 1.2 GB / mes"
+          ],
+          [
+            "Uso medio (5 min/día en directo)",
+            "Full HD 1080p (1.5 Mbps)",
+            "~11 MB/min",
+            "2.2 – 3.0 GB / mes"
+          ],
+          [
+            "Uso medio (5 min/día en directo)",
+            "2K / 4K UHD (3–4 Mbps)",
+            "~25 – 30 MB/min",
+            "4.5 – 6.0 GB / mes"
+          ],
+          [
+            "Uso intensivo (20 min/día en directo)",
+            "2K / 4K UHD",
+            "~25 – 30 MB/min",
+            "16 – 20 GB / mes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "subida-nube-vs-grabacion-local",
+      "heading": "Cuidado con la grabación en la nube en cámaras 4G",
+      "level": 2,
+      "paragraphs": [
+        "Todo lo anterior aplica cuando guardas las grabaciones en tarjeta microSD. Si activas un plan de almacenamiento en la nube en una cámara 4G ubicada en un camino con paso frecuente de coches o animales, cada evento grabado se subirá por datos móviles en alta definición. Cincuenta clips diarios de 20 segundos en 2K pueden devorar entre 8 y 12 GB extra al mes sin que abras la aplicación ni una sola vez.",
+        "Por eso, en cámaras remotas de fincas o parcelas conviene desactivar siempre la subida automática a la nube y dejar el almacenamiento exclusivamente en tarjeta microSD local. Puedes elegir modelos preparados para ello en nuestras guías de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a> y <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de insertar la tarjeta SIM en la cámara 4G, métela en un teléfono móvil y desactiva el código PIN de la tarjeta. La inmensa mayoría de cámaras 4G no pueden desbloquear el PIN al arrancar y se quedarán sin conexión aunque tengan cobertura."
+      }
+    },
+    {
+      "id": "ahorrar-datos-y-bateria-solar",
+      "heading": "Cómo ahorrar datos móviles y batería solar al mismo tiempo",
+      "level": 2,
+      "paragraphs": [
+        "El consumo de datos 4G está directamente ligado al consumo de batería. Cada vez que abres la transmisión en directo en 4K, el módem LTE trabaja a máxima potencia y vacía la batería mucho más rápido que el modo reposo. Configurar la app para abrir el directo por defecto en calidad Fluida (SD) y subir a 2K/4K solo cuando necesites ampliar un detalle te ahorra hasta un 70% de megabytes y alarga la autonomía en días nublados.",
+        "Si tu instalación funciona con batería y placa solar, te recomendamos revisar <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a> y <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a>. También puedes calcular el tamaño óptimo de tu tarjeta microSD en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "bullets": [
+        "<strong>Ajusta las zonas de detección PIR:</strong> Evita que ramas o la carretera disparen cientos de alertas push diarias.",
+        "<strong>Tarifa recomendada:</strong> Una SIM de 5 GB a 10 GB mensuales cubre con margen el 90% de las instalaciones domésticas y rurales."
+      ]
+    },
+    {
+      "id": "que-tarifa-sim-elegir",
+      "heading": "Qué tipo de tarjeta SIM conviene contratar (prepago vs multiSIM)",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica tienes dos caminos económicos: pedir una tarjeta MultiSIM asociada a tu tarifa móvil principal (compartiendo tus gigabytes existentes por unos 3–5 € al mes) o contratar una línea prepago básica de datos de 5 a 10 GB mensuales sin permanencia.",
+        "Comprueba antes en la ficha de la cámara que sea compatible con las bandas 4G LTE de tu país (en Europa es clave la banda B20 de 800 MHz para tener buena cobertura en zonas rurales) y que el operador permita el uso de la SIM en dispositivos IoT o routers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cámara 4G funciona con cualquier tarjeta SIM de teléfono?",
+      "answer": "Sí, funciona con tarjetas Nano SIM de casi cualquier operador siempre que tengan datos activos y hayas desactivado previamente el código PIN desde un teléfono móvil."
+    },
+    {
+      "question": "¿Cuántos GB necesito al mes si apenas miro la cámara?",
+      "answer": "Si solo miras la cámara 2 o 3 minutos cada par de días para comprobar la finca y recibes pocas alertas, con una tarifa económica de 2 a 5 GB al mes tendrás más que suficiente."
+    },
+    {
+      "question": "¿Qué ocurre si se acaban los datos de la tarjeta SIM?",
+      "answer": "La cámara perderá la conexión remota y dejará de enviarte notificaciones al móvil hasta que se renueve el bono o recargues saldo, pero seguirá detectando movimiento y grabando los vídeos localmente en su tarjeta microSD sin interrupción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

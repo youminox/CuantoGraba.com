@@ -1,0 +1,142 @@
+{
+  "id": 250,
+  "slug": "autonomias-mini-ups-router-fibra-ont-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Conectar ONT, Router de Fibra y Cámara al Mismo Mini UPS",
+  "metaDescription": "Comprobación de polaridad, amperaje total (2A/3A), conectores DC 5.5x2.1 mm y cables divisores Y para mantener alertas en vivo sin luz.",
+  "primaryKeyword": "conectar ont router camaras mismo mini ups",
+  "secondaryKeywords": [
+    "conectar ont router camaras mismo mini ups guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Mini UPS 12V DC · Salidas múltiples",
+    "storageSpec": "Autonomía: 4 a 8 horas sin luz",
+    "connectivitySpec": "Conectores DC 5.5x2.1 mm · Polaridad +"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar una ONT, un router de fibra y una cámara Wi-Fi al mismo Mini UPS de corriente continua (DC), verifica primero que los tres funcionen a 12V y suma sus amperios reales en consumo (generalmente entre 1,5 A y 2,5 A en total) para no superar el límite de 2A/3A del Mini UPS. Utiliza el cable divisor en 'Y' de 5,5x2,1 mm incluido respetando siempre la polaridad positiva central (+).",
+  "sections": [
+    {
+      "id": "por-que-usar-mini-ups-dc-en-lugar-sai-230v",
+      "heading": "Por qué un Mini UPS de 12V DC dura el triple que un SAI tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Si conectas tu router de fibra y una cámara Wi-Fi a un SAI/UPS de oficina convencional de 230V AC, la batería interna de plomo pierde hasta un 40% de su energía simplemente en convertir los 12V de la batería a 230V alternos, para que luego el transformador del router vuelva a bajarlos a 12V continuos.",
+        "Un Mini UPS específico para routers (con celdas de litio de 10.000 a 20.000 mAh) alimenta directamente en corriente continua de 12V o 9V sin pérdidas por inversión. Es compacto, totalmente silencioso y permite mantener tu internet y tus alertas en vivo en el móvil durante 4 a 8 horas tras un corte eléctrico. Si además alimentas un grabador NVR completo o varios switches, revisa nuestra guía de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS para switches PoE y cámaras</a>."
+      ],
+      "bullets": [
+        "<strong>Cero microcortes:</strong> al ir en línea DC, la conmutación a batería es instantánea (0 ms) y ni el router ni la cámara se reinician cuando salta el diferencial.",
+        "<strong>Comprueba si tienes router neutro o todo-en-uno:</strong> los routers Livebox o HGU modernos integran ONT y router en un solo aparato de 12V; si tienes caja ONT separada, necesitarás alimentar ambos."
+      ]
+    },
+    {
+      "id": "comprobar-voltaje-amperaje-y-polaridad",
+      "heading": "Paso 1: Comprobar voltaje, amperaje total y polaridad antes de enchufar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de conectar nada al Mini UPS, mira la etiqueta trasera de tu ONT, de tu router de fibra y del transformador de tu cámara de seguridad. La gran mayoría de routers de fibra en España (Movistar HGU, Digi, Orange, Vodafone) y cámaras Wi-Fi de exterior funcionan a <strong>12V DC</strong> con polaridad positiva en el pin central (+). Sin embargo, algunas cámaras interiores económicas funcionan a 5V (USB) o 9V DC.",
+        "Nunca conectes un dispositivo de 5V o 9V a la salida de 12V del Mini UPS o quemarás su placa al instante. Si tu cámara interior usa USB de 5V (como una Tapo C210 o Xiaomi C500 Pro), conéctala al puerto USB-A de 5V del Mini UPS y deja los puertos de 12V DC exclusivamente para la ONT y el router."
+      ],
+      "table": {
+        "caption": "Consumo real típico y autonomía estimada con un Mini UPS de 10.400 mAh (38,5 Wh)",
+        "headers": [
+          "Equipo conectado",
+          "Voltaje típico",
+          "Consumo real medio",
+          "Autonomía aprox. en 10.400 mAh"
+        ],
+        "rows": [
+          [
+            "Solo Router HGU (ONT+Wi-Fi)",
+            "12V DC",
+            "8W – 12W (0,7–1,0 A)",
+            "3 a 4,5 horas"
+          ],
+          [
+            "ONT separada + Router neutro",
+            "12V + 12V DC",
+            "12W – 16W (1,0–1,3 A)",
+            "2,5 a 3 horas"
+          ],
+          [
+            "Router HGU + 1 Cámara Wi-Fi 12V",
+            "12V + 12V DC",
+            "13W – 18W (1,1–1,5 A)",
+            "2 a 2,8 horas"
+          ],
+          [
+            "Router HGU + 1 Cámara USB 5V",
+            "12V DC + 5V USB",
+            "12W – 16W totales",
+            "2,5 a 3 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conectores-dc-y-cables-divisores-y",
+      "heading": "Paso 2: Conectores DC 5.5x2.1 mm y uso correcto del cable divisor en 'Y'",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los Mini UPS del mercado incluyen un cable divisor en 'Y' (1 macho a 2 machos) con medida estándar <strong>DC 5.5 x 2.1 mm</strong>. Este cable permite alimentar tanto la ONT como el router desde una única salida de 12V del Mini UPS, siempre que la suma de consumo de ambos equipos no supere el amperaje máximo de esa salida (normalmente 2A o 3A).",
+        "Ten en cuenta una trampa frecuente: aunque la etiqueta del cargador de tu router diga '12V 2.5A', en realidad el router suele consumir entre 0,7A y 1A reales (el resto es margen de seguridad). Aun así, si vas a conectar ONT + Router + Cámara en la misma línea de 12V, elige un Mini UPS que entregue al menos 3A (36W) en su salida de 12V, o que tenga dos salidas independientes de 12V. Para calcular con precisión los vatios-hora que necesitas, utiliza nuestra guía de <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cálculo de autonomía de SAI/UPS</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Algunos routers de fibra recientes utilizan un conector DC ligeramente más fino (5.5x2.5 mm) o más grueso que el estándar 5.5x2.1 mm. Los buenos Mini UPS incluyen un juego de boquillas adaptadoras; comprueba que el conector entra firme y no baila para evitar reinicios."
+      }
+    },
+    {
+      "id": "mantener-alertas-y-camaras-poe-sin-luz",
+      "heading": "Qué ocurre con el almacenamiento y las alertas cuando se va la luz",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el router y la ONT encendidos con un Mini UPS solo sirve si la propia cámara también sigue con energía. Si usas cámaras de batería o solares, seguirán enviando alertas al móvil en tiempo real gracias al router respaldado. Si usas cámaras cableadas PoE conectadas a un <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE silencioso</a>, recuerda que un Mini UPS pequeño de 12V no sirve para alimentar un switch PoE de 48V-54V.",
+        "En instalaciones PoE completas debes dimensionar un SAI de 230V adecuado al consumo total del switch y grabador, tal como explicamos en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE budget</a>. Por último, verifica una vez al año que tu Mini UPS sigue manteniendo la carga desenchufándolo de la pared durante 10 minutos para comprobar que la batería no se ha degradado y colócalo en un lugar fresco lejos del calor directo del router."
+      ]
+    },
+    {
+      "id": "instalacion-limpia-y-carga-automatica",
+      "heading": "Instalación permanente y mantenimiento del Mini UPS en el cuadro de fibra",
+      "level": 2,
+      "paragraphs": [
+        "El Mini UPS se queda conectado de forma permanente entre la toma de corriente de la pared y tus dispositivos, cargando sus baterías internas mientras hay electricidad y conmutando sin cortes cuando salta la luz. Colócalo siempre en un lugar aireado del mueble o cuadro de comunicaciones para disipar el calor de la carga continua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos routers o una cámara de 9V en la salida de 12V del Mini UPS?",
+      "answer": "No conectes nunca un aparato de 9V o 5V en una salida de 12V porque lo dañarás. Muchos Mini UPS traen un selector físico de 9V/12V o salidas separadas de 5V USB, 9V y 12V para mezclar dispositivos con seguridad."
+    },
+    {
+      "question": "¿El router de fibra sigue teniendo internet si se va la luz en todo mi edificio o barrio?",
+      "answer": "En el 90% de los casos sí, porque las centrales de fibra óptica (OLT) de las operadoras tienen sus propios sistemas de baterías y generadores. Mientras tu ONT y tu router tengan energía en casa con el Mini UPS, tendrás internet."
+    },
+    {
+      "question": "¿Cuánto dura la batería interna de un Mini UPS antes de tener que cambiarlo?",
+      "answer": "Las baterías de litio 18650 de un Mini UPS suelen durar entre 3 y 5 años en funcionamiento continuo en interiores frescos (menos de 30 °C), perdiendo algo de autonomía máxima a partir del tercer año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

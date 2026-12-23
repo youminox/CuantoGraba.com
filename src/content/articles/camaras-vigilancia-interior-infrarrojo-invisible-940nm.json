@@ -1,0 +1,257 @@
+{
+  "id": 265,
+  "slug": "camaras-vigilancia-interior-infrarrojo-invisible-940nm",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-interior",
+  "title": "Mejores Cámaras con Infrarrojo Invisible 940 nm (Sin Luz Roja)",
+  "metaDescription": "Cámaras de interior con LEDs nocturnos de 940 nm totalmente invisibles al ojo humano, ideales para dormitorios de bebés y vigilancia discreta nocturna.",
+  "primaryKeyword": "camaras vigilancia interior infrarrojo invisible 940nm",
+  "secondaryKeywords": [
+    "camaras vigilancia interior infrarrojo invisible 940nm amazon",
+    "camaras vigilancia interior infrarrojo invisible 940nm espana",
+    "tp-link tapo c225 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C225",
+    "TP-Link Tapo C120",
+    "Xiaomi Smart Camera C500 Pro",
+    "Aqara Camera Hub G3"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K QHD a 3K · LEDs IR 940 nm invisibles",
+    "storageSpec": "microSD hasta 512 GB · Sin cuotas",
+    "connectivitySpec": "Wi-Fi 2.4/5 GHz · Obturador privacidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1951,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras con infrarrojo de 940 nm son las mejores para dormitorios de bebés y vigilancia interior discreta porque no emiten ningún brillo rojo visible en la oscuridad (al contrario que los LEDs de 850 nm). Destacan la TP-Link Tapo C225 por su obturador físico de privacidad y la Tapo C120 en formato compacto económico, junto a la Xiaomi C500 Pro y Aqara G3.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores cámaras de interior con infrarrojo invisible de 940 nm",
+    "headers": [
+      "Modelo",
+      "Resolución / IR",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo C225",
+        "2K QHD 4MP · 940 nm + 850 nm",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (IA completa gratis)",
+        "Dormitorios y bebés (obturador físico)"
+      ],
+      [
+        "TP-Link Tapo C120",
+        "2K QHD 4MP · 940 nm + 850 nm",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (IA gratuita)",
+        "Presupuesto ajustado y base magnética"
+      ],
+      [
+        "Xiaomi Smart Camera C500 Pro",
+        "3K 5MP · 940 nm + Cubierta física",
+        "microSD hasta 256 GB + NAS SMB",
+        "Sí (microSD sin pagos)",
+        "Máxima nitidez 3K en Xiaomi Home"
+      ],
+      [
+        "Aqara Camera Hub G3",
+        "2K 3MP · 940 nm + Hub Zigbee",
+        "microSD hasta 128 GB + HomeKit",
+        "Sí (Apple HomeKit / local)",
+        "Usuarios de Apple HomeKit y domótica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C225",
+      "badge": "🏆 Mejor Cámara 940 nm Global",
+      "bestFor": "Habitaciones de bebés, dormitorios y salones donde quieres cero luces rojas y privacidad física",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · Sensor Starlight F1.6",
+      "storageSpec": "microSD hasta 512 GB + RTSP / ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Giro 360° / 149°",
+      "priceRange": "49–65 € / $",
+      "keySpecs": [
+        "Doble modo IR seleccionable en la app: 940 nm (100% invisible) o 850 nm (mayor alcance)",
+        "Obturador físico motorizado que oculta la lente por completo cuando estás en casa",
+        "Detección gratuita de llanto de bebé, personas, mascotas, rotura de cristal y maullidos",
+        "Sensor Starlight F1.6 capaz de ver en color con luz tenue sin activar infrarrojos"
+      ],
+      "pros": [
+        "Permite elegir 940 nm invisibles para no despertar al bebé ni delatar la cámara",
+        "Tapa física real sobre el objetivo: tranquilidad psicológica total en dormitorios",
+        "IA local muy completa y gratuita sin suscripción Tapo Care"
+      ],
+      "cons": [
+        "En modo 940 nm el alcance nocturno efectivo baja de 10 m a unos 6–7 metros (sobrado en cuartos)",
+        "Solo opera en Wi-Fi de 2.4 GHz"
+      ],
+      "analysis": "La TP-Link Tapo C225 es la cámara más inteligente diseñada específicamente para convivir dentro de dormitorios y habitaciones infantiles. Resuelve dos molestias clásicas de golpe: por un lado, permite activar desde la app el modo infrarrojo invisible de 940 nm (eliminando esos dos puntitos rojos que asustan a los niños pequeños o molestan al dormir), y además combina una óptica Starlight F1.6 muy luminosa que aguanta en color con apenas una lamparita quitamiedos. Por otro lado, incorpora un obturador físico motorizado que esconde la lente dentro de la carcasa al pulsar un botón cuando estás en casa. Admite tarjetas microSD de hasta 512 GB (unos 18–22 días continuos en 2K) y mantiene soporte ONVIF/RTSP sin cuotas.",
+      "queryES": "TP-Link Tapo C225 camara vigilancia amazon",
+      "queryUS": "TP-Link Tapo C225 2K pan tilt security camera"
+    },
+    {
+      "name": "TP-Link Tapo C120",
+      "badge": "💶 Mejor Calidad-Precio Compacta",
+      "bestFor": "Estanterías, cunas o recibidores donde buscas 940 nm invisibles en cámara fija por menos de 35 €",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · Starlight F1.6",
+      "storageSpec": "microSD hasta 512 GB + RTSP / ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Cable USB-C · IP66",
+      "priceRange": "29–39 € / $",
+      "keySpecs": [
+        "Incluye infrarrojos invisibles de 940 nm seleccionables en la app",
+        "Base magnética articulada de tamaño diminuto (también apta para exterior IP66)",
+        "Detección gratuita de personas, mascotas, vehículos y llanto de bebé",
+        "Alimentación moderna por cable USB-C de 3 metros"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que las cámaras motorizadas 940 nm manteniendo 2K QHD",
+        "Base magnética comodísima para pegarla en cualquier estantería metálica o pared",
+        "Silencio absoluto al no tener motores de giro internos"
+      ],
+      "cons": [
+        "Es fija (no gira 360° desde el móvil)",
+        "No tiene tapa física motorizada para cubrir la lente"
+      ],
+      "analysis": "Si no necesitas que la cámara gire 360 grados y solo quieres enfocar una cuna, una puerta o un salón pequeño con total discreción nocturna, la TP-Link Tapo C120 es una ganga difícil de superar. Por alrededor de 30–35 euros hereda el sensor 2K QHD Starlight y los LEDs invisibles de 940 nm de su hermana mayor C225, todo en un cuerpo compacto con soporte magnético y cable USB-C. Al carecer de motores internos, es 100% silenciosa incluso cuando sigue movimiento en la habitación.",
+      "queryES": "TP-Link Tapo C120 camara 2K amazon",
+      "queryUS": "TP-Link Tapo C120 2K indoor outdoor camera"
+    },
+    {
+      "name": "Xiaomi Smart Camera C500 Pro",
+      "badge": "🔍 Mayor Nitidez 3K + Cubierta Física",
+      "bestFor": "Usuarios de Xiaomi Home que quieren resolución 3K (5MP), 940 nm y bloqueo físico de lente",
+      "resolutionSpec": "3K 5MP (2960×1666) · H.265 · HDR",
+      "storageSpec": "microSD hasta 256 GB + NAS SMB",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz · Giro 360°",
+      "priceRange": "55–69 € / $",
+      "keySpecs": [
+        "Sensor 3K de 5 megapíxeles con modo HDR para compensar ventanas luminosas",
+        "LEDs infrarrojos de 940 nm totalmente invisibles por la noche",
+        "Escudo físico motorizado que cubre la lente hacia arriba",
+        "Wi-Fi de doble banda 2.4 y 5 GHz y copia a NAS SMB"
+      ],
+      "pros": [
+        "Mayor resolución (3K) y soporte Wi-Fi 5 GHz frente a la Tapo C225",
+        "Compresión H.265 que ahorra espacio en la tarjeta microSD",
+        "Permite volcar copias de seguridad a un NAS local por protocolo SMB"
+      ],
+      "cons": [
+        "App Xiaomi Home algo más lenta al abrir el streaming que la app Tapo",
+        "Límite de microSD de 256 GB (frente a 512 GB de Tapo)"
+      ],
+      "analysis": "La Xiaomi Smart Camera C500 Pro eleva la apuesta en el ecosistema Xiaomi ofreciendo resolución 3K de 5 megapíxeles, Wi-Fi de doble banda y una pestaña física motorizada que tapa el objetivo cuando activas el modo privacidad. Sus infrarrojos de 940 nm son completamente invisibles en la oscuridad y su formato de compresión H.265 permite aprovechar muy bien tarjetas microSD de 128 GB o 256 GB (además de permitir volcado automático a un NAS doméstico).",
+      "queryES": "Xiaomi Smart Camera C500 Pro amazon",
+      "queryUS": "Xiaomi Smart Camera C500 Pro 3K"
+    },
+    {
+      "name": "Aqara Camera Hub G3",
+      "badge": "🍎 Mejor para Apple HomeKit y Domótica",
+      "bestFor": "Hogares con iPhone/iPad (HomeKit Secure Video) que también quieren un Hub Zigbee 3.0",
+      "resolutionSpec": "2K 3MP (2304×1296) · IR 940 nm",
+      "storageSpec": "microSD hasta 128 GB + iCloud HomeKit",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz · Hub Zigbee + IR",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Certificada oficialmente para Apple HomeKit Secure Video (cifrado en iCloud)",
+        "LEDs nocturnos de 940 nm invisibles y modo sueño con orejitas de silicona",
+        "Integra un Hub Zigbee 3.0 para sensores de puerta/temperatura y emisor IR para aire acondicionado",
+        "Reconocimiento local de gestos y rostros en el propio dispositivo"
+      ],
+      "pros": [
+        "La integración más sólida con Apple HomeKit del mercado sin puentes extra",
+        "Sustituye a un hub domótico Zigbee aparte",
+        "Wi-Fi de doble banda y USB-C"
+      ],
+      "cons": [
+        "Precio casi el doble que la Tapo C225 si no vas a usar HomeKit ni Zigbee",
+        "En modo HomeKit Secure Video la resolución máxima de grabación se limita a 1080p"
+      ],
+      "analysis": "Si tu hogar gira en torno a Apple HomeKit, la Aqara Camera Hub G3 es una joya técnica. No solo vigila la habitación en 2K con infrarrojos invisibles de 940 nm (y gira la lente hacia abajo escondiéndola con un simpático gesto de sueño), sino que además actúa como centralita Zigbee 3.0 para conectar sensores de puertas o termómetros y como mando universal infrarrojo para encender el televisor o el aire acondicionado.",
+      "queryES": "Aqara Camera Hub G3 amazon",
+      "queryUS": "Aqara Camera Hub G3 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-entre-850nm-y-940nm",
+      "heading": "850 nm vs 940 nm: por qué uno brilla en rojo y el otro es invisible",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano es capaz de percibir longitudes de onda de luz entre unos 380 nm y 750 nm. Los LEDs infrarrojos estándar de la mayoría de cámaras económicas trabajan en 850 nm: aunque la luz principal es infrarroja e invisible, su espectro residual roza el límite rojo visible, produciendo ese clásico anillo de puntitos rojos tenues cuando miras la cámara en la oscuridad.",
+        "Los LEDs de 940 nm se alejan lo suficiente del espectro visible como para ser 100% invisibles para personas y mascotas. A cambio, los sensores CMOS de las cámaras son menos sensibles a los 940 nm, por lo que su alcance efectivo suele reducirse entre un 30% y un 40% respecto a los 850 nm (de unos 10–12 metros pasan a 6–8 metros, distancia más que suficiente en cualquier habitación interior). Puedes comparar opciones generales en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> y <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ],
+      "bullets": [
+        "<strong>No olvides el LED de estado:</strong> De nada sirve tener infrarrojo de 940 nm si dejas encendido el LED frontal azul o verde de grabación; apágalo siempre en los ajustes de la app.",
+        "<strong>Ojo con los cristales:</strong> Aunque sean invisibles para ti, los LEDs de 940 nm siguen rebotando en ventanas cerradas; revisa <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">por qué una cámara detrás de un cristal se ve blanca de noche</a>."
+      ]
+    },
+    {
+      "id": "colocacion-y-calculo-de-grabacion",
+      "heading": "Dónde colocarla y cuánto espacio microSD necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Para aprovechar bien esos 6 a 8 metros de alcance de los LEDs de 940 nm en un dormitorio infantil o salón, coloca la cámara a una altura de 1,8 a 2,3 metros apuntando hacia la cuna o la puerta de acceso, evitando baldas profundas que provoquen rebote cercano. Tienes la guía exacta de ángulos en <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara de seguridad interior sin puntos ciegos</a>.",
+        "En cuanto al almacenamiento, todas las cámaras de esta guía funcionan sin cuotas mensuales usando tarjetas microSD High Endurance. Con 128 GB o 256 GB tendrás entre una y tres semanas de grabación continua 24/7 en 2K/3K o varios meses grabando solo eventos; calcula tu caso concreto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En modelos versátiles como la TP-Link Tapo C225 o C120, puedes cambiar entre 940 nm y 850 nm desde el menú de Visión Nocturna de la app en dos segundos. Usa 940 nm en dormitorios y 850 nm si la trasladas temporalmente a un garaje o pasillo largo."
+      }
+    },
+    {
+      "id": "starlight-color-nocturno-vs-infrarrojo-940nm",
+      "heading": "Sensores Starlight a color con luz tenue frente a 940 nm en oscuridad total",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras modernas con LEDs de 940 nm (como la Tapo C225 y la C120) combinan además sensores Starlight de gran apertura F1.6. Esto aporta una ventaja doble en habitaciones infantiles o salones: si dejas encendida una pequeña luz quitamiedos o entra algo de claridad de una farola por la persiana, la cámara ni siquiera necesita encender los infrarrojos y graba en color real con total discreción.",
+        "Cuando apagas por completo todas las luces y la estancia queda a cero lux reales, el sensor conmuta automáticamente al modo blanco y negro con LEDs de 940 nm sin emitir ningún destello rojo. Recuerda ajustar la sensibilidad del cambio Día/Noche en la app a nivel medio o bajo para evitar que la cámara haga el ruido mecánico de clic del filtro IR-Cut si cambia la luz de una pantalla o faro lejano."
+      ],
+      "bullets": [
+        "<strong>Oscuridad absoluta (0 lux):</strong> los 940 nm garantizan invisibilidad total sin puntos rojos.",
+        "<strong>Luz ambiental tenue:</strong> la óptica Starlight F1.6 mantiene el color sin delatar el equipo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu cámara con infrarrojo invisible de 940 nm",
+    "paragraphs": [
+      "Si vas a instalar la cámara en un dormitorio principal o en la habitación de tu bebé, la TP-Link Tapo C225 es la compra más equilibrada: añade un obturador físico motorizado para tapar la lente cuando estás dentro, detecta llanto de bebé sin cuotas y permite alternar entre 940 nm invisibles y 850 nm según necesites.",
+      "Si quieres gastar menos de 35 euros y no necesitas que el cabezal gire desde el móvil, la Tapo C120 te da exactamente la misma calidad 2K y los mismos LEDs de 940 nm con base magnética. Por su parte, la Xiaomi C500 Pro es ideal si buscas resolución 3K y Wi-Fi de 5 GHz, mientras que la Aqara G3 es la elección obligada para usuarios de Apple HomeKit."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los infrarrojos de 940 nm se ven completamente apagados en oscuridad total?",
+      "answer": "Sí. A diferencia de los de 850 nm que muestran un tenue brillo rojo al mirarlos de frente, los LEDs de 940 nm no emiten ningún resplandor perceptible por el ojo humano incluso en una habitación totalmente a oscuras."
+    },
+    {
+      "question": "¿Pierde mucha calidad la imagen nocturna al usar 940 nm en lugar de 850 nm?",
+      "answer": "La nitidez a corta distancia (hasta 6–7 metros, tamaño estándar de un dormitorio o salón) es prácticamente igual de buena. Únicamente notarás menor alcance si intentas iluminar un pasillo muy largo o un almacén de más de 10 metros."
+    },
+    {
+      "question": "¿Puedo desactivar la luz LED azul/verde frontal además del brillo rojo?",
+      "answer": "Sí. Todas las cámaras analizadas (Tapo C225, C120, Xiaomi C500 Pro y Aqara G3) permiten apagar el LED indicador de estado desde los ajustes de la aplicación móvil para lograr discreción absoluta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

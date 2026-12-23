@@ -1,0 +1,133 @@
+{
+  "id": 236,
+  "slug": "que-hacer-cuando-camara-interior-no-enfoca-borrosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Por Qué tu Cámara de Vigilancia Se Ve Borrosa y Cómo Arreglarlo",
+  "metaDescription": "Causas frecuentes de pérdida de nitidez: película protectora, condensación, filtro IR atascado, suciedad en la cúpula y conmutación errónea a Sub-Stream.",
+  "primaryKeyword": "camara seguridad imagen borrosa desenfocada solucion",
+  "secondaryKeywords": [
+    "camara seguridad imagen borrosa desenfocada solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Main Stream (HD/4K) vs Sub-Stream (SD)",
+    "storageSpec": "Limpieza óptica · Filtro IR-Cut · Enfoque",
+    "connectivitySpec": "Diagnóstico rápido Wi-Fi y PoE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cámara de vigilancia se ve borrosa, las causas más habituales son el plástico protector de fábrica aún pegado en la lente, el cambio automático de la app a baja resolución (Sub-Stream / Fluido) por Wi-Fi débil, suciedad o telarañas en el cristal, condensación interior o un filtro infrarrojo (IR-Cut) atascado que desenfoca la luz.",
+  "sections": [
+    {
+      "id": "causa-1-plastico-suciedad-condensacion",
+      "heading": "1. Película protectora, huellas o condensación en la lente",
+      "level": 2,
+      "paragraphs": [
+        "Parece obvio, pero es la primera causa en cámaras recién estrenadas: casi todas las cámaras interiores y exteriores traen un círculo transparente de plástico protector sobre el cristal frontal (a menudo sin pestaña visible de color). Con luz diurna apenas se nota, pero genera un halo blanquecino borroso en cuanto enciendes la cámara o cae la noche.",
+        "Si la cámara lleva meses instalada y ha perdido nitidez de forma progresiva, inspecciona la lente con una linterna. En interiores cerca de cocinas o salones se deposita una fina película de grasa y polvo sobre el objetivo; en exteriores o ventanas, la diferencia térmica provoca microgotas de condensación. Limpia siempre el cristal con una gamuza de microfibra seca para gafas o con aire comprimido, nunca con papel de cocina abrasivo ni alcohol fuerte que pueda dañar el recubrimiento antirreflejos."
+      ],
+      "bullets": [
+        "<strong>Revisa el aro frontal:</strong> pasa suavemente la uña por el borde del cristal para comprobar si queda un film plástico pegado.",
+        "<strong>Condensación interna:</strong> si hay vaho por dentro del cristal en una cámara exterior, revisa el sellado del tapón microSD y mete una bolsita de gel de sílice si el chasis lo permite."
+      ]
+    },
+    {
+      "id": "causa-2-sub-stream-fluido-vs-hd",
+      "heading": "2. Imagen pixelada en directo: el cambio automático a Sub-Stream (SD)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la cámara está grabando perfectamente nítida en la tarjeta microSD, pero tú la ves borrosa en el móvil. Esto ocurre porque las aplicaciones de vigilancia (Tapo, Reolink, Xiaomi, EZVIZ) ofrecen dos flujos de vídeo simultáneos: el Main Stream (alta resolución 2K o 4K) y el Sub-Stream (resolución reducida 360p o 640x360 llamada 'Fluido' o 'SD').",
+        "Cuando la señal Wi-Fi entre el router y la cámara es débil o estás viendo la cámara desde la calle con poca cobertura 4G, la app cambia automáticamente a modo Fluido para evitar cortes, convirtiendo los rostros en manchas borrosas. Toca el botón de calidad ('SD' / 'Fluido') en la vista en directo para forzar 'HD' / 'Alto' / 'Claro' y comprueba si tu router tiene cobertura suficiente o si conviene acercar un nodo Mesh. Si estás pensando en renovar modelos antiguos de baja resolución, puedes revisar <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> o <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">cámaras para vigilar mascotas y bebés</a>."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el tipo de borrosidad que ves en pantalla",
+        "headers": [
+          "Síntoma visual",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Imagen pixelada / cuadros grandes en directo",
+            "App en modo Sub-Stream (Fluido/SD) por Wi-Fi débil",
+            "Cambiar a modo HD/Claro y mejorar señal Wi-Fi"
+          ],
+          [
+            "Velo blanco o neblina luminosa solo de noche",
+            "Rebote infrarrojo en cristal, pared o arañazos",
+            "Separar de marcos/cristales o limpiar la cúpula"
+          ],
+          [
+            "Todo fuera de foco de cerca y de lejos de día",
+            "Lente física desenroscada o golpe tras caída",
+            "Reajustar enfoque (si es varifocal) o RMA/reparación"
+          ],
+          [
+            "Colores rosados/morados y desenfoque suave",
+            "Filtro mecánico IR-Cut atascado a medio recorrido",
+            "Alternar modo Día/Noche manualmente o reiniciar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causa-3-rebote-infrarrojo-cristales",
+      "heading": "3. Neblina blanca nocturna por rebote infrarrojo o cristal delante",
+      "level": 2,
+      "paragraphs": [
+        "Si la cámara se ve perfectamente nítida a mediodía pero se vuelve una mancha lechosa ilegible en cuanto anochece, el culpable casi siempre es el rebote de los LEDs infrarrojos (850 nm). Basta con que haya una estantería blanca, el marco de una ventana, una cortina o un cristal a menos de 30 centímetros del borde de la lente para que la luz IR rebote hacia el sensor y ciegue la exposición automática.",
+        "Este problema es especialmente frecuente al colocar cámaras interiores apuntando hacia la calle a través de una ventana. Para solucionarlo, debes desactivar los LEDs infrarrojos en los ajustes nocturnos o seguir nuestra guía específica sobre <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámaras detrás de cristal y cómo evitar reflejos de noche</a>. También te ayudará revisar <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara tiene visión nocturna en blanco y negro y de repente ves una telaraña brillante tapando media pantalla por la noche, los insectos son atraídos por el calor y la luz roja tenue de los LEDs de 850 nm. Limpia el perímetro y aplica un poco de repelente alrededor del soporte (nunca sobre la lente)."
+      }
+    },
+    {
+      "id": "causa-4-filtro-ir-cut-y-enfoque-fijo",
+      "heading": "4. Filtro IR-Cut atascado y límites de enfoque mínimo",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la cámara existe una pequeña lámina óptica motorizada llamada filtro IR-Cut que se interpone frente al sensor de día (para obtener colores naturales) y se retira de noche (para dejar pasar la luz infrarroja). Si ese pequeño electroimán se queda atascado tras un golpe o fallo eléctrico, verás tonos morados o verdosos irreales y una ligera pérdida de foco porque la luz infrarroja enfoca en un plano distinto a la luz visible.",
+        "Para desbloquearlo, entra en los ajustes de la app y conmuta manualmente varias veces entre modo Día y modo Noche hasta escuchar el característico 'clic' mecánico interior. Por último, recuerda que las cámaras domésticas económicas tienen lente de enfoque fijo calibrada desde aproximadamente 40-50 centímetros hasta el infinito: si colocas una cámara a 15 centímetros de una cuna o de un objeto cercano, se verá inevitablemente desenfocada porque está por debajo de su distancia mínima de enfoque. Si cambias el bitrate o la resolución para mejorar la nitidez, recuerda recalcular tu retención en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "bullets": [
+        "<strong>Distancia mínima típica:</strong> mantén al menos 50 cm entre la cámara y el objeto más cercano que quieras enfocar.",
+        "<strong>Reinicio físico:</strong> desenchufa la cámara 30 segundos para recalibrar tanto el motor de enfoque (si es varifocal) como el filtro IR-Cut."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la vista en directo se ve borrosa pero al descargar el vídeo a la galería se ve nítido?",
+      "answer": "Porque la app te está mostrando el Sub-Stream (flujo secundario comprimido) para ahorrar datos y evitar tirones en directo, mientras que la cámara está grabando el Main Stream en alta definición dentro de la tarjeta microSD."
+    },
+    {
+      "question": "¿Se puede girar manualmente la lente de una cámara fija para enfocarla?",
+      "answer": "En modelos antiguos o de bricolaje con rosca M12 sin pegamento sí era posible abrir la carcasa y girar el objetivo. En cámaras modernas selladas (Tapo, Reolink, Xiaomi, Eufy) la lente viene fijada con adhesivo de fábrica y abrirla anula la garantía y la estanqueidad."
+    },
+    {
+      "question": "¿Aumentar el bitrate mejora la nitidez de una cámara borrosa?",
+      "answer": "Solo mejora la nitidez si la borrosidad se debe a compresión digital (pixelación en escenas con mucho movimiento o lluvia). Si el problema es suciedad, desenfoque óptico o rebote IR, subir el bitrate no arreglará la imagen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

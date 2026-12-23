@@ -1,0 +1,150 @@
+{
+  "id": 40,
+  "slug": "altura-angulo-ideal-instalar-camaras-exteriores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Altura y Ángulo Ideal para Instalar Cámaras de Seguridad Exteriores",
+  "metaDescription": "A cuántos metros colocar cada cámara (2,5 a 3,5 m) para evitar sabotajes fáciles sin grabar únicamente la coronilla de las personas.",
+  "primaryKeyword": "altura y angulo ideal instalar camara seguridad exterior",
+  "secondaryKeywords": [
+    "altura y angulo ideal instalar camara seguridad exterior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Altura óptima 2,7 – 3,2 m",
+    "storageSpec": "Enmascaramiento reduce bitrate",
+    "connectivitySpec": "Ángulo 15°–30° · Anti-sabotaje"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura ideal para instalar una cámara de seguridad exterior es entre 2,7 y 3,2 metros respecto al suelo, con una inclinación descendente de entre 15° y 25°. Este punto queda fuera del alcance manual directo sin escalera, evita que una gorra oculte por completo el rostro y mantiene la densidad de píxeles necesaria para identificar personas y vehículos.",
+  "sections": [
+    {
+      "id": "regla-de-oro-altura-exterior",
+      "heading": "Por qué entre 2,7 y 3,2 metros es el equilibrio perfecto",
+      "level": 2,
+      "paragraphs": [
+        "Colocar una cámara exterior por debajo de los 2,2 metros facilita que cualquier persona estire el brazo para girarla, taparla con cinta o arrancarla de un tirón. Por el contrario, subirla a un segundo piso a 6 o 7 metros de altura genera un efecto picado extremo: verás muy bien todo el jardín, pero solo grabarás la coronilla y los hombros de quien entre por la puerta.",
+        "Situar el soporte entre 2,7 y 3,2 metros obliga a usar una escalera para sabotearla mientras mantiene un ángulo suficientemente horizontal como para capturar el rostro de cualquiera que camine a partir de 2,5 metros de distancia de la pared. Si buscas cámaras resistentes por si quedan algo más accesibles, revisa <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "bullets": [
+        "<strong>Entrada principal:</strong> 2,5 a 2,8 m en lateral para captar rostros a la altura de los ojos.",
+        "<strong>Fachada y jardín:</strong> 3,0 a 3,5 m bajo el alero para cubrir perímetro sin perder detalle.",
+        "<strong>Portón de vehículos:</strong> 2,2 a 2,6 m en ángulo oblicuo (25°–35°) para leer matrículas."
+      ]
+    },
+    {
+      "id": "inclinacion-y-efecto-contraluz",
+      "heading": "Cómo ajustar la inclinación para evitar cielos quemados y reflejos",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy frecuente al orientar una cámara es incluir demasiado cielo en el tercio superior de la pantalla. Durante el día, la luz brillante del cielo engaña al exposímetro automático de la cámara, que oscurece el suelo y deja en penumbra los rostros de quienes se acercan a la vivienda.",
+        "Inclina la cámara ligeramente hacia abajo para que el horizonte quede cerca del borde superior de la imagen (sin superar el 10% o 15% de cielo). Del mismo modo, evita colocar paredes blancas o canalones metálicos pegados a los bordes laterales del encuadre: por la noche, los LEDs infrarrojos rebotarán contra la pared cercana y cegarán el centro de la escena, como explicamos en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR vs Starlight vs ColorX</a>."
+      ]
+    },
+    {
+      "id": "tabla-altura-distancia-identificacion",
+      "heading": "Altura, inclinación y distancia máxima útil según la lente",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de la zona de tu vivienda, la combinación de altura de montaje e inclinación cambia. Esta tabla resume las cotas recomendadas para cámaras gran angular domésticas (entre 85° y 110° horizontales) como las analizadas en <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> o <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras con foco LED y sirena</a>."
+      ],
+      "table": {
+        "caption": "Guía de instalación exterior según zona vigilada (cámara lente fija 2,8–4 mm)",
+        "headers": [
+          "Zona a vigilar",
+          "Altura recomendada",
+          "Inclinación",
+          "Distancia útil de rostro",
+          "Consejo clave"
+        ],
+        "rows": [
+          [
+            "Puerta o porche",
+            "2,4 – 2,8 m",
+            "15° – 20°",
+            "2 a 8 metros",
+            "Montar en lateral, nunca justo encima del marco"
+          ],
+          [
+            "Garaje / entrada coches",
+            "2,2 – 2,6 m",
+            "15° – 25°",
+            "4 a 12 metros",
+            "Ángulo oblicuo para evitar reflejo de faros"
+          ],
+          [
+            "Jardín / patio trasero",
+            "3,0 – 3,5 m",
+            "25° – 35°",
+            "5 a 15 metros",
+            "Evitar apuntar hacia copas de árboles"
+          ],
+          [
+            "Fachada lateral estrecha",
+            "2,8 – 3,2 m",
+            "20° – 30°",
+            "3 a 12 metros",
+            "Activar modo pasillo o alejar de pared blanca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "privacidad-y-consumo-almacenamiento",
+      "heading": "Ángulo correcto para cumplir con la privacidad y ahorrar almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Al orientar una cámara exterior hacia la entrada o el muro perimetral, asegúrate de que el encuadre no invada la acera pública ni las ventanas de vecinos. Más allá del cumplimiento legal, recortar la calle transitada evita que cada coche o peatón que pasa por fuera dispare grabaciones innecesarias.",
+        "Reducir el tráfico ajeno dentro de la escena mediante una buena orientación y zonas de enmascaramiento disminuye drásticamente el espacio consumido en modo eventos y evita alertas molestas provocadas por coches o faros nocturnos. Puedes estimar cuánto espacio ahorras según las horas de actividad diaria en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Ten en cuenta también que una inclinación equilibrada permite aprovechar mucho mejor la detección inteligente de personas: cuando la cámara ve el cuerpo completo de pies a cabeza en lugar de un plano cenital vertical, el algoritmo de reconocimiento identifica la silueta humana con mucha mayor precisión y a mayor distancia."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de taladrar la fachada definitiva, conecta la cámara con un cable provisional y sujétala con la mano desde una escalera mientras otra persona comprueba la imagen en directo en el móvil: ahorrarás agujeros innecesarios y clavarás el encuadre a la primera."
+      }
+    },
+    {
+      "id": "errores-comunes-al-fijar-soporte",
+      "heading": "Tres errores habituales al atornillar cámaras en fachada",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar el cableado de conexión expuesto debajo del soporte sin una caja estanca: la lluvia entra por la unión con el tiempo y sulfata los pines Ethernet o de corriente. El segundo es montar la cámara justo debajo de un foco exterior potente que la deslumbre cada vez que se enciende.",
+        "El tercer fallo consiste en instalar la cámara completamente horizontal hacia el infinito: perderás el área justo debajo de la fachada, creando un ángulo muerto perfecto para que alguien se pegue a la pared sin salir en vídeo.",
+        "Por último, comprueba siempre el soporte articulado tras apretar la rótula: el viento fuerte o las vibraciones de un portón de garaje cercano pueden desviar varios grados una cámara ligera si no dejas bien bloqueado el tornillo prisionero de la base."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor instalar dos cámaras cruzadas o una sola de gran angular en el centro?",
+      "answer": "Siempre que sea posible, es muy superior colocar dos cámaras en esquinas opuestas apuntando de forma cruzada. De ese modo, cada cámara vigila el punto ciego debajo de la otra y es imposible acercarse a sabotear una sin quedar grabado de frente por la segunda."
+    },
+    {
+      "question": "¿Qué altura necesita una cámara con sensor PIR de batería para detectar bien?",
+      "answer": "Las cámaras de batería con sensor PIR suelen funcionar de forma óptima entre 2,1 y 2,7 metros de altura, ligeramente inclinadas hacia abajo (unos 15°–20°). Si las colocas a más de 3,5 metros, el alcance horizontal del sensor térmico PIR se reduce y puede tardar en despertar cuando alguien camina directamente hacia la cámara."
+    },
+    {
+      "question": "¿Cómo evito que una gorra o capucha tape la cara si la cámara está a 3 metros?",
+      "answer": "La clave es no colocar la cámara mirando completamente hacia abajo en vertical, sino alejarla un poco de la puerta (por ejemplo en la esquina de la fachada a 3–4 metros de distancia del acceso). Al captar a la persona avanzando en diagonal hacia el porche, el rostro queda visible bajo la visera durante varios segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

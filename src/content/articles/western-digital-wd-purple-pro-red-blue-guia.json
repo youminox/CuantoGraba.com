@@ -1,0 +1,259 @@
+{
+  "id": 203,
+  "slug": "western-digital-wd-purple-pro-red-blue-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Discos Western Digital para Cámaras: Purple, Pro, Red y Blue",
+  "metaDescription": "Guía oficial de colores de Western Digital aplicados a videovigilancia: por qué no usar WD Blue en NVR y cuándo elegir WD Purple, Purple Pro o Red Plus.",
+  "primaryKeyword": "western digital wd purple vs red vs blue camaras",
+  "secondaryKeywords": [
+    "western digital wd purple vs red vs blue camaras amazon",
+    "western digital wd purple vs red vs blue camaras espana",
+    "wd purple 4tb opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "WD Purple 4TB",
+    "WD Purple Pro 8TB",
+    "WD Red Plus 4TB",
+    "WD Blue 4TB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "CMR vs SMR · AllFrame / NASware",
+    "storageSpec": "180 a 550 TB/año · 24/7",
+    "connectivitySpec": "SATA 3.5\" · NVR, DVR y NAS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1671,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabadores NVR y DVR de videovigilancia debes elegir WD Purple (100% CMR, AllFrame, 180 TB/año) o WD Purple Pro si manejas más de 16 cámaras o análisis IA (550 TB/año). WD Red Plus (CMR) es válido si grabas en un servidor NAS Synology/QNAP compartiendo archivos, mientras que WD Blue debe evitarse en vigilancia continua por su baja carga anual y modelos SMR.",
+  "comparisonTable": {
+    "caption": "Guía de colores Western Digital aplicados a sistemas de videovigilancia",
+    "headers": [
+      "Modelo / Gama",
+      "Tecnología y Firmware",
+      "Carga anual y Bahías",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "WD Purple 4TB",
+        "100% CMR · AllFrame · 5400 RPM",
+        "180 TB/año · 1–16 bahías",
+        "Sí (almacenamiento local)",
+        "NVR y DVR domésticos/pymes (1–64 cámaras)"
+      ],
+      [
+        "WD Purple Pro 8TB",
+        "100% CMR · AllFrame AI · 7200 RPM",
+        "550 TB/año · Sin límite bahías",
+        "Sí (almacenamiento local)",
+        "NVR empresariales, IA y +16 cámaras 4K"
+      ],
+      [
+        "WD Red Plus 4TB",
+        "100% CMR · NASware 3.0",
+        "180 TB/año · Hasta 8 bahías RAID",
+        "Sí (almacenamiento local)",
+        "NAS Synology/QNAP con Surveillance Station"
+      ],
+      [
+        "WD Blue 4TB",
+        "SMR en varios modelos · Sin AllFrame",
+        "~55 TB/año · Uso PC 8h/día",
+        "No recomendado 24/7",
+        "Solo PC de escritorio (evitar en NVR)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Purple 4TB",
+      "badge": "🏆 Estándar NVR y DVR",
+      "bestFor": "Grabadores Hikvision, Dahua, Reolink o Uniview de 4 a 16 cámaras en grabación 24/7",
+      "resolutionSpec": "CMR · Firmware AllFrame · 5400 RPM · 256 MB caché",
+      "storageSpec": "4 TB nominales (~3,720 GB útiles)",
+      "connectivitySpec": "SATA 3.5\" 6 Gb/s · 180 TB/año · Bajo consumo",
+      "priceRange": "105–130 € / $",
+      "keySpecs": [
+        "100% grabación magnética convencional (CMR)",
+        "Tecnología AllFrame para evitar pérdida de fotogramas",
+        "Optimizado para 90% escritura / 10% lectura simultánea",
+        "Silencioso, fresco y con 3 años de garantía oficial"
+      ],
+      "pros": [
+        "Cero caídas de escritura al sobrescribir en bucle 24/7",
+        "Muy silencioso y con bajo consumo eléctrico (~4.7W en carga)",
+        "Compatible universal con cualquier NVR o DVR SATA del mercado"
+      ],
+      "cons": [
+        "No está optimizado para arreglos RAID complejos de alto rendimiento de archivos",
+        "Límite de carga de 180 TB/año (más que suficiente en hogar, justo en flujos masivos)"
+      ],
+      "analysis": "El WD Purple de 4 TB es el disco de referencia dentro del catálogo de Western Digital para casi cualquier instalación doméstica o comercial de hasta 64 cámaras HD. A diferencia de un disco de ordenador normal, su firmware AllFrame dialoga con el grabador mediante comandos ATA de streaming para priorizar la escritura continua de vídeo frente a las correcciones de error secundarias. Con sus 3,720 GB útiles tras formateo, cuatro cámaras 2K en H.265 (2 Mbps) graban unos 43 días ininterrumpidos, y cuatro cámaras 4K alcanzan alrededor de 21 días antes de sobrescribir. Además, su velocidad fija de 5400 RPM mantiene temperaturas bajas dentro de grabadores compactos sin ventilación forzada.",
+      "queryES": "WD Purple 4TB disco duro videovigilancia amazon",
+      "queryUS": "WD Purple 4TB surveillance hard drive"
+    },
+    {
+      "name": "WD Purple Pro 8TB",
+      "badge": "🚀 Nivel Profesional e IA",
+      "bestFor": "Grabadores multibahía, servidores de análisis IA y más de 16 cámaras 2K/4K continuas",
+      "resolutionSpec": "CMR · AllFrame AI · 7200 RPM · 256 MB caché",
+      "storageSpec": "8 TB nominales (~7,450 GB útiles)",
+      "connectivitySpec": "SATA 3.5\" · 550 TB/año · 5 años garantía",
+      "priceRange": "220–265 € / $",
+      "keySpecs": [
+        "Carga de trabajo extrema de 550 TB al año (triple que el Purple normal)",
+        "Soporta hasta 64 flujos HD + 32 flujos adicionales de análisis IA",
+        "Sensores antivibración RV para racks sin límite de bahías",
+        "Garantía extendida de 5 años y MTBF de 2.5 millones de horas"
+      ],
+      "pros": [
+        "Rendimiento sostenido muy alto a 7200 RPM para múltiples flujos 4K",
+        "Diseñado para soportar vibraciones en chasis de 4, 8 o 16 discos",
+        "5 años de garantía oficial de Western Digital"
+      ],
+      "cons": [
+        "Precio sensiblemente superior al WD Purple estándar",
+        "Más ruidoso y caliente que la serie de 5400 RPM"
+      ],
+      "analysis": "Cuando tu instalación crece por encima de 8 TB o tienes un NVR empresarial que además de grabar vídeo 4K ejecuta reconocimiento de matrículas, conteo de personas o búsqueda inteligente por IA sobre el disco, el WD Purple Pro toma el relevo. Su carga nominal salta de 180 a 550 TB/año y su garantía sube a 5 años. Con 7,450 GB útiles reales permite retener más de 43 días con ocho cámaras 2K o tres semanas completas con ocho cámaras 4K.",
+      "queryES": "WD Purple Pro 8TB disco duro amazon",
+      "queryUS": "WD Purple Pro 8TB surveillance drive"
+    },
+    {
+      "name": "WD Red Plus 4TB",
+      "badge": "🗄️ Mejor para NAS Mixto",
+      "bestFor": "Quienes graban cámaras IP en un NAS Synology o QNAP que también guarda fotos y copias del PC",
+      "resolutionSpec": "CMR · NASware 3.0 · 5400 RPM · 256 MB caché",
+      "storageSpec": "4 TB nominales (~3,720 GB útiles)",
+      "connectivitySpec": "SATA 3.5\" · 180 TB/año · Hasta 8 bahías RAID",
+      "priceRange": "115–140 € / $",
+      "keySpecs": [
+        "100% CMR (a diferencia de la gama WD Red normal sin 'Plus')",
+        "Firmware NASware optimizado para arreglos RAID 1, 5 y SHR",
+        "Equilibrio entre lectura/escritura aleatoria y flujos de vídeo",
+        "Apto para funcionamiento 24/7 con sensores de vibración"
+      ],
+      "pros": [
+        "Ideal si tu NAS mezcla Surveillance Station con copias de seguridad domésticas",
+        "Excelente estabilidad en configuraciones RAID con redundancia",
+        "Silencioso y fresco"
+      ],
+      "cons": [
+        "No incluye optimización AllFrame para flujos masivos de NVR dedicado",
+        "Cuidado de no confundirlo con el 'WD Red' a secas (que usa SMR)"
+      ],
+      "analysis": "Si en lugar de un NVR dedicado utilizas un NAS Synology o QNAP para grabar cuatro o seis cámaras IP al mismo tiempo que compartes documentos, copias Time Machine o películas en red local, el WD Red Plus (siempre con la palabra 'Plus') es la elección correcta. Emplea tecnología CMR y firmware NASware para no ser expulsado de un volumen RAID durante reconstrucciones, manteniendo las mismas 180 TB/año de resistencia que el Purple.",
+      "queryES": "WD Red Plus 4TB CMR amazon",
+      "queryUS": "WD Red Plus 4TB NAS hard drive"
+    },
+    {
+      "name": "WD Blue 4TB",
+      "badge": "⚠️ Evitar en Videovigilancia",
+      "bestFor": "Exclusivamente ordenadores de escritorio o almacenamiento secundario encendido 8 horas al día",
+      "resolutionSpec": "SMR (en modelos de 2 TB y 6 TB; revisar 4 TB) · Sin AllFrame",
+      "storageSpec": "4 TB nominales (~3,720 GB útiles)",
+      "connectivitySpec": "SATA 3.5\" · Uso PC estándar (no 24/7)",
+      "priceRange": "85–105 € / $",
+      "keySpecs": [
+        "Diseñado para cargas intermitentes de ordenador doméstico",
+        "Sin optimización para escritura simultánea de múltiples cámaras",
+        "Garantía estándar de 2 años",
+        "Riesgo de pistas solapadas SMR según revisión"
+      ],
+      "pros": [
+        "Algo más económico en ofertas puntuales para PC",
+        "Adecuado para guardar archivos fríos o juegos"
+      ],
+      "cons": [
+        "No está certificado para funcionar 24/7 en carcasas cerradas de NVR",
+        "Al llenarse y sobrescribir vídeo continuo puede perder fotogramas o dar error SMART"
+      ],
+      "analysis": "Incluimos el WD Blue en esta guía precisamente para advertir por qué el ahorro de 15 o 20 euros frente a un WD Purple sale caro en un grabador CCTV. El WD Blue está diseñado para trabajar unas 8 horas al día en un PC con ventilación activa, no para recibir flujos de vídeo continuos 24/7. Varias referencias de la familia utilizan tecnología SMR, lo que provoca caídas drásticas de velocidad cuando el NVR empieza a sobrescribir grabaciones antiguas.",
+      "queryES": "WD Blue 4TB disco duro",
+      "queryUS": "WD Blue 4TB internal hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-colores-wd",
+      "heading": "Qué significa cada color de Western Digital en videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "Western Digital divide sus discos duros por colores según el patrón de uso del firmware y la resistencia mecánica de sus componentes. Elegir el color equivocado no suele dar problemas la primera semana, sino al cabo de unos meses de escritura ininterrumpida cuando el disco alcanza su límite térmico o entra en ciclos de sobrescritura.",
+        "La regla fundamental es evitar cualquier unidad SMR en un grabador. Puedes entender exactamente por qué fallan las pistas solapadas en nuestra guía técnica sobre <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros</a>, y revisar más alternativas de otras marcas en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a>."
+      ]
+    },
+    {
+      "id": "wd-purple-vs-skyhawk-y-capacidad",
+      "heading": "WD Purple frente a Seagate SkyHawk y cuántos días graba cada capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de las gamas dedicadas a CCTV, la duda clásica es elegir entre el WD Purple y su competidor directo, el Seagate SkyHawk. Ambos son 100% CMR y ofrecen 180 TB/año en sus versiones estándar; puedes comparar sus diferencias de ruido, sensores RV y garantía en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>.",
+        "Para saber si necesitas 2 TB, 4 TB u 8 TB según el número de cámaras y el códec H.264/H.265 de tu grabador, consulta las tablas completas de <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1 TB a 8 TB</a> o haz tu propio cálculo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si compras un WD Red para usarlo en un NAS con cámaras IP, asegúrate de que la etiqueta diga 'WD Red Plus' o 'WD Red Pro'. La serie 'WD Red' básica a secas incluye modelos SMR que sufren en grabación continua."
+      }
+    },
+    {
+      "id": "diferencia-allframe-y-carga-anual",
+      "heading": "Por qué AllFrame y la carga de 180–550 TB/año marcan la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Un disco doméstico estándar está pensado para mover unos 55 TB al año. En cambio, un NVR con 4 cámaras 2K grabando a 2 Mbps cada una escribe alrededor de 31 TB al año; si subes a 8 cámaras 4K a 4 Mbps, superas los 126 TB anuales de escritura continua. WD Purple (180 TB/año) y Purple Pro (550 TB/año) incorporan rodamientos y electrónica dimensionados para ese desgaste constante."
+      ],
+      "bullets": [
+        "<strong>WD Purple (1–8 TB):</strong> Ideal hasta 64 cámaras HD con AllFrame.",
+        "<strong>WD Purple Pro (8–22 TB):</strong> Ideal para IA, múltiples bahías RAID y cargas extremas."
+      ]
+    },
+    {
+      "id": "compatibilidad-dvr-nvr",
+      "heading": "Compatibilidad con grabadores antiguos y bahías de 2.5 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Todos los discos WD Purple y Red Plus comentados aquí son de formato 3.5 pulgadas SATA estándar. Antes de comprar capacidades grandes como 8 TB o 12 TB, verifica en el manual de tu DVR o NVR antiguo cuál es el tope por bahía SATA que soporta su firmware."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué disco Western Digital elegir hoy",
+    "paragraphs": [
+      "Si tienes un grabador NVR o DVR dedicado (Hikvision, Dahua, Reolink, Uniview o similar) con entre 2 y 16 cámaras, compra sin dudar el WD Purple estándar (siendo 4 TB la capacidad más equilibrada por precio y días de retención). No necesitas pagar el sobrecoste de la gama Pro salvo que tengas más de 16 cámaras 4K o servidores con análisis de inteligencia artificial intensivo.",
+      "Solo opta por el WD Red Plus si tu sistema de grabación corre dentro de un NAS doméstico en RAID compartido con tus copias de seguridad personales, y descarta siempre el WD Blue para evitar pérdidas de vídeo cuando el disco empiece a sobrescribir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un WD Blue en mi grabador NVR si ya lo tengo por casa?",
+      "answer": "Puedes instalarlo de forma temporal si solo tienes 1 o 2 cámaras grabando por detección de movimiento, pero no es recomendable para grabación continua 24/7 porque no está diseñado para trabajar encendido todo el año y puede perder fotogramas al sobrescribir."
+    },
+    {
+      "question": "¿Qué diferencia hay entre WD Purple normal y WD Purple Pro?",
+      "answer": "El WD Purple normal gira habitualmente a 5400 RPM, soporta 180 TB/año, tiene 3 años de garantía y está pensado para NVR de 1 a 16 bahías. El WD Purple Pro sube a 7200 RPM, 550 TB/año, 5 años de garantía, sensores RV avanzados y soporte para análisis IA."
+    },
+    {
+      "question": "¿Todos los WD Purple son CMR?",
+      "answer": "Sí. Western Digital fabrica toda la serie WD Purple y WD Purple Pro exclusivamente con grabación magnética convencional (CMR) para garantizar un rendimiento constante en videovigilancia."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa"
+  ]
+}

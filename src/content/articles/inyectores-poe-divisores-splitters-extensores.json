@@ -1,0 +1,253 @@
+{
+  "id": 159,
+  "slug": "inyectores-poe-divisores-splitters-extensores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "energia-poe-accesorios",
+  "title": "Mejores Inyectores, Splitters y Extensores PoE para Cámaras",
+  "metaDescription": "Soluciones prácticas para alimentar una sola cámara PoE, convertir PoE a 12V/USB-C o extender un cable Ethernet más allá de 100 metros en exteriores.",
+  "primaryKeyword": "inyectores poe divisores splitters extensores camaras",
+  "secondaryKeywords": [
+    "inyectores poe divisores splitters extensores camaras amazon",
+    "inyectores poe divisores splitters extensores camaras espana",
+    "tp-link tl-poe150s opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link TL-PoE150S",
+    "TP-Link TL-PoE160S",
+    "REVODATA PoE Splitter 12V",
+    "Steamemo Extensor PoE"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "802.3af (15.4W) · 802.3at (30W)",
+    "storageSpec": "Alimentación estable 24/7 sin caídas",
+    "connectivitySpec": "Gigabit Ethernet · Hasta 100–250 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "11 min de lectura",
+  "wordCount": 2059,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si solo vas a instalar una o dos cámaras PoE, un inyector PoE individual como el TP-Link TL-PoE150S (15,4 W) o TL-PoE160S (30 W) evita tener que comprar un switch PoE completo. Para alimentar cámaras Wi-Fi/12V normales mediante cable de red necesitas un PoE Splitter 12V, y para superar el límite de 100 metros en fincas necesitas un extensor PoE pasivo alimentado por el propio cable.",
+  "comparisonTable": {
+    "caption": "Guía rápida de accesorios PoE según el problema de instalación",
+    "headers": [
+      "Accesorio / Modelo",
+      "Función exacta",
+      "Potencia / Estándar",
+      "Salida",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-PoE150S",
+        "Inyector PoE (añade energía al cable)",
+        "IEEE 802.3af (15,4 W) Gigabit",
+        "PoE estándar por RJ45",
+        "1 cámara PoE fija (Reolink, Tapo, etc.)"
+      ],
+      [
+        "TP-Link TL-PoE160S",
+        "Inyector PoE+ alta potencia",
+        "IEEE 802.3at (30 W) Gigabit",
+        "PoE+ por RJ45",
+        "Cámaras PTZ con focos/calefacción"
+      ],
+      [
+        "REVODATA PoE Splitter 12V",
+        "Divisor PoE (separa datos y 12V DC)",
+        "802.3af/at -> 12V 2A (24W)",
+        "RJ45 datos + Jack DC 5.5×2.1",
+        "Convertir cámaras no-PoE (Tapo C310)"
+      ],
+      [
+        "Steamemo Extensor PoE",
+        "Repetidor PoE exterior sin enchufe",
+        "802.3af/at hasta 100m extra",
+        "1 o 2 puertos PoE",
+        "Tiradas de 120 a 200 m o dividir 1 cable en 2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-PoE150S",
+      "badge": "🏆 Mejor Inyector PoE Estándar (15,4W)",
+      "bestFor": "Instalar 1 sola cámara PoE fija conectándola a tu router normal sin comprar un switch",
+      "resolutionSpec": "Gigabit 10/100/1000 Mbps · IEEE 802.3af",
+      "storageSpec": "Alimentación continua 24/7 hasta 100 m",
+      "connectivitySpec": "Puerto LAN In + Puerto PoE Out + Fuente 48V incl.",
+      "priceRange": "15–20 € / $",
+      "keySpecs": [
+        "Estándar activo IEEE 802.3af: negocia el voltaje de forma segura (no quema equipos no-PoE)",
+        "Velocidad Gigabit completa para cámaras 4K / 8MP / 12MP sin cuellos de botella",
+        "Hasta 15,4 vatios de potencia real (sobrado para cámaras fijas de 6–10 W)",
+        "Diseño compacto plug-and-play sin configuración ni ventiladores"
+      ],
+      "pros": [
+        "Precio muy económico para alimentar una cámara PoE aislada o un timbre PoE",
+        "PoE activo seguro: si conectas por error un portátil, no le envía corriente",
+        "Incluye el adaptador de corriente externo y cable Ethernet corto en la caja"
+      ],
+      "cons": [
+        "Solo sirve para una cámara (si tienes 3 o más, sale más a cuenta un switch PoE)",
+        "Sus 15,4 W pueden quedarse justos para domos motorizados PTZ grandes con focos"
+      ],
+      "analysis": "El TP-Link TL-PoE150S es el accesorio imprescindible cuando quieres instalar una única cámara PoE (como una Reolink RLC-820A o un Reolink Video Doorbell PoE) conectándola directamente a tu router doméstico habitual, que carece de puertos PoE. Funciona de forma transparente: conectas un cable corto del router a la entrada 'LAN IN', enchufas el inyector a la pared y tiras un único cable Ethernet Cat5e/Cat6 desde la salida 'POWER+DATA OUT' hasta la cámara a una distancia de hasta 100 metros. Al cumplir el estándar activo IEEE 802.3af, detecta automáticamente si el equipo conectado soporta PoE antes de inyectar los 48 voltios, garantizando seguridad total.",
+      "queryES": "TP-Link TL-PoE150S inyector PoE amazon",
+      "queryUS": "TP-Link TL-PoE150S PoE injector"
+    },
+    {
+      "name": "TP-Link TL-PoE160S",
+      "badge": "⚡ Mejor Inyector PoE+ (30W)",
+      "bestFor": "Cámaras motorizadas PTZ grandes, cámaras con focos potentes o para alimentar extensores PoE",
+      "resolutionSpec": "Gigabit 10/100/1000 Mbps · IEEE 802.3at (PoE+)",
+      "storageSpec": "Soporta picos de motorización sin reinicios",
+      "connectivitySpec": "Retrocompatible 802.3af · Fuente interna",
+      "priceRange": "21–28 € / $",
+      "keySpecs": [
+        "Entrega hasta 30 vatios reales bajo estándar IEEE 802.3at (PoE+)",
+        "Fuente de alimentación integrada (cable directo a 220V sin ladrillo intermedio)",
+        "Retrocompatible con cualquier cámara 802.3af de menor consumo",
+        "Ideal como punto de partida si vas a colocar un extensor PoE a mitad de camino"
+      ],
+      "pros": [
+        "Evita reinicios nocturnos en cámaras PTZ cuando giran y encienden focos a la vez",
+        "Carcasa metálica robusta con disipación pasiva silenciosa",
+        "Cuesta apenas 5–7 € más que el TL-PoE150S dando el doble de potencia"
+      ],
+      "cons": [
+        "Algo más voluminoso que el TL-PoE150S",
+        "Para cámaras fijas sencillas de 8 W no aporta ventaja frente al modelo de 15,4 W"
+      ],
+      "analysis": "Si vas a alimentar una cámara motorizada con seguimiento automático, doble lente o focos LED de alta potencia (o si planeas conectar dos cámaras al final de un cable mediante un divisor/extensor PoE), los 15,4 W de un inyector básico pueden quedarse cortos en los picos de arranque nocturnos. El TP-Link TL-PoE160S sube el techo a 30 vatios (PoE+ 802.3at) con una fuente interna muy estable y carcasa metálica. Por la mínima diferencia de precio, es la apuesta segura para tiradas largas de cable o equipos exigentes.",
+      "queryES": "TP-Link TL-PoE160S inyector PoE+ amazon",
+      "queryUS": "TP-Link TL-PoE160S PoE+ injector"
+    },
+    {
+      "name": "REVODATA PoE Splitter 12V",
+      "badge": "🔌 Mejor Divisor PoE a 12V (Cámaras No-PoE)",
+      "bestFor": "Alimentar cámaras de enchufe 12V (como Tapo C310/C520WS o EZVIZ) por cable Ethernet sin enchufes",
+      "resolutionSpec": "Gigabit / 100M según versión · Salida 12V 2A",
+      "storageSpec": "Permite usar SAI centralizado en cámaras 12V",
+      "connectivitySpec": "Entrada PoE 802.3af/at -> RJ45 Datos + Jack DC 12V",
+      "priceRange": "11–16 € / $",
+      "keySpecs": [
+        "Convierte la señal PoE de 48V de un switch/inyector en 12V DC estándar (hasta 2A / 24W)",
+        "Conector estándar de 5.5 × 2.1 mm compatible con el 95% de cámaras 12V",
+        "Permite llevar datos y corriente a 80 metros sin sufrir caída de voltaje de 12V",
+        "Protección frente a cortocircuitos y sobretensiones"
+      ],
+      "pros": [
+        "Convierte cualquier cámara cableada económica (Tapo C310, EZVIZ) en una cámara 'casi PoE'",
+        "Te permite respaldar todas tus cámaras desde un único SAI junto al router",
+        "Muy barato y compacto para esconderlo dentro de una caja estanca"
+      ],
+      "cons": [
+        "Debes verificar antes si tu cámara funciona a 12V o a 9V/5V (ej. Tapo C310 usa 9V, aunque tolera 12V en muchos casos; revisa etiqueta)",
+        "Requiere un poco más de espacio dentro de la caja de conexiones en fachada"
+      ],
+      "analysis": "Un PoE Splitter (divisor PoE) hace exactamente lo contrario que un inyector: se coloca en el extremo exterior junto a la cámara y separa los 48V que viajan por el cable Ethernet en dos salidas independientes: un conector de red RJ45 solo de datos y una clavija redonda de corriente continua de 12V. Esto resuelve un problema clásico al instalar cámaras económicas en fachadas donde no hay enchufe exterior: en lugar de tirar un cable de 12V de 40 metros (que perdería todo el voltaje por el camino), envías 48V PoE desde tu switch o inyector y colocas este splitter dentro de la caja estanca junto a la cámara.",
+      "queryES": "REVODATA PoE Splitter 12V Gigabit amazon",
+      "queryUS": "REVODATA Gigabit PoE Splitter 12V"
+    },
+    {
+      "name": "Steamemo Extensor PoE",
+      "badge": "📏 Mejor Extensor Exterior (+100m / 1 a 2)",
+      "bestFor": "Alargar un cable Ethernet más allá de 100 metros o sacar 2 cámaras desde un solo cable ya tirado",
+      "resolutionSpec": "10/100/1000 Mbps · Repetidor PoE Passthrough",
+      "storageSpec": "Cero pérdida de señal en tiradas largas",
+      "connectivitySpec": "1 entrada PoE In -> 2 salidas PoE Out · IP66/IP67",
+      "priceRange": "22–32 € / $",
+      "keySpecs": [
+        "Regenera la señal de datos y energía PoE para alcanzar hasta 200 metros (encadenando)",
+        "No necesita enchufe eléctrico intermedio: se alimenta del propio cable PoE entrante",
+        "Modelos de 2 salidas permiten conectar dos cámaras usando un único cable ya pasado",
+        "Carcasa estanca pensada para postes, arquetas o fachadas exteriores"
+      ],
+      "pros": [
+        "Salva instalaciones donde ya hay un solo tubo corrugado hacia el jardín y quieres poner 2 cámaras",
+        "Rompe la barrera física de los 100 metros del estándar Ethernet sin tirar fibra óptica",
+        "Instalación inmediata sin configuración"
+      ],
+      "cons": [
+        "Consume parte de la potencia del switch/inyector (usa siempre un inyector PoE+ de 30W en origen)",
+        "La potencia total compartida entre sus dos salidas queda limitada por el presupuesto PoE de entrada"
+      ],
+      "analysis": "El estándar Ethernet establece un límite físico de 100 metros para que la señal de datos y la corriente PoE no se degraden. Cuando necesitas llevar una cámara hasta el portón de una finca a 140 metros de la casa —o cuando ya tienes un único cable de red tirado hasta el garaje y quieres añadir una segunda cámara sin pasar otro cable por la pared—, un extensor PoE exterior como el de Steamemo es la solución más limpia. Se alimenta directamente de la corriente que viene por el cable (sin enchufe en el jardín), regenera la señal de red y divide o prolonga el PoE hasta la cámara final. Eso sí, aliméntalo siempre desde un inyector o switch PoE+ 802.3at (30W) para que llegue potencia suficiente a las dos cámaras.",
+      "queryES": "Steamemo extensor PoE exterior 2 puertos amazon",
+      "queryUS": "Steamemo outdoor PoE extender 2 port"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-inyector-splitter-y-extensor",
+      "heading": "Inyector vs Splitter vs Extensor PoE: no los confundas al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir estos tres accesorios porque todos tienen puertos RJ45 parecidos, pero cumplen funciones opuestas en la cadena de cableado. El Inyector PoE va junto al router o grabador (dentro de casa) y sirve para meter corriente en un cable Ethernet que va hacia una cámara PoE nativa. El Splitter PoE va junto a la cámara (en el exterior) y sirve para sacar corriente de 12V o 5V USB hacia una cámara normal que NO es PoE.",
+        "Por su parte, el Extensor PoE va a mitad de camino (por ejemplo, a los 80–90 metros) para regenerar la señal hasta otros 100 metros más o desdoblar un cable único en dos cámaras. Si quieres entender los límites exactos de vatios y estándares, lee nuestra guía sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y cálculo de PoE budget</a> o revisa cuándo compensa saltar a un switch completo en <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a>."
+      ],
+      "bullets": [
+        "<strong>¿Cuándo usar un Inyector en vez de un Switch?</strong> Si tienes 1 o 2 cámaras PoE aisladas, dos inyectores cuestan menos que un switch. A partir de 3 cámaras, un switch PoE de 4–8 puertos es más ordenado y barato.",
+        "<strong>Ojo al cable Ethernet:</strong> Nunca uses cables CCA (aluminio bañado en cobre) para PoE largo; se calientan y pierden voltaje. Usa siempre cobre puro 100% Cat5e o Cat6."
+      ]
+    },
+    {
+      "id": "proteccion-en-exterior-y-respaldo-sai",
+      "heading": "Cómo proteger las conexiones y mantenerlas activas sin luz",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que utilices un PoE Splitter o un extensor PoE en el exterior, recuerda que el punto de unión debe quedar resguardado de la lluvia y la condensación. Ocultar el splitter dentro de una caja impermeable es sencillo; puedes seguir nuestro tutorial sobre cómo sellarlo correctamente. Además, centralizar la alimentación mediante inyectores o switches PoE dentro de casa tiene una ventaja enorme: si conectas el inyector y el router a un sistema de respaldo eléctrico, todas tus cámaras exteriores seguirán grabando aunque corten la luz de la vivienda.",
+        "Para elegir la batería adecuada según el consumo en vatios de tus cámaras y grabador, consulta <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS para switches PoE y cámaras sin luz</a> y calcula los minutos de autonomía en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, cámaras y NVR</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a usar un extensor PoE para conectar dos cámaras desde un solo cable, asegúrate de que el switch o inyector de origen sea 802.3at (30W). Un inyector básico 802.3af (15,4W) puede quedarse sin potencia cuando ambas cámaras enciendan sus infrarrojos de noche."
+      }
+    },
+    {
+      "id": "errores-frecuentes-voltaje-y-polaridad",
+      "heading": "Errores frecuentes al combinar splitters, voltaje y cableado largo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al instalar un splitter PoE junto a una cámara no PoE consiste en no verificar el voltaje exacto del alimentador original. Muchas cámaras Wi-Fi de interior trabajan a 5V USB-C o Micro-USB, modelos como TP-Link Tapo C310/C320WS emplean 9V DC y la mayoría de cámaras bullet o domo convencionales usan 12V DC con conector coaxial 5.5x2.1 mm. Elegir el voltaje equivocado puede impedir el arranque nocturno o dañar el circuito de entrada.",
+        "También conviene comprobar siempre la categoría del cableado en tiradas largas: con cable de cobre puro Cat6 23 AWG la caída de tensión en 80–100 metros es mínima, mientras que los cables económicos de aluminio recubierto de cobre (CCA) elevan la resistencia eléctrica y provocan reinicios cíclicos justo cuando la cámara activa sus LEDs infrarrojos o el motor PTZ."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué accesorio PoE elegir según tu proyecto de cámaras",
+    "paragraphs": [
+      "Empieza identificando qué cámara tienes. Si has comprado una cámara PoE nativa (como una Reolink RLC-820A o un timbre PoE) y solo necesitas añadir una unidad a tu router actual, compra directamente el TP-Link TL-PoE150S (o el TL-PoE160S si es una cámara motorizada con focos). En cinco minutos tendrás datos y corriente por un solo cable.",
+      "Si ya tienes una cámara Wi-Fi/Ethernet de enchufe tradicional (sin PoE) y quieres evitar llevar un cable de corriente aparte hasta la fachada, combina un inyector TL-PoE150S dentro de casa con un REVODATA PoE Splitter 12V dentro de una caja estanca junto a la cámara (verificando que tu cámara acepte 12V DC). Y si tu parcela supera los 100 metros desde el router o necesitas sacar dos cámaras de un único cable enterrado, el extensor PoE de Steamemo alimentado con el TL-PoE160S te ahorrará semanas de obra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dañar mi router o cámara normal si conecto un inyector PoE 802.3af/at?",
+      "answer": "No, siempre que el inyector sea PoE activo estándar (como los TP-Link TL-PoE150S y TL-PoE160S). Estos equipos realizan primero una comprobación de baja tensión y solo envían los 48V si el dispositivo del otro extremo confirma ser compatible con PoE."
+    },
+    {
+      "question": "¿Sirve un PoE Splitter de 12V para una cámara TP-Link Tapo C310?",
+      "answer": "Cuidado: el transformador de serie de la Tapo C310/C320WS es de 9V DC. Aunque muchos usuarios reportan que funciona con splitters de 12V, lo más seguro técnicamente es buscar un PoE Splitter con salida regulada a 9V o usar cámaras PoE nativas."
+    },
+    {
+      "question": "¿Cuántos extensores PoE se pueden encadenar en un mismo cable?",
+      "answer": "Con un inyector PoE+ (30W) en origen y cable de cobre puro Cat6, lo habitual y estable es encadenar un extensor a los 90–100 metros para llegar hasta unos 180–200 metros totales, alimentando una cámara fija estándar de 6–10 W al final."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 201,
+  "slug": "timbres-doble-camara-vigilar-paquetes-puerta",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "timbres-video-mirillas",
+  "title": "Mejores Timbres con Doble Cámara para Vigilar Paquetes",
+  "metaDescription": "Selección de timbres inteligentes con cámara inferior o ángulo vertical 1:1/180° para ver al repartidor y los paquetes dejados en el suelo.",
+  "primaryKeyword": "timbres doble camara vigilar paquetes puerta",
+  "secondaryKeywords": [
+    "timbres doble camara vigilar paquetes puerta amazon",
+    "timbres doble camara vigilar paquetes puerta espana",
+    "eufy video doorbell e340 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Video Doorbell E340",
+    "EZVIZ EP3x Pro",
+    "TP-Link Tapo D235",
+    "Ring Battery Doorbell Plus"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K QHD a 2K+ · Doble Lente / 1:1",
+    "storageSpec": "Local 8 GB a microSD 512 GB",
+    "connectivitySpec": "Batería o Cableado · Sin cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1806,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Eufy Video Doorbell E340 es el mejor timbre con doble cámara para vigilar paquetes gracias a su óptica inferior dedicada de 1080p hacia el felpudo, cámara frontal 2K y almacenamiento local de 8 GB sin cuotas. Si prefieres formato panorámico cuadrado de cuerpo entero con ranura microSD hasta 512 GB, el TP-Link Tapo D235 ofrece mejor retención local por menos dinero.",
+  "comparisonTable": {
+    "caption": "Comparativa de timbres con doble cámara o visión vertical de paquetes",
+    "headers": [
+      "Modelo",
+      "Resolución y Óptica",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Eufy Video Doorbell E340",
+        "2K frontal + 1080p inferior · H.265",
+        "8 GB internos + HomeBase 3",
+        "Sí (100% local sin cuotas)",
+        "Detección dedicada de paquetes en el suelo"
+      ],
+      [
+        "EZVIZ EP3x Pro",
+        "2K frontal + 1080p inferior · H.265",
+        "32 GB eMMC internos + Nube opcional",
+        "Sí (32 GB integrados)",
+        "Batería con panel solar incluido en caja"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP (180° × 180° cabeza a pies)",
+        "microSD hasta 512 GB (en Hub/timbre)",
+        "Sí (IA gratuita de paquetes)",
+        "Máxima autonomía de grabación sin cuotas"
+      ],
+      [
+        "Ring Battery Doorbell Plus",
+        "1536×1536 (1:1 cabeza a pies)",
+        "Solo nube Ring Protect",
+        "No (requiere suscripción)",
+        "Integración nativa con Alexa Echo Show"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "🏆 Mejor Doble Cámara Real",
+      "bestFor": "Quienes reciben paquetes frecuentes y quieren visión simultánea de rostro y felpudo sin cuotas",
+      "resolutionSpec": "2K (2048×1536) frontal + 1080p inferior · H.265",
+      "storageSpec": "8 GB eMMC internos + compatible HomeBase 3",
+      "connectivitySpec": "Batería extraíble o cableado 8–24V CA · Wi-Fi 2.4 GHz",
+      "priceRange": "155–185 € / $",
+      "keySpecs": [
+        "Doble cámara real: lente frontal 2K y lente inferior apuntando al suelo",
+        "Doble foco LED frontal para visión nocturna en color hasta 5 metros",
+        "Batería extraíble de liberación rápida (también admite cableado)",
+        "Detección inteligente de paquetes, personas y rostros sin suscripción"
+      ],
+      "pros": [
+        "Elimina por completo el punto ciego justo debajo de la puerta",
+        "Cero cuotas mensuales con 8 GB internos (2–3 meses de eventos)",
+        "Al conectarlo a una HomeBase 3 ganas almacenamiento de hasta 16 TB dentro de casa"
+      ],
+      "cons": [
+        "Sin HomeBase 3, los 8 GB internos no admiten grabación continua 24/7 (solo eventos)",
+        "Solo opera en banda Wi-Fi de 2.4 GHz"
+      ],
+      "analysis": "El Eufy Video Doorbell E340 ataca de raíz el mayor defecto de los timbres inteligentes clásicos: ver la cara del repartidor pero no saber si dejó una caja apoyada contra el marco inferior de la puerta. Incorpora dos sensores independientes en el mismo chasis: uno frontal 2K para rostros y otro inclinado hacia abajo en 1080p que vigila exclusivamente el felpudo. Ambos flujos se muestran unidos en la app y se comprimen en H.265 dentro de su memoria interna cifrada de 8 GB. Con un promedio de 10 a 15 eventos diarios, esos 8 GB conservan entre 60 y 90 días de clips sin pagar cuotas. Si lo cableas a un transformador existente de 8–24 V CA (y añades una HomeBase 3), activas pre-grabación de 4 segundos antes de cada alerta y respaldo seguro dentro de la vivienda.",
+      "queryES": "Eufy Video Doorbell E340 doble camara amazon",
+      "queryUS": "Eufy Video Doorbell E340 dual camera"
+    },
+    {
+      "name": "EZVIZ EP3x Pro",
+      "badge": "☀️ Mejor con Panel Solar",
+      "bestFor": "Puertas exteriores soleadas donde no llegan cables y buscas olvidarte de cargar la batería",
+      "resolutionSpec": "2K (2048×1296) frontal + 1080p inferior · H.265",
+      "storageSpec": "32 GB eMMC integrados (sin ranura microSD)",
+      "connectivitySpec": "Batería 5,200 mAh + Panel solar USB-C incluido",
+      "priceRange": "125–155 € / $",
+      "keySpecs": [
+        "Doble lente física: frontal 2K y cámara inferior 1080p para paquetes",
+        "Memoria interna eMMC de 32 GB integrada a prueba de robo de tarjeta",
+        "Incluye panel solar compacto en la caja",
+        "Detección de paquetes y silueta humana por IA local"
+      ],
+      "pros": [
+        "32 GB de almacenamiento local gratuito (cuatro veces más que el Eufy E340)",
+        "Autonomía casi ilimitada si el porche recibe 2 horas de sol directo",
+        "La memoria soldada impide que un intruso saque la tarjeta microSD"
+      ],
+      "cons": [
+        "La batería es interna no extraíble (requiere descolgar el timbre si falta sol)",
+        "Sin soporte ONVIF ni grabación continua 24/7"
+      ],
+      "analysis": "El EZVIZ EP3x Pro combina el concepto de doble cámara física (frontal 2K + inferior 1080p) con una generosa memoria eMMC interna de 32 GB y un pequeño panel solar incluido de serie. Gracias al códec H.265, esos 32 GB almacenan fácilmente entre 4 y 6 meses de clips por detección de personas y paquetes sin cuotas mensuales. Al estar soldada la memoria dentro del propio timbre, nadie puede llevarse las grabaciones extrayendo una tarjeta lateral. Es una gran solución para puertas de chalets sin cableado previo, aunque conviene comprobar que el panel solar reciba luz directa.",
+      "queryES": "EZVIZ EP3x Pro timbre doble camara amazon",
+      "queryUS": "EZVIZ EP3x Pro dual lens doorbell"
+    },
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "💾 Mejor MicroSD 512 GB",
+      "bestFor": "Quienes quieren ángulo completo de cabeza a pies 180° y grabación continua 24/7 si se cablea",
+      "resolutionSpec": "2K 5MP (2560×1920) · Lente 180°×180°",
+      "storageSpec": "microSD hasta 512 GB (en timbre o Hub H200)",
+      "connectivitySpec": "Batería 10,000 mAh o Cableado 8–24V CA · Chime incluido",
+      "priceRange": "115–140 € / $",
+      "keySpecs": [
+        "Campo de visión ultra amplio de 180° vertical y horizontal en una sola lente",
+        "Batería gigante de 10,000 mAh (hasta 8 meses de autonomía)",
+        "Admite microSD hasta 512 GB y grabación 24/7 al cablearlo",
+        "Incluye timbre interior inalámbrico (chime) en la caja"
+      ],
+      "pros": [
+        "Precio muy competitivo incluyendo el chime interior",
+        "Soporta tarjetas microSD de 512 GB sin pagar nube",
+        "En modo cableado permite grabación continua 24/7"
+      ],
+      "cons": [
+        "Usa una sola lente gran angular en lugar de doble cámara física dedicada",
+        "Ligera distorsión ojo de pez en los bordes por su ángulo de 180°"
+      ],
+      "analysis": "Aunque el TP-Link Tapo D235 utiliza una única lente de 5 megapíxeles en lugar de dos cámaras separadas, su ángulo vertical de 180 grados consigue el mismo objetivo práctico: ves desde la cabeza de una persona alta hasta el suelo justo delante de la puerta. Su baza imbatible frente a Eufy y EZVIZ es la enorme batería de 10,000 mAh y el soporte para tarjetas microSD de hasta 512 GB (capaz de superar las 3 semanas de grabación 24/7 si lo conectas a un transformador de 8–24V CA). Además, incluye el chime interior en el paquete y detección gratuita de paquetes y mascotas.",
+      "queryES": "TP-Link Tapo D235 timbre video amazon",
+      "queryUS": "TP-Link Tapo D235 2K doorbell"
+    },
+    {
+      "name": "Ring Battery Doorbell Plus",
+      "badge": "🗣️ Mejor para Alexa",
+      "bestFor": "Hogares con pantallas Amazon Echo Show que ya usan o aceptan la suscripción Ring Protect",
+      "resolutionSpec": "1536×1536 px (1:1 cabeza a pies) · H.264",
+      "storageSpec": "Solo nube Ring Protect (requiere cuota)",
+      "connectivitySpec": "Batería extraíble · Wi-Fi 2.4 GHz",
+      "priceRange": "130–160 € / $",
+      "keySpecs": [
+        "Formato cuadrado 1:1 de cuerpo entero",
+        "Batería intercambiable sin desatornillar el soporte",
+        "Alertas de paquetes automáticas con suscripción",
+        "Apertura instantánea en altavoces con pantalla Echo Show"
+      ],
+      "pros": [
+        "Ecosistema Alexa más pulido del mercado",
+        "Imagen vertical muy equilibrada sin efecto ojo de pez excesivo",
+        "Instalación muy sencilla con placa de montaje rápida"
+      ],
+      "cons": [
+        "No tiene ranura microSD ni almacenamiento local gratuito",
+        "Sin suscripción mensual no guarda ningún vídeo de los repartidores"
+      ],
+      "analysis": "El Ring Battery Doorbell Plus apuesta por un sensor cuadrado 1536×1536 que cubre de cabeza a pies sin necesidad de doble lente. Es muy cómodo en hogares integrados con Alexa porque muestra automáticamente quién llama en los Echo Show de la cocina o el salón. Sin embargo, a nivel de almacenamiento sale perdiendo frente a Eufy, EZVIZ y Tapo: carece de memoria interna o microSD y exige pagar Ring Protect para consultar cualquier paquete dejado horas antes.",
+      "queryES": "Ring Battery Doorbell Plus amazon",
+      "queryUS": "Ring Battery Doorbell Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-lente-vs-formato-1-1",
+      "heading": "Doble cámara física frente a lente única 1:1 de 180 grados",
+      "level": 2,
+      "paragraphs": [
+        "Para vigilar paquetes existen dos soluciones técnicas en el mercado: montar una segunda cámara inferior dedicada (como hacen el Eufy E340 y el EZVIZ EP3x Pro) o usar una lente única muy angular de formato cuadrado (como el Tapo D235 o el Ring Plus). La doble cámara física ofrece la ventaja de enfocar el suelo en un plano separado y sin deformación, facilitando leer etiquetas de cajas pequeñas.",
+        "Por su parte, la lente única de 180° simplifica el archivo de vídeo en un único flujo continuo, algo clave si buscas compatibilidad con grabación 24/7 en tarjeta microSD. Si quieres ver más opciones tradicionales o PoE de máxima estabilidad, consulta nuestra comparativa de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> y el análisis del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE/Wi-Fi</a>."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-robo-timbre",
+      "heading": "Dónde se guardan los vídeos si alguien arranca el timbre de la puerta",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto crítico al elegir timbre sin cuotas es dónde reside físicamente la grabación. En el Tapo D235 puedes insertar la microSD dentro del propio timbre o, mucho mejor, en un Hub Tapo H200 conectado dentro de casa para que los clips estén a salvo aunque arranquen el pulsador exterior. Algo parecido ocurre con el Eufy E340 al emparejarlo con una HomeBase 3.",
+        "Recuerda calcular bien el espacio si optas por cablear un timbre 24/7 usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Y si vas a conectarlo a los hilos antiguos de tu portero, revisa antes <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo en el cableado antiguo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vives en un piso dentro de una comunidad de propietarios, colocar un timbre con cámara inferior o ángulo de 180° que apunte hacia el rellano común requiere revisar la normativa AEPD: consulta nuestros criterios sobre si es legal poner una mirilla o timbre con cámara en pisos."
+      }
+    },
+    {
+      "id": "normativa-rellanos-y-bateria",
+      "heading": "Normativa en pisos y autonomía real de la batería",
+      "level": 2,
+      "paragraphs": [
+        "En chalets unifamiliares orientados hacia tu propio jardín o porche privado no hay problema legal, pero en bloques de pisos debes evitar captar las puertas de los vecinos de enfrente. Tienes todos los detalles en nuestra guía sobre <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirillas digitales y timbres en comunidades de vecinos</a>.",
+        "Respecto a la batería, ten en cuenta que los timbres con doble cámara consumen algo más de energía al encender dos sensores y dos focos LED en cada detección. En entradas con mucho paso (más de 25 alertas al día), la batería suele durar entre 2 y 4 meses, frente a los 6 meses teóricos de laboratorio."
+      ]
+    },
+    {
+      "id": "iluminacion-nocturna-paquetes",
+      "heading": "Visión nocturna en el suelo: focos LED vs infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "Los repartos a última hora de la tarde o en invierno ocurren casi a oscuras. Los modelos con doble foco LED blanco suave (como el Eufy E340) iluminan el felpudo en color, permitiendo distinguir el logotipo de la empresa de mensajería y la ropa del repartidor sin deslumbrar el cristal cercano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor timbre para vigilar paquetes en tu puerta",
+    "paragraphs": [
+      "Si tu prioridad absoluta es ver con total claridad cualquier caja o sobre en el suelo sin pagar suscripciones mensuales, el Eufy Video Doorbell E340 es la apuesta más completa gracias a su doble lente dedicada y su compatibilidad opcional con batería o cableado. Si prefieres no preocuparte por recargar la batería en un porche soleado y quieres 32 GB integrados de serie, el EZVIZ EP3x Pro resulta muy práctico.",
+      "En cambio, si buscas la mayor capacidad de grabación local en microSD (hasta 512 GB) con posibilidad de grabar 24/7 al cablearlo y además quieres incluir el carillón interior sin gastar extra, el TP-Link Tapo D235 ofrece la mejor relación calidad-precio del grupo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los timbres con doble cámara gastan el doble de almacenamiento?",
+      "answer": "Consumen aproximadamente un 30% o 40% más que una cámara simple porque la lente inferior suele grabar en 1080p con menor bitrate que la lente frontal 2K. En grabación por eventos, 8 GB o 32 GB siguen durando varios meses."
+    },
+    {
+      "question": "¿Puedo conectar el Eufy E340 o el Tapo D235 a los cables del timbre antiguo?",
+      "answer": "Sí, ambos admiten alimentación continua por cableado de 8 a 24 V CA para mantener la batería cargada constantemente y habilitar funciones extra como la pre-grabación previa a la alerta."
+    },
+    {
+      "question": "¿Detectan cuando un paquete desaparece del felpudo?",
+      "answer": "Sí. Tanto Eufy como Tapo y Ring incluyen detección específica de paquetes: te avisan cuando el repartidor deja la caja en la zona marcada y, en los modelos avanzados, también si alguien la recoge."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

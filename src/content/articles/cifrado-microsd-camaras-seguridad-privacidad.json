@@ -1,0 +1,143 @@
+{
+  "id": 184,
+  "slug": "cifrado-microsd-camaras-seguridad-privacidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Funciona el Cifrado de Vídeos en MicroSD (y Qué Marcas lo Tienen)",
+  "metaDescription": "Si alguien saca la tarjeta de tu cámara, ¿puede ver los vídeos en su PC? Analizamos cómo actúan Tapo, EZVIZ, Eufy y Reolink.",
+  "primaryKeyword": "cifrado videos tarjeta microsd camaras seguridad",
+  "secondaryKeywords": [
+    "cifrado videos tarjeta microsd camaras seguridad guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Cifrado AES vs. MP4 abiertos en microSD",
+    "storageSpec": "Tapo, EZVIZ, Eufy y Reolink analizados",
+    "connectivitySpec": "Protección física frente a robo de la cámara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cifrado en tarjetas microSD protege tus grabaciones mediante una clave vinculada a la cámara o a tu cuenta para que nadie pueda abrir los vídeos en un ordenador si arranca la cámara de la pared. Marcas como EZVIZ y Eufy cifran los archivos por defecto o mediante contraseña de usuario, mientras que TP-Link Tapo y Reolink guardan archivos MP4 estándar legibles directamente en cualquier PC salvo que envíes el vídeo a un Hub interior o NVR.",
+  "sections": [
+    {
+      "id": "riesgo-robo-microsd-exterior",
+      "heading": "Qué ocurre realmente si alguien arranca una cámara con microSD",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras Wi-Fi o solares con ranura microSD ofrecen una gran ventaja: graban gratis sin cuotas mensuales. Sin embargo, en instalaciones exteriores al alcance de la mano (por debajo de 2,5 metros de altura), presentan una vulnerabilidad física evidente: si un intruso desatornilla la cámara o abre la tapa de goma inferior y extrae la tarjeta, puede llevársela consigo.",
+        "Dependiendo de la marca que hayas comprado, al insertar esa microSD en un lector USB de ordenador ocurrirán dos cosas muy distintas: o bien aparecerán carpetas llenas de archivos `.mp4` reproducibles al instante con VLC, o bien aparecerán archivos encriptados ilegibles sin la clave de tu cámara. Para elegir tarjetas fiables que además soporten años de escritura, revisa <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a>."
+      ],
+      "bullets": [
+        "<strong>Cifrado de archivo:</strong> impide que terceros vean tu intimidad o grabaciones si roban la tarjeta, aunque no evita que pierdas el historial si se llevan la tarjeta física.",
+        "<strong>Copia fuera de la cámara:</strong> la única protección total contra la pérdida física del vídeo es guardar en un Hub/NVR dentro de casa o en copia secundaria."
+      ]
+    },
+    {
+      "id": "como-actuan-tapo-ezviz-eufy-reolink",
+      "heading": "Cómo gestionan el cifrado Tapo, EZVIZ, Eufy y Reolink",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante aplica una filosofía distinta entre privacidad estricta y comodidad de reproducción en PC. En <strong>TP-Link Tapo</strong> y <strong>Reolink</strong>, la mayoría de sus cámaras estándar formatean la tarjeta en FAT32/exFAT y guardan clips `.mp4` abiertos: si sacas la microSD y la pones en el ordenador, puedes copiar y ver los vídeos directamente sin pasar por la app (muy cómodo para entregar pruebas a la policía, pero menos privado si la roban).",
+        "Por el contrario, <strong>EZVIZ</strong> cifra los archivos de vídeo en un formato propietario ligado a la cámara y permite activar una contraseña de cifrado de imagen (Image Encryption) dentro de la app. En <strong>Eufy</strong>, las grabaciones locales tanto en cámaras SoloCam con memoria interna como en HomeBase están cifradas con AES-128 vinculado a tu cuenta."
+      ],
+      "table": {
+        "caption": "Comportamiento de la tarjeta microSD al insertarla en un PC",
+        "headers": [
+          "Marca",
+          "¿Cifra la microSD?",
+          "¿Legible directo en PC?",
+          "Solución antirrobo recomendada"
+        ],
+        "rows": [
+          [
+            "TP-Link Tapo",
+            "No (MP4 estándar)",
+            "Sí, con cualquier reproductor",
+            "Colocar a > 3 m o usar Hub H200/H500"
+          ],
+          [
+            "Reolink",
+            "No (MP4 estándar)",
+            "Sí, con VLC o Windows",
+            "Enviar copia RTSP/FTP a NVR interior"
+          ],
+          [
+            "EZVIZ",
+            "Sí (formato propietario)",
+            "No (requiere app/Studio)",
+            "Activar cifrado de imagen en app"
+          ],
+          [
+            "Eufy Security",
+            "Sí (AES-128)",
+            "No",
+            "Enlazar con HomeBase 3 dentro de casa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-inconvenientes-cifrado",
+      "heading": "La doble cara del cifrado: qué pasa si la cámara se avería",
+      "level": 2,
+      "paragraphs": [
+        "El cifrado fuerte protege tu privacidad si pierdes la tarjeta o te roban la cámara, pero tiene una contrapartida técnica importante: si la cámara sufre una avería eléctrica o muere por una tormenta, es posible que ni siquiera tú puedas desencriptar los vídeos de la microSD sacándola y poniéndola en un ordenador.",
+        "En marcas como Eufy, si se estropea la HomeBase o la cámara donde se grabó el vídeo, los archivos cifrados quedan inaccesibles. En cambio, en cámaras Tapo o Reolink puedes rescatar las grabaciones directamente desde un PC aunque la cámara haya dejado de encender. Si alguna vez tienes problemas de lectura al cambiar de dispositivo, consulta <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a> y nuestra guía de <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para TP-Link Tapo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas cámaras Tapo o Reolink con MP4 sin cifrar en lugares accesibles de la calle, colócalas a una altura mínima de 3 metros o utiliza un soporte antivandálico con tornillo de seguridad para impedir que extraigan la tarjeta sin escalera."
+      }
+    },
+    {
+      "id": "solucion-definitiva-hub-nvr-interior",
+      "heading": "Cómo proteger tus vídeos aunque roben la cámara exterior",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con el mejor cifrado del mundo, si un ladrón arranca la cámara de la fachada y se la lleva, tú te quedas sin ver el vídeo de su cara. La solución definitiva es separar la lente exterior del almacenamiento: en sistemas a batería como Tapo o Eufy, enlaza la cámara a un Hub interior (Tapo H200 o Eufy HomeBase 3) para que los clips viajen cifrados al interior de tu vivienda.",
+        "En cámaras PoE o Wi-Fi enchufadas compatibles con ONVIF/RTSP (como Reolink o Tapo), puedes dejar la microSD como respaldo local y grabar simultáneamente en un NVR oculto en un armario o altillo. Así conservas redundancia doble sin pagar cuotas mensuales."
+      ]
+    },
+    {
+      "id": "dimensionar-capacidad-respaldo",
+      "heading": "Planifica los días de retención de tu tarjeta o grabador",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente de si tu marca cifra los archivos o usa MP4 abiertos, el peso de los vídeos en megabytes es prácticamente idéntico porque depende del códec (H.264 o H.265) y de la resolución. Una tarjeta de 128 GB retiene alrededor de 11–14 días continuos en 2K.",
+        "Puedes calcular exactamente cuántos días te durará tu tarjeta actual antes de sobrescribirse usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o consultando la tabla completa de <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si saco la tarjeta microSD de una cámara Tapo la puedo ver en el ordenador?",
+      "answer": "Sí. Las cámaras TP-Link Tapo guardan los vídeos en archivos MP4 estándar dentro de una partición FAT32/exFAT normal, por lo que puedes reproducirlos directamente en Windows o Mac con VLC."
+    },
+    {
+      "question": "¿Qué pasa si olvido la contraseña de cifrado de mi cámara EZVIZ?",
+      "answer": "Si activaste el cifrado de vídeo con contraseña personalizada y la olvidas, el soporte de EZVIZ no puede recuperarla por seguridad. Tendrás que buscar el código de verificación en la etiqueta inferior de la cámara o formatear para empezar de cero."
+    },
+    {
+      "question": "¿El cifrado de la microSD reduce los días de grabación disponibles?",
+      "answer": "No. La sobrecarga de metadatos del cifrado AES es despreciable (inferior al 1 %), por lo que una tarjeta cifrada graba prácticamente los mismos días que una sin cifrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

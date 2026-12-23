@@ -1,0 +1,137 @@
+{
+  "id": 294,
+  "slug": "sincronizar-hora-ntp-camaras-nvr-marca-tiempo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Por Qué Es Crucial Sincronizar la Hora NTP en tus Cámaras y NVR",
+  "metaDescription": "Evita desfases de minutos en tus clips y problemas de validez como prueba configurando servidores NTP y el cambio automático de horario.",
+  "primaryKeyword": "sincronizar hora ntp camaras seguridad nvr",
+  "secondaryKeywords": [
+    "sincronizar hora ntp camaras seguridad nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Protocolo NTP · Puerto 123",
+    "storageSpec": "Validez legal y búsqueda exacta",
+    "connectivitySpec": "NVR, Cámaras IP y DST"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 959,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la hora de tus cámaras o NVR se desfasa unos minutos, buscar un incidente en la línea temporal se vuelve confuso y el vídeo puede perder fuerza como prueba ante una aseguradora o denuncia. Configura la sincronización automática por servidor NTP (por ejemplo `pool.ntp.org`), elige tu zona horaria exacta y activa el cambio de horario de verano/invierno (DST).",
+  "sections": [
+    {
+      "id": "por-que-se-desfasa-la-hora",
+      "heading": "Por qué las cámaras y grabadores pierden la hora exacta sin NTP",
+      "level": 2,
+      "paragraphs": [
+        "Los relojes internos de los circuitos electrónicos (RTC) se basan en pequeños cristales de cuarzo económicos que suelen desviarse entre 5 y 20 segundos cada semana. Al cabo de seis meses sin sincronización automática, tu cámara puede ir adelantada o atrasada cuatro o cinco minutos respecto a la hora oficial real.",
+        "Además, en instalaciones donde tienes cuatro cámaras IP grabando en un NVR (o en tarjetas microSD independientes), si cada cámara lleva su propio reloj interno desfasado, verás que el mismo repartidor entra por el jardín a las 14:02 en la cámara 1 y abre la puerta a las 13:58 en la cámara 2, complicando cualquier reconstrucción cronológica."
+      ]
+    },
+    {
+      "id": "como-configurar-ntp-en-nvr-y-camaras",
+      "heading": "Cómo configurar el servidor NTP y la zona horaria paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El protocolo NTP (Network Time Protocol) consulta un reloj atómico en internet (o al propio NVR en redes aisladas) cada cierto intervalo para corregir el reloj al segundo exacto. Entra en el menú Configuración > Sistema > Fecha y Hora de tu NVR y configura los valores de la tabla inferior."
+      ],
+      "table": {
+        "caption": "Parámetros recomendados de sincronización horaria en NVR y cámaras IP",
+        "headers": [
+          "Parámetro en menú",
+          "Valor recomendado (España / Latam)",
+          "Función práctica"
+        ],
+        "rows": [
+          [
+            "Modo de sincronización",
+            "NTP automático (Network Time Protocol)",
+            "Corrige desviaciones del reloj interno"
+          ],
+          [
+            "Servidor NTP principal",
+            "pool.ntp.org / time.google.com / hora.roa.es",
+            "Referencia horaria precisa por puerto UDP 123"
+          ],
+          [
+            "Intervalo de actualización",
+            "60 minutos a 720 minutos (12h)",
+            "Mantiene el desfase por debajo de 1 segundo"
+          ],
+          [
+            "Zona horaria (Time Zone)",
+            "UTC+1 (España pen.) / UTC-5 o UTC-3 (Latam)",
+            "Ajusta la hora local sobre el tiempo universal"
+          ],
+          [
+            "Horario de verano (DST)",
+            "Activado (último domingo marzo a octubre en UE)",
+            "Evita desfases de 1 hora dos veces al año"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "redes-aisladas-sin-internet",
+      "heading": "Qué hacer si tus cámaras o NVR están en una red aislada sin internet",
+      "level": 2,
+      "paragraphs": [
+        "Por seguridad informática, muchos usuarios desconectan sus cámaras IP de internet (bloqueando la salida en el router o en una VLAN cerrada) y dejan solo el NVR conectado, o mantienen toda la red CCTV 100% offline. Si bloqueas internet a las cámaras, estas no podrán llegar a `pool.ntp.org`.",
+        "La solución en sistemas con grabador es activar la opción 'Sincronizar hora con cámaras IP' dentro del propio NVR (como hacen Hikvision, Dahua o Reolink): el NVR consulta la hora por internet o mantiene la hora maestra y la reparte internamente a todas las cámaras PoE por la red local. Puedes aprender más sobre cómo estructurar estas redes en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona</a> y <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu NVR está completamente desconectado de internet en una nave o finca sin cobertura, revisa la pila botón interna (CR2032) de la placa base cada 4 o 5 años: si se agota, el grabador volverá al año 1970 o 2000 tras cada corte de luz y no encontrará las grabaciones recientes."
+      }
+    },
+    {
+      "id": "pila-cmos-y-busqueda-grabaciones",
+      "heading": "El problema de la pila CR2032 agotada y los saltos en la línea temporal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un grabador NVR o DVR sufre un corte eléctrico y tiene la pila botón de la placa agotada, arranca con fecha de fábrica (por ejemplo 01/01/2000). Si empieza a grabar con esa fecha antigua antes de sincronizar por NTP, los clips nuevos quedarán escondidos al principio del calendario y creerás que el grabador no ha guardado nada. Por eso es buena costumbre revisar el reloj interno tras cualquier apagón prolongado.",
+        "Además, el cambio de horario de otoño (cuando a las 03:00 vuelve a ser las 02:00) puede crear una hora duplicada en la línea temporal; los grabadores modernos gestionan esto sin sobrescribir siempre que el DST esté bien configurado. Si estás eligiendo equipo nuevo, consulta <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits PoE NVR 24/7</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ]
+    },
+    {
+      "id": "marca-de-agua-osd-y-retencion",
+      "heading": "Marca de tiempo en pantalla (OSD) y cálculo de retención",
+      "level": 2,
+      "paragraphs": [
+        "Activa siempre la superposición de fecha y hora (OSD) en una esquina discreta de la imagen (que no tape la zona de paso de caras) con formato claro `DD-MM-AAAA HH:MM:SS`. Así, aunque exportes un vídeo en formato MP4 o AVI para enviarlo por WhatsApp o presentarlo ante un seguro, la marca temporal quedará incrustada en cada fotograma. Recuerda planificar los días de retención de tu disco en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> y comprobar tras cada cambio de hora estacional que todas las cámaras muestran exactamente el mismo minuto y segundo en pantalla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué servidor NTP es mejor poner en España o Latinoamérica?",
+      "answer": "El servidor universal `pool.ntp.org` (o `es.pool.ntp.org` en España) y `time.google.com` funcionan de forma estable y gratuita en todo el mundo. En España también puedes usar el servidor oficial del Real Instituto y Observatorio de la Armada (`hora.roa.es`)."
+    },
+    {
+      "question": "¿Por qué mis cámaras cambian de hora solas aunque haya puesto bien la zona horaria?",
+      "answer": "Suele ocurrir cuando hay un conflicto entre la configuración de horario de verano (DST) del grabador NVR y la de la propia cámara IP, o cuando la app móvil fuerza su propia zona horaria al sincronizar manualmente."
+    },
+    {
+      "question": "¿Un vídeo sin hora exacta sirve como prueba?",
+      "answer": "Aunque un vídeo desfasado puede seguir valorándose junto a otras pruebas, tener una marca de tiempo precisa al segundo sincronizada por NTP evita impugnaciones y facilita cuadrar los hechos con alarmas, registros de acceso o llamadas telefónicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

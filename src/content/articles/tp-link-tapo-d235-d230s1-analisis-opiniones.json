@@ -1,0 +1,243 @@
+{
+  "id": 105,
+  "slug": "tp-link-tapo-d235-d230s1-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "timbres-video-mirillas",
+  "title": "TP-Link Tapo D235 y D230S1: Análisis Timbre 2K 180°",
+  "metaDescription": "Análisis de los videoporteros Tapo D235 (batería 10.000 mAh / cableado) y D230S1 (con Hub H200): visión 180° cabeza a pies y microSD hasta 512 GB.",
+  "primaryKeyword": "tp-link tapo d235 d230s1 analisis opiniones",
+  "secondaryKeywords": [
+    "tp-link tapo d235 d230s1 analisis opiniones amazon",
+    "tp-link tapo d235 d230s1 analisis opiniones espana",
+    "tp-link tapo d235 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo D235",
+    "TP-Link Tapo D230S1",
+    "Eufy Video Doorbell E340"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K 5MP (2560x1920) · Campo 180° cabeza a pies",
+    "storageSpec": "microSD hasta 512 GB (en Hub H200 o timbre)",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 10.000 mAh / Cableado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1598,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los timbres TP-Link Tapo D235 y Tapo D230S1 ofrecen grabación local en microSD de hasta 512 GB sin suscripción mensual y una lente ultra gran angular de 180 grados en formato cuadrado para ver de la cabeza a los pies. El Tapo D235 destaca por su enorme batería de 10.000 mAh, compatibilidad con cableado continuo 24/7 y ranura microSD integrada, mientras que el D230S1 incluye el Hub H200 en la caja para guardar los vídeos dentro de casa.",
+  "comparisonTable": {
+    "caption": "Comparativa entre TP-Link Tapo D235, Tapo D230S1 y Eufy E340",
+    "headers": [
+      "Modelo",
+      "Resolución y Ángulo",
+      "Almacenamiento Local",
+      "Batería / Cableado",
+      "Chime / Hub"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP · 180° (1:1)",
+        "microSD hasta 512 GB (en timbre o H200)",
+        "10.000 mAh fija o 8–24V AC",
+        "Incluye Chime USB"
+      ],
+      [
+        "TP-Link Tapo D230S1",
+        "2K 5MP · 160° (4:3)",
+        "microSD hasta 512 GB (en Hub H200)",
+        "6.700 mAh extraíble (solo batería)",
+        "Incluye Hub H200"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "2K frontal + 1080p suelo",
+        "8 GB internos o HomeBase 3",
+        "6.500 mAh extraíble o 8–24V AC",
+        "No incluido de serie"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "🏆 Mejor Autonomía y 24/7",
+      "bestFor": "Entradas con o sin cables que buscan 180° de visión y grabación 24/7 opcional",
+      "resolutionSpec": "2K 5MP (2560x1920) · 180° diagonal · Visión nocturna color con foco",
+      "storageSpec": "microSD hasta 512 GB en el propio timbre (o en Hub H200 opcional)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 10.000 mAh + entrada 8–24V AC",
+      "priceRange": "115–140 € / $",
+      "keySpecs": [
+        "Lente ultra angular 180° de cabeza a pies para ver paquetes en el suelo",
+        "Batería integrada de 10.000 mAh (hasta 210 días en modo ahorro)",
+        "Soporta grabación continua 24/7 si se conecta a transformador cableado",
+        "Incluye timbre interior inalámbrico (Chime) en la caja"
+      ],
+      "pros": [
+        "Admite alimentación cableada para habilitar grabación continua 24/7 en microSD",
+        "Visión nocturna en color con foco LED integrado y detección IA gratuita de paquetes y vehículos",
+        "Incluye Chime interior sin coste extra"
+      ],
+      "cons": [
+        "La batería de 10.000 mAh no es extraíble: hay que descolgar el timbre para cargarlo si no está cableado",
+        "Si no usas un Hub H200 opcional, la tarjeta microSD queda alojada en la unidad exterior"
+      ],
+      "analysis": "El TP-Link Tapo D235 corrige casi todas las limitaciones de la primera generación de timbres Tapo. Su sensor de 5 megapíxeles con óptica de 180 grados cubre desde la cara de un visitante alto hasta las cajas apoyadas junto al marco inferior de la puerta, evitando tener que añadir una segunda cámara física como hace Eufy. A nivel de almacenamiento destaca por partida doble: acepta tarjetas microSD de hasta 512 GB sin cuotas y, si lo conectas a los cables de un timbre antiguo (8–24V AC), permite activar la grabación continua 24/7, algo rarísimo en timbres con batería. Con una microSD Endurance de 128 GB en grabación continua 2K conserva unas dos semanas completas; en modo solo eventos por batería supera fácilmente varios meses. Si buscas mayor seguridad física para tus clips, puedes enlazarlo opcionalmente a un Hub Tapo H200 interior.",
+      "queryES": "TP-Link Tapo D235 amazon",
+      "queryUS": "TP-Link Tapo D235 2K Video Doorbell"
+    },
+    {
+      "name": "TP-Link Tapo D230S1",
+      "badge": "🔒 Grabación Protegida en Hub",
+      "bestFor": "Quienes prefieren batería extraíble y que la microSD quede dentro de casa",
+      "resolutionSpec": "2K 5MP · 160° diagonal · Foco LED nocturno",
+      "storageSpec": "microSD hasta 512 GB dentro del Hub H200 interior",
+      "connectivitySpec": "Wi-Fi Sub-1G hacia Hub H200 · Batería 6.700 mAh extraíble",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Incluye el Hub central Tapo H200 en el paquete (sirve también de sirena y Chime)",
+        "Batería de 6.700 mAh extraíble con liberación rápida",
+        "La tarjeta microSD permanece segura dentro de la vivienda en el Hub",
+        "Detección inteligente gratuita de personas, mascotas, paquetes y coches"
+      ],
+      "pros": [
+        "Si roban o arrancan el timbre de la calle, los vídeos siguen a salvo en el Hub H200",
+        "Batería intercambiable sin desmontar el timbre de la pared",
+        "El Hub H200 permite conectar futuras cámaras de batería Tapo C420/C425"
+      ],
+      "cons": [
+        "No admite alimentación por cableado de timbre antiguo (funciona solo a batería)",
+        "Ángulo de 160° algo más cerrado que los 180° del D235"
+      ],
+      "analysis": "El TP-Link Tapo D230S1 sigue siendo una compra muy inteligente si priorizas dos aspectos: comodidad de recarga y seguridad del almacenamiento. Al incluir de serie el Hub H200, el timbre transmite los clips de evento mediante un enlace de bajo consumo hasta la base enchufada dentro de casa, donde se alojan en una microSD de hasta 512 GB. Además, su batería de 6.700 mAh se extrae por debajo en segundos, aunque a cambio renuncias a la posibilidad de cablearlo a 8–24V AC y a la grabación 24/7.",
+      "queryES": "TP-Link Tapo D230S1 amazon",
+      "queryUS": "TP-Link Tapo D230S1 Smart Battery Video Doorbell"
+    },
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "📦 Doble Lente Especial Paquetes",
+      "bestFor": "Chalets con entregas frecuentes que prefieren cámara inferior dedicada",
+      "resolutionSpec": "2K frontal + 1080p inferior · Doble foco LED",
+      "storageSpec": "8 GB eMMC internos o HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería extraíble o cableado 8–24V",
+      "priceRange": "150–180 € / $",
+      "keySpecs": [
+        "Doble cámara simultánea sin distorsión ojo de pez",
+        "Memoria interna de 8 GB incluida de fábrica",
+        "Compatible con batería extraíble y cableado tradicional",
+        "Reconocimiento facial local con HomeBase 3"
+      ],
+      "pros": [
+        "Visión directa del felpudo sin deformación angular",
+        "No requiere comprar tarjeta microSD inicial",
+        "Batería extraíble más cableado opcional"
+      ],
+      "cons": [
+        "Más caro y no incluye timbre interior (Chime) en el kit básico",
+        "No graba 24/7 ni siquiera estando cableado"
+      ],
+      "analysis": "El Eufy E340 compite por encima en precio frente a los Tapo, compensándolo con una segunda cámara física orientada hacia el suelo y memoria eMMC integrada. Sin embargo, para quien busca grabación 24/7 cableada o un ecosistema económico con Chime incluido desde el primer día, el Tapo D235 ofrece mejor relación prestaciones-precio.",
+      "queryES": "Eufy Video Doorbell E340 amazon",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-d235-vs-d230s1",
+      "heading": "Tapo D235 vs. Tapo D230S1: cinco diferencias prácticas en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera ambos videoporteros comparten el diseño estilizado de TP-Link y la resolución 2K de 5 megapíxeles, su arquitectura interna cambia por completo la forma de usarlos. El Tapo D230S1 nació como un kit cerrado a batería dependiente del Hub H200, mientras que el Tapo D235 es un timbre autónomo que conecta directo al Wi-Fi de tu router, añade un angular real de 180 grados y admite cableado continuo.",
+        "Si en tu puerta ya tienes dos hilos de un timbre tradicional funcionando, aprovechar esa corriente con el D235 te libera de recargar baterías para siempre y activa la grabación continua 24/7. Puedes ver el proceso eléctrico en nuestra guía sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>."
+      ],
+      "bullets": [
+        "<strong>Autonomía:</strong> 10.000 mAh en el D235 (hasta 7 meses en tráfico bajo) frente a 6.700 mAh extraíbles en el D230S1 (3–5 meses).",
+        "<strong>Cobertura vertical:</strong> la relación 1:1 de 180° del D235 capta paquetes pegados a la pared sin necesidad de cuña inclinada."
+      ]
+    },
+    {
+      "id": "almacenamiento-microsd-512gb-dias",
+      "heading": "Cuántos días graban el Tapo D235 y D230S1 con microSD de 64 a 512 GB",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el D235 como el D230S1 permiten usar tarjetas microSD de hasta 512 GB sin pagar ni un euro por la nube Tapo Care (salvo que quieras notificaciones con captura enriquecida en la nube). En modo batería, ambos graban clips de eventos de 15 a 45 segundos en 2K H.264 (~4–8 MB por evento), por lo que una tarjeta de 64 GB o 128 GB almacena varios años de llamadas.",
+        "El escenario cambia radicalmente si conectas el Tapo D235 a un transformador de 8–24V AC y activas la grabación continua 24/7: en ese caso consume alrededor de 10–12 GB diarios en 2K. Calcula los días exactos según tu tarjeta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Días de historial en Tapo D235 / D230S1 según modo de grabación",
+        "headers": [
+          "Capacidad microSD",
+          "Solo eventos (D230S1 / D235 batería)",
+          "Continuo 24/7 (Solo D235 cableado)"
+        ],
+        "rows": [
+          [
+            "64 GB (~58 GB útiles)",
+            "Más de 1 año",
+            "~5 días"
+          ],
+          [
+            "128 GB (~117 GB útiles)",
+            "Más de 2 años",
+            "~10–11 días"
+          ],
+          [
+            "256 GB (~235 GB útiles)",
+            "Más de 4 años",
+            "~20–22 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-comunidad-alternativas",
+      "heading": "Instalación en pisos vs. chalets y alternativas PoE",
+      "level": 2,
+      "paragraphs": [
+        "Los timbres Tapo D235 y D230S1 están pensados para entradas de viviendas unifamiliares, portales propios o porches privados. Si vives en un edificio de pisos y tu puerta da a un pasillo comunitario, recuerda revisar antes la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa sobre timbres y mirillas en comunidades de vecinos</a> para no invadir el espacio común.",
+        "Por otro lado, si estás reformando un chalet y puedes pasar un cable Ethernet hasta la cancela exterior, un timbre PoE ofrece una estabilidad superior al Wi-Fi frente a inhibidores o muros gruesos; tienes la comparativa en <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">análisis del Reolink Video Doorbell PoE y Wi-Fi</a> y en <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas el Tapo D235 sin Hub H200 usando su ranura microSD integrada, activa la alarma antirrobo en la app Tapo y usa una tarjeta High Endurance de 128 GB para garantizar que el historial soporte el calor del verano en exteriores."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir entre TP-Link Tapo D235 y Tapo D230S1",
+    "paragraphs": [
+      "Elige el TP-Link Tapo D235 si tienes cables de timbre antiguo en la fachada, si quieres grabación continua 24/7 o si recibes paquetes grandes en el suelo y necesitas ese campo de visión cuadrado de 180 grados reales. También es el vencedor si buscas máxima autonomía sin cablear gracias a sus 10.000 mAh, aunque debas descolgarlo cada varios meses para recargarlo durante una noche por USB-C.",
+      "Elige el TP-Link Tapo D230S1 únicamente si no tienes cables en la puerta y te da tranquilidad saber que la tarjeta microSD está físicamente dentro de casa en el Hub H200 (o si planeas ampliar con más cámaras de batería Tapo que aprovechan ese mismo Hub). Además, su batería extraíble resulta más cómoda si tienes una segunda batería de repuesto para cambiarla en diez segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TP-Link Tapo D235 funciona sin Hub H200?",
+      "answer": "Sí. El Tapo D235 se conecta directamente al Wi-Fi de 2,4 GHz de tu router, incluye su propio timbre interior (Chime) y lleva ranura microSD de hasta 512 GB integrada. El Hub H200 es opcional."
+    },
+    {
+      "question": "¿Puedo conectar el Tapo D230S1 a los cables del timbre antiguo?",
+      "answer": "No. El Tapo D230S1 funciona exclusivamente con su batería extraíble de 6.700 mAh. Si necesitas alimentación por cableado de 8–24V AC debes comprar el Tapo D235."
+    },
+    {
+      "question": "¿Hay que pagar suscripción Tapo Care para ver las grabaciones?",
+      "answer": "No es obligatorio. Con una tarjeta microSD puedes ver todos los eventos grabados y usar la detección inteligente de personas, paquetes y vehículos de forma totalmente gratuita."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

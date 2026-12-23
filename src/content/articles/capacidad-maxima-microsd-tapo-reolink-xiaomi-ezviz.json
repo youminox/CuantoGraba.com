@@ -1,0 +1,157 @@
+{
+  "id": 152,
+  "slug": "capacidad-maxima-microsd-tapo-reolink-xiaomi-ezviz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Capacidad Máxima de MicroSD por Marca (Tapo, Reolink, Xiaomi y EZVIZ)",
+  "metaDescription": "Tabla actualizada de límites reales (128 GB, 256 GB y 512 GB) por serie de cámara para no comprar una tarjeta que tu equipo rechace.",
+  "primaryKeyword": "capacidad maxima microsd tapo reolink xiaomi ezviz",
+  "secondaryKeywords": [
+    "capacidad maxima microsd tapo reolink xiaomi ezviz guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Tapo · Reolink · Xiaomi · EZVIZ",
+    "storageSpec": "Límites: 128 GB · 256 GB · 512 GB",
+    "connectivitySpec": "FAT32 vs exFAT · High Endurance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La capacidad máxima de tarjeta microSD aceptada varía según la marca y la generación de hardware: la mayoría de cámaras TP-Link Tapo y EZVIZ actuales admiten hasta 512 GB, Reolink limita casi toda su gama a 128 GB (modelos a batería/4G) o 256 GB (cámaras PoE y Wi-Fi enchufadas), y Xiaomi oscila entre 64 GB en modelos antiguos y 256 GB en las series C300/C400/C500.",
+  "sections": [
+    {
+      "id": "por-que-existen-limites-128-256-512",
+      "heading": "Por qué una cámara rechaza tarjetas de 512 GB aunque sean microSDXC",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, el estándar SDXC abarca desde 64 GB hasta 2 TB utilizando el sistema de archivos exFAT. Sin embargo, muchos fabricantes de cámaras de vigilancia fijan límites más bajos en su firmware (128 GB o 256 GB) por dos razones técnicas concretas: el controlador de memoria integrado en el procesador de la cámara y el tiempo que tarda el sistema en indexar miles de pequeños clips de vídeo tras un reinicio eléctrico.",
+        "Si insertas una tarjeta de 512 GB en una cámara limitada por firmware a 128 GB, pueden ocurrir tres cosas: que la cámara ni siquiera la detecte, que dé error continuo al intentar formatear, o que aparentemente funcione pero se bloquee al superar los primeros 128 GB grabados."
+      ],
+      "bullets": [
+        "<strong>Ojo a las revisiones de hardware (V1 vs V2/V3):</strong> Modelos clásicos como la Tapo C200 en su primera versión V1 estaban limitados a 128 GB, mientras que las unidades vendidas actualmente (V3/V4) ya soportan 512 GB.",
+        "<strong>Formato desde la app:</strong> Formatea siempre la tarjeta nueva dentro de la aplicación de la propia cámara antes de empezar a grabar."
+      ]
+    },
+    {
+      "id": "tabla-capacidad-maxima-por-marca-y-serie",
+      "heading": "Tabla maestra de capacidad máxima microSD por marca y familia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir una tarjeta de memoria al carrito, comprueba la familia exacta de tu cámara en la siguiente tabla recopilatoria. Para acertar con modelos concretos probados en cada fabricante, puedes consultar nuestra guía de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> o la selección específica de <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ],
+      "table": {
+        "caption": "Límites oficiales de capacidad microSD por marca y serie de cámaras IP",
+        "headers": [
+          "Marca y Serie",
+          "Capacidad máxima oficial",
+          "Formato recomendado",
+          "Notas de compatibilidad"
+        ],
+        "rows": [
+          [
+            "TP-Link Tapo (C200/C210/C310/C425/C520WS)",
+            "512 GB (versiones actuales)",
+            "FAT32 / exFAT (formatea la app)",
+            "Revisión antigua V1 de C200/C100 máx. 128 GB"
+          ],
+          [
+            "Reolink Batería / Solar / 4G (Argus 3/4, Go)",
+            "128 GB",
+            "FAT32 (32 GB) / exFAT (64–128 GB)",
+            "Límite estricto en modelos de batería"
+          ],
+          [
+            "Reolink PoE y Wi-Fi Enchufe (RLC-810A/820A, E1)",
+            "256 GB",
+            "exFAT",
+            "Modelos muy antiguos (RLC-410) máx. 64 GB"
+          ],
+          [
+            "EZVIZ Actuales (H8c, H9c, H3c, EB8, C6N)",
+            "512 GB",
+            "FAT32 / exFAT",
+            "Modelos antiguos (C6T, C3W) máx. 128–256 GB"
+          ],
+          [
+            "Xiaomi Smart Camera (C200, C300, C400, C500)",
+            "256 GB",
+            "FAT32",
+            "Modelos 360° 1080p antiguos máx. 32–64 GB"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara Xiaomi antigua o un modelo genérico Tuya solo reconoce tarjetas formateadas en FAT32, recuerda que Windows no deja formatear discos de más de 32 GB en FAT32 de forma nativa; usa la propia app de la cámara o herramientas como GUIFormat."
+      }
+    },
+    {
+      "id": "diferencia-entre-camaras-enchufadas-y-bateria",
+      "heading": "Por qué las cámaras a batería tienen límites más bajos (128 GB)",
+      "level": 2,
+      "paragraphs": [
+        "Te sorprenderá ver que Reolink admite 256 GB en sus cámaras PoE pero reduce el tope a 128 GB en toda su gama solar y 4G (como la Argus 3 Ultra, Argus 4 Pro o Go PT Ultra). La razón es puramente práctica y energética: una cámara a batería solo graba clips cortos cuando detecta movimiento.",
+        "Con 15 o 25 eventos diarios en formato H.265, una tarjeta de 128 GB tarda más de un año entero en llenarse. Admitir tarjetas de 512 GB exigiría más consumo eléctrico al procesador cada vez que despierta para leer la tabla de archivos, reduciendo la autonomía solar sin aportar beneficio real. Además, cuanto mayor es el volumen exFAT a indexar tras un despertar desde reposo profundo, más milisegundos tarda el módulo en empezar a escribir los primeros fotogramas del intruso."
+      ]
+    },
+    {
+      "id": "diferencia-fat32-vs-exfat-al-formatear",
+      "heading": "FAT32 vs exFAT: por qué importa el sistema de archivos al insertar la tarjeta",
+      "level": 2,
+      "paragraphs": [
+        "El formato lógico de la tarjeta influye tanto como su capacidad física. Las tarjetas de 32 GB (microSDHC) utilizan FAT32 por defecto, mientras que todas las tarjetas de 64 GB, 128 GB, 256 GB y 512 GB (microSDXC) vienen de fábrica en formato exFAT. Mientras TP-Link Tapo, EZVIZ y Reolink leen exFAT de forma nativa en sus gamas modernas, muchas cámaras Xiaomi y modelos económicos basados en Tuya requieren que la memoria esté en FAT32.",
+        "Cuando insertas una tarjeta de 128 GB o 256 GB nueva en una cámara Xiaomi, la aplicación te pedirá formatearla la primera vez para convertir ese exFAT de fábrica a FAT32 automáticamente. Si intentas ahorrar ese paso formateándola antes en un ordenador con Windows, el sistema solo te ofrecerá exFAT o NTFS (este último jamás es compatible con cámaras IP), provocando errores de lectura inmediatos."
+      ]
+    },
+    {
+      "id": "que-pasa-si-la-camara-da-error-o-no-formatea",
+      "heading": "Qué hacer si compras una tarjeta dentro del límite y la cámara da error",
+      "level": 2,
+      "paragraphs": [
+        "A veces la capacidad es correcta (por ejemplo, 128 GB en una Tapo o EZVIZ), pero la cámara muestra 'Tarjeta SD dañada' o 'Error de inicialización'. En la mayoría de casos se debe a tres causas: la tarjeta es falsa (muy común en vendedores externos sin verificación), es una tarjeta estándar desgastada por sobrescritura continua, o viene con una partición exFAT corrupta de fábrica.",
+        "Tienes el protocolo completo de diagnóstico paso a paso en nuestra guía sobre <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y su solución</a>."
+      ]
+    },
+    {
+      "id": "cuanto-espacio-necesitas-realmente",
+      "heading": "No compres 512 GB por inercia: calcula cuántos días necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una cámara Tapo o EZVIZ acepte 512 GB, no siempre necesitas gastar el doble en una tarjeta de máxima capacidad. Si grabas solo por eventos de movimiento, 64 GB o 128 GB te darán meses de historial. En cambio, si activas la grabación continua 24/7 en 2K o 3K, saltar de 128 GB a 256 GB duplica tus días de retención y duplica la vida útil física de la memoria flash.",
+        "Puedes consultar las tablas orientativas en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a> o calcular la cifra exacta para tu modelo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una microSD de 256 GB en una cámara Reolink Argus que marca máximo 128 GB?",
+      "answer": "No es recomendable. Aunque algunas unidades puedan llegar a leerla tras formatear en PC, el firmware oficial de Reolink para cámaras de batería está validado hasta 128 GB y puede generar errores de lectura o pérdida de clips al llenarse."
+    },
+    {
+      "question": "¿Todas las cámaras TP-Link Tapo soportan ya 512 GB?",
+      "answer": "Casi todas las unidades fabricadas en los últimos años (C200 V3/V4, C210, C310, C320WS, C425, C520WS) soportan hasta 512 GB. Únicamente las primeras versiones antiguas de hardware (como Tapo C100 V1 o C200 V1) tenían el límite en 128 GB."
+    },
+    {
+      "question": "¿Qué capacidad mínima recomiendan para grabación continua 24/7?",
+      "answer": "Para grabación continua 24/7 en cámaras 1080p o 2K recomendamos un mínimo de 128 GB (entre 6 y 10 días de historial) o 256 GB (entre 12 y 20 días), siempre en gama High Endurance."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

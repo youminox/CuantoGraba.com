@@ -1,0 +1,253 @@
+{
+  "id": 157,
+  "slug": "tarjetas-microsd-camaras-reolink-xiaomi-ezviz",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Mejores MicroSD Compatibles con Reolink, Xiaomi y EZVIZ",
+  "metaDescription": "Guía práctica de compatibilidad real (FAT32/exFAT, clase V30 y límites de 128/256/512 GB) para elegir tarjeta sin errores en cámaras Reolink, Xiaomi y EZVIZ.",
+  "primaryKeyword": "tarjetas microsd camaras reolink xiaomi ezviz",
+  "secondaryKeywords": [
+    "tarjetas microsd camaras reolink xiaomi ezviz amazon",
+    "tarjetas microsd camaras reolink xiaomi ezviz espana",
+    "samsung pro endurance 128gb opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Samsung PRO Endurance 128GB",
+    "Samsung PRO Endurance 256GB",
+    "SanDisk High Endurance 128GB",
+    "SanDisk MAX Endurance 256GB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Clase U1/U3 · V10/V30 · 2K/4K",
+    "storageSpec": "128 GB (Reolink bat.) · 256/512 GB",
+    "connectivitySpec": "High / MAX / PRO Endurance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "10 min de lectura",
+  "wordCount": 1881,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar errores de lectura o corrupción de vídeo en cámaras Reolink, Xiaomi y EZVIZ debes elegir tarjetas microSD de gama Endurance (Samsung PRO Endurance o SanDisk High/MAX Endurance), nunca tarjetas estándar para móviles. Respeta los topes reales: 128 GB en Reolink a batería/4G, hasta 256 GB en Reolink PoE y Xiaomi series C300/C400, y hasta 512 GB en EZVIZ actuales.",
+  "comparisonTable": {
+    "caption": "Tarjetas microSD Endurance probadas y compatibles con Reolink, Xiaomi y EZVIZ",
+    "headers": [
+      "Modelo de Tarjeta",
+      "Clase / Velocidad",
+      "Resistencia declarada",
+      "Compatibilidad óptima",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Samsung PRO Endurance 128GB",
+        "U1 / V10 (100 MB/s lect.)",
+        "Hasta 70.080 horas (8 años)",
+        "Reolink Argus/Go, Xiaomi, EZVIZ",
+        "Cámaras 2K y solares de 128 GB máx."
+      ],
+      [
+        "Samsung PRO Endurance 256GB",
+        "U3 / V30 (100 MB/s lect.)",
+        "Hasta 140.160 horas (16 años)",
+        "Reolink PoE/E1, Xiaomi C300+, EZVIZ",
+        "Grabación continua 24/7 en 2K/4K"
+      ],
+      [
+        "SanDisk High Endurance 128GB",
+        "U3 / V30 (100 MB/s lect.)",
+        "Hasta 10.000 horas",
+        "Reolink, Xiaomi, EZVIZ (FAT32/exFAT)",
+        "Presupuesto ajustado en uso por eventos"
+      ],
+      [
+        "SanDisk MAX Endurance 256GB",
+        "U3 / V30 (100 MB/s lect.)",
+        "Hasta 120.000 horas (13+ años)",
+        "Reolink PoE, EZVIZ H8c/H9c/H3c",
+        "Climas extremos (-25°C a 85°C) 24/7"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung PRO Endurance 128GB",
+      "badge": "🏆 Mejor para Reolink Solar y Xiaomi",
+      "bestFor": "Cámaras Reolink a batería/4G (límite 128 GB), Xiaomi C300 y cámaras EZVIZ por eventos",
+      "resolutionSpec": "Clase 10 · U1 · V10 (30 MB/s escritura)",
+      "storageSpec": "128 GB · Hasta 70.080 horas de vídeo",
+      "connectivitySpec": "Resistencia -25 °C a 85 °C · Garantía 5 años",
+      "priceRange": "18–24 € / $",
+      "keySpecs": [
+        "Memoria NAND empresarial de Samsung optimizada para grabación continua",
+        "Capacidad exacta de 128 GB compatible al 100% con todas las Reolink Argus y Go",
+        "Resiste temperaturas extremas en fachadas al sol o invierno (-25 °C a 85 °C)",
+        "5 años de garantía oficial para uso en videovigilancia (no anulada por cámaras)"
+      ],
+      "pros": [
+        "Precio muy contenido con una durabilidad líder en su segmento (hasta 8 años de vídeo)",
+        "Reconocimiento inmediato sin fallos de formato en Reolink, EZVIZ y Xiaomi",
+        "Aguanta el calor directo de cámaras exteriores sin corromper archivos"
+      ],
+      "cons": [
+        "La versión de 128 GB es U1/V10 (aunque sobra para cámaras 4K de 8 Mbps, no es V30)",
+        "Para grabación continua 24/7 en cámaras 4K PoE se llena en unos 2–3 días"
+      ],
+      "analysis": "La Samsung PRO Endurance de 128 GB es la tarjeta más equilibrada si tienes una cámara solar o 4G de Reolink (cuyo tope oficial de firmware son precisamente 128 GB) o una cámara interior de Xiaomi/EZVIZ grabando por movimiento. Su principal ventaja frente a tarjetas de consumo normales como la Samsung EVO Plus es que está fabricada con celdas de alta resistencia diseñadas para soportar miles de ciclos completos de borrado y escritura continua sin perder bloques de datos, además de contar con garantía oficial de 5 años específica para videovigilancia. En una cámara 2K con compresión H.265 como la EZVIZ H3c o Xiaomi C300, almacena alrededor de 8 a 10 días continuos 24/7 o varios meses enteros si solo grabas por eventos de movimiento.",
+      "queryES": "Samsung PRO Endurance 128GB microSD amazon",
+      "queryUS": "Samsung PRO Endurance 128GB microSDXC"
+    },
+    {
+      "name": "Samsung PRO Endurance 256GB",
+      "badge": "🎥 Mejor para Grabación Continua 24/7",
+      "bestFor": "Cámaras PoE Reolink (RLC-810A/820A/833A), Xiaomi C300/C400 y EZVIZ H9c Dual 24/7",
+      "resolutionSpec": "Clase 10 · U3 · V30 (40 MB/s escritura)",
+      "storageSpec": "256 GB · Hasta 140.160 horas de vídeo",
+      "connectivitySpec": "Resistencia extrema · Garantía 5 años",
+      "priceRange": "28–36 € / $",
+      "keySpecs": [
+        "Certificación U3 / V30 que garantiza 30 MB/s mínimos sostenidos para 4K y doble lente",
+        "256 GB útiles para duplicar los días de historial continuo respecto a 128 GB",
+        "Durabilidad récord de hasta 140.160 horas de grabación declaradas",
+        "Compatible con todas las EZVIZ modernas, Xiaomi actuales y Reolink cableadas"
+      ],
+      "pros": [
+        "La capacidad de 256 GB duplica la vida útil de las celdas al espaciar los ciclos de borrado",
+        "Sube a clase U3/V30, ideal para cámaras de doble flujo como la EZVIZ H9c Dual",
+        "Excelente relación precio-durabilidad por gigabyte"
+      ],
+      "cons": [
+        "Supera el límite oficial de 128 GB de las cámaras Reolink de batería/4G (Argus/Go)",
+        "Si tu cámara es Xiaomi antigua (1080p V1) puede no reconocer 256 GB"
+      ],
+      "analysis": "Si tu cámara permite 256 GB —como ocurre en toda la gama PoE y Wi-Fi enchufada de Reolink, en las Xiaomi C300/C400/C500 y en cualquier EZVIZ actual—, dar el salto a la Samsung PRO Endurance de 256 GB es la decisión más inteligente. Por apenas diez euros más que la de 128 GB, no solo doblas el número de días guardados en el bucle de grabación continua, sino que pasas a certificación U3/V30 (más rápida y fresca al escribir flujos 4K o doble lente) y doblas la resistencia total hasta unas asombrosas 140.160 horas.",
+      "queryES": "Samsung PRO Endurance 256GB microSD amazon",
+      "queryUS": "Samsung PRO Endurance 256GB microSDXC"
+    },
+    {
+      "name": "SanDisk High Endurance 128GB",
+      "badge": "💶 Mejor Opción Económica U3/V30",
+      "bestFor": "Quienes buscan certificación V30 en 128 GB al precio más bajo para uso por eventos",
+      "resolutionSpec": "Clase 10 · U3 · V30 (40 MB/s escritura)",
+      "storageSpec": "128 GB · Hasta 10.000 horas",
+      "connectivitySpec": "Temperatura -25 °C a 85 °C · Garantía 2 años",
+      "priceRange": "16–21 € / $",
+      "keySpecs": [
+        "Certificación U3 y V30 ya desde el modelo de 128 GB",
+        "Incluye adaptador SD estándar para leerla fácilmente en portátiles",
+        "Compatibilidad probada con FAT32 y exFAT en cámaras de consumo",
+        "Protección frente a agua, golpes y rayos X"
+      ],
+      "pros": [
+        "Muy fácil de encontrar en oferta en Amazon por debajo de 18 €",
+        "Soporta vídeo 4K sin cuellos de botella gracias a su sello V30",
+        "Funciona de inmediato en Reolink, EZVIZ y Xiaomi tras formatear en la app"
+      ],
+      "cons": [
+        "Resistencia declarada (10.000 h) y garantía (2 años) bastante inferiores a Samsung PRO y SanDisk MAX",
+        "En grabación continua 24/7 intensa dura menos años que la serie MAX Endurance"
+      ],
+      "analysis": "La SanDisk High Endurance de 128 GB (de color blanco) es el clásico superventas de entrada para cámaras de seguridad y dashcams. Aunque sus 10.000 horas de resistencia oficial quedan lejos de las cifras de Samsung PRO o SanDisk MAX, en cámaras configuradas para grabar solo por detección de movimiento (donde apenas escriben una o dos horas al día) te durará muchos años sin el menor problema. Además, ya incorpora velocidad U3/V30 en 128 GB, asegurando fluidez total en cámaras 4K.",
+      "queryES": "SanDisk High Endurance 128GB microSD amazon",
+      "queryUS": "SanDisk High Endurance 128GB microSDXC"
+    },
+    {
+      "name": "SanDisk MAX Endurance 256GB",
+      "badge": "🛡️ Máxima Fiabilidad Extrema",
+      "bestFor": "Cámaras exteriores expuestas al sol directo del verano grabando 24/7 sin tregua",
+      "resolutionSpec": "Clase 10 · U3 · V30 (40 MB/s escritura)",
+      "storageSpec": "256 GB · Hasta 120.000 horas (13+ años)",
+      "connectivitySpec": "Resistencia extrema · Garantía 15 años",
+      "priceRange": "39–49 € / $",
+      "keySpecs": [
+        "Diseñada específicamente para grabación continua ininterrumpida durante más de una década",
+        "Certificación U3 / V30 con escritura sostenida muy estable bajo calor extremo",
+        "Resistencia de hasta 120.000 horas en el modelo de 256 GB",
+        "Compatible con cámaras EZVIZ, Reolink PoE y Xiaomi de hasta 256/512 GB"
+      ],
+      "pros": [
+        "La garantía más larga del sector (hasta 15 años según región en la gama MAX)",
+        "Fiabilidad sobresaliente en fachadas orientadas al sur donde la cámara supera los 55 °C",
+        "Cero errores de sectores dañados tras años de sobrescritura en bucle"
+      ],
+      "cons": [
+        "Es la tarjeta más cara de la comparativa (unos 10–15 € más que la Samsung PRO de 256 GB)",
+        "No compatible con Reolink Argus/Go por el tope de 128 GB (para esas usa la MAX de 128 GB)"
+      ],
+      "analysis": "Si vas a colocar una cámara EZVIZ H9c Dual o una Reolink RLC-820A en una fachada soleada donde en agosto el chasis alcanza temperaturas elevadas grabando 24/7, la SanDisk MAX Endurance de 256 GB es la inversión más segura a largo plazo. Frente a la gama High Endurance blanca, la serie MAX Endurance (blanca y negra) multiplica por doce la resistencia de las celdas flash y ofrece una estabilidad térmica envidiable, reduciendo al mínimo la posibilidad de encontrarte con el temido error de tarjeta dañada justo el día que necesitas revisar un incidente.",
+      "queryES": "SanDisk MAX Endurance 256GB microSD amazon",
+      "queryUS": "SanDisk MAX Endurance 256GB microSDXC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-compatibilidad-reolink-xiaomi-ezviz",
+      "heading": "Reglas de oro de compatibilidad en Reolink, Xiaomi y EZVIZ",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una excelente tarjeta Endurance no sirve de nada si superas el límite de capacidad que acepta el firmware de tu cámara. El error más frecuente ocurre con Reolink: mientras sus cámaras cableadas PoE y Wi-Fi de enchufe (RLC-810A, 820A, E1 Pro) aceptan hasta 256 GB, todas sus cámaras solares a batería y 4G (Argus 3 Ultra, Argus 4 Pro, Go PT Ultra) tienen un tope estricto de 128 GB.",
+        "En EZVIZ, prácticamente todos los modelos modernos (H8c, H9c, H3c, EB8, DP2C) aceptan hasta 512 GB sin problemas. En Xiaomi, las series actuales (C300, C400, C500) admiten hasta 256 GB, aunque exigen formatear la tarjeta en FAT32 desde la propia app Xiaomi Home. Puedes ver otras opciones probadas en nuestra guía de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> o revisar la compatibilidad específica en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ],
+      "bullets": [
+        "<strong>No compres tarjetas 'Ultra' o 'Extreme' normales:</strong> Aunque sean rápidas, sus garantías quedan anuladas si las usas en videovigilancia 24/7 y fallan prematuramente.",
+        "<strong>Cuidado con vendedores externos en Amazon:</strong> Compra siempre tarjetas vendidas y enviadas por Amazon o distribuidores oficiales para evitar falsificaciones con capacidad falsa."
+      ]
+    },
+    {
+      "id": "cuantos-dias-graba-128gb-vs-256gb",
+      "heading": "Cuántos días graba cada capacidad según tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "La duración real en días de una tarjeta de 128 GB o 256 GB depende de tres factores: si grabas de forma continua 24/7 o solo por eventos, la resolución (1080p, 2K o 4K) y el códec de compresión (H.265 ahorra entre un 30% y un 45% frente a H.264). Afortunadamente, tanto Reolink como Xiaomi y EZVIZ ya utilizan H.265 en la mayoría de sus modelos recientes.",
+        "Si quieres consultar tablas detalladas para todas las capacidades del mercado, revisa <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a> o calcula tu caso concreto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Formatea siempre la tarjeta microSD recién comprada dentro de la aplicación oficial de tu cámara (Reolink, EZVIZ o Xiaomi Home), nunca desde el ordenador, para que cree las particiones y carpetas de índice exactas que espera el firmware."
+      }
+    },
+    {
+      "id": "como-actuar-si-aparece-error-sd",
+      "heading": "Qué hacer si tu cámara ya muestra error de tarjeta SD",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una tarjeta instalada y la aplicación ha dejado de grabar mostrando mensajes como 'Error de tarjeta de memoria' o 'Formateo necesario', lo primero es extraerla con la cámara apagada y comprobar en un PC si los archivos antiguos aún son legibles. A menudo una tarjeta estándar agotada entra en modo 'solo lectura' para proteger los últimos vídeos antes de morir definitivamente.",
+        "Tienes la guía completa de diagnóstico y recuperación en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y su solución</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tarjeta microSD comprar exactamente según tu cámara",
+    "paragraphs": [
+      "Si tienes una cámara Reolink solar o 4G (límite de 128 GB) o una cámara interior de Xiaomi/EZVIZ que graba solo cuando detecta movimiento, la Samsung PRO Endurance de 128 GB es la compra más redonda por su altísima fiabilidad y bajo precio. Si buscas certificación V30 en ese tamaño por un par de euros menos, la SanDisk High Endurance de 128 GB también cumple perfectamente en uso por eventos.",
+      "En cambio, si tu cámara va a estar enchufada grabando de forma continua las 24 horas del día (como una Reolink PoE, una EZVIZ H9c Dual o una Xiaomi C300 en modo continuo), invierte en la capacidad de 256 GB eligiendo la Samsung PRO Endurance 256 GB (mejor precio) o la SanDisk MAX Endurance 256 GB (si está expuesta a calor extremo exterior). Tendrás el doble de días guardados y evitarás fallos durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven estas tarjetas también para cámaras TP-Link Tapo?",
+      "answer": "Sí, tanto las Samsung PRO Endurance como las SanDisk High y MAX Endurance funcionan perfectamente en cámaras TP-Link Tapo (de hecho, Tapo admite hasta 512 GB en sus modelos actuales)."
+    },
+    {
+      "question": "¿Por qué Xiaomi pide formatear la microSD en FAT32?",
+      "answer": "Muchas cámaras Xiaomi utilizan un kernel Linux antiguo que solo monta particiones FAT32. Al insertar una tarjeta de 128 GB o 256 GB (que vienen en exFAT de fábrica), basta con darle a 'Formatear' dentro de la app Xiaomi Home para que la propia cámara la convierta automáticamente."
+    },
+    {
+      "question": "¿Cuánto dura físicamente una tarjeta Endurance antes de tener que cambiarla?",
+      "answer": "En grabación por eventos dura prácticamente toda la vida útil de la cámara (más de 5 a 10 años). En grabación continua 24/7, una tarjeta Endurance de 256 GB suele aguantar entre 4 y 8 años sin degradarse."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion",
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo"
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "id": 217,
+  "slug": "camaras-timbres-ring-amazon-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "timbres-video-mirillas",
+  "title": "Cámaras y Timbres Ring de Amazon: Guía y Planes Ring Home",
+  "metaDescription": "Todo el catálogo Ring en Amazon: Battery Doorbell Plus, Pro 2, Indoor Cam, Stick Up Cam y Floodlight Pro, con desglose honesto de precios de suscripción.",
+  "primaryKeyword": "camaras y timbres ring amazon comparativa",
+  "secondaryKeywords": [
+    "camaras y timbres ring amazon comparativa amazon",
+    "camaras y timbres ring amazon comparativa espana",
+    "ring battery doorbell plus opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Ring Battery Doorbell Plus",
+    "Ring Video Doorbell Pro 2",
+    "Ring Indoor Cam 2 Gen",
+    "Ring Stick Up Cam Battery",
+    "Ring Floodlight Cam Wired Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p a 1536p HD+ · Cabeza a pies",
+    "storageSpec": "Nube Ring Home (Sin microSD)",
+    "connectivitySpec": "Wi-Fi Dual-Band · Ecosistema Alexa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "10 min de lectura",
+  "wordCount": 2038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema Ring de Amazon destaca por su integración instantánea con dispositivos Alexa (Echo Show) y su detección por radar 3D en gamas Pro, siendo el Ring Battery Doorbell Plus (1536p cabeza a pies) y el Ring Video Doorbell Pro 2 (cableado con Pre-Roll) sus timbres más equilibrados. Sin embargo, debes saber antes de comprar que ningún dispositivo Ring tiene ranura microSD: para guardar grabaciones en historial es obligatorio pagar un plan mensual Ring Home (desde 3,99 €/mes por cámara o 9,99 €/mes todo el hogar).",
+  "comparisonTable": {
+    "caption": "Catálogo principal de timbres y cámaras Ring en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo y Alimentación",
+      "Resolución / Óptica",
+      "Detección especial",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ring Battery Doorbell Plus",
+        "Timbre a batería extraíble",
+        "1536p HD+ (1:1 · 150°×150°)",
+        "Detección de paquetes y personas",
+        "Pisos y chalets sin cableado previo"
+      ],
+      [
+        "Ring Video Doorbell Pro 2",
+        "Timbre cableado (16–24 V CA)",
+        "1536p HD+ (1:1 · 150°×150°)",
+        "Radar 3D + Vista aérea + Pre-Roll",
+        "Máxima precisión con cable de timbre"
+      ],
+      [
+        "Ring Indoor Cam (2.ª Gen)",
+        "Cámara interior (enchufe USB)",
+        "1080p HD · 143°",
+        "Cubierta de privacidad física",
+        "Salones y recibidores con Alexa"
+      ],
+      [
+        "Ring Stick Up Cam Battery",
+        "Cámara interior/exterior (batería)",
+        "1080p HD · 130°",
+        "PIR ajustable + batería extraíble",
+        "Terrazas y porches sin enchufes"
+      ],
+      [
+        "Ring Floodlight Cam Wired Pro",
+        "Foco exterior cableado (230 V)",
+        "1080p HDR + Focos 2000 lm",
+        "Radar 3D + Sirena 110 dB",
+        "Entradas de garaje y jardines"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Battery Doorbell Plus",
+      "badge": "🏆 Mejor Timbre Ring Sin Cables",
+      "bestFor": "Puertas sin cableado que quieren ver paquetes en el suelo de cabeza a pies",
+      "resolutionSpec": "1536p HD+ (formato cuadrado 1:1 · 150° × 150°)",
+      "storageSpec": "Nube Ring Home (180 días historial con suscripción)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería Quick Release extraíble",
+      "priceRange": "120–150 € / $",
+      "keySpecs": [
+        "Campo de visión cuadrado 1:1 de 150° verticales para ver paquetes en el felpudo",
+        "Batería extraíble Quick Release (no requiere desatornillar el timbre para cargar)",
+        "Alertas específicas de detección de paquetes (con plan Ring Home)",
+        "Compatible con alimentación opcional mediante cables de timbre 8–24 V"
+      ],
+      "pros": [
+        "Encuadre vertical excelente: ves la cara del visitante y la caja en el suelo",
+        "Batería extraíble muy cómoda (puedes tener una segunda batería cargada)",
+        "Integración nativa con Echo Show: muestra quién llama automáticamente en pantalla"
+      ],
+      "cons": [
+        "Sin suscripción Ring Home solo ves el directo, no guarda grabaciones",
+        "Wi-Fi limitado a 2,4 GHz"
+      ],
+      "analysis": "El Ring Battery Doorbell Plus soluciona la mayor carencia de los antiguos timbres panorámicos 16:9: su sensor cuadrado 1:1 de 1536p abarca 150° tanto en horizontal como en vertical, mostrando al repartidor de cuerpo entero y los paquetes apoyados junto al marco de la puerta. Su batería Quick Release se extrae por la parte inferior en segundos para cargarla por USB sin desmontar el soporte de la pared. Eso sí, si no contratas el plan Ring Home (3,99 €/mes para 1 dispositivo), únicamente podrás responder llamadas en directo pero no tendrás historial de vídeos grabados.",
+      "queryES": "Ring Battery Doorbell Plus amazon",
+      "queryUS": "Ring Battery Doorbell Plus"
+    },
+    {
+      "name": "Ring Video Doorbell Pro 2",
+      "badge": "📡 Mejor Timbre Cableado con Radar 3D",
+      "bestFor": "Chalets con transformador 16–24 V CA que exigen pre-grabación y cero falsos avisos",
+      "resolutionSpec": "1536p HD+ (1:1) · Pre-Roll en color",
+      "storageSpec": "Nube Ring Home (sin microSD)",
+      "connectivitySpec": "Wi-Fi Dual-Band 2.4/5 GHz · 16–24 V CA",
+      "priceRange": "180–230 € / $",
+      "keySpecs": [
+        "Detección de movimiento por Radar 3D con vista aérea en mapa",
+        "Pre-Roll en color: captura los 4 segundos previos al evento",
+        "Wi-Fi de doble banda (2,4 y 5 GHz) para apertura más rápida",
+        "Incluye transformador de carril DIN en la versión española/europea"
+      ],
+      "pros": [
+        "El radar 3D delimita distancias exactas en metros evitando avisos de la acera",
+        "Pre-grabación real de 4 segundos antes de que pulsen o entren en plano",
+        "Mucho más delgado y elegante que los modelos de batería"
+      ],
+      "cons": [
+        "Exige instalación cableada a 16–24 V CA (incluido transformador DIN)",
+        "También depende del plan Ring Home para conservar grabaciones"
+      ],
+      "analysis": "El Ring Video Doorbell Pro 2 es el buque insignia cableado de Ring. Al disponer de alimentación continua de 16–24 V CA, mantiene siempre activo el búfer de vídeo (Pre-Roll) para mostrarte los 4 segundos previos a cada detección, y añade un sensor de radar 3D capaz de medir exactamente a qué distancia está una persona (por ejemplo, ignorar a quien pasa a 4 metros por la acera y avisar solo si entra a menos de 2 metros). En la caja europea suele venir acompañado de su propio transformador DIN de 24 V para el cuadro eléctrico.",
+      "queryES": "Ring Video Doorbell Pro 2 amazon",
+      "queryUS": "Ring Video Doorbell Pro 2 wired"
+    },
+    {
+      "name": "Ring Indoor Cam 2 Gen",
+      "badge": "🏠 Mejor Cámara Interior Económica Ring",
+      "bestFor": "Complementar un timbre Ring dentro de casa cubriendo el recibidor o mascotas",
+      "resolutionSpec": "1080p HD · 143° diagonal",
+      "storageSpec": "Nube Ring Home (sin microSD)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Enchufe USB incluido",
+      "priceRange": "40–59 € / $",
+      "keySpecs": [
+        "Tapa deslizante manual de privacidad que cubre lente y desactiva micrófono",
+        "Pre-Roll avanzado (con cable) en color",
+        "Soporte versátil para mesa, pared o techo",
+        "Sirena integrada activable desde la app Ring"
+      ],
+      "pros": [
+        "Cubierta física muy práctica para tapar la cámara cuando estás en casa",
+        "Precio accesible y habitual en ofertas Prime Day / Black Friday",
+        "Si ya pagas el plan Ring Home Standard (9,99 €), te entra sin coste extra"
+      ],
+      "cons": [
+        "Resolución 1080p básica frente a cámaras 2K de la competencia",
+        "Sin ranura microSD para grabar en local"
+      ],
+      "analysis": "La Ring Indoor Cam de 2.ª generación es la cámara interior sencilla diseñada para quienes ya tienen un timbre Ring y el plan multipropiedad (Ring Home Standard, que cubre ilimitadas cámaras en la misma casa por 9,99 €/mes). Su mayor novedad frente a la primera generación es la pestaña física giratoria que tapa físicamente el objetivo y corta el micrófono cuando llegas a casa, aportando tranquilidad total en el salón.",
+      "queryES": "Ring Indoor Cam 2 generacion amazon",
+      "queryUS": "Ring Indoor Cam 2nd Gen"
+    },
+    {
+      "name": "Ring Stick Up Cam Battery",
+      "badge": "🔋 Versátil Interior y Exterior",
+      "bestFor": "Porches, garajes o terrazas donde buscas flexibilidad sin cables",
+      "resolutionSpec": "1080p HD · 130° horizontal",
+      "storageSpec": "Nube Ring Home (sin microSD)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería Quick Release · IPX5",
+      "priceRange": "79–99 € / $",
+      "keySpecs": [
+        "Usa exactamente la misma batería extraíble que los timbres Ring",
+        "Apta para interior y exterior (resistente a lluvia ligera IPX5)",
+        "Compatible con panel solar Ring para olvidarte de recargar",
+        "Audio bidireccional y sirena remota"
+      ],
+      "pros": [
+        "Comparte batería de repuesto con el Ring Battery Doorbell Plus",
+        "Fácil de colocar en estantería o atornillar en fachada",
+        "Muy económica en packs de 2 o 3 unidades durante campañas de Amazon"
+      ],
+      "cons": [
+        "Solo 1080p y sin detección radar 3D (usa PIR tradicional)",
+        "Requiere suscripción Ring Home para guardar vídeos"
+      ],
+      "analysis": "La Ring Stick Up Cam Battery es el comodín de la marca cuando necesitas añadir un punto de vigilancia exterior sin cables en un porche o terraza usando la misma app y la misma batería extraíble que tu timbre Ring. Su calidad 1080p es correcta para distancias cortas de hasta 6–8 metros, aunque queda por detrás de cámaras 2K sin cuotas si no estás ya atado al ecosistema Ring.",
+      "queryES": "Ring Stick Up Cam Battery amazon",
+      "queryUS": "Ring Stick Up Cam Battery"
+    },
+    {
+      "name": "Ring Floodlight Cam Wired Pro",
+      "badge": "💡 Mejor Foco Disuasorio 2000 lm",
+      "bestFor": "Entradas de garaje y jardines sustituyendo un foco halógeno de 230 V",
+      "resolutionSpec": "1080p HDR · Dos focos LED 2000 lúmenes",
+      "storageSpec": "Nube Ring Home (sin microSD)",
+      "connectivitySpec": "Wi-Fi Dual-Band · Conexión directa 230 V CA",
+      "priceRange": "210–250 € / $",
+      "keySpecs": [
+        "Dos potentes focos LED orientables de 2.000 lúmenes regulables",
+        "Radar 3D con vista aérea y Pre-Roll de 6 segundos",
+        "Sirena de alta potencia de 110 dB",
+        "Audio+ con doble micrófono y cancelación de ruido"
+      ],
+      "pros": [
+        "Ilumina toda una entrada o rampa de garaje al instante con 2.000 lúmenes",
+        "El radar 3D evita que el foco se encienda por coches en la calle",
+        "Sustituye directamente a un punto de luz exterior existente de 220–230 V"
+      ],
+      "cons": [
+        "Requiere conexión eléctrica de 230 V en fachada (no lleva enchufe)",
+        "Exige suscripción Ring Home para revisar grabaciones"
+      ],
+      "analysis": "La Ring Floodlight Cam Wired Pro combina una cámara HDR cableada con radar 3D y dos focos proyectores de 2.000 lúmenes en un solo equipo que sustituye a cualquier aplique exterior de 230 V. Es un dispositivo muy disuasorio para accesos de vehículos o patios oscuros, manteniendo el Pre-Roll y la integración directa con Alexa.",
+      "queryES": "Ring Floodlight Cam Wired Pro amazon",
+      "queryUS": "Ring Floodlight Cam Wired Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-los-planes-ring-home",
+      "heading": "Desglose honesto de los planes Ring Home (lo que obtienes gratis vs de pago)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas como Reolink o TP-Link Tapo, los dispositivos Ring no incorporan ranura para tarjeta microSD ni compatibilidad ONVIF/RTSP para grabar en un NVR doméstico. Esto significa que el almacenamiento de tus vídeos depende íntegramente de la suscripción en la nube Ring Home.",
+        "Sin pagar nada (plan gratuito), recibes notificaciones cuando alguien llama o detecta movimiento y puedes ver la imagen en directo y hablar por el micrófono. Sin embargo, en cuanto cierras el directo, el clip desaparece para siempre: no hay historial para revisar qué ocurrió hace diez minutos ni anoche. Para desbloquear la grabación de hasta 180 días y las alertas inteligentes de personas y paquetes, debes contratar uno de sus planes."
+      ],
+      "table": {
+        "caption": "Planes oficiales Ring Home en España / Europa (precios orientativos)",
+        "headers": [
+          "Plan Ring Home",
+          "Precio aproximado",
+          "Dispositivos cubiertos",
+          "Funciones clave"
+        ],
+        "rows": [
+          [
+            "Sin suscripción (Gratis)",
+            "0 €/mes",
+            "Todos",
+            "Solo notificaciones y vista en directo (0 días de historial)"
+          ],
+          [
+            "Ring Home Basic",
+            "3,99 €/mes (39,99 €/año)",
+            "1 único timbre o cámara",
+            "Historial 180 días, alertas de personas/paquetes y descargas"
+          ],
+          [
+            "Ring Home Standard",
+            "9,99 €/mes (99,99 €/año)",
+            "Todas las cámaras de 1 dirección",
+            "Historial 180 días en todo el hogar + modos Casa/Fuera"
+          ],
+          [
+            "Ring Home Premium",
+            "19,99 €/mes (199,99 €/año)",
+            "Todas las cámaras de 1 dirección",
+            "Añade grabación continua 24/7 en modelos cableados compatibles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "integracion-alexa-y-echo-show",
+      "heading": "Por qué la gente sigue comprando Ring: su integración con Alexa",
+      "level": 2,
+      "paragraphs": [
+        "Si el almacenamiento es de pago, ¿por qué Ring sigue siendo líder de ventas en Amazon? La respuesta es la fluidez de su software y su simbiosis con Amazon Alexa. Si tienes un Echo Show en la cocina o el salón, puedes configurar una rutina para que en cuanto alguien pulse el timbre Ring, la pantalla del Echo Show muestre automáticamente quién está en la puerta sin tocar nada, o que los altavoces Echo de toda la casa anuncien «Hay alguien en la puerta principal».",
+        "Además, su aplicación móvil es de las más rápidas e intuitivas del mercado para usuarios poco técnicos. Si quieres comparar esta experiencia frente a alternativas sin cuotas mensuales, consulta nuestra guía de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> y el análisis del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE y Wi-Fi</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a instalar 2 o más dispositivos Ring, no pagues planes Basic individuales (3,99 € × 2 = 7,98 €): con 3 cámaras ya te compensa directamente el plan Ring Home Standard de 9,99 €/mes que cubre dispositivos ilimitados en la misma vivienda."
+      }
+    },
+    {
+      "id": "instalacion-cableada-y-normativa",
+      "heading": "Aspectos legales en comunidades y aprovechamiento de cableado",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un piso y planeas colocar un Ring Battery Doorbell Plus en la puerta del rellano, recuerda revisar nuestra guía sobre <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">es legal poner una mirilla digital o timbre con cámara en un piso</a>: aunque Ring permite dibujar zonas de privacidad negras sobre la puerta del vecino, la grabación automática en zonas comunes sigue requiriendo acuerdo de la comunidad.",
+        "Y si vives en un chalet y vas a instalar un Ring Video Doorbell Pro 2 sustituyendo un pulsador antiguo, sigue las comprobaciones eléctricas de <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo conectar un timbre con vídeo al cableado del timbre antiguo</a> para evitar caídas de tensión."
+      ],
+      "bullets": [
+        "<strong>Cifrado de vídeo de extremo a extremo:</strong> Disponible de forma opcional en la app Ring para máxima privacidad en la nube.",
+        "<strong>Zonas de privacidad:</strong> Permiten tapar ventanas o puertas de vecinos directamente en el flujo grabado.",
+        "<strong>Garantía antirrobo Ring:</strong> Si te roban un timbre o cámara Ring y presentas denuncia policial, Amazon suele reponer la unidad gratis."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si el ecosistema Ring de Amazon compensa en tu caso",
+    "paragraphs": [
+      "El ecosistema Ring merece la pena si priorizas la comodidad absoluta con altavoces y pantallas Amazon Echo, no te importa pagar entre 40 y 100 euros al año por tener tus clips guardados en la nube sin preocuparte por tarjetas microSD ni discos duros, y valoras funciones como el radar 3D o la garantía de reemplazo gratuito en caso de robo.",
+      "Por el contrario, si tu prioridad es la grabación continua 24/7 sin cuotas mensuales, el control local en tu propia red o la compatibilidad con grabadores NVR, marcas como Reolink o TP-Link Tapo te ofrecerán mayor resolución (2K/4K real) y cero costes recurrentes a medio plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona un timbre Ring si no pago la suscripción mensual?",
+      "answer": "Sí funciona para recibir llamadas en el móvil, hablar por el micrófono y ver la imagen en directo en ese instante. Sin embargo, no guardará ningún vídeo en el historial para verlo después si no pudiste atender la alerta."
+    },
+    {
+      "question": "¿Tienen ranura para tarjeta microSD los timbres o cámaras Ring?",
+      "answer": "No. Ningún timbre ni cámara Ring actual admite tarjetas microSD ni grabación local en NVR/NAS. Todo el almacenamiento histórico se realiza en los servidores en la nube de Amazon mediante Ring Home."
+    },
+    {
+      "question": "¿Puedo conectar un Ring Battery Doorbell Plus a los cables de mi timbre antiguo?",
+      "answer": "Sí, admite alimentación de mantenimiento de 8 a 24 V CA para ir recargando lentamente la batería y no tener que quitarla, aunque también funciona de forma 100 % inalámbrica si no tienes cables."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

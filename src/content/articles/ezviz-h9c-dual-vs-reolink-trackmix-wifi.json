@@ -1,0 +1,205 @@
+{
+  "id": 309,
+  "slug": "ezviz-h9c-dual-vs-reolink-trackmix-wifi",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-exterior-wifi",
+  "title": "EZVIZ H9c Dual vs Reolink TrackMix WiFi: Doble Lente a Prueba",
+  "metaDescription": "Qué cámara exterior de doble lente conviene más: EZVIZ H9c Dual 3K o Reolink TrackMix WiFi 4K. Comparamos zoom, seguimiento, RTSP y almacenamiento.",
+  "primaryKeyword": "ezviz h9c dual vs reolink trackmix wifi",
+  "secondaryKeywords": [
+    "ezviz h9c dual vs reolink trackmix wifi amazon",
+    "ezviz h9c dual vs reolink trackmix wifi espana",
+    "ezviz h9c dual 3k opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ H9c Dual 3K",
+    "Reolink TrackMix WiFi"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Doble Lente · 3K vs 4K UHD",
+    "storageSpec": "microSD 512 GB vs 256 GB + NVR",
+    "connectivitySpec": "Wi-Fi + Ethernet · Auto-Tracking"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque ambas cámaras integran dos objetivos en un solo cuerpo exterior, resuelven necesidades distintas: elige la EZVIZ H9c Dual 3K si buscas el menor precio y quieres vigilar dos zonas opuestas a la vez (una lente superior gran angular fija y una inferior motorizada 360° independiente, con microSD hasta 512 GB). Elige la Reolink TrackMix WiFi si priorizas la resolución 4K, el seguimiento sincronizado con zoom híbrido 6x sobre el mismo objetivo y la compatibilidad abierta con NVR, RTSP y Home Assistant.",
+  "comparisonTable": {
+    "caption": "Cara a cara: EZVIZ H9c Dual 3K vs Reolink TrackMix WiFi",
+    "headers": [
+      "Especificación",
+      "EZVIZ H9c Dual 3K",
+      "Reolink TrackMix WiFi",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Arquitectura de doble lente",
+        "Superior fija 130° + Inferior PTZ 350°",
+        "Ambas lentes en la misma cabeza PTZ",
+        "Depende del uso"
+      ],
+      [
+        "Resolución",
+        "3K + 3K (5 MP cada lente)",
+        "4K (8 MP gran angular) + 1080p (tele)",
+        "Empate técnico"
+      ],
+      [
+        "Zoom y seguimiento",
+        "Sin zoom óptico (co-detección 2 zonas)",
+        "Zoom híbrido 6x siguiendo al objetivo",
+        "Reolink TrackMix WiFi"
+      ],
+      [
+        "Capacidad máx. microSD",
+        "Hasta 512 GB (H.265)",
+        "Hasta 256 GB (H.265)",
+        "EZVIZ H9c Dual 3K"
+      ],
+      [
+        "Wi-Fi y Red",
+        "Wi-Fi 2.4 GHz + RJ-45",
+        "Wi-Fi Dual-Band 2.4/5 GHz + RJ-45",
+        "Reolink TrackMix WiFi"
+      ],
+      [
+        "RTSP / ONVIF / Home Assistant",
+        "Limitado (requiere NVR EZVIZ o trucos)",
+        "Nativo y abierto (NVR / Frigate / HA)",
+        "Reolink TrackMix WiFi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ H9c Dual 3K",
+      "badge": "🏆 Mejor Para Cubrir 2 Zonas Distintas",
+      "bestFor": "Esquinas de fachada donde quieres vigilar el portón arriba y el patio abajo a la vez",
+      "resolutionSpec": "Doble lente 3K (2880 × 1620) · H.265",
+      "storageSpec": "microSD hasta 512 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto RJ-45 · IP65",
+      "priceRange": "85–115 € / $",
+      "keySpecs": [
+        "Lente superior gran angular de 130° orientable manualmente (240° rotación)",
+        "Lente inferior motorizada 350° horizontal / 80° vertical con seguimiento",
+        "Co-detección enlazada: si la lente fija superior detecta algo, la inferior gira a enfocarlo",
+        "Admite tarjetas microSD de hasta 512 GB en H.265"
+      ],
+      "pros": [
+        "Sustituye literalmente a dos cámaras separadas vigilando dos direcciones a la vez",
+        "Cuesta entre 40 y 60 € menos que la Reolink TrackMix WiFi",
+        "Soporte oficial de microSD de hasta 512 GB con compresión H.265"
+      ],
+      "cons": [
+        "No tiene lente teleobjetivo de zoom (ambas lentes son gran angular)",
+        "Sin soporte abierto RTSP/ONVIF nativo tan limpio como Reolink para Frigate"
+      ],
+      "analysis": "La EZVIZ H9c Dual 3K propone una idea brillantemente práctica para presupuestos domésticos: su lente superior es un gran angular fijo de 130° que puedes apuntar manualmente hacia el acceso principal, mientras que la cúpula inferior gira 350° de forma independiente para vigilar el resto del jardín o hacer rondas. Lo mejor es su enlace inteligente: si alguien aparece en la lente fija superior, la cámara inferior gira automáticamente hacia ese punto para hacerle el seguimiento. Al grabar ambas lentes en 3K H.265 sobre una microSD de hasta 512 GB, ofrece unos 14–16 días continuos en 512 GB sin pagar cuotas.",
+      "queryES": "EZVIZ H9c Dual 3K amazon",
+      "queryUS": "EZVIZ H9c Dual 3K"
+    },
+    {
+      "name": "Reolink TrackMix WiFi",
+      "badge": "🔭 Mejor Zoom y Ecosistema Abierto",
+      "bestFor": "Patios largos donde quieres ver el plano general 4K y un primer plano con zoom 6x",
+      "resolutionSpec": "4K UHD (8 MP) + Teleobjetivo (Zoom híbrido 6x) · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR / RTSP / NAS",
+      "connectivitySpec": "Wi-Fi Dual-Band 2.4/5 GHz + RJ-45 · IP65",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Dos lentes montadas juntas: gran angular 104° (4K) + telefoto con zoom híbrido 6x",
+        "Seguimiento sincronizado mostrando plano general y primer plano a la vez",
+        "Wi-Fi de doble banda (2,4 GHz y 5 GHz) y puerto Ethernet RJ-45",
+        "Compatible con ONVIF, RTSP, Synology, Frigate y Home Assistant"
+      ],
+      "pros": [
+        "El zoom 6x acerca caras y matrículas mientras la lente 4K mantiene el contexto",
+        "Wi-Fi de 5 GHz mucho más rápido y estable para descargar clips",
+        "Integración local impecable sin depender de la nube de la marca"
+      ],
+      "cons": [
+        "Ambas lentes miran siempre en la misma dirección (no puede vigilar delante y detrás a la vez)",
+        "Límite de microSD de 256 GB (~4 días continuos en ambos canales 24/7)"
+      ],
+      "analysis": "La Reolink TrackMix WiFi utiliza sus dos objetivos para un propósito diferente al de la EZVIZ: ambas lentes están solidarias en la misma cabeza motorizada. Mientras la lente principal 4K captura toda la anchura del patio, la segunda lente teleobjetivo aplica zoom híbrido 6x para acercar automáticamente al visitante que camina por la escena. Es la cámara ideal si tu jardín tiene más de 10–15 metros de fondo y quieres distinguir rostros sin perder el plano general. Además, su soporte de Wi-Fi 5 GHz, RTSP y ONVIF la hace muy superior si planeas conectarla a un NVR o servidor doméstico.",
+      "queryES": "Reolink TrackMix WiFi 4K amazon",
+      "queryUS": "Reolink TrackMix WiFi 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-en-cobertura-y-seguimiento",
+      "heading": "Vigilar dos zonas opuestas (EZVIZ) vs hacer zoom sobre un punto (Reolink)",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la diferencia física que debe decidir tu compra. En la EZVIZ H9c Dual, la lente superior y la inferior son independientes: puedes dejar la lente superior mirando permanentemente hacia la puerta del garaje (a la izquierda) mientras la lente inferior vigila la piscina o el porche (a la derecha). Con una sola cámara cubres dos ángulos distintos.",
+        "En la Reolink TrackMix WiFi, en cambio, las dos lentes apuntan siempre hacia donde gira la cabeza motorizada. Su fuerza no es mirar en dos direcciones a la vez, sino hacer un primer plano con zoom 6x del intruso sin perder el contexto gran angular 4K alrededor de él. Para comparar sus certificaciones frente a lluvia y sol, consulta <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10 en cámaras</a>."
+      ],
+      "bullets": [
+        "<strong>Esquina de casa con dos pasillos laterales:</strong> Gana EZVIZ H9c Dual por cobertura independiente.",
+        "<strong>Entrada larga de finca o parking:</strong> Gana Reolink TrackMix WiFi por zoom 6x y detalle 4K.",
+        "<strong>Integración en Home Assistant / NAS:</strong> Gana Reolink por RTSP y ONVIF abiertos."
+      ]
+    },
+    {
+      "id": "almacenamiento-en-microsd-de-dos-lentes",
+      "heading": "Consumo en microSD grabando dos lentes a la vez",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que una cámara de doble lente genera el doble de flujos de vídeo que una cámara convencional. En grabación continua 24/7 con códec H.265, la EZVIZ H9c Dual (3K + 3K) consume en torno a 30–36 GB al día, mientras que la Reolink TrackMix WiFi (4K + 1080p) consume unos 55–64 GB diarios. Calcula tu retención exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Por esa razón, si vas a grabar las 24 horas en tarjeta microSD sin usar NVR, la compatibilidad con tarjetas de 512 GB de la EZVIZ H9c Dual te dará unas dos semanas de margen, mientras que la Reolink TrackMix (limitada a 256 GB) retendrá unos 4 días continuos en SD (aunque puedes ampliarlo indefinidamente conectándola a un NVR por Wi-Fi o cable Ethernet)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En ambas cámaras, si no necesitas grabar 24/7 la segunda lente (la telefoto en Reolink o la inferior en EZVIZ), configúrala para grabar solo por detección de personas/vehículos y ahorrarás casi la mitad del espacio diario en tu microSD."
+      }
+    },
+    {
+      "id": "vision-nocturna-y-disuasion",
+      "heading": "Visión nocturna, focos LED y alternativas exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Ambas cámaras incluyen infrarrojos de 850 nm y focos LED blancos integrados para grabar en color al detectar movimiento y emitir alertas con sirena. Si quieres comparar sus modos nocturnos con sensores F1.0 sin infrarrojos, consulta <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850 nm, 940 nm, Starlight y ColorX</a> o explora otras opciones en <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi para exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>.",
+        "En cuanto a la instalación eléctrica, ambas se alimentan mediante adaptador de corriente continua de 12 V incluido en la caja (con cable de alimentación exterior) y requieren un enchufe protegido cercano. Si tu fachada está lejos de la toma de corriente, puedes alargar el cable DC con un extensor de buena sección o utilizar el puerto Ethernet RJ-45 junto a un splitter PoE."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre EZVIZ H9c Dual y Reolink TrackMix WiFi",
+    "paragraphs": [
+      "Compra la EZVIZ H9c Dual 3K si tu prioridad es cubrir dos áreas distintas desde un único punto de corriente —por ejemplo, dejar una lente fija vigilando la entrada de la calle y la otra patrullando el patio— gastando alrededor de 100 euros y aprovechando tarjetas microSD de hasta 512 GB.",
+      "Compra la Reolink TrackMix WiFi si valoras la calidad 4K, necesitas acercar detalles a distancia mediante zoom híbrido 6x mientras sigues a una persona, tienes cobertura Wi-Fi de 5 GHz o quieres integrarla en un NVR, NAS Synology o Home Assistant sin depender de la app propietaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pueden girar las dos lentes en la EZVIZ H9c Dual?",
+      "answer": "La lente inferior tiene motorización completa desde la app (350° horizontal y 80° vertical). La lente superior es fija respecto a los motores, aunque puedes orientarla manualmente con la mano al instalarla (hasta 240° horizontal)."
+    },
+    {
+      "question": "¿Necesitan algún plan de pago mensual para funcionar?",
+      "answer": "No. Tanto EZVIZ H9c Dual como Reolink TrackMix WiFi graban localmente en tarjeta microSD sin cuotas mensuales y ofrecen detección de personas y vehículos gratuita."
+    },
+    {
+      "question": "¿Puedo conectar alguna de las dos por cable Ethernet en vez de Wi-Fi?",
+      "answer": "Sí, tanto la EZVIZ H9c Dual como la Reolink TrackMix WiFi incorporan un puerto Ethernet RJ-45 en su cable trasero para conectarlas directamente al router si el Wi-Fi exterior es débil."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

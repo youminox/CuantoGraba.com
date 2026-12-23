@@ -1,0 +1,130 @@
+{
+  "id": 168,
+  "slug": "como-instalar-extraer-microsd-camara-sin-danarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Insertar y Extraer una MicroSD sin Corromper las Grabaciones",
+  "metaDescription": "Importancia de desmontar desde la app o apagar la cámara antes de retirar la tarjeta y revisar el sellado de goma en modelos exteriores IP66.",
+  "primaryKeyword": "instalar sacar microsd camara seguridad sin corromper",
+  "secondaryKeywords": [
+    "instalar sacar microsd camara seguridad sin corromper guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Protocolo seguro de extracción",
+    "storageSpec": "Evita corrupción FAT32 / exFAT",
+    "connectivitySpec": "Sellado de goma IP66/IP67"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para insertar o extraer una tarjeta microSD en una cámara de seguridad sin corromper las grabaciones, nunca la saques en caliente mientras la cámara está encendida y escribiendo. Primero pulsa \"Desmontar tarjeta\" en la aplicación o desenchufa la cámara de la corriente, espera diez segundos, presiona suavemente el mecanismo de resorte y, al cerrarla en exteriores, verifica que la junta de goma quede perfectamente sellada.",
+  "sections": [
+    {
+      "id": "peligro-de-extraer-en-caliente",
+      "heading": "Por qué sacar la tarjeta microSD en caliente destruye el sistema de archivos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una cámara IP está grabando —especialmente en modo continuo 24/7—, está escribiendo bloques de vídeo y actualizando la tabla de asignación de archivos (FAT32 o exFAT) cada pocos segundos. Si expulsas la tarjeta microSD mientras la cámara tiene corriente, interrumpes una operación de escritura a mitad de proceso.",
+        "El resultado habitual es una tarjeta corrupta que el ordenador pide formatear al conectarla en el lector, perdiendo justo las grabaciones que querías rescatar. Además, en cámaras económicas sin protección eléctrica en la ranura, un contacto eléctrico mal hecho al insertar en caliente puede quemar el controlador de la tarjeta. Si ya sufres este síntoma, revisa <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>."
+      ],
+      "bullets": [
+        "<strong>Regla de oro:</strong> Desmonta desde la app o apaga la alimentación eléctrica antes de tocar la ranura.",
+        "<strong>Al insertar una nueva:</strong> Hazlo siempre con la cámara apagada, enciéndela y formatéala desde la aplicación oficial."
+      ]
+    },
+    {
+      "id": "pasos-seguros-para-sacar-e-insertar",
+      "heading": "Protocolo paso a paso para insertar o extraer la microSD",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden sencillo cada vez que necesites cambiar una tarjeta agotada o leer archivos directamente en tu ordenador. Primero, abre la aplicación móvil de la cámara (Tapo, Reolink, EZVIZ o Imou), entra en Almacenamiento y busca la opción \"Desmontar tarjeta SD\" o \"Expulsar\". Si tu marca no incluye ese botón en el menú, desenchufa directamente el cable de corriente o desconecta el puerto PoE en el switch.",
+        "Segundo, espera al menos 10 segundos a que se apaguen los LEDs de estado y los condensadores internos se descarguen. Tercero, retira los dos tornillos de la tapa protectora (en modelos exteriores) y presiona la tarjeta suavemente hacia dentro hasta oír el clic del resorte para que salga. Nunca tires de ella con pinzas metálicas ni fuerces la entrada si notas resistencia: comprueba la orientación de los contactos dorados."
+      ],
+      "table": {
+        "caption": "Lista de verificación rápida al manipular tarjetas microSD en cámaras IP",
+        "headers": [
+          "Fase del proceso",
+          "Acción correcta",
+          "Error a evitar"
+        ],
+        "rows": [
+          [
+            "Antes de extraer",
+            "Desmontar en app o cortar corriente 10 s",
+            "Sacar la tarjeta con el LED grabando en rojo"
+          ],
+          [
+            "Manipulación física",
+            "Presionar recto hasta el clic del resorte",
+            "Forzar al revés o tirar con alicates/uñas"
+          ],
+          [
+            "Al instalar nueva",
+            "Formatear dentro de la app de la cámara",
+            "Formatear en NTFS desde Windows (no lo leen)"
+          ],
+          [
+            "Cierre en exterior",
+            "Alinear junta de goma y apretar tornillos igual",
+            "Dejar la pestaña de goma mordida o suelta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-sellado-ip66-exterior",
+      "heading": "El detalle crítico en exteriores: la junta de goma IP66/IP67",
+      "level": 2,
+      "paragraphs": [
+        "En cámaras exteriores como las analizadas en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a> o modelos PoE de fachada, la ranura microSD suele quedar en la parte inferior oculta bajo una tapita de plástico atornillada con una junta tórica de silicona o goma.",
+        "Si al volver a atornillar esa tapa la goma queda ligeramente doblada o pellizcada, la humedad de la lluvia o la condensación nocturna entrará directamente en la placa base de la cámara, oxidando los pines de la tarjeta en cuestión de semanas. Limpia siempre el borde con un paño seco antes de cerrar y aprieta ambos tornillos de forma alterna y suave sin pasar de rosca el plástico."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara motorizada oculta la ranura microSD debajo del objetivo (como ocurre en muchas Tapo o Eufy), gira la lente completamente hacia arriba desde la app antes de apagarla; así tendrás acceso cómodo a la ranura sin forzar los engranajes con la mano."
+      }
+    },
+    {
+      "id": "elegir-tarjeta-y-calcular-dias",
+      "heading": "Qué tarjeta montar para no tener que sacarla en años",
+      "level": 2,
+      "paragraphs": [
+        "La mejor forma de evitar riesgos al manipular ranuras en lo alto de una escalera es instalar desde el primer día una tarjeta diseñada para escritura continua en bucle y temperaturas extremas. Repasa los modelos recomendados en <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a>.",
+        "Además, dimensionar bien la capacidad entre 128 GB, 256 GB o 512 GB alarga la vida de la memoria al reducir la frecuencia de sobrescritura. Puedes comprobar cuántos días caben según tu resolución en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a> o calcularlo en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Por último, recuerda guardar en un lugar seguro el adaptador SD o el pequeño destornillador de precisión que suelen incluir algunas cámaras exteriores, y nunca utilices tarjetas antiguas recicladas de teléfonos móviles que ya hayan acumulado miles de horas de escritura previa. Si necesitas extraer un vídeo concreto tras un incidente importante, lo más rápido y seguro suele ser descargarlo directamente por Wi-Fi desde la propia aplicación móvil a tu galería sin abrir la cámara ni tocar la tarjeta física, evitando así exponer los contactos electrónicos al polvo o la humedad ambiental y manteniendo intacta la grabación continua en curso durante todo el proceso de exportación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo ver los vídeos de la microSD al meterla en mi ordenador Windows?",
+      "answer": "Depende de la marca: cámaras como Reolink o Tapo guardan archivos MP4 estándar legibles en VLC, pero otras marcas (como ciertas cámaras Hikvision, Dahua o EZVIZ cifradas) utilizan sistemas de archivos propietarios o cifrado por contraseña que exigen reproducir los vídeos desde su software oficial o exportarlos desde la propia app."
+    },
+    {
+      "question": "¿En qué formato debo formatear la tarjeta si la cámara no la reconoce al principio?",
+      "answer": "Las tarjetas de 32 GB usan FAT32 y las de 64 GB a 512 GB usan exFAT de fábrica. Si la cámara da error, insértala en un PC, formatéala rápidamente en FAT32 (si es de hasta 32 GB) o exFAT, y en cuanto la cámara la detecte vuelve a ejecutar el formateo interno desde su propia aplicación."
+    },
+    {
+      "question": "¿Puedo quitar la microSD de una cámara para leerla y volver a ponerla sin formatear?",
+      "answer": "Sí, siempre que hayas desmontado la tarjeta o apagado la cámara antes de sacarla y no borres archivos manualmente desde el ordenador. Al volver a insertarla con la cámara apagada y encenderla, retomará la grabación donde la dejó."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

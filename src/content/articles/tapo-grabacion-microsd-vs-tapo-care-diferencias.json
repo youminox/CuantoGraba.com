@@ -1,0 +1,143 @@
+{
+  "id": 298,
+  "slug": "tapo-grabacion-microsd-vs-tapo-care-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "MicroSD vs Tapo Care en Cámaras TP-Link: Qué Pierdes sin Pagar",
+  "metaDescription": "Desglose exacto de funciones gratuitas con tarjeta microSD frente a las extras de pago (miniaturas ricas en notificaciones y 30 días en nube).",
+  "primaryKeyword": "tapo grabacion microsd vs tapo care diferencias",
+  "secondaryKeywords": [
+    "tapo grabacion microsd vs tapo care diferencias guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "TP-Link Tapo · Local vs Nube",
+    "storageSpec": "microSD 512 GB vs 30 días Cloud",
+    "connectivitySpec": "IA local gratis · Notificaciones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sin pagar Tapo Care y usando solo una tarjeta microSD, conservas gratis casi todas las funciones importantes: grabación continua 24/7 o por detección, detección por IA (personas, mascotas, vehículos, llanto), alertas push al móvil y RTSP/ONVIF. Lo único que pierdes sin pagar son las miniaturas de foto en la notificación del móvil y la copia en la nube de 30 días.",
+  "sections": [
+    {
+      "id": "que-es-gratis-y-que-es-de-pago",
+      "heading": "Desglose exacto: qué incluye gratis la microSD frente a Tapo Care",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de TP-Link Tapo frente a marcas como Ring o Arlo es que no bloquea sus funciones básicas ni la inteligencia artificial detrás de un muro de pago. Puedes usar una cámara Tapo durante años sin gastar un céntimo mensual y disfrutar de grabación continua en bucle, filtros de personas y acceso remoto desde cualquier parte del mundo.",
+        "La tabla inferior resume con total claridad qué obtienes gratis insertando una tarjeta microSD y qué funciones concretas añade la suscripción opcional Tapo Care."
+      ],
+      "table": {
+        "caption": "Comparativa de funciones: microSD gratuita frente a suscripción Tapo Care",
+        "headers": [
+          "Función en la app Tapo",
+          "Solo con microSD (0 €/mes)",
+          "Con Tapo Care (de pago)"
+        ],
+        "rows": [
+          [
+            "Grabación continua 24/7",
+            "Sí (en bucle según capacidad microSD)",
+            "No (Tapo Care solo guarda clips de eventos)"
+          ],
+          [
+            "Grabación por detección de eventos",
+            "Sí (gratis en microSD)",
+            "Sí (copia automática 30 días en la nube)"
+          ],
+          [
+            "Detección IA (personas/mascotas/vehículos)",
+            "Sí (100% gratuita en local)",
+            "Sí (incluida)"
+          ],
+          [
+            "Notificaciones push al móvil",
+            "Sí (aviso de texto; tocas para ver)",
+            "Sí + Rich Notifications (miniatura foto)"
+          ],
+          [
+            "Respaldo si roban la cámara",
+            "No (salvo RTSP/ONVIF a NAS o Hub H200)",
+            "Sí (vídeos a salvo en servidores AWS)"
+          ],
+          [
+            "Descarga de clips al teléfono",
+            "Sí (gratis desde la línea temporal)",
+            "Sí (desde historial nube 30 días)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lo-unico-que-se-echa-de-menos",
+      "heading": "Lo único que realmente pierdes sin pagar Tapo Care",
+      "level": 2,
+      "paragraphs": [
+        "Si somos honestos, la única función cómoda que TP-Link reserva para los suscriptores de Tapo Care son las Rich Notifications (notificaciones enriquecidas con imagen en la pantalla de bloqueo del móvil). Sin suscripción, cuando pasa alguien el teléfono vibra con el texto 'Se detectó una persona en Salón' y tienes que pulsar el aviso para abrir la app y ver quién es; con Tapo Care ves la foto directamente en el banner sin desbloquear el móvil.",
+        "La otra diferencia es obvia: la seguridad en la nube frente al robo físico de la cámara exterior. Si un ladrón arranca una cámara colocada baja en el jardín y no tienes copia externa, se llevará la tarjeta microSD puesta. Sin embargo, para cámaras interiores o exteriores colocadas a más de 3 metros de altura, la microSD es más que suficiente."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Tapo Care NO graba 24/7 en la nube, solo guarda clips cortos de eventos detectados durante 30 días. Si quieres grabación continua ininterrumpida las 24 horas para no perder nada entre eventos, necesitas obligatoriamente una tarjeta microSD."
+      }
+    },
+    {
+      "id": "que-tarjeta-microsd-elegir-tapo",
+      "heading": "Qué tarjeta microSD comprar para no tener errores en Tapo",
+      "level": 2,
+      "paragraphs": [
+        "Para que la experiencia gratuita con microSD funcione sin cuelgues ni avisos de 'Inicializar tarjeta', es fundamental no usar memorias de móvil baratas. Consulta nuestra guía específica de <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a> y nuestra selección general de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">tarjetas High Endurance</a>.",
+        "Si alguna vez ves errores de lectura o la tarjeta deja de sobrescribir, revisa <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>. Y para saber si te conviene 64, 128 o 256 GB según tu modelo Tapo, consulta <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba cada capacidad de microSD</a> o usa nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "alternativa-gratis-sin-nube-rtsp-hub",
+      "heading": "Cómo tener respaldo antirrobo sin pagar Tapo Care (RTSP o Hub H200)",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres proteger tus grabaciones fuera de la cámara pero te niegas a pagar una cuota mensual, TP-Link te da dos salidas gratuitas. En cámaras cableadas (Tapo C200, C210, C225, C320WS, C520WS), puedes activar una Cuenta de cámara en ajustes avanzados y grabar una copia paralela por RTSP/ONVIF en un ordenador, NAS Synology o grabador NVR.",
+        "En cámaras a batería (como las Tapo C420 o timbres), puedes vincularlas al Hub interior Tapo H200 para que la tarjeta microSD viva enchufada dentro de casa junto al router, lejos de cualquier intruso."
+      ]
+    },
+    {
+      "id": "cuanto-cuesta-tapo-care-y-cuando-compensa",
+      "heading": "Cuándo sí merece la pena pagar Tapo Care",
+      "level": 2,
+      "paragraphs": [
+        "Tapo Care cuesta alrededor de 3.49 €/mes para 1 cámara o unos 10–12 €/mes en plan multi-cámara (con descuentos anuales). Solo compensa pagarlo si instalas cámaras en una segunda residencia o negocio donde el riesgo de que arranquen la cámara es alto y no tienes ningún Hub o NVR dentro, o si valoras mucho ver la foto en miniatura en tu reloj inteligente o móvil sin abrir la app."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar mi cámara Tapo solo con microSD sin activar nunca la prueba gratis de Tapo Care?",
+      "answer": "Sí. Aunque la app te ofrezca 30 días de prueba gratuita de Tapo Care al configurar la cámara por primera vez, puedes ignorarla o cancelarla y la cámara funcionará al 100% con tu tarjeta microSD desde el primer día."
+    },
+    {
+      "question": "¿Cuántos días graba una microSD de 128 GB en una cámara Tapo sin pagar nube?",
+      "answer": "En grabación continua 24/7, una tarjeta de 128 GB dura entre 11 y 13 días en una Tapo 1080p (C200), unos 8–9 días en 2K 15 fps (C210) y unos 4.5–5 días en 2K 30 fps (C225). Si grabas solo detección, supera los dos meses."
+    },
+    {
+      "question": "¿Si pongo microSD y además pago Tapo Care, funcionan los dos a la vez?",
+      "answer": "Sí, ambos sistemas trabajan en paralelo de forma independiente: puedes tener grabación continua 24/7 guardada en la tarjeta microSD local y, al mismo tiempo, respaldo de eventos en la nube con miniaturas en notificaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": 210,
+  "slug": "cuantos-canales-nvr-necesito-4-8-16-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "NVR de 4, 8 o 16 Canales: Cómo Planificar Ampliaciones Futuras",
+  "metaDescription": "Por qué conviene dejar al menos un 30% de canales libres, impacto en bahías SATA y cómo las cámaras de doble lente consumen 1 o 2 canales.",
+  "primaryKeyword": "cuantos canales nvr elegir 4 8 16 camaras",
+  "secondaryKeywords": [
+    "cuantos canales nvr elegir 4 8 16 camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "4, 8 o 16 Canales IP",
+    "storageSpec": "1 vs 2 Bahías SATA · Ancho de banda",
+    "connectivitySpec": "PoE integrado vs Switch externo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 959,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si hoy vas a instalar 4 cámaras IP, compra un grabador NVR de 8 canales en lugar de uno de 4. Dejar al menos un 30% de canales libres cuesta apenas 25–40 euros más y te permite añadir futuras cámaras en el garaje, timbre PoE o cámaras panorámicas de doble lente (que a menudo ocupan 2 canales de vídeo) sin tener que cambiar el grabador completo.",
+  "sections": [
+    {
+      "id": "regla-del-30-por-ciento-libre",
+      "heading": "Por qué comprar un NVR justo de 4 canales suele ser un error",
+      "level": 2,
+      "paragraphs": [
+        "El arrepentimiento más común al montar un sistema cableado es elegir un NVR de 4 canales porque 'solo necesito cuatro cámaras'. Seis meses después, descubres que te falta cubrir el lateral del jardín, quieres sumar un timbre PoE en la puerta principal o decides poner una cámara interior en el garaje.",
+        "En un NVR de 4 canales no hay forma de añadir una quinta cámara: el firmware bloquea el canal adicional aunque conectes un switch PoE externo. En cambio, pasar de un NVR de 4 a uno de 8 canales supone una diferencia de precio muy pequeña respecto al coste total del kit, mientras que te da margen de sobra para crecer durante años."
+      ],
+      "bullets": [
+        "<strong>De 1 a 4 cámaras hoy:</strong> Compra un NVR de 8 canales.",
+        "<strong>De 5 a 8 cámaras hoy:</strong> Compra un NVR de 16 canales (o asegúrate de que 8 sea tu tope definitivo).",
+        "<strong>Más de 10 cámaras:</strong> Pasa directamente a un NVR de 16 canales con al menos 2 bahías de disco duro SATA."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-nvr-4-8-16",
+      "heading": "Diferencias técnicas entre NVR de 4, 8 y 16 canales",
+      "level": 2,
+      "paragraphs": [
+        "Elegir más canales no solo aporta más entradas de vídeo: también suele traer mayor ancho de banda de entrada (Mbps), más bahías SATA para discos duros y mejor capacidad de decodificación 4K simultánea."
+      ],
+      "table": {
+        "caption": "Especificaciones típicas según el número de canales del grabador NVR",
+        "headers": [
+          "Capacidad NVR",
+          "Ancho de banda entrada típico",
+          "Bahías SATA habituales",
+          "Cámaras reales recomendadas"
+        ],
+        "rows": [
+          [
+            "4 Canales",
+            "40 – 60 Mbps",
+            "1 bahía (máx. 6–10 TB)",
+            "2 a 3 cámaras (1 libre para timbre PoE)"
+          ],
+          [
+            "8 Canales",
+            "80 – 160 Mbps",
+            "1 o 2 bahías (hasta 16–20 TB)",
+            "4 a 6 cámaras + ampliaciones futuras"
+          ],
+          [
+            "16 Canales",
+            "160 – 256 Mbps",
+            "2 o 4 bahías (hasta 32–40 TB)",
+            "8 a 12 cámaras 2K/4K continuas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "camaras-doble-lente-consumen-canales",
+      "heading": "El detalle oculto: las cámaras de doble lente y su consumo de canales",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años se han popularizado mucho las cámaras panorámicas de 180 grados con doble lente (como la Reolink Duo) y las cámaras híbridas gran angular + teleobjetivo. Antes de contar tus canales, comprueba cómo las integra tu NVR: algunos modelos unen ambas imágenes en un solo flujo de vídeo (1 canal), pero otros modelos envían dos flujos independientes (consumiendo 2 canales de tu NVR para una sola cámara física).",
+        "Si piensas instalar dos cámaras de doble lente y cuatro cámaras normales, en la práctica podrías estar ocupando 8 canales completos en un grabador. Puedes revisar opciones equilibradas en nuestras guías de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR</a> y <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu NVR tiene 8 canales pero solo 4 puertos PoE traseros, puedes seguir usando los 8 canales conectando las cámaras adicionales a través de un switch PoE en la misma red local del router."
+      }
+    },
+    {
+      "id": "bahias-sata-y-ancho-de-banda",
+      "heading": "Bahías SATA para discos duros y límite de ancho de banda 4K",
+      "level": 2,
+      "paragraphs": [
+        "Al pasar a 8 o 16 cámaras en resolución 4K UHD, el almacenamiento se dispara. Un grabador de 1 sola bahía SATA limita tu capacidad máxima a un disco (normalmente 8 TB o 12 TB), lo que con 8 cámaras 4K apenas cubre dos o tres semanas. Los NVR de 8 y 16 canales de gama media incluyen 2 bahías SATA, permitiéndote sumar discos CMR de videovigilancia sin cambiar de grabador.",
+        "Calcula exactamente cuántos terabytes necesitarás para tus futuras ampliaciones en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>. Y si aún tienes dudas sobre el cableado o tecnología del grabador, consulta <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ]
+    },
+    {
+      "id": "nvr-poe-integrado-vs-nvr-sin-poe",
+      "heading": "NVR con puertos PoE integrados frente a NVR sin PoE + switch externo",
+      "level": 2,
+      "paragraphs": [
+        "Un NVR de 8 canales con 8 puertos PoE integrados es muy cómodo (conectar y listo), pero obliga a llevar los 8 cables Ethernet hasta el mismo lugar donde está el grabador, que suele hacer algo de ruido por el ventilador. Una alternativa muy inteligente en casas grandes es comprar un NVR sin puertos PoE (conectado al router en un armario) y repartir switches PoE silenciosos por plantas o garajes para reducir el cableado largo y mantener el grabador en un lugar discreto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar cámaras Wi-Fi (Tapo o Reolink) a un grabador NVR de 8 canales?",
+      "answer": "Sí, siempre que la cámara soporte protocolo ONVIF o RTSP y esté en la misma red local que el NVR. Cada cámara Wi-Fi que añadas por red ocupará 1 canal libre del grabador exactamente igual que una cámara PoE cableada."
+    },
+    {
+      "question": "¿Un NVR de 16 canales gasta mucha más electricidad que uno de 4?",
+      "answer": "El consumo base del grabador sin discos ni PoE apenas varía unos 3 a 5 vatios entre uno de 4 y uno de 16 canales. Lo que realmente determina el consumo eléctrico es el número de discos duros SATA instalados y cuántas cámaras PoE estén conectadas."
+    },
+    {
+      "question": "¿Qué pasa si supero el ancho de banda de entrada (Mbps) del NVR?",
+      "answer": "Si conectas cámaras 4K con bitrates muy altos que superan los Mbps máximos del procesador del NVR, verás pantallas en negro, congelaciones en la vista múltiple o pérdida de fotogramas al grabar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": 174,
+  "slug": "proteger-conectores-exterior-humedad-corrosion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cómo Impermeabilizar Conectores y Cables de Cámaras Exteriores",
+  "metaDescription": "Uso correcto de cajas estancas, cinta autovulcanizable, prensaestopas y bucle de goteo (drip loop) para evitar que el agua entre al puerto RJ45 o DC.",
+  "primaryKeyword": "proteger conectores cable camara exterior agua",
+  "secondaryKeywords": [
+    "proteger conectores cable camara exterior agua guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Protección IP66/IP67 en empalmes",
+    "storageSpec": "Evita cortes de grabación por óxido",
+    "connectivitySpec": "RJ45 / DC 12V / Bucle de goteo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 90 % de las averías en cámaras exteriores IP66 no ocurren en la lente, sino por agua que entra en el conector de corriente DC o en el puerto Ethernet RJ45 creando sulfatación verde y cortocircuitos. Para impermeabilizarlos correctamente debes alojar los empalmes dentro de una caja estanca IP65/IP66, envolver cada unión con cinta autovulcanizable y formar siempre un bucle de goteo (drip loop) hacia abajo antes de entrar a la caja.",
+  "sections": [
+    {
+      "id": "punto-debil-cables-latiguillo-camaras-ip66",
+      "heading": "El punto débil oculto: el latiguillo trasero de las cámaras exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras Wi-Fi y PoE de exterior presumen de certificación IP66 o IP67 en su carcasa principal, pero de la parte trasera sale un cable corto (latiguillo) terminado en un conector hembra RJ45, un jack de corriente DC y a veces un botón de reset. Esos conectores abiertos NO son impermeables por sí mismos.",
+        "Si dejas el empalme colgando al aire libre o simplemente lo envuelves con cinta aislante de PVC normal, la lluvia acabará colándose por capilaridad. Cuando hay tensión eléctrica (12V DC o 48V PoE) en presencia de humedad, se produce electrólisis rápida: los pines dorados del RJ45 se cubren de óxido verde en pocas semanas y la cámara deja de grabar o se quema. Puedes repasar qué cubre exactamente la estanqueidad del cuerpo en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "bullets": [
+        "<strong>Cinta aislante PVC normal:</strong> prohibida en exterior; con el sol y el frío pierde el pegamento en 3 meses y retiene agua dentro.",
+        "<strong>Cinta autovulcanizable (goma de etileno-propileno):</strong> se estira al aplicarla y se fusiona químicamente consigo misma formando un bloque de goma estanco."
+      ]
+    },
+    {
+      "id": "regla-del-bucle-de-goteo-drip-loop",
+      "heading": "El bucle de goteo (Drip Loop): la física que evita filtraciones",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico de montaje consiste en bajar el cable verticalmente por la fachada y meterlo directamente por la parte superior de una caja de conexiones o del agujero de la pared. Cuando llueve, las gotas resbalan por el exterior del cable aprovechando la gravedad y acaban entrando dentro de la caja estanca o del enchufe interior.",
+        "Para impedirlo, forma siempre una pequeña «U» o bucle de goteo (drip loop) por debajo del nivel de entrada de la caja o del taladro de la pared. Así, el agua que baja por el cable llega al punto más bajo de la curva y cae al suelo, sin poder subir hacia el conector. Además, perfora siempre las cajas estancas por la parte inferior o lateral usando prensaestopas de goma, nunca por la tapa superior."
+      ],
+      "table": {
+        "caption": "Métodos de sellado para conectores exteriores: eficacia real a largo plazo",
+        "headers": [
+          "Elemento de protección",
+          "Duración al sol/lluvia",
+          "Nivel de estanqueidad",
+          "Dónde usarlo"
+        ],
+        "rows": [
+          [
+            "Caja estanca IP65/IP66 + Prensaestopas",
+            "Más de 10 años",
+            "Máximo (profesional)",
+            "Base de la cámara o pared adyacente"
+          ],
+          [
+            "Capuchón RJ45 incluido + Cinta autovulcanizable",
+            "5 – 8 años",
+            "Alto (si está bien estirada)",
+            "Unión directa RJ45 y conector DC 12V"
+          ],
+          [
+            "Funda termorretráctil con adhesivo interno",
+            "5 – 8 años",
+            "Alto (permanente)",
+            "Empalmes fijos que no vayas a soltar"
+          ],
+          [
+            "Cinta aislante negra convencional",
+            "3 – 6 meses",
+            "Muy bajo (se despega)",
+            "No usar en instalaciones exteriores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aplicar-cinta-autovulcanizable-y-grasa-dielectrica",
+      "heading": "Cómo usar capuchones RJ45, grasa dieléctrica y cinta autovulcanizable",
+      "level": 2,
+      "paragraphs": [
+        "Si no puedes instalar una caja de conexiones junto a la cámara (por ejemplo, en un alero estrecho), combina tres barreras. Primero, utiliza el capuchón estanco de plástico con junta tórica que incluyen marcas como TP-Link Tapo o Reolink en la caja (recuerda meter el capuchón por el cable ANTES de crimpar el conector RJ45). Segundo, aplica una gota mínima de grasa dieléctrica de silicona en la goma exterior del conector.",
+        "Tercero, envuelve toda la unión —empezando 3 centímetros sobre la funda del cable y terminando 3 centímetros después del conector— con cinta autovulcanizable estirándola al 50 % de su anchura y solapando cada vuelta a la mitad. Si quieres reforzar aún más frente al sol, da una última capa superficial de cinta aislante de calidad (como Scotch Super 33+) encima de la autovulcanizable."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara tiene un botón de Reset en el latiguillo trasero que no vas a usar, tápalo también con cinta autovulcanizable o mételo dentro de la caja estanca: si entra agua en ese pulsador, la cámara se restaurará de fábrica sola en mitad de una tormenta."
+      }
+    },
+    {
+      "id": "elegir-camaras-y-almacenamiento-exterior",
+      "heading": "Qué pasa con las grabaciones si falla un conector y cómo prevenirlo",
+      "level": 2,
+      "paragraphs": [
+        "Un conector oxidado suele provocar microcortes intermitentes antes de morir del todo: la cámara aparece desconectada en la app durante las horas de lluvia o rocío matinal y vuelve al secarse al mediodía, dejando huecos críticos en la grabación 24/7. Si estás eligiendo equipo nuevo para el jardín o el garaje, revisa nuestra selección de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>, <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras con foco LED y sirena</a> o dimensiona tu sistema en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-anual-fachada",
+      "heading": "Revisión rápida una vez al año tras el verano",
+      "level": 2,
+      "paragraphs": [
+        "Dedica cinco minutos cada otoño antes de la temporada de lluvias a revisar visualmente las juntas de goma de las cajas estancas y limpiar el cristal frontal de la cámara. En zonas costeras con salitre marino, revisar la estanqueidad del puerto RJ45 y DC alarga fácilmente la vida útil de la cámara de 2 a más de 6 años, manteniendo intacta su <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna</a>.",
+        "Asimismo, comprueba que las bridas de nailon que sujetan los cables exteriores no se hayan partido por el sol; sustituir las bridas blancas por bridas negras resistentes a rayos UV evita que el cable quede colgando y tire de los conectores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner silicona de baño dentro del conector RJ45 para sellarlo?",
+      "answer": "No uses nunca silicona acética normal (la que huele a vinagre) sobre electrónica o cobre porque el ácido acético corroe los pines metálicos. Si sellas algo por fuera, usa silicona neutra o cinta autovulcanizable."
+    },
+    {
+      "question": "¿Qué hago si el conector RJ45 ya tiene un poco de óxido verde?",
+      "answer": "Desconecta la alimentación de inmediato, limpia los pines con limpiacontactos eléctrico de residuo cero y un cepillo suave, deja secar por completo y vuelve a proteger la unión dentro de una caja estanca."
+    },
+    {
+      "question": "¿El cable Ethernet de interior aguanta fuera si protejo los conectores?",
+      "answer": "No durante mucho tiempo. El PVC gris/blanco de interior se agrieta tras 1 o 2 años de sol directo dejando entrar agua por la funda hacia el conector. En exterior usa siempre cable con cubierta negra PE resistente a rayos UV."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 119,
+  "slug": "reolink-cx410-cx810-colorx-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Reolink CX410 y CX810 ColorX: Análisis PoE Nocturna F1.0",
+  "metaDescription": "Review de la serie ColorX PoE de Reolink (CX410 2K y CX810 4K): apertura F1.0 y sensor 1/1.8\" para color real nocturno sin infrarrojos tradicionales.",
+  "primaryKeyword": "reolink cx410 cx810 colorx analisis opiniones",
+  "secondaryKeywords": [
+    "reolink cx410 cx810 colorx analisis opiniones amazon",
+    "reolink cx410 cx810 colorx analisis opiniones espana",
+    "reolink cx810 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink CX810",
+    "Reolink CX410",
+    "Reolink RLC-810A"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K 4MP (CX410) / 4K 8MP (CX810) · H.265",
+    "storageSpec": "microSD hasta 256 GB + NVR Reolink/ONVIF",
+    "connectivitySpec": "PoE 802.3af · Sensor 1/1.8\" F1.0"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1702,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Reolink CX410 (2K 4MP) y CX810 (4K 8MP) son cámaras PoE revolucionarias por su tecnología ColorX: combinan un enorme sensor de 1/1.8 pulgadas con una lente súper luminosa F1.0 que capta cuatro veces más luz que una cámara convencional. Gracias a ello graban en color real de noche sin usar infrarrojos tradicionales, aunque si el lugar está en oscuridad absoluta encenderán su luz cálida integrada de 3000K.",
+  "comparisonTable": {
+    "caption": "Reolink CX810 vs CX410 ColorX frente a la clásica RLC-810A infrarroja",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink CX810 (ColorX)",
+        "4K UHD 8MP (3840×2160) · H.265",
+        "microSD hasta 256 GB + NVR PoE",
+        "Sí (PoE + NVR)",
+        "Máxima nitidez 4K y color real nocturno"
+      ],
+      [
+        "Reolink CX410 (ColorX)",
+        "2K QHD 4MP (2560×1440) · H.264",
+        "microSD hasta 256 GB + NVR PoE",
+        "Sí (PoE + NVR)",
+        "Mejor sensibilidad pura con poquísima luz"
+      ],
+      [
+        "Reolink RLC-810A (IR)",
+        "4K UHD 8MP (3840×2160) · H.265",
+        "microSD hasta 256 GB + NVR PoE",
+        "Sí (PoE + NVR)",
+        "Zonas sin nada de luz ambiental (IR 30 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink CX810 (ColorX 4K)",
+      "badge": "🏆 Mejor Color Nocturno 4K PoE",
+      "bestFor": "Calles, jardines y fachadas con algo de luz ambiental",
+      "resolutionSpec": "4K UHD 8MP (3840×2160) · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR PoE / ONVIF",
+      "connectivitySpec": "PoE 802.3af (RJ45) + 12V DC · IP67",
+      "priceRange": "109–135 € / $",
+      "keySpecs": [
+        "Sensor CMOS de 1/1.8\" y lente fija F1.0 de ultra gran apertura",
+        "Luz cálida regulable de 3000K (sin LEDs infrarrojos 850 nm)",
+        "Detección inteligente local de personas, vehículos y mascotas",
+        "Audio bidireccional, sirena y certificación IP67 metálica"
+      ],
+      "pros": [
+        "Imágenes nocturnas a color real sin estela fantasma en movimiento",
+        "Resolución 4K en H.265 que ahorra espacio en NVR frente a H.264",
+        "Cero insectos atraídos por LEDs infrarrojos ni reflejos de telarañas"
+      ],
+      "cons": [
+        "Necesita algo de luz ambiental (farola lejana o luna) o encender la luz cálida 3000K",
+        "No tiene visión nocturna en blanco y negro por infrarrojos"
+      ],
+      "analysis": "La Reolink CX810 eleva la tecnología ColorX hasta los 8 megapíxeles (4K) manteniendo el códec H.265, lo que la convierte en una de las mejores cámaras PoE nocturnas de su rango de precio. Frente a sensores estándar de 1/2.8\" y apertura F2.0, su conjunto de sensor grande de 1/1.8\" y óptica F1.0 recoge muchísima más luz, permitiéndole mantener tiempos de obturación rápidos por la noche. Eso se traduce en algo vital para videovigilancia: las personas que caminan de noche no salen borrosas como espectros, y puedes distinguir el color real de la ropa o de un coche. Al prescindir por completo de LEDs infrarrojos de 850 nm, también desaparece el clásico problema de polillas, mosquitos y telarañas brillando frente a la lente. En almacenamiento, soporta microSD de hasta 256 GB y conexión directa a grabadores NVR Reolink o compatibles ONVIF/RTSP. A un bitrate medio de 6 Mbps en H.265, una tarjeta de 256 GB graba unos 3,5 días continuos 24/7, mientras que en un NVR con disco de 4 TB alcanza cerca de 55–60 días para una cámara.",
+      "queryES": "Reolink CX810 amazon",
+      "queryUS": "Reolink CX810 ColorX 4K PoE camera"
+    },
+    {
+      "name": "Reolink CX410 (ColorX 2K)",
+      "badge": "🌙 Reina en Penumbra Extrema",
+      "bestFor": "Callejones muy oscuros con mínima luz residual",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · H.264",
+      "storageSpec": "microSD hasta 256 GB + NVR PoE / ONVIF",
+      "connectivitySpec": "PoE 802.3af (RJ45) + 12V DC · IP67",
+      "priceRange": "85–105 € / $",
+      "keySpecs": [
+        "Sensor 1/1.8\" de 4 MP con píxeles físicos más grandes que la CX810",
+        "Óptica F1.0 con HDR real y 30 fps fluidos",
+        "Foco cálido 3000K integrado de intensidad ajustable",
+        "Carcasa metálica IP67 con micrófono y altavoz"
+      ],
+      "pros": [
+        "Necesita aún menos luz ambiental que la CX810 para ver sin foco",
+        "Más económica y muy fluida a 30 fotogramas por segundo",
+        "Excelente rango dinámico con farolas o faros de coches de frente"
+      ],
+      "cons": [
+        "Usa compresión H.264 en lugar de H.265 (ocupa algo más de disco)",
+        "Menor detalle en zoom lejano frente a los 8 MP de la CX810"
+      ],
+      "analysis": "Aunque la CX810 tiene el doble de megapíxeles, la CX410 conserva una ventaja física curiosa: al repartir 4 MP sobre el mismo tamaño de sensor de 1/1.8 pulgadas, cada fotocélula individual es más grande y captura todavía más fotones en oscuridad casi total. Si tu patio recibe apenas el resplandor lejano de una farola a 50 metros, la CX410 logrará una imagen en color limpia manteniendo su foco cálido apagado o al 10 % de brillo. Su único compromiso técnico es que graba en H.264 (alrededor de 4 a 6 Mbps), consumiendo un espacio similar al de la CX810 4K en H.265.",
+      "queryES": "Reolink CX410 amazon",
+      "queryUS": "Reolink CX410 ColorX PoE camera"
+    },
+    {
+      "name": "Reolink RLC-810A",
+      "badge": "🔦 Clásica Infrarroja 4K",
+      "bestFor": "Fincas o sótanos en oscuridad absoluta 0 lux",
+      "resolutionSpec": "4K UHD 8MP (3840×2160) · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR PoE / ONVIF",
+      "connectivitySpec": "PoE 802.3af (RJ45) · IP67",
+      "priceRange": "79–95 € / $",
+      "keySpecs": [
+        "Visión nocturna infrarroja 850 nm hasta 30 metros en 0 lux",
+        "Detección de personas, vehículos y mascotas sin cuotas",
+        "Cuerpo metálico compacto IP67 para intemperie",
+        "Compatible con todos los NVRs Reolink y ONVIF"
+      ],
+      "pros": [
+        "Funciona en oscuridad total absoluta sin emitir luz blanca visible",
+        "Precio ligeramente más bajo que la serie ColorX",
+        "Excelente nitidez diurna en 4K H.265"
+      ],
+      "cons": [
+        "De noche graba en blanco y negro (pierdes el color de ropa o coches)",
+        "Los LEDs infrarrojos atraen insectos y generan el brillo rojo clásico"
+      ],
+      "analysis": "La Reolink RLC-810A es el contrapunto tradicional dentro del propio catálogo de Reolink. Si vas a instalar la cámara en un campo abierto, un almacén cerrado o un lateral de la casa sin absolutamente ninguna farola ni luz ambiental y además no quieres que se encienda ningún foco blanco visible para no alertar a intrusos o molestar a vecinos, la RLC-810A con infrarrojos de 850 nm es la elección lógica. De día iguala la nitidez 4K de la CX810, pero de noche conmutará a blanco y negro.",
+      "queryES": "Reolink RLC-810A amazon",
+      "queryUS": "Reolink RLC-810A 4K PoE camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tecnologia-colorx-f1-0",
+      "heading": "Cómo funciona ColorX: sensor de 1/1.8\" y lente F1.0 sin infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las cámaras «a color nocturno» baratas del mercado hacen trampa: montan sensores pequeños y encienden unos focos LED blancos muy potentes que iluminan el jardín como un estadio para poder grabar en color. El enfoque ColorX de las Reolink CX410 y CX810 es completamente distinto y proviene de la física óptica.",
+        "Combinan un sensor grande de 1/1.8 pulgadas con una lente de apertura ultrarrápida <strong>F1.0</strong> (frente a F1.6 o F2.0 en cámaras normales). En fotografía, bajar de F2.0 a F1.0 significa multiplicar por cuatro la cantidad de luz que entra por el objetivo. Con apenas una farola en la acera o la luz de la luna, la cámara ve la escena de noche casi como si fuera el atardecer, sin necesidad de LEDs infrarrojos. Y si la oscuridad es total (0 lux), su luz cálida integrada de 3000K —mucho más agradable a la vista que los focos azulados de 6000K— se ajusta automáticamente al mínimo necesario."
+      ],
+      "bullets": [
+        "<strong>Sin efecto fantasma (motion blur):</strong> al entrar más luz, el obturador no necesita ralentizarse tanto, capturando matrículas y caras en movimiento con mucha menos estela.",
+        "<strong>Adiós a los bichos en la lente:</strong> al no tener LEDs infrarrojos alrededor del objetivo, las polillas y arañas no se posan frente al cristal de la cámara."
+      ]
+    },
+    {
+      "id": "diferencias-practicas-entre-cx410-y-cx810",
+      "heading": "Reolink CX410 vs CX810: cuál elegir según tu instalación",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten diseño exterior metálico IP67, micrófono, altavoz y soporte PoE 802.3af, la elección entre la CX410 y la CX810 depende de cuánta luz ambiental tengas y de la distancia a la que quieras identificar detalles.",
+        "La <strong>CX410 (2K 4MP)</strong> tiene píxeles físicamente más grandes, por lo que es la reina absoluta cuando hay poquísima luz residual y quieres mantener el foco apagado el máximo tiempo posible. La <strong>CX810 (4K 8MP)</strong> pide un pelín más de luz ambiental para brillar sin su foco cálido, pero a cambio duplica la resolución horizontal y vertical y añade compresión <strong>H.265</strong>, algo clave si grabas 24/7 en un NVR o en microSD."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si conectas la CX810 a un grabador NVR Reolink antiguo, actualiza primero el firmware del NVR para asegurarte de que reconoce el códec H.265 y los controles de intensidad del foco cálido ColorX sin errores."
+      }
+    },
+    {
+      "id": "alimentacion-poe-y-almacenamiento-24-7",
+      "heading": "Alimentación PoE y retención en microSD o grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la CX410 como la CX810 se alimentan con un único cable Ethernet mediante PoE estándar IEEE 802.3af (consumo pico inferior a 10 W incluso con la luz cálida encendida). Si no tienes claro cómo funciona el cableado o qué switch necesitas, puedes repasarlo en nuestra guía sobre <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>.",
+        "En cuanto al almacenamiento, puedes usarlas de forma autónoma con una tarjeta microSD de hasta 256 GB (alrededor de 3 a 5 días continuos 24/7 o semanas por eventos), o integrarlas en un sistema centralizado. Para grabar 24/7 durante 30 a 60 días sin preocuparte por sobrescribir, lo ideal es conectarlas a cualquiera de los <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a> o partir de los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits PoE con NVR 24/7</a>, calculando el tamaño exacto de disco duro en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar la serie Reolink ColorX (CX410 o CX810)",
+    "paragraphs": [
+      "Las Reolink CX410 y CX810 son probablemente la mejor compra PoE actual para fachadas urbanas, entradas de garaje, patios iluminados y comercios donde existe algo de luz ambiental nocturna (una farola cercana, un letrero o luz de porche). La diferencia entre ver una silueta gris en blanco y negro y ver el color exacto de una chaqueta o un coche es abismal.",
+      "Solo debes evitarlas si vas a instalarlas en medio de una finca rústica totalmente a oscuras (0 lux) y no quieres que se encienda la luz cálida 3000K al detectar movimiento, ya que la serie ColorX no dispone de modo infrarrojo invisible en blanco y negro. Si aún dudas sobre la arquitectura de tu grabador, revisa nuestra comparativa de <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Reolink CX410 y CX810 tienen visión nocturna por infrarrojos en blanco y negro?",
+      "answer": "No. La serie ColorX sustituye los LEDs infrarrojos por un sensor de 1/1.8\" y una lente F1.0 pensados para grabar siempre en color. Si el entorno está en oscuridad total absoluta, encenderán su luz cálida integrada de 3000K para iluminar la escena."
+    },
+    {
+      "question": "¿Se puede apagar por completo el foco cálido de la Reolink CX810?",
+      "answer": "Sí, desde la app Reolink puedes dejar el foco completamente apagado (si hay suficiente luz ambiental de farolas), programarlo a un brillo mínimo fijo (por ejemplo, 15 %) o configurarlo en modo inteligente para que solo se encienda cuando detecte una persona o vehículo."
+    },
+    {
+      "question": "¿Funcionan la CX410 y CX810 con grabadores NVR de otras marcas o Synology?",
+      "answer": "Sí. Ambas soportan protocolos estándar ONVIF y RTSP (activables en los ajustes de red de la cámara), por lo que funcionan sin problemas con Synology Surveillance Station, Frigate, Blue Iris y grabadores NVR ONVIF de terceros."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

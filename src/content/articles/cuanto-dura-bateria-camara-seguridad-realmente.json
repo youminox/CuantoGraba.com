@@ -1,0 +1,143 @@
+{
+  "id": 41,
+  "slug": "cuanto-dura-bateria-camara-seguridad-realmente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cuánto Dura Realmente la Batería de una Cámara Sin Cables",
+  "metaDescription": "Por qué la autonomía anunciada de 180 días puede caer a 3 semanas con mucho tránsito y cómo calcular la descarga real según activaciones diarias.",
+  "primaryKeyword": "cuanto dura bateria camara seguridad exterior",
+  "secondaryKeywords": [
+    "cuanto dura bateria camara seguridad exterior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Autonomía real 25–150 días",
+    "storageSpec": "Solo eventos (10–30 s/clip)",
+    "connectivitySpec": "Batería 5.000–10.000 mAh"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1104,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La batería de una cámara de seguridad sin cables suele durar entre 4 y 12 semanas en uso real, muy por debajo de los 180 días que prometen las cajas. Esa cifra publicitaria se calcula con apenas 10 clips de 10 segundos diarios; si la cámara se activa 40 veces al día, usas vista en directo frecuente o hay frío intenso, la carga caerá en menos de un mes.",
+  "sections": [
+    {
+      "id": "mito-de-los-180-dias",
+      "heading": "El truco detrás de los \"180 días de autonomía\" en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un fabricante anuncia que su cámara inalámbrica dura seis meses con una sola carga, casi siempre añade una nota al pie en letra pequeña: \"medido en laboratorio a 25 °C con 10 activaciones de 10 segundos al día y sin vista en directo\". En un patio cerrado donde nadie entra salvo el propietario dos veces al día, esa cifra es alcanzable.",
+        "Sin embargo, en una entrada con paso de familiares, mascotas, repartidores o ramas movidas por el viento, las activaciones diarias suben fácilmente a 35 o 60 eventos. Como el mayor gasto energético ocurre al despertar el procesador, encender los infrarrojos y levantar la conexión Wi-Fi, la autonomía real se reduce de forma proporcional."
+      ],
+      "bullets": [
+        "<strong>Vista en directo (Live View):</strong> Mirar la cámara 3 minutos desde el móvil consume tanta batería como 25 detecciones automáticas.",
+        "<strong>Foco LED blanco nocturno:</strong> Iluminar de noche con foco LED consume entre 3 y 4 veces más que los infrarrojos básicos."
+      ]
+    },
+    {
+      "id": "factores-que-disparan-descarga",
+      "heading": "Los cuatro factores que vacían la batería en pocas semanas",
+      "level": 2,
+      "paragraphs": [
+        "Además del número de grabaciones diarias, la cobertura inalámbrica juega un papel crítico. Si la cámara está lejos del router y solo recibe una raya de señal Wi-Fi (o 4G débil en modelos con tarjeta SIM), el módem interno aumenta la potencia de transmisión y tarda más segundos en enviar la notificación, multiplicando el consumo por clip.",
+        "El segundo factor decisivo es el clima. Por debajo de los 5 °C, la química de las baterías de iones de litio pierde capacidad disponible y sufre caídas bruscas de porcentaje, un fenómeno que detallamos en <a href=\"/baterias-litio-camaras-no-cargan-bajo-cero-invierno/\">por qué las baterías de litio no cargan bajo cero en invierno</a>. Si buscas modelos eficientes para no depender de recargas manuales, consulta <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> o <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>."
+      ]
+    },
+    {
+      "id": "tabla-autonomia-real-por-eventos",
+      "heading": "Tabla de autonomía real estimada según activaciones diarias",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente estimación toma como referencia una batería estándar de 6.700 a 7.800 mAh en cámara 2K con clips de 15 segundos y temperatura templada. Recuerda que también puedes calcular cuánto espacio ocupan esos clips diarios en la microSD usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ],
+      "table": {
+        "caption": "Duración real aproximada de una batería de ~7.500 mAh sin panel solar",
+        "headers": [
+          "Nivel de tránsito diario",
+          "Activaciones / día",
+          "Uso nocturno con IR/Foco",
+          "Autonomía real estimada"
+        ],
+        "rows": [
+          [
+            "Muy bajo (trastero / patio cerrado)",
+            "5 – 10 eventos",
+            "Mínimo",
+            "120 – 160 días (4–5 meses)"
+          ],
+          [
+            "Moderado (jardín familiar)",
+            "15 – 25 eventos",
+            "Moderado",
+            "55 – 80 días (2–2,5 meses)"
+          ],
+          [
+            "Alto (entrada / paso frecuente)",
+            "40 – 60 eventos",
+            "Frecuente",
+            "25 – 35 días (~1 mes)"
+          ],
+          [
+            "Muy alto (calle / falsas alarmas)",
+            "+100 eventos",
+            "Constante + Live View",
+            "10 – 18 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-duplicar-autonomia-con-ajustes",
+      "heading": "Cómo duplicar la duración de la batería con cuatro ajustes en la app",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que tu cámara sin cables se descarga demasiado rápido, no siempre es un defecto de batería. Empieza acortando la duración máxima de cada clip a 15 o 20 segundos y activa el intervalo de enfriamiento (Cooldown) de 30 segundos para evitar diez grabaciones seguidas mientras alguien descarga el maletero del coche.",
+        "En segundo lugar, habilita la detección inteligente de personas en lugar de cualquier movimiento térmico y dibuja zonas de actividad estrictas que excluyan arbustos o aceras. Si aun así superas los 20 eventos diarios, la solución definitiva es acoplar un pequeño panel solar de 3W a 6W bien orientado; te explicamos cómo instalarlo en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar e inclinar un panel solar en invierno</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca dejes que una cámara de batería caiga habitualmente al 0% antes de recargarla: las descargas profundas repetidas degradan las celdas de litio. Recárgalas cuando bajen del 15–20% o mantén un panel solar conectado."
+      }
+    },
+    {
+      "id": "bateria-frente-a-grabacion-continua",
+      "heading": "Por qué las cámaras de batería nunca graban 24/7 continuo",
+      "level": 2,
+      "paragraphs": [
+        "Es importante recordar una limitación física: una cámara alimentada por batería no puede grabar de forma continua las 24 horas. Si mantuviera el sensor CMOS, el procesador de vídeo y la escritura en microSD encendidos sin descanso, consumiría unos 2,5 W a 3,5 W constantes, agotando una batería de 7.500 mAh en menos de 10 horas.",
+        "Por eso todas las cámaras autónomas trabajan dormidas esperando la señal del sensor PIR. Si tu prioridad absoluta es no perder nunca ningún segundo previo a un incidente, deberás optar por un modelo cableado por enchufe o PoE.",
+        "Aun así, las cámaras de batería bien configuradas cumplen un papel excelente en segundas residencias, obras, parcelas rurales o puntos de acceso secundarios donde llevar un cable eléctrico resulta inviable. El secreto para no frustrarse es dimensionar el uso desde el primer día: limitar las consultas en directo innecesarias, ajustar la sensibilidad del sensor PIR a nivel medio y comprobar qué capacidad real en miliamperios hora (mAh) monta el equipo antes de comprarlo. Una batería de 10.000 mAh bien optimizada ofrece prácticamente el doble de margen real que un modelo compacto de 5.000 mAh."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas horas tarda en cargarse al 100% la batería de una cámara exterior?",
+      "answer": "Dependiendo de la capacidad (entre 5.200 y 10.000 mAh) y del cargador USB utilizado, una carga completa desde el 10% al 100% suele tardar entre 5 y 9 horas con un adaptador estándar de 5V/2A. Evita cargadores de carga rápida no compatibles si el fabricante recomienda 5V estándar."
+    },
+    {
+      "question": "¿Se puede dejar una cámara de batería conectada permanentemente a un enchufe?",
+      "answer": "Algunos modelos específicos sí lo permiten, pero la mayoría no están sellados contra lluvia cuando tienen el cable USB enchufado, y mantener una batería de litio al 100% conectada a corriente continua puede degradarla o hincharla con el calor del verano. Para uso enchufado es mejor comprar una cámara cableada nativa."
+    },
+    {
+      "question": "¿Las cámaras 4G con tarjeta SIM gastan más batería que las Wi-Fi?",
+      "answer": "Sí, ligeramente más. Mantener el módem celular registrado en la antena 4G y subir clips de vídeo por red móvil exige mayor pico de potencia que un router Wi-Fi cercano, especialmente en zonas rurales con cobertura débil de una o dos rayas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "baterias-litio-camaras-no-cargan-bajo-cero-invierno"
+  ]
+}

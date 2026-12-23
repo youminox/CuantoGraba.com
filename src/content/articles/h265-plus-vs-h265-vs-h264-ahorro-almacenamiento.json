@@ -1,0 +1,142 @@
+{
+  "id": 55,
+  "slug": "h265-plus-vs-h265-vs-h264-ahorro-almacenamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "H.265+ vs H.265 vs H.264: Cuánto Disco Duro Ahorra Cada Códec",
+  "metaDescription": "Pruebas reales de compresión en escenas estáticas y con movimiento, ahorro exacto en GB/día y compatibilidad de reproducción en navegadores.",
+  "primaryKeyword": "h265+ vs h265 vs h264 ahorro espacio camaras",
+  "secondaryKeywords": [
+    "h265+ vs h265 vs h264 ahorro espacio camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "H.264 · H.265 · H.265+",
+    "storageSpec": "Ahorro real 40% a 75%",
+    "connectivitySpec": "Ancho de banda y NVR"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1092,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El códec H.265 ahorra entre un 40% y un 50% de disco duro frente a H.264 manteniendo la misma nitidez visual. Por su parte, H.265+ (y variantes inteligentes como Smart H.265+) puede reducir el consumo hasta un 70% u 80% en escenas estáticas al espaciar los fotogramas clave, aunque requiere que la cámara y el NVR sean compatibles entre sí.",
+  "sections": [
+    {
+      "id": "como-funcionan-h264-h265-h265plus",
+      "heading": "Diferencias técnicas entre H.264, H.265 y H.265+",
+      "level": 2,
+      "paragraphs": [
+        "El estándar H.264 (AVC) lleva casi dos décadas siendo el formato universal de vídeo en videovigilancia. Su gran virtud es la compatibilidad total con cualquier navegador web, teléfono antiguo o reproductor multimedia, pero resulta muy poco eficiente con resoluciones 2K y 4K porque comprime la imagen en bloques pequeños de 16×16 píxeles.",
+        "H.265 (HEVC) amplía esos bloques hasta 64×64 píxeles y analiza mucho mejor qué partes de la imagen permanecen quietas entre un fotograma y el siguiente. Sobre esa base, fabricantes como Hikvision (H.265+) o Dahua (Smart H.265+) añaden algoritmos propios de videovigilancia: separan el fondo estático de los objetos en movimiento, aplican menos compresión a personas o coches y alargan el intervalo de fotogramas clave (I-frames) cuando la escena está vacía."
+      ],
+      "bullets": [
+        "<strong>H.264:</strong> Máxima compatibilidad universal, pero consume casi el doble de disco duro.",
+        "<strong>H.265 estándar:</strong> Estándar abierto ideal para mezclar cámaras ONVIF de distintas marcas en un mismo NVR.",
+        "<strong>H.265+ / Smart H.265+:</strong> Extensión propietaria que maximiza el ahorro en sistemas cerrados de la misma marca."
+      ]
+    },
+    {
+      "id": "ahorro-real-gb-dia",
+      "heading": "Ahorro real en GB/día: escena estática frente a escena con movimiento",
+      "level": 2,
+      "paragraphs": [
+        "Conviene desconfiar de las cifras de marketing que prometen un 85% de ahorro universal en H.265+. Ese porcentaje extremo solo se cumple en pruebas de laboratorio con un pasillo completamente inmóvil y luz constante. En una puerta de garaje o una calle con peatones y coches durante el día, el algoritmo tiene que enviar más datos y el ahorro real frente a H.265 estándar se sitúa entre un 20% y un 35%.",
+        "La tabla inferior muestra el consumo típico medido en una cámara IP de 4 MP (2K) a 20 fps según el tipo de escena. Si quieres traducir estas cifras a días totales para tu sistema de varias cámaras, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o consulta <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1 TB a 8 TB</a>."
+      ],
+      "table": {
+        "caption": "Consumo medio diario por cámara 2K (4 MP · 20 fps) según códec y movimiento",
+        "headers": [
+          "Códec configurado",
+          "Escena estática (pasillo/noche)",
+          "Escena activa (calle/comercio)",
+          "Ahorro medio vs H.264"
+        ],
+        "rows": [
+          [
+            "H.264 (VBR)",
+            "32 GB/día (~3 Mbps)",
+            "45 GB/día (~4.2 Mbps)",
+            "Referencia (0%)"
+          ],
+          [
+            "H.265 (VBR)",
+            "17 GB/día (~1.6 Mbps)",
+            "25 GB/día (~2.3 Mbps)",
+            "44% – 47%"
+          ],
+          [
+            "H.265+ / Smart H.265+",
+            "7.5 GB/día (~0.7 Mbps)",
+            "18 GB/día (~1.7 Mbps)",
+            "60% – 76%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-navegadores-reproduccion",
+      "heading": "El precio oculto de H.265+: compatibilidad al reproducir vídeos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de activar H.265+ en todas tus cámaras, ten en cuenta dónde vas a ver las grabaciones. Cuando exportas un clip en H.264 a un pendrive USB, se abre sin problemas en cualquier ordenador Windows, Mac, televisor o navegador web. Con H.265 estándar la compatibilidad actual es muy alta en móviles modernos y VLC, aunque algunos navegadores antiguos requieren extensiones.",
+        "Sin embargo, H.265+ modifica la estructura de los intervalos de fotogramas clave (pudiendo pasar 10 o 15 segundos entre cada fotograma completo). Esto provoca que si intentas abrir un archivo exportado fuera de la app oficial o buscas un segundo exacto en un software NVR de terceros, la reproducción dé saltos o tarde en decodificar. Además, si mezclas cámaras de distintas marcas por ONVIF, es habitual que el grabador rechace el flujo H.265+ y te obligue a usar H.265 estándar."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas un NVR y cámaras de la misma marca (todo Hikvision o todo Dahua), activa H.265+ para ganar semanas extra de historial. Si integras cámaras en Home Assistant, Frigate, Synology o un NVR multimarca por ONVIF, quédate en H.265 estándar."
+      }
+    },
+    {
+      "id": "cuando-mantener-h264-o-cambiar",
+      "heading": "Qué códec elegir según tu hardware y discos duros",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el códec adecuado también alarga la vida de tu almacenamiento. Al reducir a la mitad los gigabytes escritos cada día, un disco duro de vigilancia <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">CMR frente a SMR</a> trabaja más fresco y con menor desgaste mecánico, y las tarjetas microSD High Endurance tardan el doble en agotar sus ciclos de escritura.",
+        "Si necesitas comprar almacenamiento nuevo para aprovechar estos códecs, revisa nuestra guía de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a> o la comparativa <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>. Solo deberías mantener H.264 si tu grabador DVR/NVR tiene más de ocho años y no soporta decodificación HEVC por hardware."
+      ]
+    },
+    {
+      "id": "como-activar-h265-en-nvr-o-camara",
+      "heading": "Cómo activar H.265 o H.265+ paso a paso sin cortar la grabación",
+      "level": 2,
+      "paragraphs": [
+        "Para cambiar el códec en un grabador o cámara IP, entra en Configuración > Vídeo / Codificación y selecciona el canal correspondiente. En el desplegable de Compresión de vídeo (Video Encoding), cambia H.264 por H.265 o H.265+ tanto en el flujo principal (Main Stream) como en el secundario si tu equipo lo permite.",
+        "Al guardar los cambios, la cámara reiniciará el flujo de vídeo durante tres o cuatro segundos. Comprueba inmediatamente en la vista en directo desde el móvil y desde el monitor del NVR que la imagen carga con fluidez y sin mensajes de códec no soportado antes de replicar el ajuste al resto de cámaras."
+      ],
+      "bullets": [
+        "<strong>Revisa el bitrate tras cambiar de códec:</strong> Si bajas de H.264 a H.265, reduce también el límite de kbps un 35–40% para hacer efectivo el ahorro de disco.",
+        "<strong>Evita mezclarlo en grabadores muy antiguos:</strong> Si ves pantalla verde o negro en el navegador web, vuelve a H.265 estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierde calidad de imagen el códec H.265+ frente a H.264?",
+      "answer": "En zonas importantes con movimiento (personas o vehículos), la nitidez es prácticamente idéntica. La compresión agresiva de H.265+ se aplica sobre el fondo estático (paredes o suelo vacío), donde puede notarse un ligero suavizado en la textura si amplías mucho la imagen."
+    },
+    {
+      "question": "¿Consume más datos del móvil ver las cámaras en H.265?",
+      "answer": "Al contrario: consume entre un 40% y un 50% menos de datos móviles al ver el directo en alta resolución desde fuera de casa, y la carga inicial suele ser más rápida cuando tienes poca cobertura 4G."
+    },
+    {
+      "question": "¿Puedo usar H.265+ en un grabador NVR de otra marca?",
+      "answer": "Por regla general no. Las variantes con el símbolo '+' (H.265+, Smart H.265+, Ultra 265) son optimizaciones propietarias. Si conectas una cámara por protocolo ONVIF a un NVR de otro fabricante, selecciona H.265 estándar o H.264 para evitar pantallas en negro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

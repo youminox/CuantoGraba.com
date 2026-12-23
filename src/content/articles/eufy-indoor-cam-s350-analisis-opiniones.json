@@ -1,0 +1,246 @@
+{
+  "id": 177,
+  "slug": "eufy-indoor-cam-s350-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-interior",
+  "title": "Eufy Indoor Cam S350: Análisis Doble Lente 4K y Opiniones",
+  "metaDescription": "Probamos la Eufy Indoor Cam S350 4K con doble lente y zoom híbrido 8x: rendimiento en salones amplios, Wi-Fi 6 y compatibilidad con HomeBase 3.",
+  "primaryKeyword": "eufy indoor cam s350 analisis opiniones",
+  "secondaryKeywords": [
+    "eufy indoor cam s350 analisis opiniones amazon",
+    "eufy indoor cam s350 analisis opiniones espana",
+    "eufy indoor cam s350 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Indoor Cam S350",
+    "Xiaomi Smart Camera C700",
+    "TP-Link Tapo C225"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K UHD (Gran Angular) + 2K Tele (8x)",
+    "storageSpec": "microSD hasta 128 GB + HomeBase 3",
+    "connectivitySpec": "Wi-Fi 6 Dual Band · Privacidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1669,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eufy Indoor Cam S350 es la cámara de interior con mayor calidad óptica y zoom del catálogo doméstico gracias a su doble lente (4K gran angular + 2K teleobjetivo con zoom híbrido 8x), Wi-Fi 6 de doble banda y grabación local sin cuotas en microSD hasta 128 GB o HomeBase 3. Supera en detalle lejano a la TP-Link Tapo C225 y a la Xiaomi C700, aunque su tope de microSD en 128 GB limita la retención continua 24/7.",
+  "comparisonTable": {
+    "caption": "Eufy Indoor Cam S350 frente a sus principales rivales 3K/4K de interior",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Eufy Indoor Cam S350",
+        "Dual 4K + 2K Tele (Zoom 8x)",
+        "microSD hasta 128 GB + HomeBase 3",
+        "Sí (IA personas, mascotas, llanto)",
+        "Salones amplios y máximo detalle"
+      ],
+      [
+        "Xiaomi Smart Camera C700",
+        "4K 8MP (3840×2160) · Lente única",
+        "microSD hasta 256 GB + NAS SMB",
+        "Sí (IA local + HDR)",
+        "4K económico con Wi-Fi 6"
+      ],
+      [
+        "TP-Link Tapo C225",
+        "2K QHD 4MP · F1.6 Starlight",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (IA completa + obturador)",
+        "Baja luz, ONVIF y 512 GB microSD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Indoor Cam S350",
+      "badge": "🏆 Protagonista Analizada",
+      "bestFor": "Salones grandes, dúplex y vigilancia detallada de mascotas o mayores con zoom real",
+      "resolutionSpec": "4K UHD (Gran Angular) + 2K (Teleobjetivo)",
+      "storageSpec": "microSD hasta 128 GB + HomeBase 3 (16 TB)",
+      "connectivitySpec": "Wi-Fi 6 Dual Band 2.4/5 GHz · USB-C",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Doble cámara sincronizada: gran angular 4K (130°) + teleobjetivo 2K con zoom 8x",
+        "Giro 360° silencioso con seguimiento inteligente de personas y mascotas",
+        "Modo privacidad en un toque que gira la lente hacia la parte trasera",
+        "Wi-Fi 6 de doble banda (2.4 y 5 GHz) + compatibilidad con HomeBase 3"
+      ],
+      "pros": [
+        "El teleobjetivo 2K permite ver detalles lejanos con nitidez imposible en lentes únicas",
+        "Wi-Fi 6 dual band abre las vistas duales 4K+2K casi al instante",
+        "IA local gratuita y precisa para mascotas, personas y llanto infantil"
+      ],
+      "cons": [
+        "Ranura microSD limitada oficialmente a 128 GB (solo ~3–4 días en 4K continuo)",
+        "No soporta Apple HomeKit ni protocolo ONVIF estándar (solo RTSP limitado a 1080p)"
+      ],
+      "analysis": "La Eufy Indoor Cam S350 rompe el molde de las cámaras de interior convencionales al montar dos ópticas reales en su cabezal motorizado: una lente gran angular 4K para controlar todo el salón y un teleobjetivo 2K de 3x óptico (hasta 8x híbrido) que acerca detalles a 8 o 10 metros sin pixelar la imagen. En la aplicación puedes ver ambas cámaras en pantalla dividida a la vez. Es especialmente práctica en salones diáfanos o casas con techo alto: puedes vigilar la puerta de entrada y, al mismo tiempo, hacer zoom limpio sobre la cuna o el comedero del perro al otro lado de la estancia. Su conectividad Wi-Fi 6 de doble banda mueve ambos flujos con soltura, y al pulsar el modo privacidad el módulo gira hacia la pared ocultando las lentes. Su único punto flaco es el límite de 128 GB en microSD: en grabación continua 24/7 de ambas lentes apenas retiene 3 o 4 días, por lo que para semanas de historial continuo conviene grabarla por eventos o enlazarla a una Eufy HomeBase 3.",
+      "queryES": "Eufy Indoor Cam S350 4K amazon",
+      "queryUS": "Eufy Indoor Cam S350 Dual 4K"
+    },
+    {
+      "name": "Xiaomi Smart Camera C700",
+      "badge": "💶 Alternativa 4K Lente Única",
+      "bestFor": "Quienes buscan resolución 4K real y 256 GB en microSD a menor precio",
+      "resolutionSpec": "4K 8MP (3840×2160) · HDR",
+      "storageSpec": "microSD hasta 256 GB + NAS SMB",
+      "connectivitySpec": "Wi-Fi 6 Dual Band 2.4/5 GHz",
+      "priceRange": "65–80 € / $",
+      "keySpecs": [
+        "Sensor 4K de 8MP con lente de apertura F1.6 y modo HDR",
+        "Obturador físico de privacidad que oculta la lente",
+        "Wi-Fi 6 de doble banda y LEDs infrarrojos invisibles de 940 nm",
+        "Soporte microSD hasta 256 GB y copia en red NAS SMB"
+      ],
+      "pros": [
+        "Cuesta alrededor de 35–40 euros menos que la Eufy S350",
+        "Admite tarjetas de 256 GB (el doble que la Eufy)",
+        "Infrarrojos de 940 nm totalmente invisibles de noche"
+      ],
+      "cons": [
+        "Al tener una sola lente, el zoom digital pierde nitidez antes que el teleobjetivo de Eufy",
+        "No tiene vista dual simultánea en pantalla dividida"
+      ],
+      "analysis": "La Xiaomi Smart Camera C700 ofrece resolución 4K nativa, Wi-Fi 6 y un escudo físico de privacidad por un precio bastante más ajustado que la Eufy S350, además de admitir tarjetas de hasta 256 GB y copia a NAS por SMB. Sin embargo, al depender de una sola lente gran angular, no puede igualar la capacidad de la Eufy S350 para hacer zoom 8x sobre detalles pequeños a 10 metros de distancia.",
+      "queryES": "Xiaomi Smart Camera C700 4K amazon",
+      "queryUS": "Xiaomi Smart Camera C700 4K"
+    },
+    {
+      "name": "TP-Link Tapo C225",
+      "badge": "🔌 Alternativa 512 GB + ONVIF",
+      "bestFor": "Usuarios que priorizan grabación continua de 20 días en microSD o uso con NVR",
+      "resolutionSpec": "2K QHD 4MP · F1.6 Starlight",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Botón privacidad",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Sensor Starlight F1.6 con gran rendimiento en penumbra",
+        "Botón físico lateral de privacidad que esconde la lente",
+        "microSD hasta 512 GB y soporte completo ONVIF/RTSP",
+        "IA gratuita: personas, mascotas, llanto y rotura de cristal"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Eufy S350 y admite 512 GB en microSD",
+        "Compatible con grabadores NVR y Home Assistant vía ONVIF",
+        "Mejor visión en color con luz muy baja gracias a su F1.6"
+      ],
+      "cons": [
+        "Sin teleobjetivo ni zoom óptico, solo 2K gran angular",
+        "Sin banda Wi-Fi de 5 GHz"
+      ],
+      "analysis": "Si no necesitas hacer zoom a 10 metros dentro de un salón enorme y valoras más conservar tres semanas de grabación continua 24/7 en una microSD de 512 GB o integrarla por ONVIF en tu propio NVR, la TP-Link Tapo C225 es una alternativa mucho más económica y abierta que la Eufy S350.",
+      "queryES": "TP-Link Tapo C225 amazon",
+      "queryUS": "TP-Link Tapo C225 2K QHD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-lente-4k-zoom-hibrido-8x-uso-real",
+      "heading": "Para qué sirve realmente el zoom híbrido 8x en una cámara de interior",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, tener zoom 8x dentro de un piso puede parecer exagerado. Sin embargo, en salones de 35–50 m², oficinas diáfanas, naves pequeñas o casas con acceso directo al jardín, marca una diferencia enorme. Cuando haces zoom digital en una cámara normal de una sola lente, la imagen se pixela rápidamente en cuanto amplías 3x. En la Eufy S350, al superar 3x entra en acción el teleobjetivo físico de 2K: puedes leer etiquetas, comprobar si el fogón de la cocina quedó apagado desde el otro extremo del salón o ver la cara de tu mascota con total claridad.",
+        "Además, su vista dual simultánea muestra arriba el plano abierto de 130° en 4K y abajo el recorte ampliado del teleobjetivo siguiendo al sujeto. Para sacar el máximo partido a este ángulo amplio sin obstáculos, repasa <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "bullets": [
+        "<strong>Visión nocturna dual:</strong> sus 8 LEDs infrarrojos cubren hasta 10 metros con buena uniformidad incluso al usar el teleobjetivo.",
+        "<strong>Seguimiento IA fluido:</strong> rota 360° en horizontal y 75° en vertical siguiendo a personas y mascotas sin suscripciones."
+      ]
+    },
+    {
+      "id": "almacenamiento-128gb-vs-homebase-3",
+      "heading": "El límite de 128 GB en microSD y cómo resolverlo con HomeBase 3",
+      "level": 2,
+      "paragraphs": [
+        "El principal compromiso técnico de la Eufy Indoor Cam S350 es su ranura microSD limitada a 128 GB. Al grabar dos flujos de vídeo (4K gran angular + 2K teleobjetivo), el bitrate combinado en grabación continua 24/7 ronda los 3,5–4,5 Mbps, lo que llena una tarjeta de 128 GB en apenas 3 a 4 días antes de sobrescribir los clips antiguos.",
+        "Si te basta con grabar solo por detección de movimiento (IA de personas, mascotas o llanto), 128 GB duran más de dos meses. Pero si exiges grabación continua 24/7 durante varias semanas, la solución oficial es enlazar la S350 a una Eufy HomeBase 3 dentro de casa, donde puedes instalar un disco duro o SSD SATA de 2,5 pulgadas de hasta 16 TB sin cuotas. Calcula tu retención exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Retención estimada en Eufy Indoor Cam S350 (Flujo Dual 4K + 2K)",
+        "headers": [
+          "Soporte de grabación",
+          "Capacidad",
+          "Grabación continua 24/7",
+          "Solo por eventos IA (1,5 h/día)"
+        ],
+        "rows": [
+          [
+            "microSD High Endurance",
+            "64 GB",
+            "~1,5 – 2 días",
+            "~30 – 35 días"
+          ],
+          [
+            "microSD High Endurance",
+            "128 GB (Máx.)",
+            "~3 – 4 días",
+            "~60 – 70 días"
+          ],
+          [
+            "Eufy HomeBase 3 (HDD/SSD)",
+            "1 TB",
+            "~25 – 30 días",
+            "Más de 1 año"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a colocar la Eufy S350 enfocando hacia el exterior a través de un cristal, recuerda que sus infrarrojos rebotarán en el vidrio y que las cámaras con doble óptica requieren ajustes específicos; revisa <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cómo evitar reflejos nocturnos detrás de un cristal</a>."
+      }
+    },
+    {
+      "id": "privacidad-wifi-6-comparativa-ranking",
+      "heading": "Wi-Fi 6, modo privacidad y posición frente a otras cámaras de interior",
+      "level": 2,
+      "paragraphs": [
+        "La conectividad Wi-Fi 6 en 5 GHz convierte la experiencia diaria en algo muy ágil: el vídeo dual 4K carga en menos de dos segundos desde la calle. Su modo privacidad gira el cabezal hacia atrás para que nadie pueda ver la estancia cuando estás en casa. Si quieres compararla con el resto de opciones domésticas de salón o para cuidar bebés y perros, revisa nuestros rankings de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> y <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: para quién merece la pena la Eufy Indoor Cam S350",
+    "paragraphs": [
+      "La Eufy Indoor Cam S350 es la cámara de interior más avanzada ópticamente si vigilas un salón amplio, un comercio pequeño o una segunda planta y quieres poder hacer zoom 8x real sobre detalles lejanos sin pagar suscripciones. Su fluidez en Wi-Fi 6 y la precisión de su IA local la sitúan en lo más alto de la gama doméstica.",
+      "No obstante, si tu prioridad es grabar de forma continua 24/7 durante dos o tres semanas directamente en tarjeta microSD sin comprar una HomeBase 3 adicional, modelos de lente única con soporte de 256 GB o 512 GB como la Xiaomi C700 o la TP-Link Tapo C225 resultan más prácticos y económicos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Eufy Indoor Cam S350 funciona con Apple HomeKit?",
+      "answer": "No. A diferencia de la Eufy E220 anterior, la S350 no es compatible con Apple HomeKit debido a la arquitectura de doble lente 4K. Funciona con Alexa, Google Assistant, microSD y HomeBase 3."
+    },
+    {
+      "question": "¿Puedo usar una tarjeta microSD de 256 GB o 512 GB en la Eufy S350?",
+      "answer": "Oficialmente Eufy especifica un máximo de 128 GB en la ranura microSD. Para ampliar el almacenamiento continuo a meses completos se recomienda conectarla por Wi-Fi a una central Eufy HomeBase 3."
+    },
+    {
+      "question": "¿Hace ruido el motor cuando sigue a una mascota por el salón?",
+      "answer": "No, su motor paso a paso es muy silencioso y apenas se percibe en una estancia normal, aunque siempre conviene desactivar los avisos sonoros de estado en la app si se usa cerca de dormitorios."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

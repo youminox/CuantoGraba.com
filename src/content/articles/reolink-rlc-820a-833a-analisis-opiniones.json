@@ -1,0 +1,262 @@
+{
+  "id": 71,
+  "slug": "reolink-rlc-820a-833a-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Reolink RLC-820A y RLC-833A: Análisis Turret PoE 4K Domo",
+  "metaDescription": "Evaluamos las cámaras PoE tipo turret Reolink RLC-820A y RLC-833A (zoom óptico 3x): diseño discreto para techos, cero reflejos IR y almacenamiento NVR.",
+  "primaryKeyword": "reolink rlc-820a rlc-833a analisis opiniones",
+  "secondaryKeywords": [
+    "reolink rlc-820a rlc-833a analisis opiniones amazon",
+    "reolink rlc-820a rlc-833a analisis opiniones espana",
+    "reolink rlc-820a opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink RLC-820A",
+    "Reolink RLC-833A",
+    "Reolink RLC-810A"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K 8MP UHD (3840×2160) · H.265",
+    "storageSpec": "microSD 256 GB + NVR / FTP / NAS",
+    "connectivitySpec": "PoE 802.3af (1 solo cable) · IP66/IP67"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1838,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Reolink RLC-820A y RLC-833A son cámaras PoE 4K tipo turret (semiesfera sin cúpula de cristal) ideales para instalar en techos de porches y aleros: eliminan los reflejos infrarrojos internos de los domos clásicos y se alimentan con un solo cable de red Ethernet. La RLC-820A es fija y económica, mientras la RLC-833A añade zoom óptico 3x, foco LED y audio bidireccional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre Reolink RLC-820A, RLC-833A y RLC-810A",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink RLC-820A",
+        "4K 8MP fija (87°) · IR 30m",
+        "microSD hasta 256 GB + NVR/NAS",
+        "Sí (100% local)",
+        "Porches y techos discretos a buen precio"
+      ],
+      [
+        "Reolink RLC-833A",
+        "4K 8MP + Zoom óptico 3x + Foco",
+        "microSD hasta 256 GB + NVR/NAS",
+        "Sí (100% local)",
+        "Ajustar encuadre lejano y audio bidireccional"
+      ],
+      [
+        "Reolink RLC-810A",
+        "4K 8MP tipo bala (Bullet) · IR 30m",
+        "microSD hasta 256 GB + NVR/NAS",
+        "Sí (100% local)",
+        "Paredes verticales donde buscas disuasión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink RLC-820A",
+      "badge": "🏆 Mejor Turret PoE Calidad-Precio",
+      "bestFor": "Techos de porches, garajes y aleros donde buscas estética discreta y grabación 4K 24/7",
+      "resolutionSpec": "4K 8MP (3840×2160) · H.265 · 25 fps",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / ONVIF / FTP",
+      "connectivitySpec": "PoE IEEE 802.3af · Cuerpo metálico IP66",
+      "priceRange": "79–98 € / $",
+      "keySpecs": [
+        "Diseño turret sin cúpula acrílica: cero deslumbramientos nocturnos por suciedad",
+        "Alimentación y datos por un único cable Ethernet Cat5e/Cat6 hasta 100 metros",
+        "Detección inteligente por IA de personas, vehículos y mascotas sin cuotas",
+        "Micrófono integrado para grabar audio ambiente y compatibilidad RTSP/ONVIF"
+      ],
+      "pros": [
+        "Mucho más discreta y elegante bajo un techo que las cámaras tipo bala",
+        "Funciona sola con microSD de 256 GB o integrada en NVR/Synology/Frigate",
+        "Carcasa metálica robusta IP66 resistente a lluvia y frío extremo"
+      ],
+      "cons": [
+        "Sin foco LED blanco (visión nocturna solo infrarroja) ni altavoz bidireccional",
+        "Campo de visión horizontal de 87° algo más cerrado que modelos gran angular"
+      ],
+      "analysis": "La Reolink RLC-820A es la puerta de entrada más inteligente al mundo profesional de la videovigilancia PoE en 4K. Su formato turret (bola orientable alojada en un anillo metálico) resuelve el gran defecto de las cámaras domo tradicionales cubiertas por una burbuja de plástico: al no haber cristal curvado delante de los infrarrojos, la lluvia seca o el polvo jamás provocan esos halos blancos que ciegan la visión nocturna. Gracias al estándar PoE 802.3af, solo tienes que tirar un cable de red desde tu switch PoE o grabador NVR hasta el techo. En grabación continua 24/7 en formato H.265 a unos 6 Mbps, genera alrededor de 60–65 GB diarios: puedes instalarla de forma autónoma con una microSD de 256 GB (para ~4 días continuos o semanas por eventos) o conectarla a un NVR para guardar meses enteros sin cuotas.",
+      "queryES": "Reolink RLC-820A camara PoE 4K amazon",
+      "queryUS": "Reolink RLC-820A 4K PoE turret camera"
+    },
+    {
+      "name": "Reolink RLC-833A",
+      "badge": "🔭 Mejor Turret con Zoom Óptico 3x",
+      "bestFor": "Techos altos o entradas largas donde necesitas acercar el encuadre sin perder resolución 4K",
+      "resolutionSpec": "4K 8MP + Lente varifocal Zoom Óptico 3x",
+      "storageSpec": "microSD hasta 256 GB + NVR / ONVIF / FTP",
+      "connectivitySpec": "PoE IEEE 802.3af · Cuerpo metálico IP67",
+      "priceRange": "105–129 € / $",
+      "keySpecs": [
+        "Zoom óptico motorizado 3x (2.8–8 mm) para ajustar el ángulo desde la app",
+        "Foco LED de 700 lúmenes integrado para visión nocturna en color real",
+        "Audio bidireccional completo (micrófono y altavoz) con sirena disuasoria",
+        "Certificación IP67 frente a intemperie severa"
+      ],
+      "pros": [
+        "Permite encuadrar con precisión una puerta lejana sin perder un píxel de 4K",
+        "Incluye foco LED disuasorio y altavoz para hablar, ausentes en la RLC-820A",
+        "Ángulo más abierto en posición gran angular (94° horizontal) que la 820A"
+      ],
+      "cons": [
+        "Cuerpo ligeramente más grande y pesado que el de la RLC-820A",
+        "Cuesta unos 25–35 € más por unidad"
+      ],
+      "analysis": "La Reolink RLC-833A toma todo lo bueno del formato turret de la 820A y le añade tres mejoras sustanciales que justifican su sobreprecio cuando vigilas zonas amplias. La más importante es su óptica varifocal motorizada con zoom óptico 3x: desde el móvil puedes abrir el plano a 94° o cerrarlo ópticamente sobre una cancela situada a 15 metros manteniendo los 8 megapíxeles intactos sobre esa zona. Además, suma un foco LED potente para grabar en color durante la noche al detectar personas, altavoz bidireccional con sirena y certificación IP67.",
+      "queryES": "Reolink RLC-833A camara PoE zoom amazon",
+      "queryUS": "Reolink RLC-833A 4K PoE optical zoom camera"
+    },
+    {
+      "name": "Reolink RLC-810A",
+      "badge": "🧱 Alternativa Tipo Bala para Pared",
+      "bestFor": "Fachadas verticales donde quieres que la cámara sea bien visible como elemento disuasorio",
+      "resolutionSpec": "4K 8MP (3840×2160) · H.265 · 25 fps",
+      "storageSpec": "microSD hasta 256 GB + NVR / ONVIF / FTP",
+      "connectivitySpec": "PoE IEEE 802.3af · Cuerpo aluminio IP67",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Formato bullet (bala) tradicional con visera solar metálica",
+        "Mismo sensor 4K, IA local de personas/vehículos y visión nocturna 30 m que la 820A",
+        "Certificación IP67 para montaje directo en paredes sin techo",
+        "Compatible con NVR Reolink y sistemas de terceros vía RTSP"
+      ],
+      "pros": [
+        "Más visible desde la calle, aportando efecto disuasorio inmediato",
+        "Fácil de orientar en paredes verticales sin necesidad de caja de conexiones extra",
+        "Precio muy similar (a veces algo inferior) al de la RLC-820A"
+      ],
+      "cons": [
+        "Más llamativa estéticamente en porches residenciales modernos",
+        "Al igual que la 820A, carece de foco LED blanco y altavoz"
+      ],
+      "analysis": "La Reolink RLC-810A comparte exactamente la misma electrónica interna, resolución 4K y capacidades de detección inteligente que la RLC-820A, cambiando únicamente el chasis exterior a un formato tipo bala (bullet). Si vas a atornillar la cámara en una pared vertical lisa expuesta al sol y quieres que cualquier persona que se acerque vea claramente que la propiedad está videovigilada, la RLC-810A encaja mejor. En cambio, para atornillar en techos o voladizos buscando discreción, la turret RLC-820A queda mucho más integrada.",
+      "queryES": "Reolink RLC-810A camara PoE 4K amazon",
+      "queryUS": "Reolink RLC-810A 4K PoE bullet camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-formato-turret-sobre-domo",
+      "heading": "Por qué el formato Turret supera al domo clásico con cúpula",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente llama 'domo' a cualquier cámara redonda de techo, pero en videovigilancia existe una diferencia clave entre un domo con burbuja transparente y una cámara turret (como las Reolink RLC-820A y RLC-833A). En los domos tradicionales con cúpula acrílica, los LEDs infrarrojos están encerrados dentro de la misma burbuja que la lente; en cuanto la cúpula acumula algo de polvo, telarañas o arañazos, la luz IR rebota dentro del plástico y crea una neblina blanca nocturna.",
+        "Las cámaras turret dejan el cristal plano del objetivo separado físicamente del anillo infrarrojo en una bola orientable de metal. De este modo conservas la estética compacta y limpia en techos de porches sin sufrir jamás reflejos internos nocturnos, y además puedes girar la bola manualmente en los tres ejes antes de apretar el anillo de bloqueo."
+      ],
+      "bullets": [
+        "<strong>Cero mantenimiento de cúpula:</strong> No se amarillea con el sol ni condensa humedad interior tras el plástico.",
+        "<strong>Instalación limpia con PoE:</strong> Un único cable Ethernet lleva electricidad y datos de vídeo hasta 100 metros."
+      ]
+    },
+    {
+      "id": "ventajas-poe-y-arquitectura-nvr-nas",
+      "heading": "Ventajas de PoE 802.3af frente a cámaras Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la RLC-820A como la RLC-833A utilizan alimentación PoE estándar (IEEE 802.3af), consumiendo apenas entre 8 y 12 vatios por cámara. Esto elimina la necesidad de enchufes cercanos en el techo exterior y blinda tu sistema frente a inhibidores de frecuencia Wi-Fi o caídas de cobertura inalámbrica. Si no tienes claro cómo se cablea un inyector o switch PoE, te lo explicamos paso a paso en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>.",
+        "Además, al ser cámaras IP abiertas compatibles con ONVIF y RTSP, puedes conectarlas directamente a un grabador de nuestra guía de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>, a un kit completo de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a> o incluso a un NAS Synology o servidor Frigate."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas la RLC-820A o la RLC-833A en un techo de ladrillo o cemento y no puedes embutir el conector RJ45 dentro del muro, compra la caja de conexiones estanca oficial (Reolink B10) para ocultar el latiguillo con un acabado profesional."
+      }
+    },
+    {
+      "id": "almacenamiento-24-7-microsd-vs-nvr",
+      "heading": "Almacenamiento continuo 4K: microSD de 256 GB vs Disco Duro NVR",
+      "level": 2,
+      "paragraphs": [
+        "Una gran ventaja de las cámaras PoE de Reolink frente a otras marcas profesionales es que incluyen ranura microSD (hasta 256 GB) en la propia cámara. Esto te permite usar una sola RLC-820A o RLC-833A conectada a un simple inyector PoE de 15 euros sin necesidad de comprar un NVR desde el primer día, o usar la microSD como copia redundante por si falla el grabador.",
+        "No obstante, como graban en 4K a unos 5–6 Mbps (alrededor de 55–65 GB al día en grabación continua 24/7), la microSD se llena en unos días si grabas sin parar. Para retener semanas o meses de vídeo 24/7 conviene conectarlas a un NVR con disco duro de 2 TB o 4 TB. Puedes comprobar los días exactos según el número de cámaras en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a> y entender qué grabador necesitas en <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ],
+      "table": {
+        "caption": "Días de grabación continua 24/7 en 4K H.265 (a 6 Mbps) para RLC-820A / 833A",
+        "headers": [
+          "Soporte de almacenamiento",
+          "1 cámara 24/7",
+          "4 cámaras 24/7",
+          "Solo eventos (aprox. 2h/día por cámara)"
+        ],
+        "rows": [
+          [
+            "microSD 128 GB (en cámara)",
+            "~2 días",
+            "No aplica (por cámara)",
+            "~24 días"
+          ],
+          [
+            "microSD 256 GB (en cámara)",
+            "~4 días",
+            "No aplica (por cámara)",
+            "~48 días"
+          ],
+          [
+            "NVR con HDD 2 TB",
+            "~32 días",
+            "~8 días",
+            "Más de 3 meses (4 cámaras)"
+          ],
+          [
+            "NVR con HDD 4 TB",
+            "~64 días",
+            "~16 días",
+            "Más de 6 meses (4 cámaras)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-nocturnas-820a-vs-833a",
+      "heading": "Visión nocturna: infrarrojos puros (820A) vs Color + Foco (833A)",
+      "level": 2,
+      "paragraphs": [
+        "En la oscuridad, la Reolink RLC-820A confía únicamente en sus LEDs infrarrojos de 850 nm con un alcance de 30 metros en blanco y negro. Es discreta, eficaz y no molesta a los vecinos encendiendo luces blancas.",
+        "La Reolink RLC-833A mantiene esos mismos infrarrojos, pero añade un foco LED de 700 lúmenes regulable que puede encenderse automáticamente al detectar personas para capturar el color de la ropa o del vehículo. Si vigilas un porche oscuro donde también agradeces una luz de cortesía al llegar a casa, la 833A resulta mucho más práctica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre la Reolink RLC-820A y la RLC-833A",
+    "paragraphs": [
+      "La elección entre ambas turret 4K depende básicamente de tres extras: el zoom óptico, el foco nocturno y el audio bidireccional. Si vas a instalar varias cámaras alrededor de un chalet bajo el alero del tejado a una distancia media de 4 a 8 metros de las puertas y ventanas, la Reolink RLC-820A te ofrece exactamente la misma nitidez 4K y la misma detección inteligente de personas y vehículos ahorrando entre 25 y 35 euros por cada unidad.",
+      "Reserva la Reolink RLC-833A para puntos estratégicos específicos: por ejemplo, la entrada principal donde quieres poder hablar con un repartidor gracias al altavoz integrado, o una esquina alta desde la que necesitas usar el zoom óptico 3x para encuadrar con precisión una cancela lejana sin desperdiciar píxeles en los setos cercanos. En ambos casos, si no tienes NVR aún, empieza con una microSD Endurance de 256 GB grabando por eventos y amplía a un NVR en el futuro cuando añadas más cámaras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Reolink RLC-820A y RLC-833A necesitan obligatoriamente un NVR Reolink?",
+      "answer": "No. Pueden funcionar de forma independiente conectadas a un switch o inyector PoE y grabando en una tarjeta microSD de hasta 256 GB, o bien conectadas a un NAS Synology, PC o NVR compatible con ONVIF/RTSP sin pagar cuotas."
+    },
+    {
+      "question": "¿Tienen Wi-Fi la RLC-820A o la RLC-833A?",
+      "answer": "No, ambas son cámaras 100% cableadas PoE (Power over Ethernet) y requieren un cable de red Ethernet conectado a un switch PoE, inyector PoE o grabador NVR PoE."
+    },
+    {
+      "question": "¿Incluyen el cable Ethernet o el adaptador de corriente en la caja?",
+      "answer": "Incluyen un cable de red corto de prueba (1 metro) y tornillería, pero no traen adaptador de corriente DC de 12V ni inyector PoE, ya que están pensadas para alimentarse directamente desde un switch o NVR PoE."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

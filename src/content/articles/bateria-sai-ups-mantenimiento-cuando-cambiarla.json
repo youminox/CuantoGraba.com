@@ -1,0 +1,133 @@
+{
+  "id": 186,
+  "slug": "bateria-sai-ups-mantenimiento-cuando-cambiarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cuándo Cambiar la Batería de tu SAI (UPS) para No Quedarte Sin Respaldo",
+  "metaDescription": "Vida útil real de baterías de plomo-ácido AGM (3 a 4 años), cómo hacer un test de corte real cada trimestre y cómo sustituirla en 5 minutos.",
+  "primaryKeyword": "cuando cambiar bateria sai ups videovigilancia",
+  "secondaryKeywords": [
+    "cuando cambiar bateria sai ups videovigilancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Baterías AGM 12V 7Ah / 9Ah · Vida útil 3–4 años",
+    "storageSpec": "Protege NVR, discos WD Purple y switch PoE",
+    "connectivitySpec": "Test de corte trimestral recomendado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La batería interna de plomo-ácido (AGM) de un SAI doméstico dura entre 3 y 4 años en condiciones normales, o apenas 2 años si el equipo está encerrado en un armario caluroso por encima de 30 °C. Cuando falla, el SAI sigue encendiendo con luz normal pero se apaga de golpe en el segundo exacto en que salta el diferencial. Haz un test de desenchufe real cada tres meses y cámbiala en cinco minutos cuando la autonomía caiga por debajo del 50 %.",
+  "sections": [
+    {
+      "id": "vida-util-bateria-agm-temperatura",
+      "heading": "Por qué las baterías de SAI duran 3–4 años (y cómo las mata el calor)",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente todos los SAI interactivos usados para proteger grabadores NVR, routers y switches PoE (como APC Back-UPS, Salicru SPS One o CyberPower) emplean baterías selladas de plomo-ácido reguladas por válvula (VRLA/AGM) de 12V y 7Ah o 9Ah. Su química está en carga de flotación constante las 24 horas del día, lo que provoca una degradación gradual de las placas internas.",
+        "La temperatura ambiente es el factor más determinante: los fabricantes calculan su vida útil de 3 a 5 años a 20–25 °C. Por cada 10 °C adicionales de temperatura (algo muy habitual si metes el SAI en un altillo, armario cerrado o junto al grabador NVR), la vida útil química de la batería se reduce a la mitad. Si estás eligiendo equipo nuevo, revisa <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS y switches PoE para cámaras sin luz</a>."
+      ],
+      "bullets": [
+        "<strong>Síntoma silencioso:</strong> el SAI no siempre pita en verde para avisarte de que la batería está muerta; muchas veces solo lo descubres el día del apagón.",
+        "<strong>Hinchazón física:</strong> si notas que la carcasa plástica del SAI se abomba o huele ligeramente a huevo podrido (azufre), desenchúfalo inmediatamente porque la batería se ha sulfatado y dilatado."
+      ]
+    },
+    {
+      "id": "senales-aviso-bateria-agotada",
+      "heading": "Señales inequívocas de que debes cambiar la batería ya",
+      "level": 2,
+      "paragraphs": [
+        "Un SAI con la batería agotada deja de cumplir su función justo cuando más lo necesitas: durante un corte de luz intencionado o una tormenta. Además, si el grabador NVR se apaga bruscamente mientras escribe vídeo en el disco duro CMR, corres el riesgo de dañar el sistema de archivos.",
+        "Las señales más claras son: el LED rojo de 'Replace Battery' encendido o parpadeando, un pitido continuo cada pocos segundos aunque haya luz en casa, o que la autonomía haya caído de 45 minutos iniciales a menos de 5 minutos. Puedes repasar cuánta duración deberías tener según tu consumo en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, cámaras y NVR</a>."
+      ],
+      "table": {
+        "caption": "Vida útil esperada de una batería AGM 12V según ubicación del SAI",
+        "headers": [
+          "Ubicación y temperatura media",
+          "Vida útil estimada",
+          "Frecuencia de revisión recomendada"
+        ],
+        "rows": [
+          [
+            "Salón / Despacho fresco (20–24 °C)",
+            "3,5 – 4,5 años",
+            "Test trimestral desde el año 2"
+          ],
+          [
+            "Armario técnico / Garaje cálido (28–32 °C)",
+            "2 – 3 años",
+            "Test trimestral desde el año 1"
+          ],
+          [
+            "Buhardilla / Cuarto sin ventilación (> 35 °C)",
+            "1,5 – 2 años",
+            "Reubicar a zona fresca si es posible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-test-corte-real",
+      "heading": "Cómo hacer un test trimestral de corte real sin dañar el NVR",
+      "level": 2,
+      "paragraphs": [
+        "Los botones de 'Self-Test' integrados en muchos SAI económicos solo prueban la batería durante 5 segundos, lo cual no detecta una batería que cae de voltaje al minuto de carga. Para estar 100 % seguro de que tus cámaras PoE y tu NVR seguirán grabando durante un apagón, realiza una prueba práctica cada 3 meses.",
+        "Con el sistema funcionando con normalidad, desenchufa el cable del SAI de la toma de pared durante 3 a 5 minutos cronometrados (con el NVR, el <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE silencioso</a> y el router encendidos). Si el SAI se apaga al instante o empieza a pitar por batería baja antes de los 5 minutos, ha llegado el momento de pedir un recambio."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de comprar el recambio, mide las dimensiones físicas de tu batería actual (la estándar de 12V 7Ah/9Ah mide 151 x 65 x 94 mm) y fíjate en el ancho de los terminales Faston (F1 de 4,8 mm o F2 de 6,3 mm) para que encajen sin holguras."
+      }
+    },
+    {
+      "id": "como-sustituir-bateria-5-minutos",
+      "heading": "Pasos para sustituir la batería del SAI en cinco minutos",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar la batería de un SAI cuesta entre 20 y 30 euros frente a los 90–120 euros de comprar un SAI nuevo, y no requiere conocimientos de electrónica. Primero, apaga el NVR desde su menú y desconecta el SAI de la corriente eléctrica de la pared.",
+        "Abre la tapa inferior o frontal (normalmente sujeta con uno o dos tornillos o una pestaña deslizante), extrae el bloque negro de batería y desconecta primero el cable negro (negativo) y después el rojo (positivo). Conecta la batería nueva respetando la polaridad (rojo al polo rojo +, negro al polo negro -); es normal ver una pequeñísima chispa al tocar el último borne por la carga de los condensadores. Cierra la tapa, enchufa el SAI a la pared y déjalo cargando 8 horas antes de volver a hacer un test."
+      ]
+    },
+    {
+      "id": "elegir-bateria-reemplazo-reciclaje",
+      "heading": "Qué batería de repuesto comprar y dónde reciclar la antigua",
+      "level": 2,
+      "paragraphs": [
+        "Si tu SAI traía de serie una batería de 12V 7Ah o 7,2Ah, puedes sustituirla directamente por una de 12V 9Ah de marcas especializadas en ciclo estacionario (como Yuasa, CSB, Salicru o Lucas): tienen exactamente las mismas dimensiones físicas externas (151 x 65 x 94 mm) y te darán en torno a un 20 % más de minutos de respaldo para tus cámaras.",
+        "Nunca tires la batería vieja a la basura convencional: contiene plomo y ácido sulfúrico altamente contaminantes. Llévala a un punto limpio municipal o a cualquier tienda de electrónica/baterías de automóvil. Y recuerda revisar también si tu instalación ha añadido más cámaras PoE recientemente consultando <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs. 802.3at y consumo del switch</a> y la <a href=\"/calculadora/\">calculadora de CuantoGraba</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una batería de coche en un SAI doméstico?",
+      "answer": "No es recomendable en interiores. Las baterías de coche no están pensadas para descarga profunda ni tienen el mismo sellado frente a gases, y el cargador interno de un SAI pequeño tardaría días en cargar una batería de 50Ah y podría sobrecalentarse."
+    },
+    {
+      "question": "¿Qué pasa si el SAI pita de repente sin haberse ido la luz?",
+      "answer": "Suele indicar un fallo de batería interna (batería muerta o desconectada) o una sobrecarga porque has enchufado demasiados equipos que superan los vatios del SAI."
+    },
+    {
+      "question": "¿Puedo actualizar de una batería 12V 7Ah a una 12V 9Ah en el mismo SAI?",
+      "answer": "Sí, siempre que tengan las mismas medidas (151 x 65 x 94 mm) y el mismo tipo de terminal (habitualmente Faston F2 de 6,3 mm). Ganarás algo más de autonomía sin dañar el cargador del SAI."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

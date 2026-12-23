@@ -1,0 +1,143 @@
+{
+  "id": 33,
+  "slug": "como-colocar-camara-interior-sin-puntos-ciegos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Colocar una Cámara de Seguridad Interior Sin Puntos Ciegos",
+  "metaDescription": "Altura recomendada, esquinas clave y ángulos óptimos para vigilar salones, pasillos y puertas con una sola cámara Wi-Fi doméstica sin reflejos.",
+  "primaryKeyword": "como colocar camara seguridad interior",
+  "secondaryKeywords": [
+    "como colocar camara seguridad interior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Gran angular 105°–130° · PTZ 360°",
+    "storageSpec": "microSD 64–256 GB · Solo eventos o 24/7",
+    "connectivitySpec": "Wi-Fi 2.4/5 GHz · Altura 2,2–2,5 m"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar una cámara de seguridad interior sin puntos ciegos debes instalarla en una esquina superior de la estancia, entre 2,2 y 2,5 metros de altura, apuntando en diagonal hacia la puerta principal o las zonas de paso. Esta posición aprovecha al máximo los 110°–130° de apertura de una lente gran angular, evita que alguien la tape fácilmente y permite distinguir rostros sin deformar en exceso la perspectiva.",
+  "sections": [
+    {
+      "id": "altura-y-angulo-optimo-esquina",
+      "heading": "La regla de la esquina superior: altura y ángulo exactos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al instalar una cámara Wi-Fi doméstica es apoyarla sobre un mueble bajo o una mesa auxiliar a menos de un metro del suelo. Desde esa altura, el sofá o una simple silla bloquean la mitad de la habitación, cualquier intruso puede desconectarla de un manotazo al entrar y la perspectiva plana desperdicia buena parte del campo visual vertical.",
+        "Cuando colocas el equipo en la intersección superior de dos paredes (entre 2,2 y 2,5 metros en techos estándar de 2,6 metros) con una inclinación descendente de unos 15° a 25°, cubres el 95% de la superficie útil de un salón cuadrado. Si estás eligiendo equipo para esta ubicación, en nuestra guía de las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> verás qué modelos permiten invertir la imagen 180° al atornillarlos boca abajo en el techo."
+      ],
+      "bullets": [
+        "<strong>No la pegues demasiado al techo:</strong> Deja al menos 15–20 cm de margen si la cámara tiene LED infrarrojos, o la luz rebotará en la escayola creando un halo blanco nocturno.",
+        "<strong>Evita apuntar de frente a ventanas:</strong> El contraluz diurno oscurecerá los rostros de quienes entren en la habitación; coloca siempre la ventana a un lado o detrás de la cámara."
+      ]
+    },
+    {
+      "id": "donde-colocar-segun-estancia",
+      "heading": "Dónde situar la cámara según el tipo de estancia",
+      "level": 2,
+      "paragraphs": [
+        "Cada zona de la vivienda exige una estrategia de encuadre distinta. En un recibidor estrecho, por ejemplo, no interesa ver la pared contraria a un metro de distancia, sino alinear la cámara mirando hacia la hoja de la puerta desde el extremo opuesto del pasillo. Así obtienes varios segundos de grabación frontal del rostro de cualquier persona que entre antes de que se acerque al equipo.",
+        "Para vigilar salones amplios conectados con terrazas, prioriza la esquina opuesta al ventanal de acceso. Si buscas controlar cunas o zonas de juego en habitaciones infantiles, consulta las recomendaciones específicas de las <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>, donde el ángulo picado desde una estantería alta resulta mucho más seguro que dejar cables al alcance."
+      ],
+      "table": {
+        "caption": "Guía rápida de colocación interior por estancia y tipo de lente",
+        "headers": [
+          "Estancia",
+          "Ubicación ideal",
+          "Altura recomendada",
+          "Tipo de cámara óptima"
+        ],
+        "rows": [
+          [
+            "Salón / Comedor",
+            "Esquina superior opuesta a la puerta o terraza",
+            "2,2 a 2,5 metros",
+            "Fija gran angular (120°+) o PTZ 360°"
+          ],
+          [
+            "Recibidor / Pasillo",
+            "Extremo del pasillo mirando hacia la puerta de entrada",
+            "2,1 a 2,3 metros",
+            "Fija 1080p/2K (evitar giro innecesario)"
+          ],
+          [
+            "Garaje interior",
+            "Sobre la puerta de acceso a la casa mirando al portón",
+            "2,4 a 2,8 metros",
+            "2K con detección de personas y vehículo"
+          ],
+          [
+            "Habitación bebé / Mascota",
+            "Estantería alta o soporte de pared fuera de alcance",
+            "1,8 a 2,1 metros",
+            "PTZ silenciosa con visión nocturna 940 nm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-que-crean-puntos-ciegos-y-reflejos",
+      "heading": "Errores físicos que arruinan la visión diurna y nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una cámara 2K o 3K de última generación, un mal emplazamiento puede inutilizar la grabación nocturna. El fallo número uno es situar la cámara justo encima de un televisor brillante, un espejo o detrás de un cristal de ventana esperando vigilar el balcón desde dentro. Durante el día la imagen parece correcta, pero al caer la noche los LEDs infrarrojos rebotan en el vidrio y devuelven una mancha blanca completamente ciega.",
+        "Si por normativa comunitaria o alquiler no puedes taladrar en el exterior y necesitas vigilar a través de una ventana, te explicamos las soluciones exactas en nuestro artículo sobre <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">por qué una cámara detrás de un cristal se ve blanca de noche</a>. Otro enemigo silencioso son los estantes profundos: si apoyas la cámara al fondo de una librería, los infrarrojos iluminarán la madera de la balda y la cámara cerrará el diafragma dejando el resto de la sala en penumbra."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Coloca siempre la cámara en el borde delantero de cualquier estantería o mueble alto. Incluso un centímetro de madera sobresaliendo por debajo del objetivo basta para provocar rebote infrarrojo nocturno."
+      }
+    },
+    {
+      "id": "camara-fija-vs-motorizada-en-interiores",
+      "heading": "Cámara fija gran angular vs motorizada 360°: cuál elimina mejor los puntos ciegos",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra una cámara motorizada (PTZ) pensando que al girar 360° cubre cualquier rincón sin pensar dónde ponerla. Sin embargo, si colocas una PTZ pegada en el centro de una pared plana, seguirás teniendo el ángulo muerto justo debajo de ella, y cuando gire hacia la izquierda dejará de vigilar la puerta a la derecha. La ventaja real de una cámara motorizada aparece cuando la colocas en el centro de una estancia diáfana (por ejemplo, en una isla o columna) o cuando quieres inspeccionar manualmente otra esquina desde el móvil.",
+        "Para vigilancia de seguridad pura en pasillos o puertas, una cámara fija con lente gran angular de 120° a 135° colocada en una esquina superior suele ser más fiable: no hace ruido de engranajes al moverse, no tarda segundos en enfocar y nunca pierde el encuadre principal."
+      ]
+    },
+    {
+      "id": "estetica-cableado-y-almacenamiento",
+      "heading": "Alimentación eléctrica, estética y cálculo de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Al elevar la cámara a más de dos metros de altura surge el problema del cable USB de alimentación colgando por la pared. Antes de taladrar, planifica la ruta hacia el enchufe más cercano aprovechando molduras, marcos de puertas o canaletas pintables; tienes ideas paso a paso en nuestra guía sobre <a href=\"/como-ocultar-cables-camara-interior-estetica/\">cómo ocultar los cables de tus cámaras de interior de forma limpia</a>.",
+        "Por último, una buena colocación también optimiza tu tarjeta microSD. Si apuntas la cámara lejos de cortinas que se mueven con la corriente de aire o de televisores encendidos, reducirás las falsas grabaciones por movimiento y duplicarás los días de retención. Para dimensionar la capacidad exacta de tu tarjeta según la resolución elegida, puedes usar nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal para poner una cámara de vigilancia en casa?",
+      "answer": "La altura óptima en interiores se sitúa entre 2,2 y 2,5 metros del suelo, preferiblemente en una esquina. A esa altura queda fuera del alcance directo sin escalera, aprovecha todo el campo vertical del gran angular y capta rostros con naturalidad sin ver solo coronillas."
+    },
+    {
+      "question": "¿Es mejor poner la cámara mirando hacia la puerta o desde encima de la puerta?",
+      "answer": "Siempre es mejor colocarla en la pared opuesta o en una esquina diagonal mirando hacia la puerta. Si la pones justo encima del dintel de entrada, solo verás la espalda o la parte superior de la cabeza de quien entre en la vivienda."
+    },
+    {
+      "question": "¿Puedo cubrir un piso entero con una sola cámara interior?",
+      "answer": "En pisos pequeños o estudios diáfanos, una cámara colocada en la esquina del salón que apunte hacia el acceso al pasillo puede vigilar las zonas clave. En viviendas con varias habitaciones y pasillos en L necesitarás al menos dos cámaras estratégicas para evitar ángulos muertos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "como-ocultar-cables-camara-interior-estetica"
+  ]
+}

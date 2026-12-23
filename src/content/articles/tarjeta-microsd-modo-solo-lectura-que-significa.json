@@ -1,0 +1,133 @@
+{
+  "id": 104,
+  "slug": "tarjeta-microsd-modo-solo-lectura-que-significa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Tarjeta MicroSD Bloqueada en Solo Lectura: Por Qué Ocurre y Qué Hacer",
+  "metaDescription": "Cómo el controlador NAND protege tus últimos vídeos cuando se agotan las celdas de repuesto, por qué no se puede reparar y cómo extraer los clips.",
+  "primaryKeyword": "microsd modo solo lectura camara vigilancia solucion",
+  "secondaryKeywords": [
+    "microsd modo solo lectura camara vigilancia solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Protección de datos NAND",
+    "storageSpec": "Irreversible · Respaldo intacto",
+    "connectivitySpec": "Lector PC + Sustitución High Endurance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1107,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una tarjeta microSD entra en «modo de solo lectura» (Read-Only) en tu cámara de vigilancia, significa que sus celdas de memoria flash han agotado su vida útil y ya no quedan bloques de repuesto para escribir vídeo nuevo. El controlador interno bloquea cualquier borrado o escritura para salvar tus últimas grabaciones intactas. Este estado es irreversible por software (no se arregla formateando), así que debes extraer la tarjeta, copiar tus clips en un PC y sustituirla por una High Endurance.",
+  "sections": [
+    {
+      "id": "por-que-ocurre-el-bloqueo-solo-lectura",
+      "heading": "Por qué el controlador NAND bloquea la tarjeta en modo solo lectura",
+      "level": 2,
+      "paragraphs": [
+        "Las memorias flash de las tarjetas microSD tienen un número finito de ciclos de borrado y escritura (ciclos P/E). Cada tarjeta incluye un pequeño porcentaje oculto de bloques de reserva: cuando un sector se desgasta por la sobrescritura continua 24/7 de una cámara IP, el controlador interno reasigna los datos a un bloque de repuesto de forma transparente.",
+        "Cuando se agotan todos esos bloques de reserva, seguir escribiendo encima provocaría corrupción masiva y pérdida total del sistema de archivos. Para evitar que pierdas las pruebas de los últimos días, el firmware del chip activa un bloqueo permanente de solo lectura (Write Protect a nivel de firmware). A partir de ese instante puedes leer y copiar los vídeos guardados, pero ninguna cámara, teléfono ni ordenador podrá borrar archivos ni formatear la tarjeta. Si estás viendo otros fallos previos en tu cámara, revisa <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>."
+      ],
+      "bullets": [
+        "<strong>Síntoma típico en la cámara:</strong> Deja de guardar eventos nuevos, muestra «Error de tarjeta SD» o al formatear desde la app vuelve a aparecer exactamente el mismo contenido antiguo.",
+        "<strong>En Windows o Mac:</strong> Al intentar borrar una carpeta te aparece el mensaje «El disco está protegido contra escritura» aunque no haya ningún interruptor físico en la microSD.",
+        "<strong>Causa más común:</strong> Haber instalado una microSD estándar de fotografía/móvil (no High Endurance) en una cámara con grabación continua 24/7."
+      ]
+    },
+    {
+      "id": "por-que-no-sirve-diskpart-ni-formatear",
+      "heading": "Por qué no se puede reparar con Diskpart ni con programas de formateo",
+      "level": 2,
+      "paragraphs": [
+        "En internet abundan tutoriales genéricos que sugieren usar comandos como `attributes disk clear readonly` en Diskpart de Windows o modificar el registro para desbloquear una tarjeta SD. Conviene ser claro: esos trucos solo funcionan cuando un adaptador SD grande tiene bajada la pestaña física de bloqueo «Lock», o cuando Windows ha marcado erróneamente un parámetro lógico.",
+        "Cuando es el propio controlador de la tarjeta microSD el que ha disparado el modo Read-Only por agotamiento de memoria NAND, ningún comando de Windows, Linux o Mac puede revertirlo. Aunque Diskpart diga que ha limpiado el atributo o un programa aparente formatear, al desconectar y volver a conectar la tarjeta verás que los archivos antiguos siguen exactamente ahí. Es una medida de seguridad física del chip."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido: pestaña de adaptador vs desgaste irreversible de memoria",
+        "headers": [
+          "Prueba realizada en ordenador",
+          "Resultado observado",
+          "Diagnóstico y solución"
+        ],
+        "rows": [
+          [
+            "Subir pestaña lateral del adaptador SD",
+            "Permite borrar y formatear normalmente",
+            "Falsa alarma del adaptador SD (tarjeta sana)"
+          ],
+          [
+            "Probar en otro lector USB sin adaptador",
+            "Sigue diciendo «protegido contra escritura»",
+            "Desgaste NAND irreversible (sustituir tarjeta)"
+          ],
+          [
+            "Formateo rápido en Windows / cámara",
+            "Da error o reaparecen los archivos viejos",
+            "Modo Solo Lectura activado por fin de vida útil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-recuperar-tus-ultimas-grabaciones",
+      "heading": "Cómo extraer de forma segura tus últimos vídeos antes de tirarla",
+      "level": 2,
+      "paragraphs": [
+        "La parte positiva del modo solo lectura es que tus grabaciones recientes suelen estar a salvo dentro de la tarjeta. Apaga la cámara, extrae la microSD e insértala en un ordenador mediante un lector USB directo (evitando adaptadores SD defectuosos).",
+        "Copia y pega las carpetas de vídeo (habitualmente en formato MP4 o archivos propios dentro de carpetas por fecha) hacia el disco duro de tu ordenador. Una vez confirmes que los archivos se reproducen correctamente en VLC, ya puedes desechar la tarjeta vieja o tramitar la garantía con el fabricante si se trata de una tarjeta de alta resistencia dentro del plazo cubierto."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu tarjeta estaba cubierta por garantía oficial (como los 5 años de Samsung PRO Endurance o los 15 años de SanDisk MAX Endurance), guarda el comprobante de compra de Amazon: el bloqueo prematuro en modo solo lectura suele ser motivo válido de reemplazo gratuito."
+      }
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-pasar",
+      "heading": "Cómo evitar que tu próxima tarjeta muera a los seis meses",
+      "level": 2,
+      "paragraphs": [
+        "Para que la nueva tarjeta dure entre 3 y 6 años grabando de forma ininterrumpida, aplica dos reglas sencillas. Primero, compra exclusivamente modelos certificados para videovigilancia de nuestra selección de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> (y consulta modelos probados en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a> si usas esa marca).",
+        "Segundo, elige mayor capacidad: una tarjeta de 128 GB o 256 GB no solo almacena más días de historial (como detallamos en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a>), sino que al repartir la escritura entre el doble o el cuádruple de celdas físicas, tarda exactamente el doble o el cuádruple de años en agotar su vida útil. Comprueba la capacidad óptima para tu cámara en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "alternativa-sin-desgaste-microsd",
+      "heading": "Cuándo plantearse pasar de microSD a un grabador NVR con disco duro",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes cuatro o más cámaras exteriores grabando en 2K o 4K las 24 horas del día, cambiar tarjetas microSD en escalera cada pocos años acaba resultando incómodo. En ese escenario, centralizar la grabación en un grabador NVR con disco duro CMR de 3,5 pulgadas (o en un NAS doméstico) elimina las limitaciones de desgaste de la memoria flash y te ofrece semanas completas de retención."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda una tarjeta microSD normal en entrar en modo solo lectura grabando 24/7?",
+      "answer": "Una tarjeta microSD estándar (no High Endurance) de 64 GB o 128 GB suele agotar sus celdas en un plazo de entre 3 y 9 meses bajo grabación continua 24/7 en 2K o 4K, entrando en modo solo lectura de forma repentina."
+    },
+    {
+      "question": "¿Puedo usar un lector de tarjetas diferente para ver si se desbloquea?",
+      "answer": "Sí conviene probar en un segundo lector USB directo para descartar que el culpable sea la pestaña «Lock» rota de un adaptador SD grande. Si falla en dos lectores distintos sin adaptador, el bloqueo es interno de la microSD y no tiene reparación."
+    },
+    {
+      "question": "¿La garantía cubre una microSD bloqueada en solo lectura?",
+      "answer": "En tarjetas normales de consumo, la garantía del fabricante queda anulada si se han usado en videovigilancia continua. En cambio, las tarjetas High Endurance y MAX Endurance están específicamente garantizadas para ese uso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

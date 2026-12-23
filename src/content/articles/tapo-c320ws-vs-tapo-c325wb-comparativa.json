@@ -1,0 +1,200 @@
+{
+  "id": 293,
+  "slug": "tapo-c320ws-vs-tapo-c325wb-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Tapo C320WS vs Tapo C325WB: Starlight frente a ColorPro F1.0",
+  "metaDescription": "Comparativa detallada entre Tapo C320WS y Tapo C325WB: calidad nocturna con poca luz, campo de visión, detección de mascotas/vehículos y precio.",
+  "primaryKeyword": "tapo c320ws vs tapo c325wb comparativa",
+  "secondaryKeywords": [
+    "tapo c320ws vs tapo c325wb comparativa amazon",
+    "tapo c320ws vs tapo c325wb comparativa espana",
+    "tp-link tapo c320ws opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C320WS",
+    "TP-Link Tapo C325WB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K QHD (4MP) · F1.6 vs F1.0",
+    "storageSpec": "microSD hasta 512 GB · H.264",
+    "connectivitySpec": "Wi-Fi / Ethernet · IP66 · Sin cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1301,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Tapo C325WB es muy superior de noche gracias a su lente F1.0 y sensor de 1/1.79\" con tecnología ColorPro, capaz de grabar en color casi sin luz y sin encender focos LED ni infrarrojos. La Tapo C320WS sigue siendo una compra acertada si tu presupuesto es más ajustado, quieres infrarrojos clásicos para oscuridad absoluta (0 lux) o prefieres mayor alcance puntual con focos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: TP-Link Tapo C320WS vs Tapo C325WB",
+    "headers": [
+      "Parámetro técnico",
+      "TP-Link Tapo C320WS",
+      "TP-Link Tapo C325WB",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Resolución y FPS",
+        "2K QHD (2560×1440) · 15 fps",
+        "2K QHD (2688×1520) · 20 fps",
+        "Tapo C325WB"
+      ],
+      [
+        "Apertura y Sensor",
+        "F1.6 · Starlight estándar",
+        "F1.0 · Sensor 1/1.79\" ColorPro",
+        "Tapo C325WB"
+      ],
+      [
+        "Visión nocturna",
+        "IR 850 nm (30m) + 2 focos LED blancos",
+        "ColorPro sin focos (0.0005 lux) + 2 focos suaves",
+        "Tapo C325WB (con mínima luz)"
+      ],
+      [
+        "Campo de visión (FOV)",
+        "104° diagonal",
+        "127° diagonal (más angular)",
+        "Tapo C325WB"
+      ],
+      [
+        "Almacenamiento local",
+        "microSD hasta 512 GB + RTSP/ONVIF",
+        "microSD hasta 512 GB + RTSP/ONVIF",
+        "Empate"
+      ],
+      [
+        "Detección IA gratuita",
+        "Personas y movimiento",
+        "Personas, mascotas y vehículos gratis",
+        "Tapo C325WB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C325WB",
+      "badge": "🏆 Mejor Visión Nocturna",
+      "bestFor": "Jardines, fachadas y entradas con luz tenue de farola donde quieres color real sin encender focos",
+      "resolutionSpec": "2K QHD 4MP (2688×1520) · 20 fps · Lente F1.0",
+      "storageSpec": "microSD hasta 512 GB + RTSP/ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45 · IP66",
+      "priceRange": "65–85 € / $",
+      "keySpecs": [
+        "Lente súper luminosa F1.0 combinada con sensor grande de 1/1.79\"",
+        "Tecnología ColorPro: visión nocturna en color real sin focos LED encendidos",
+        "No lleva LED infrarrojos: inmune al reflejo de telarañas y lluvia",
+        "Detección local gratuita de personas, vehículos y mascotas"
+      ],
+      "pros": [
+        "Imágenes nocturnas en color impresionantes incluso bajo cielo estrellado o farola lejana",
+        "Al no usar infrarrojos, no atrae insectos ni sufre niebla blanca si llueve",
+        "Campo visual de 127° mucho más amplio que cubre porches enteros"
+      ],
+      "cons": [
+        "En un cuarto o trastero cerrado a 0.000 lux absolutos necesita activar sus focos blancos suaves",
+        "Cuesta alrededor de 20–25 € más que la Tapo C320WS"
+      ],
+      "analysis": "La Tapo C325WB supone un salto generacional real frente a las cámaras exteriores tradicionales. Al montar un sensor enorme de 1/1.79 pulgadas y una apertura F1.0 (que deja pasar cuatro veces más luz que una lente F2.0 convencional), consigue capturar colores naturales de noche con apenas 0.0005 lux, es decir, con la luz residual de una farola a 30 metros o el brillo de la luna. Al prescindir de LED infrarrojos, desaparece el clásico problema de insectos atraídos por el punto rojo o telarañas iluminadas frente al cristal. En grabación continua 24/7 a 2K y 20 fps, una microSD de 128 GB retiene unos 4.5 a 5.5 días, mientras que con 256 GB alcanzas entre 9 y 11 días sin cuotas mensuales.",
+      "queryES": "TP-Link Tapo C325WB ColorPro amazon",
+      "queryUS": "TP-Link Tapo C325WB ColorPro"
+    },
+    {
+      "name": "TP-Link Tapo C320WS",
+      "badge": "💶 Mejor Económica",
+      "bestFor": "Presupuestos ajustados o zonas totalmente cerradas sin ninguna luz ambiental por la noche",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · 15 fps · Lente F1.6",
+      "storageSpec": "microSD hasta 512 GB + RTSP/ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45 · IP66",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Sensor Starlight F1.6 con buena sensibilidad en penumbra",
+        "Infrarrojos 850 nm de hasta 30 metros para oscuridad total",
+        "Dos focos LED blancos integrados con sirena disuasoria",
+        "Soporte microSD hasta 512 GB y puerto Ethernet impermeable"
+      ],
+      "pros": [
+        "Precio muy accesible manteniendo resolución 2K QHD e IP66",
+        "Funciona en oscuridad absoluta (0 lux) en blanco y negro sin delatar su posición con foco blanco",
+        "Menor consumo de datos en microSD gracias a su flujo de 15 fps"
+      ],
+      "cons": [
+        "Sin luz suficiente cambia a blanco y negro con infrarrojos de 850 nm",
+        "Solo detecta personas por IA gratuita (no separa vehículos ni mascotas como la C325WB)"
+      ],
+      "analysis": "La Tapo C320WS sigue siendo una cámara exterior fiable y muy económica. Su lente F1.6 Starlight permite mantener el color en calles moderadamente iluminadas, aunque en jardines oscuros acaba conmutando a sus LED infrarrojos de 850 nm en blanco y negro (con buen alcance de hasta 30 metros) o enciende sus dos focos blancos al detectar paso. Al grabar en 2K a 15 fps, consume un poco menos de tarjeta microSD que la C325WB: con 128 GB logras unos 5 a 6 días continuos 24/7.",
+      "queryES": "TP-Link Tapo C320WS camara exterior amazon",
+      "queryUS": "TP-Link Tapo C320WS outdoor camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-starlight-vs-colorpro",
+      "heading": "Diferencia real de noche: Starlight F1.6 frente a ColorPro F1.0",
+      "level": 2,
+      "paragraphs": [
+        "La gran batalla entre la Tapo C320WS y la Tapo C325WB se decide en cuanto cae el sol. La C320WS usa un sistema híbrido tradicional: intenta mantener el color con su lente F1.6 y, cuando baja demasiado la luz, enciende infrarrojos (blanco y negro) o focos blancos brillantes que iluminan el jardín pero delatan la cámara y consumen más.",
+        "La C325WB elimina los infrarrojos por completo. Su lente F1.0 y su sensor gigante captan tanta luz ambiental que mantienen una imagen diurna a todo color de noche sin encender ningún foco, ideal para no molestar a los vecinos con luces blancas intermitentes. Puedes profundizar en cómo operan ambas tecnologías en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>."
+      ]
+    },
+    {
+      "id": "campo-vision-y-deteccion-ia",
+      "heading": "Ángulo de visión (104° vs 127°) y detección de vehículos y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "La Tapo C325WB ofrece un encuadre mucho más abierto (127° diagonales frente a 104° de la C320WS). Esto resulta muy práctico en entradas de garaje o porches estrechos donde necesitas abarcar de pared a pared sin montar dos cámaras, aunque los objetos lejanos se verán ligeramente más pequeños que en la C320WS.",
+        "Además, el procesador más moderno de la C325WB añade gratis detección diferenciada de vehículos y mascotas (aparte de personas), reduciendo avisos falsos. Ambas comparten certificación climática robusta frente a lluvia y polvo, tema que detallamos en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a vigilar un almacén cerrado sin ventanas o un sótano en oscuridad absoluta (0.000 lux), elige la Tapo C320WS con infrarrojos o deja activados los focos suaves de la C325WB; el modo ColorPro sin luz artificial necesita al menos luz de luna o farola lejana."
+      }
+    },
+    {
+      "id": "almacenamiento-y-dias-microsd",
+      "heading": "Almacenamiento en microSD (hasta 512 GB), RTSP y días de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la C320WS como la C325WB permiten grabar sin cuotas en tarjetas microSD de hasta 512 GB e incluyen compatibilidad RTSP y ONVIF para volcar el vídeo a un NVR o servidor NAS. La C325WB graba a 20 fps (frente a 15 fps de la C320WS), por lo que consume aproximadamente un 15% más de tarjeta en modo 24/7. Puedes calcular los días exactos para tu capacidad en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Si quieres comparar ambos modelos con rivales de otras marcas como Reolink o EZVIZ, visita <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál elegir entre Tapo C320WS y Tapo C325WB",
+    "paragraphs": [
+      "Si tu cámara va a estar en una fachada, jardín, calle residencial o patio donde haya algo de luz residual de farolas, luna o ventanas cercanas, la Tapo C325WB merece cada euro extra: su visión nocturna ColorPro en color sin focos encendidos, su ángulo de 127°, los 20 fps y la detección gratuita de vehículos la sitúan un peldaño por encima.",
+      "Quédate con la Tapo C320WS únicamente si el presupuesto es muy ajustado (cuesta unos 20–25 € menos) o si necesitas vigilancia discreta en oscuridad total (0 lux) dentro de un patio cerrado o nave donde prefieras infrarrojos en blanco y negro antes que encender focos blancos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Tapo C325WB ve bien si no hay absolutamente nada de luz?",
+      "answer": "En oscuridad absoluta de habitación cerrada (0 lux), el sensor ColorPro no tiene fotones que amplificar y la imagen se verá oscura salvo que actives los dos focos LED blancos integrados en modo automático o continuo."
+    },
+    {
+      "question": "¿Las dos tienen puerto de cable Ethernet RJ45?",
+      "answer": "Sí. Tanto la Tapo C320WS como la Tapo C325WB incorporan un latiguillo trasero con puerto RJ45 protegido por capuchón impermeable además de Wi-Fi de 2.4 GHz."
+    },
+    {
+      "question": "¿Qué tarjeta microSD necesito para grabar 24/7 una semana en cualquiera de las dos?",
+      "answer": "Con una tarjeta High Endurance de 128 GB cubrirás entre 4.5 y 6 días continuos; si quieres superar la semana completa con margen en grabación 24/7, te recomendamos una tarjeta de 256 GB."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": 191,
+  "slug": "focos-infrarrojos-externos-vision-nocturna",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "energia-poe-accesorios",
+  "title": "Mejores Focos Infrarrojos Externos (850 y 940 nm) para CCTV",
+  "metaDescription": "Cuándo añadir un iluminador IR externo de largo alcance (30 a 80 m) para multiplicar la nitidez nocturna de tus cámaras y evitar insectos en la lente.",
+  "primaryKeyword": "focos infrarrojos externos vision nocturna camaras",
+  "secondaryKeywords": [
+    "focos infrarrojos externos vision nocturna camaras amazon",
+    "focos infrarrojos externos vision nocturna camaras espana",
+    "tendelux bi8 iluminador ir 850nm opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Tendelux BI8 Iluminador IR 850nm",
+    "CMVision IR130 940nm",
+    "Univivi Foco IR Exterior IP67"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Longitud de onda: 850 nm / 940 nm",
+    "storageSpec": "Alcance efectivo: 25 m a 80 m exteriores",
+    "connectivitySpec": "12V DC / PoE Splitter · Sensor crepuscular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "10 min de lectura",
+  "wordCount": 1915,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un foco infrarrojo externo (iluminador IR) proyecta luz invisible de 850 nm o 940 nm con mucha mayor potencia y apertura que los pequeños LEDs integrados en una cámara IP. Instalarlo a un par de metros de la cámara mejora drásticamente la nitidez nocturna hasta 30–80 metros, reduce el ruido digital que infla el consumo de almacenamiento en NVR y elimina las polillas y telarañas pegadas al objetivo.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores iluminadores infrarrojos externos para cámaras CCTV",
+    "headers": [
+      "Modelo",
+      "Longitud de onda",
+      "Alcance y ángulo",
+      "Alimentación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Tendelux BI8 Iluminador IR",
+        "850 nm (8 LEDs SMD)",
+        "30–35 m · 90° gran angular",
+        "12V 1A DC (incluido)",
+        "Patios, fachadas y entradas residenciales"
+      ],
+      [
+        "CMVision IR130 940nm",
+        "940 nm (totalmente invisible)",
+        "15–20 m · 60° medio",
+        "12V 2A DC",
+        "Vigilancia discreta sin brillo rojo visible"
+      ],
+      [
+        "Univivi U8R Foco IR Exterior",
+        "850 nm (8 LEDs alta potencia)",
+        "40–45 m · 90° gran angular",
+        "12V 1,5A DC · IP67",
+        "Naves, garajes amplios y perímetros"
+      ],
+      [
+        "Tendelux DI20 Largo Alcance",
+        "850 nm (20 W potencia)",
+        "60–75 m · 45° concentrado",
+        "12V 2A DC · IP66",
+        "Fincas, portones lejanos y teleobjetivos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tendelux BI8 Iluminador IR 850nm",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Patios, porches y cámaras gran angular de 90°–110°",
+      "resolutionSpec": "850 nm · 8 LEDs SMD de alta eficiencia",
+      "storageSpec": "Alcance real 30–35 m · Reduce ruido H.265",
+      "connectivitySpec": "12V 1A DC · Sensor día/noche automático",
+      "priceRange": "28–38 € / $",
+      "keySpecs": [
+        "Ángulo de apertura de 90° sin efecto linterna en el centro",
+        "Carcasa unibody de aluminio con disipación pasiva IP66",
+        "Soporte orientable 360° incluido y fuente 12V en caja",
+        "Fotocélula crepuscular que apaga el foco de día"
+      ],
+      "pros": [
+        "Iluminación uniforme sin sobreexponer objetos cercanos",
+        "Elimina el grano nocturno, reduciendo los Mbps de grabación en NVR",
+        "Tamaño muy compacto y discreto para fachadas"
+      ],
+      "cons": [
+        "El cable de la fuente 12V es corto y requiere enchufe cercano o extensión",
+        "Emite un tenue brillo rojo al mirarlo de frente por ser 850 nm"
+      ],
+      "analysis": "El Tendelux BI8 es el iluminador infrarrojo externo más equilibrado para uso doméstico y pequeñas naves. A diferencia de los antiguos focos con decenas de LEDs redondos DIP que concentraban un círculo blanco cegador en el centro y dejaban las esquinas negras, el BI8 emplea ocho LEDs SMD de última generación con difusor gran angular de 90°. Al montarlo separado unos 1,5 o 2 metros de la cámara y apagar los IR internos de esta, el cambio en la calidad nocturna es inmediato: la imagen gana contraste, las caras a 15–20 metros dejan de verse lavadas y desaparece el molesto efecto de lluvia o nieve iluminada justo delante del objetivo. Además, al reducir drásticamente el ruido electrónico en escenas oscuras, el codificador H.265 de la cámara necesita menos bitrate para comprimir el vídeo nocturno, ganando horas extra de retención en tu tarjeta o grabador.",
+      "queryES": "Tendelux BI8 iluminador infrarrojo amazon",
+      "queryUS": "Tendelux BI8 IR illuminator"
+    },
+    {
+      "name": "CMVision IR130 940nm",
+      "badge": "🥷 100 % Invisible (940 nm)",
+      "bestFor": "Zonas donde no debe verse ningún punto rojo en la oscuridad",
+      "resolutionSpec": "940 nm · 198 LEDs discretos",
+      "storageSpec": "Alcance efectivo 15–20 m · 60°",
+      "connectivitySpec": "12V 2A DC · Carcasa IP65",
+      "priceRange": "39–52 € / $",
+      "keySpecs": [
+        "Longitud de onda 940 nm totalmente invisible al ojo humano",
+        "Sensor crepuscular automático integrado",
+        "Carcasa metálica resistente al agua IP65",
+        "Ideal para cámaras sin brillo delator en terrazas o pasillos"
+      ],
+      "pros": [
+        "Cero resplandor rojizo visible incluso mirando directamente al foco",
+        "Muy útil para vigilar accesos discretos o fauna nocturna",
+        "Compatible con cámaras que soportan espectro 940 nm"
+      ],
+      "cons": [
+        "Menor alcance efectivo que los focos 850 nm (la física del sensor capta menos luz a 940 nm)",
+        "Algunos modelos requieren comprar el adaptador 12V 2A aparte"
+      ],
+      "analysis": "Si quieres reforzar la visión nocturna sin delatar dónde está instalada la vigilancia ni molestar a vecinos con puntos rojos brillantes, el CMVision IR130 de 940 nm es la opción específica. Los LEDs de 940 nm trabajan completamente fuera del espectro visible humano, por lo que el foco parece apagado en mitad de la noche. Es importante recordar una regla física: los sensores CMOS estándar tienen aproximadamente un 30–40 % menos de sensibilidad a los 940 nm que a los 850 nm, por lo que este foco rinde mejor en distancias cortas y medias de hasta 15 o 20 metros. Verifica también que tu cámara no tenga un filtro IR fijo (casi todas las cámaras CCTV con visión nocturna retiran el filtro IR-Cut mecánico de noche y sí captan 940 nm, salvo modelos muy básicos).",
+      "queryES": "CMVision IR130 940nm amazon",
+      "queryUS": "CMVision IR130 940nm IR illuminator"
+    },
+    {
+      "name": "Univivi Foco IR Exterior IP67",
+      "badge": "🌧️ Máxima Estanqueidad IP67",
+      "bestFor": "Fachadas expuestas sin tejadillo y patios medianos-grandes",
+      "resolutionSpec": "850 nm · 8 LEDs alta potencia",
+      "storageSpec": "Alcance 40–45 m · Ángulo 90°",
+      "connectivitySpec": "12V 1.5A DC · IP67",
+      "priceRange": "32–44 € / $",
+      "keySpecs": [
+        "Sellado estanco IP67 con cristal frontal templado",
+        "Cobertura homogénea de hasta 40 metros en exteriores",
+        "Soporte en U robusto de aluminio fundido",
+        "Encendido y apagado automático por fotocélula"
+      ],
+      "pros": [
+        "Excelente sellado frente a lluvias torrenciales y polvo",
+        "Un paso más potente que el Tendelux BI8 para jardines largos",
+        "Mantiene muy buena uniformidad sin zonas quemadas"
+      ],
+      "cons": [
+        "Consumo ligeramente superior (~12–14 W reales de noche)",
+        "Algo más pesado que el BI8 compacto"
+      ],
+      "analysis": "El iluminador Univivi de 8 LEDs sube la potencia lumínica manteniendo la apertura de 90°, lo que lo sitúa como la alternativa perfecta cuando el jardín mide entre 25 y 40 metros de fondo y la cámara gran angular se queda corta por la noche. Su carcasa con certificación IP67 y cristal frontal reforzado resiste lluvia directa sin condensación interna. Al igual que otros focos de 12 V DC, si tienes cableado Ethernet PoE cerca de la cámara pero no tienes un enchufe eléctrico en la fachada, puedes alimentarlo fácilmente con un splitter PoE activo (48 V a 12 V 2 A) conectado a un puerto libre de tu switch PoE.",
+      "queryES": "Univivi foco infrarrojo exterior amazon",
+      "queryUS": "Univivi IR illuminator 850nm IP67"
+    },
+    {
+      "name": "Tendelux DI20 Largo Alcance (20W)",
+      "badge": "🔭 Largo Alcance (Hasta 75 m)",
+      "bestFor": "Fincas, portones lejanos y cámaras varifocales con zoom",
+      "resolutionSpec": "850 nm · 20 W · Haz 45°",
+      "storageSpec": "Alcance 60–75 m · Alto rendimiento",
+      "connectivitySpec": "12V 2A DC · IP66",
+      "priceRange": "48–62 € / $",
+      "keySpecs": [
+        "Potencia real de 20 W en espectro infrarrojo 850 nm",
+        "Óptica concentrada de 45° para proyectar luz a larga distancia",
+        "Cuerpo de aluminio aleteado para disipar calor en verano",
+        "Incluye adaptador de corriente 12V 2A"
+      ],
+      "pros": [
+        "Ilumina caminos y cancelas situadas a más de 50 metros",
+        "Imprescindible para cámaras varifocales con zoom óptico 4x–5x",
+        "Disipación térmica muy robusta para uso nocturno continuo"
+      ],
+      "cons": [
+        "Ángulo cerrado de 45°: en cámaras gran angular iluminará solo el centro",
+        "Consume unos 20 W nocturnos (tenlo en cuenta si usas SAI/UPS)"
+      ],
+      "analysis": "Cuando instalas una cámara con lente teleobjetivo o zoom óptico apuntando a un portón situado a 50 metros de la casa, los infrarrojos integrados de la cámara no llegan ni a la mitad del camino. El Tendelux DI20 resuelve ese escenario concentrando 20 W de potencia infrarroja en un haz más estrecho de 45 grados, proyectando luz limpia hasta los 60 o 75 metros. Recuerda calcular esos 20 W extra si alimentas tus equipos de seguridad mediante un respaldo eléctrico, tal como explicamos en nuestra guía sobre cómo calcular la autonomía de un SAI.",
+      "queryES": "Tendelux DI20 iluminador IR amazon",
+      "queryUS": "Tendelux DI20 20W IR illuminator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-foco-ir-externo-supera-leds-camara",
+      "heading": "Por qué un foco infrarrojo externo transforma la visión nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras IP incluyen un anillo de pequeños LEDs infrarrojos alrededor del objetivo. Aunque cumplen en estancias pequeñas, tienen dos defectos físicos inevitables: entregan poca potencia (2 a 4 W) y están situados a milímetros de la lente. Esa cercanía hace que cualquier gota de lluvia, copo de nieve, partícula de polvo o telaraña frente al cristal refleje la luz IR directamente hacia el sensor, cegando la imagen durante horas.",
+        "Al instalar un iluminador infrarrojo externo a 1 o 2 metros de distancia de la cámara y desactivar los LEDs internos desde el menú de la cámara, matas tres pájaros de un tiro: multiplicas el alcance real de visión nocturna, alejas a los insectos y polillas del objetivo de la cámara y eliminas el grano digital nocturno. Menos ruido en la imagen nocturna también significa que el compresor H.264/H.265 genera archivos mucho más ligeros, aumentando los días de retención que puedes estimar en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas un foco IR externo, entra en los ajustes de imagen de tu cámara y configura el modo IR en «Apagado» (manteniendo el filtro Day/Night en Automático). Así la cámara seguirá viendo el infrarrojo del foco externo en blanco y negro por la noche, pero no atraerá insectos hacia su propia lente."
+      }
+    },
+    {
+      "id": "diferencia-850nm-vs-940nm-y-angulo-haz",
+      "heading": "Cómo elegir entre 850 nm y 940 nm y el ángulo de apertura correcto",
+      "level": 2,
+      "paragraphs": [
+        "Los iluminadores de <strong>850 nm</strong> son los más eficientes y alcanzan casi el doble de distancia con los mismos vatios, aunque si miras directamente hacia el foco en la oscuridad verás un tenue resplandor rojo cereza en los LEDs. Los de <strong>940 nm</strong> son 100 % invisibles para el ojo humano, ideales cuando buscas discreción absoluta, pero ofrecen un alcance menor (~15–20 m).",
+        "Igual de importante es emparejar el ángulo del foco con el campo de visión de tu cámara: una cámara gran angular de 90°–105° necesita un foco de 90° (como el Tendelux BI8 o el Univivi) para no crear un efecto túnel brillante en el centro y esquinas negras. En cambio, si tienes una cámara varifocal con zoom apuntando a un camino lejano, elige un foco de 45°–60° como el Tendelux DI20."
+      ]
+    },
+    {
+      "id": "como-alimentar-focos-ir-con-poe-y-sai",
+      "heading": "Cómo alimentar un foco IR desde tu switch PoE y calcular su consumo en SAI",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de focos infrarrojos externos funcionan a 12 V DC con el clásico conector redondo de 5.5 × 2.1 mm. Si ya tienes un cableado de red hacia la fachada y un <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE silencioso</a> en casa, puedes evitar tender cable eléctrico usando un inyector/splitter PoE activo (48 V a 12 V 2 A) conectado a un segundo cable de red.",
+        "No olvides sumar el consumo nocturno del foco (entre 10 W y 20 W) a tu presupuesto energético si respaldas tu sistema de vigilancia con baterías durante apagones. Puedes revisar las recomendaciones de potencia en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE Budget</a>, elegir equipo en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI para cámaras sin luz</a> y calcular exactamente cuántas horas aguantará en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un iluminador infrarrojo externo para CCTV",
+    "paragraphs": [
+      "Antes de comprar un foco IR, asegúrate de que tu cámara es sensible a la luz infrarroja por la noche (prácticamente todas las cámaras de seguridad con visión nocturna en blanco y negro lo son, pero las cámaras diseñadas exclusivamente con sensores color nocturno sin filtro IR-Cut o cámaras de acción no ven el espectro infrarrojo). Comprueba también la distancia real a cubrir: hasta 30 metros con lente angular, un modelo de 8–10 W y 90° como el Tendelux BI8 o el Univivi ofrece el mejor equilibrio.",
+      "Coloca siempre el foco ligeramente desplazado respecto a la cámara (al menos 1 metro lateral o por encima) y oriéntalo hacia el mismo punto de interés. De este modo, las partículas de polvo, lluvia o insectos que pasen cerca del foco no cruzarán el primer plano de la lente, consiguiendo grabaciones nocturnas cristalinas incluso con mal tiempo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionará un foco infrarrojo externo con mi cámara Wi-Fi doméstica (Tapo, Reolink, EZVIZ)?",
+      "answer": "Sí, siempre que la cámara tenga visión nocturna tradicional por infrarrojos (con filtro IR-Cut automático). Solo tienes que apagar los LEDs IR integrados de la cámara si te lo permite la app, o dejarlos activos y sumar la potencia del foco externo."
+    },
+    {
+      "question": "¿Un foco IR de 850 nm o 940 nm consume electricidad durante el día?",
+      "answer": "No. Todos los iluminadores infrarrojos externos de esta categoría integran una fotocélula crepuscular que apaga automáticamente los LEDs al amanecer y los vuelve a encender al anochecer, consumiendo prácticamente 0 W durante las horas de sol."
+    },
+    {
+      "question": "¿Puedo usar un foco infrarrojo detrás de una ventana mirando hacia el jardín?",
+      "answer": "No. Al igual que ocurre con los infrarrojos integrados en las cámaras, la luz IR de 850 nm o 940 nm rebota en el cristal de la ventana y deslumbra el sensor, mostrando solo un reflejo blanco. El foco debe instalarse siempre en el exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

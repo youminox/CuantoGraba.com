@@ -1,0 +1,142 @@
+{
+  "id": 264,
+  "slug": "cuanto-consume-luz-camara-seguridad-wifi-mes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cuánto Consume de Electricidad una Cámara Wi-Fi Encendida 24/7",
+  "metaDescription": "Cálculo real en vatios (2 W a 6 W), kWh mensuales y coste anual en euros/dólares de tener 1, 4 u 8 cámaras domésticas y un grabador NVR 24 horas.",
+  "primaryKeyword": "cuanto consume electricidad camara seguridad wifi",
+  "secondaryKeywords": [
+    "cuanto consume electricidad camara seguridad wifi guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "2 W a 6 W por cámara (0,002–0,006 kW)",
+    "storageSpec": "NVR con HDD: ~15 W a 25 W adicionales",
+    "connectivitySpec": "Coste ~4 € a 10 € al año por cámara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara de seguridad Wi-Fi doméstica enchufada las 24 horas consume apenas entre 2 W y 3,5 W de día, subiendo a 4–6 W por la noche al encender los infrarrojos. Esto supone entre 2,5 y 3,5 kWh al mes por cámara, es decir, un coste eléctrico aproximado de 0,40 € a 0,65 € mensuales (entre 5 € y 8 € al año) con tarifas eléctricas medias.",
+  "sections": [
+    {
+      "id": "consumo-real-en-vatios-dia-vs-noche",
+      "heading": "Consumo real en vatios: día vs noche con infrarrojos o focos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque en la pegatina del cargador USB de una cámara interior (como una TP-Link Tapo C210 o Xiaomi C300) ponga '5V 2A = 10W' o '9V 0.6A = 5.4W', esa cifra indica la potencia máxima teórica que soporta el transformador, no lo que consume la cámara de forma constante. En medición real con vatímetro de enchufe, una cámara Wi-Fi fija de interior gasta alrededor de 1,8 W a 2,5 W durante el día.",
+        "El consumo sube ligeramente en dos momentos concretos: cuando cae la noche y se encienden los LEDs infrarrojos de 850 nm o 940 nm (sumando 1,5 W a 2,5 W extra), y durante los segundos en que una cámara motorizada gira sus engranajes o enciende un foco LED blanco disuasorio."
+      ],
+      "bullets": [
+        "<strong>Cámaras interiores fijas/PTZ:</strong> Media ponderada de ~3 W (unos 2,2 kWh al mes).",
+        "<strong>Cámaras exteriores con focos LED:</strong> Media ponderada de ~4,5 W a 6 W (unos 3,2 a 4,3 kWh al mes)."
+      ]
+    },
+    {
+      "id": "tabla-consumo-mensual-y-anual-1-4-8-camaras",
+      "heading": "Tabla de consumo eléctrico: 1, 4 y 8 cámaras Wi-Fi + NVR al año",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer un cálculo realista, asumimos un precio medio de la electricidad de 0,16 €/kWh (similar en muchos tramos de España y equivalente aproximado en dólares en América). Como ves, tener una o varias cámaras vigilando tu casa 24/7 cuesta menos al año que tomar dos cafés, incluso si graban de forma ininterrumpida.",
+        "Si estás eligiendo equipos eficientes para el hogar, puedes revisar modelos recomendados en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> y <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ],
+      "table": {
+        "caption": "Gasto eléctrico estimado de cámaras encendidas 24/7 (a 0,16 €/kWh)",
+        "headers": [
+          "Configuración del sistema",
+          "Potencia media total",
+          "Consumo mensual (kWh)",
+          "Coste anual aproximado"
+        ],
+        "rows": [
+          [
+            "1 cámara Wi-Fi interior (3 W)",
+            "3 W",
+            "2,16 kWh / mes",
+            "~4,15 € / año"
+          ],
+          [
+            "4 cámaras Wi-Fi interiores (3 W c/u)",
+            "12 W",
+            "8,64 kWh / mes",
+            "~16,60 € / año"
+          ],
+          [
+            "4 cámaras exteriores + focos (5 W c/u)",
+            "20 W",
+            "14,40 kWh / mes",
+            "~27,65 € / año"
+          ],
+          [
+            "Kit 4 cámaras PoE + Grabador NVR + HDD",
+            "38 W",
+            "27,36 kWh / mes",
+            "~52,50 € / año"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vigilas una entrada con luz de farola cercana y usas una cámara con sensor Starlight sin encender los infrarrojos ni los focos LED por la noche, ahorrarás aproximadamente un 35% de su consumo eléctrico nocturno."
+      }
+    },
+    {
+      "id": "diferencia-con-un-pc-grabando-vs-microsd",
+      "heading": "MicroSD en cámara vs NVR dedicado vs PC encendido 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Donde sí se dispara la factura eléctrica no es en las cámaras, sino en el dispositivo donde decides centralizar las grabaciones. Grabar directamente en una tarjeta microSD dentro de cada cámara no añade prácticamente ningún consumo extra (menos de 0,2 W). Usar un grabador NVR dedicado con un disco duro CMR de 5400 RPM suma unos 12–15 W constantes.",
+        "En cambio, dejar un ordenador de sobremesa antiguo encendido 24 horas al día con software de grabación puede consumir entre 60 W y 110 W constantes, lo que equivale a unos 85–150 € al año solo por mantener el PC despierto. Por eso, si quieres centralizar varias cámaras ahorrando luz, conviene usar la microSD local o un NVR o Mini PC eficiente de bajo consumo."
+      ]
+    },
+    {
+      "id": "como-afecta-si-se-va-la-luz-o-usas-sai",
+      "heading": "Por qué este bajo consumo es una gran noticia si instalas un SAI",
+      "level": 2,
+      "paragraphs": [
+        "El hecho de que una cámara Wi-Fi gaste apenas 3 W a 5 W tiene una ventaja enorme en seguridad: si conectas tu router de fibra y tus cámaras (o un inyector PoE) a un pequeño SAI doméstico, pueden aguantar varias horas grabando durante un apagón eléctrico.",
+        "Además, recuerda que tener la cámara enchufada 24/7 te permite grabar de forma continua sin perder segundos clave, a diferencia de las cámaras a batería. Si quieres optimizar dónde colocarlas para cubrir todo con menos unidades (y menos vatios), lee <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara de seguridad interior sin puntos ciegos</a>, y calcula el tamaño de tu microSD en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    },
+    {
+      "id": "y-si-la-camara-esta-detras-de-un-cristal",
+      "heading": "Ahorro extra si vigilas por ventana con infrarrojos apagados",
+      "level": 2,
+      "paragraphs": [
+        "Como curiosidad práctica, si colocas una cámara interior mirando hacia la terraza detrás de una ventana, obligatoriamente tendrás que desactivar los LEDs infrarrojos en la aplicación para evitar el reflejo blanco nocturno. Al apagar ese anillo de diodos, la cámara mantendrá su consumo mínimo de ~2 W tanto de día como de noche, ahorrando alrededor de 15 kWh al año por cada unidad instalada. Además, al trabajar sin el calor adicional de los diodos infrarrojos encendidos durante ocho horas seguidas, la electrónica interna y la tarjeta microSD operan varios grados más frescas durante todo el verano. Tienes todos los detalles técnicos para configurar este escenario en <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">por qué una cámara detrás de un cristal se ve blanca de noche</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Consume más luz si pongo la cámara en grabación continua 24/7 que solo por movimiento?",
+      "answer": "La diferencia es mínima (menos de 0,3 W, unos céntimos al año). En cámaras enchufadas a la corriente el sensor de imagen y el módulo Wi-Fi están activos todo el tiempo para analizar la escena; escribir en la microSD continuamente apenas añade carga."
+    },
+    {
+      "question": "¿Se nota en la factura de la luz tener 2 o 3 cámaras Tapo o EZVIZ en casa?",
+      "answer": "Prácticamente no se nota. Tres cámaras Wi-Fi interiores encendidas todo el año consumen en conjunto unos 6,5 kWh al mes, lo que representa alrededor de 1 euro mensual en la factura eléctrica."
+    },
+    {
+      "question": "¿Cuánto gasta un transformador de cámara si desconecto la cámara pero lo dejo enchufado?",
+      "answer": "Los adaptadores conmutados modernos de 5V/9V/12V tienen un consumo en vacío residual inferior a 0,1 W (prácticamente cero), aunque por seguridad eléctrica conviene desenchufarlos si no se van a usar durante meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

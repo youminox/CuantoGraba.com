@@ -1,0 +1,309 @@
+{
+  "id": 185,
+  "slug": "videoporteros-cableados-poe-grabacion-continua-24-7",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "timbres-video-mirillas",
+  "title": "Mejores Videoporteros Cableados y PoE con Grabación 24/7",
+  "metaDescription": "Modelos alimentados por cable PoE o transformador de timbre que permiten grabación continua real y pre-grabación sin quedarte jamás sin batería.",
+  "primaryKeyword": "videoporteros cableados poe grabacion continua 24 7",
+  "secondaryKeywords": [
+    "videoporteros cableados poe grabacion continua 24 7 amazon",
+    "videoporteros cableados poe grabacion continua 24 7 espana",
+    "reolink video doorbell poe opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink Video Doorbell PoE",
+    "Reolink Video Doorbell WiFi",
+    "Ring Video Doorbell Pro 2",
+    "TP-Link Tapo D130"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K+ 5MP (2560x1920) · Grabación Continua 24/7",
+    "storageSpec": "microSD hasta 512 GB + NVR / ONVIF / RTSP",
+    "connectivitySpec": "PoE (Ethernet) o Transformador 8–24V AC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores videoporteros cableados con grabación continua real 24/7 sin cuotas son el Reolink Video Doorbell PoE (conexión por cable Ethernet para máxima estabilidad y enlace NVR/ONVIF) y el TP-Link Tapo D130 como opción Wi-Fi cableada con visión de 180 grados y microSD de hasta 512 GB. Si ya tienes cables de timbre antiguo sin Ethernet y quieres integración NVR, el Reolink Video Doorbell WiFi ofrece 24/7 en microSD.",
+  "comparisonTable": {
+    "caption": "Comparativa de videoporteros cableados con grabación continua o pre-grabación",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Grabación 24/7 Local",
+      "Cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink Video Doorbell PoE",
+        "Cable Ethernet PoE",
+        "Sí (microSD 256 GB + NVR)",
+        "0 €/mes",
+        "Obra nueva / máxima fiabilidad sin Wi-Fi"
+      ],
+      [
+        "Reolink Video Doorbell WiFi",
+        "12–24V AC/DC (2 hilos)",
+        "Sí (microSD 256 GB + NVR)",
+        "0 €/mes",
+        "Sustituir timbre antiguo con grabación 24/7"
+      ],
+      [
+        "TP-Link Tapo D130",
+        "8–24V AC (2 hilos)",
+        "Sí (microSD hasta 512 GB)",
+        "0 €/mes",
+        "Ángulo 180° paquetes y app Tapo"
+      ],
+      [
+        "Ring Wired Doorbell Pro (Pro 2)",
+        "16–24V AC (2 hilos)",
+        "No local (solo Pre-Roll nube)",
+        "Sí obligatorias",
+        "Hogares con Alexa dispuestos a pagar cuota"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE",
+      "badge": "🏆 Mejor PoE 24/7 y NVR",
+      "bestFor": "Instalaciones con cable Ethernet hasta la puerta que buscan fiabilidad total",
+      "resolutionSpec": "2K+ 5MP (2560x1920) · 180° diagonal · Visión nocturna IR",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / Synology / ONVIF / RTSP",
+      "connectivitySpec": "10/100 PoE (802.3af) · Incluye Chime inalámbrico",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Alimentación y vídeo por un único cable de red sin cortes Wi-Fi",
+        "Grabación continua 24/7 real en microSD o NVR",
+        "Compatible con ONVIF, RTSP, Home Assistant y Frigate",
+        "Incluye timbre interior (Chime) en la caja"
+      ],
+      "pros": [
+        "Inmune a saturación Wi-Fi o inhibidores de frecuencia inalámbrica",
+        "Respuesta instantánea (< 1 segundo) al abrir el vídeo en directo",
+        "Sin cuotas mensuales e integración abierta con cualquier NVR"
+      ],
+      "cons": [
+        "Requiere llevar un cable Ethernet desde un switch PoE o NVR hasta la puerta",
+        "El botón exterior no activa un timbre mecánico antiguo de dos hilos"
+      ],
+      "analysis": "El Reolink Video Doorbell PoE es la referencia indiscutible cuando puedes pasar un cable Ethernet hasta la entrada. Al prescindir del Wi-Fi y de las baterías, funciona exactamente como una cámara IP profesional: transmite vídeo 5MP de forma ininterrumpida las 24 horas del día hacia su tarjeta microSD (hasta 256 GB, unos 6 días continuos) o hacia un grabador NVR con disco duro WD Purple para conservar meses de historial. Su sensor en formato 4:3 cubre muy bien el cuerpo entero de las visitas, ofrece visión nocturna infrarroja nítida sin deslumbrar y audio bidireccional claro con cancelación de eco. Al incluir un Chime inalámbrico en el paquete no necesitas comprar altavoces adicionales para oír cuando llaman dentro de casa, y su compatibilidad nativa con ONVIF, RTSP y Home Assistant te permite integrarlo en cualquier servidor local o pantalla de domótica sin depender de servidores externos ni pagar suscripciones mensuales.",
+      "queryES": "Reolink Video Doorbell PoE amazon",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "TP-Link Tapo D130",
+      "badge": "📦 Mejor 180° Cableado 2 Hilos",
+      "bestFor": "Sustituir timbres antiguos de 2 hilos con ángulo 180° cabeza a pies",
+      "resolutionSpec": "2K 5MP (2560x1920) · 180° (1:1) · Foco LED color",
+      "storageSpec": "microSD hasta 512 GB (o Hub H200) · Grabación 24/7",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Alimentación 8–24V AC",
+      "priceRange": "85–105 € / $",
+      "keySpecs": [
+        "Ángulo ultra abierto de 180° para ver paquetes en el suelo",
+        "Grabación continua 24/7 en tarjetas microSD de hasta 512 GB",
+        "Incluye transformador de enchufe o compatibilidad con timbre de 2 hilos",
+        "Incluye Chime interior inalámbrico y detección IA gratuita"
+      ],
+      "pros": [
+        "Admite tarjetas de 512 GB (más de un mes continuo en 2K)",
+        "Formato 1:1 cuadrado perfecto para controlar entregas en el felpudo",
+        "Precio muy competitivo con Chime incluido"
+      ],
+      "cons": [
+        "Solo conecta en banda Wi-Fi de 2,4 GHz y no tiene RTSP/ONVIF oficial",
+        "La tarjeta microSD va en el propio timbre exterior (salvo que uses Hub H200)"
+      ],
+      "analysis": "El TP-Link Tapo D130 es la versión puramente cableada del ecosistema Tapo, pensada para quienes ya tienen dos hilos de timbre antiguo en la fachada y quieren olvidarse de cargar baterías. Al estar alimentado permanentemente por 8–24V AC, desbloquea la grabación continua 24/7 en tarjetas microSD de hasta 512 GB (unas 35–42 días continuos en 2K) y añade visión nocturna a color mediante su foco LED integrado. Además, su óptica de 180 grados en formato cuadrado 1:1 resuelve la vigilancia de paquetes en el suelo sin necesidad de doble lente, y permite activar respuestas rápidas pregrabadas cuando no puedes atender la llamada desde el móvil. Todo el procesamiento inteligente de detección de personas, vehículos y paquetería se ejecuta sin cuotas mensuales Tapo Care.",
+      "queryES": "TP-Link Tapo D130 amazon",
+      "queryUS": "TP-Link Tapo D130 Wired Video Doorbell"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi",
+      "badge": "🔌 Cableado 2 Hilos + NVR",
+      "bestFor": "Casas sin cable Ethernet en la puerta que quieren grabar en NVR/NAS",
+      "resolutionSpec": "2K+ 5MP (2560x1920) · 180° diagonal",
+      "storageSpec": "microSD hasta 256 GB + NVR / RTSP / ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4/5 GHz · Alimentación 12–24V AC/DC",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Doble banda Wi-Fi (2,4 GHz y 5 GHz)",
+        "Grabación continua 24/7 en microSD o NVR en red local",
+        "Incluye Chime inalámbrico y cuña de 15°",
+        "Soporte completo para Home Assistant y Synology"
+      ],
+      "pros": [
+        "Permite aprovechar los cables del timbre antiguo y grabar en un NVR local",
+        "Wi-Fi de 5 GHz menos saturado si el router está cerca",
+        "Sin suscripciones mensuales"
+      ],
+      "cons": [
+        "Depende de la estabilidad de tu Wi-Fi en el exterior",
+        "Requiere mínimo 12V AC/DC (algunos transformadores viejos de 8V se quedan cortos)"
+      ],
+      "analysis": "Si no puedes pasar un cable Ethernet hasta la puerta pero sí tienes el cableado de corriente del timbre antiguo, el Reolink Video Doorbell WiFi te da exactamente las mismas funciones de grabación continua 24/7, ONVIF y RTSP que la versión PoE. Basta con verificar que tu transformador entregue al menos 12–24V AC para alimentarlo de forma estable. Gracias a su doble banda Wi-Fi (2,4 GHz para mayor alcance tras muros y 5 GHz para máxima fluidez), mantiene la conexión estable hacia tu router o hacia un grabador NVR Reolink instalado dentro de la vivienda, evitando que un posible robo del timbre exterior te haga perder las grabaciones locales.",
+      "queryES": "Reolink Video Doorbell WiFi amazon",
+      "queryUS": "Reolink Video Doorbell WiFi"
+    },
+    {
+      "name": "Ring Wired Doorbell Pro (Pro 2)",
+      "badge": "🗣️ Ecosistema Alexa",
+      "bestFor": "Usuarios de Amazon Echo Show que aceptan suscripción en la nube",
+      "resolutionSpec": "1536p HD+ · Detección Radar 3D",
+      "storageSpec": "Solo nube Ring Protect (sin memoria local)",
+      "connectivitySpec": "Wi-Fi 2.4/5 GHz · 16–24V AC",
+      "priceRange": "175–210 € / $",
+      "keySpecs": [
+        "Detección de movimiento por radar 3D con vista aérea en mapa",
+        "Pre-Roll en color de hasta 6 segundos antes del evento",
+        "Integración instantánea con pantallas Alexa Echo Show",
+        "Formato cuadrado 1:1 cabeza a pies"
+      ],
+      "pros": [
+        "Radar 3D muy preciso para evitar falsas alarmas de coches en la calle",
+        "Excelente fluidez en dispositivos Amazon Alexa",
+        "Diseño muy delgado y elegante"
+      ],
+      "cons": [
+        "No tiene ranura microSD ni graba 24/7 de forma local",
+        "Obliga a pagar suscripción mensual para ver grabaciones pasadas"
+      ],
+      "analysis": "El Ring Wired Pro 2 destaca por su sensor radar 3D que mide la distancia real de las personas para no avisar si alguien pasa por la acera, y por su integración nativa con Alexa para abrir automáticamente el vídeo en pantallas Echo Show cuando pulsan el botón. Sin embargo, para quienes buscan grabación continua 24/7 y cero cuotas mensuales, queda por detrás de Reolink y Tapo al carecer de ranura microSD, soporte ONVIF/NVR y exigir suscripción Ring Protect para revisar eventos pasados.",
+      "queryES": "Ring Wired Doorbell Pro amazon",
+      "queryUS": "Ring Video Doorbell Pro 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-grabacion-continua-cableada",
+      "heading": "Por qué un timbre cableado 24/7 es muy superior a uno de batería",
+      "level": 2,
+      "paragraphs": [
+        "Los timbres con batería ahorran cableado, pero tienen un punto ciego inevitable: permanecen dormidos para no gastar energía y solo despiertan cuando el sensor PIR detecta calor en movimiento. Eso provoca que muchas veces empiecen a grabar cuando el repartidor ya está dándose la vuelta, o que ignoren a alguien que merodea a seis metros de la puerta.",
+        "Un videoportero cableado o PoE graba las 24 horas del día de forma continua (o mantiene un búfer constante en memoria), garantizando que nunca te falten los segundos previos a un incidente. Puedes comparar ambos mundos en nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> y revisar nuestro <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">análisis completo del Reolink Video Doorbell PoE y Wi-Fi</a>."
+      ],
+      "bullets": [
+        "<strong>Cero mantenimiento:</strong> olvídate de descolgar el timbre cada tres meses para cargarlo por USB.",
+        "<strong>Integración NVR:</strong> los modelos PoE y RTSP permiten almacenar meses enteros dentro de casa en un disco duro CMR."
+      ]
+    },
+    {
+      "id": "requisitos-electricos-2-hilos-vs-poe",
+      "heading": "Cableado de timbre antiguo (2 hilos) vs. cable Ethernet PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si sustituyes un timbre antiguo de dos hilos, mide primero el voltaje del transformador en el cuadro eléctrico. La mayoría de timbres antiguos en España funcionan a 8V o 12V AC: el Tapo D130 arranca desde 8V AC, mientras que el Reolink WiFi necesita entre 12V y 24V AC. Tienes la guía eléctrica completa en <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>.",
+        "Si estás haciendo obra o puedes pasar un cable Cat6 hasta el porche, el PoE es siempre superior porque lleva datos y electricidad sin depender de la señal Wi-Fi tras muros de hormigón. Además, el cableado PoE permite proteger el videoportero frente a cortes de luz simplemente conectando el switch PoE o NVR interior a un SAI doméstico, manteniendo la puerta vigilada incluso durante apagones eléctricos."
+      ],
+      "table": {
+        "caption": "Días reales de grabación continua 24/7 en videoporteros cableados",
+        "headers": [
+          "Almacenamiento",
+          "Reolink 5MP (H.264 ~4 Mbps)",
+          "Tapo D130 2K (~3,5 Mbps)"
+        ],
+        "rows": [
+          [
+            "microSD 128 GB (~117 GB)",
+            "~2,8 – 3,2 días",
+            "~3,5 – 4 días"
+          ],
+          [
+            "microSD 256 GB (~235 GB)",
+            "~5,5 – 6,5 días",
+            "~7 – 8 días"
+          ],
+          [
+            "microSD 512 GB (~470 GB)",
+            "No soportado oficial",
+            "~14 – 16 días"
+          ],
+          [
+            "NVR con disco 2 TB",
+            "~45 – 55 días",
+            "No soportado (sin ONVIF)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "normativa-y-almacenamiento-local",
+      "heading": "Consideraciones legales en fachadas y cálculo de almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Al grabar de forma continua 24/7 en la entrada de una vivienda, es fundamental orientar el timbre con su cuña o dibujar máscaras de privacidad negras si la lente alcanza la acera pública o la puerta del vecino de enfrente. Consulta todos los requisitos en la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa sobre mirillas digitales y timbres en comunidades de vecinos</a>.",
+        "Para calcular con exactitud cuántos días conservarás según la tarjeta microSD o el disco del NVR que elijas, introduce la resolución de tu timbre en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En un timbre cableado grabando 24/7 al sol de la fachada, utiliza obligatoriamente tarjetas microSD High Endurance (como Samsung PRO Endurance o SanDisk MAX Endurance). Una tarjeta normal se corromperá en pocos meses."
+      }
+    },
+    {
+      "id": "integracion-nvr-onvif-rtsp-domotica",
+      "heading": "Integración con grabadores NVR, ONVIF, RTSP y domótica local",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de elegir un videoportero cableado como el Reolink Video Doorbell PoE o WiFi frente a modelos cerrados de consumo es la compatibilidad con protocolos abiertos RTSP y ONVIF. Esto significa que tu timbre no está atado a una única aplicación móvil: puedes añadirlo como un canal más dentro de un grabador NVR PoE, en Synology Surveillance Station, en QNAP QVR Pro o en servidores inteligentes como Frigate y Home Assistant.",
+        "Al grabar el flujo principal de vídeo en un grabador dentro de tu vivienda, obtienes dos beneficios críticos: multiplicas la retención de días (pasando de una semana en microSD a uno o dos meses en disco duro CMR) y proteges las grabaciones frente a vandalismo, ya que si alguien arranca o rompe el timbre de la fachada, el vídeo hasta ese último segundo permanece intacto en el interior."
+      ],
+      "bullets": [
+        "<strong>Flujo dual (Main + Sub-stream):</strong> los timbres PoE y RTSP permiten grabar en alta resolución 5MP en el NVR mientras envían un flujo ligero al móvil o pantalla domótica.",
+        "<strong>Sin dependencia de internet:</strong> en red local por PoE y NVR, el videoportero sigue grabando 24/7 aunque se caiga la fibra óptica de tu operador."
+      ]
+    },
+    {
+      "id": "pre-grabacion-chime-y-estabilidad-nocturna",
+      "heading": "Pre-grabación real, latencia de aviso y visión nocturna en accesos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los beneficios más infravalorados de alimentar un videoportero por PoE o por transformador de 12–24V AC es la reducción drástica de la latencia al responder una llamada. Mientras un timbre a batería necesita despertar su radio Wi-Fi desde el modo de reposo profundo —lo que suma entre tres y seis segundos antes de mostrar la imagen en tu móvil—, un videoportero cableado mantiene la conexión activa de forma permanente y abre el vídeo en vivo en menos de un segundo, permitiéndote hablar con el repartidor antes de que abandone el portal.",
+        "En horario nocturno, la alimentación continua permite también mantener activos los LEDs infrarrojos y el procesamiento WDR/HDR sin penalizar ninguna batería. Así se evitan rostros quemados por la luz de la farola o siluetas oscuras en porches a contraluz. Además, tanto Reolink como Tapo incluyen en la caja una campanilla interior (Chime) enchufable con múltiples melodías y control de volumen para que escuches las llamadas en cualquier planta aunque tengas el teléfono en silencio."
+      ],
+      "bullets": [
+        "<strong>Búfer continuo previo al evento:</strong> captura entre 4 y 6 segundos antes de que la persona cruce la línea de detección.",
+        "<strong>Protección frente a cortes eléctricos:</strong> si conectas tu switch PoE o router a un pequeño SAI/UPS, el videoportero PoE seguirá grabando incluso durante un apagón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué videoportero cableado comprar según tu instalación",
+    "paragraphs": [
+      "Si tienes la posibilidad de llevar un cable de red Ethernet desde un switch PoE o NVR hasta la puerta exterior, no lo dudes: el Reolink Video Doorbell PoE es la opción más estable, rápida y segura del mercado. Graba 24/7 en microSD o en un grabador dentro de casa sin saturar tu Wi-Fi, responde al instante cuando llaman incluso con cobertura móvil justa y se integra mediante ONVIF y RTSP con cualquier sistema doméstico o profesional sin pagar cuotas mensuales.",
+      "Si no tienes cable Ethernet pero sí los dos hilos de corriente de un timbre clásico, decide según dónde quieras guardar el vídeo y el ángulo que necesites en tu entrada: elige el Reolink Video Doorbell WiFi si quieres enviar la grabación 24/7 a un NVR o servidor Synology/Home Assistant aprovechando su doble banda de 2,4 y 5 GHz, o elige el TP-Link Tapo D130 si prefieres una app muy sencilla, un ángulo cuadrado de 180 grados pensado para ver paquetes pegados al felpudo y soporte nativo de tarjetas microSD de hasta 512 GB. Antes de atornillar, recuerda medir con un polímetro el voltaje real del transformador existente en tu cuadro eléctrico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Reolink Video Doorbell PoE funciona con cualquier switch PoE?",
+      "answer": "Sí, cumple el estándar IEEE 802.3af, por lo que funciona con cualquier switch PoE estándar (como el TP-Link TL-SG1005P) o directamente conectado a un grabador NVR PoE de Reolink."
+    },
+    {
+      "question": "¿Puedo usar un videoportero cableado sin conectarlo a internet?",
+      "answer": "En el caso de Reolink PoE/WiFi conectado a un NVR local o servidor RTSP, puede grabar 24/7 en tu red doméstica sin acceso a internet, aunque obviamente necesitarás conexión si quieres recibir avisos en el móvil fuera de casa."
+    },
+    {
+      "question": "¿Cuántos días graba una tarjeta de 256 GB en grabación continua 24/7?",
+      "answer": "En resolución 2K+ (5MP) continua las 24 horas, una microSD de 256 GB retiene entre 5,5 y 8 días completos antes de empezar a sobrescribir los archivos más antiguos."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": 320,
+  "slug": "migrar-grabaciones-disco-nvr-pequeno-a-grande",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cómo Cambiar el Disco del NVR por Uno Mayor Sin Perder Ajustes",
+  "metaDescription": "Diferencia entre configuración del sistema (en memoria flash del NVR) y clips guardados en HDD, y pasos limpios para clonar o respaldar antes del cambio.",
+  "primaryKeyword": "cambiar disco duro nvr por uno mas grande",
+  "secondaryKeywords": [
+    "cambiar disco duro nvr por uno mas grande guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Ampliación de 2 TB a 4–12 TB",
+    "storageSpec": "Ajustes a salvo en flash interna",
+    "connectivitySpec": "Cambio limpio SATA en 15 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1043,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al cambiar el disco duro de tu NVR por uno de mayor capacidad (por ejemplo de 2 TB a 6 TB u 8 TB), NO pierdes la configuración del sistema, las cámaras emparejadas ni las zonas de detección, porque esos ajustes residen en la memoria flash interna del grabador. Únicamente cambiará el soporte donde se guardan los vídeos, por lo que basta con respaldar los clips recientes que necesites antes de montar el disco nuevo.",
+  "sections": [
+    {
+      "id": "donde-viven-ajustes-vs-videos",
+      "heading": "Por qué tus cámaras, contraseñas y zonas de IA no están en el disco duro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios posponen ampliar el almacenamiento de su kit PoE por miedo a tener que reconfigurar desde cero las ocho cámaras, los horarios de grabación, las máscaras de privacidad y el acceso remoto de la app móvil. Esa preocupación es infundada.",
+        "En todos los grabadores NVR y DVR modernos (Reolink, Hikvision, Dahua, ANNKE), el sistema operativo, las direcciones IP de las cámaras, los usuarios, las reglas de detección inteligente y las contraseñas se almacenan en una memoria flash EEPROM soldada directamente en la placa base del grabador. El disco duro SATA de 3,5 pulgadas se dedica exclusivamente a guardar los archivos de vídeo."
+      ],
+      "bullets": [
+        "<strong>En la memoria flash del NVR:</strong> Sistema operativo, lista de cámaras, contraseñas, zonas IA y horarios.",
+        "<strong>En el disco duro HDD:</strong> Únicamente las grabaciones de vídeo y su índice temporal."
+      ]
+    },
+    {
+      "id": "pasos-cambiar-disco-nvr-sin-riesgos",
+      "heading": "Protocolo paso a paso para sustituir el disco duro por uno mayor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el grabador, comprueba dos detalles técnicos clave: primero, verifica en la ficha de tu NVR cuál es la capacidad máxima admitida por bahía SATA (algunos grabadores antiguos topan en 6 TB u 8 TB); segundo, asegúrate de que el disco nuevo sea tecnología CMR para videovigilancia, como los recomendados en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a> y <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR</a>.",
+        "Si necesitas conservar las grabaciones de los últimos días, expórtalas primero a un pendrive USB desde el menú del NVR. Después, apaga el grabador desde el menú del sistema (Apagar) y desenchufa el cable de corriente. Retira los tornillos de la tapa superior, desconecta con cuidado los cables SATA de datos y alimentación del disco antiguo, atornilla el disco nuevo en su lugar, reconecta ambos cables SATA y cierra la carcasa."
+      ],
+      "table": {
+        "caption": "Guía rápida de migración al ampliar disco duro en grabadores NVR",
+        "headers": [
+          "Paso",
+          "Acción recomendada",
+          "Tiempo estimado"
+        ],
+        "rows": [
+          [
+            "1. Respaldo previo",
+            "Exportar por USB o red los clips recientes importantes",
+            "5 – 15 min (según GB)"
+          ],
+          [
+            "2. Apagado seguro",
+            "Apagar desde menú NVR y desconectar toma de corriente",
+            "1 min"
+          ],
+          [
+            "3. Sustitución física",
+            "Cambiar disco en bahía SATA (cuidado con conectores)",
+            "5 min"
+          ],
+          [
+            "4. Inicialización",
+            "Encender NVR y formatear disco nuevo desde menú Almacenamiento",
+            "2 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clonar-disco-vs-empezar-limpio",
+      "heading": "¿Conviene clonar el disco antiguo al nuevo o empezar limpio?",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un ordenador Windows, en un grabador NVR NO se recomienda clonar sector a sector el disco pequeño al grande. Como los NVR emplean sistemas de archivos propietarios con tablas de índice pre-asignadas al tamaño exacto del disco antiguo, una clonación directa suele dejar el espacio extra inaccesible o provocar errores de lectura en el grabador.",
+        "La práctica correcta es instalar el disco nuevo virgen, encender el NVR, ir al menú Almacenamiento / HDD y pulsar Formatear (Inicializar). En dos minutos el grabador prepara el nuevo volumen y retoma la grabación 24/7 con todos tus ajustes previos intactos. Si quieres guardar el disco antiguo por si necesitas consultar algo de la semana anterior, guárdalo etiquetado en una bolsa antiestática durante diez días."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu NVR tiene dos bahías SATA internas (como el Reolink RLN16-410) o puerto eSATA externo (como el RLN8-410), no hace falta quitar el disco pequeño: añade simplemente el disco nuevo en la segunda bahía o en una caja eSATA para sumar ambas capacidades."
+      }
+    },
+    {
+      "id": "elegir-nuevo-tamano-hdd",
+      "heading": "Cómo calcular el tamaño del nuevo disco para no quedarte corto otra vez",
+      "level": 2,
+      "paragraphs": [
+        "Ya que abres el grabador para ampliar, aprovecha para dimensionar el salto con margen suficiente: pasar de 2 TB a 4 TB duplica tus días (de 7 a 14 días en 4 cámaras 4K), mientras que pasar a 6 TB u 8 TB te da entre tres y cuatro semanas continuas.",
+        "Compara modelos en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>, revisa las tablas de retención en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1 TB a 8 TB</a> y verifica el cálculo exacto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "comprobaciones-tras-el-cambio",
+      "heading": "Comprobaciones obligatorias tras encender el NVR con el disco nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez atornillada la tapa y encendido el grabador, entra en el menú de Almacenamiento para confirmar tres puntos esenciales: primero, que el estado del disco aparezca como \"Normal\" o \"Saludable\" mostrando la capacidad útil esperada (por ejemplo ~3,63 TB en un disco de 4 TB); segundo, que el modo de sobrescritura esté activo en \"Sobrescribir\" para que no se detenga cuando se llene; y tercero, que aparezca el icono verde o rojo de grabación activa en cada una de las cámaras conectadas tras el formateo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tendré que volver a emparejar las cámaras en la app móvil tras cambiar el disco?",
+      "answer": "No. Al encender el NVR con el disco nuevo, la memoria flash del grabador mantiene el código UID, tus usuarios y todas las cámaras exactamente como estaban. En la app del móvil seguirás viéndolas sin volver a escanear ningún código QR."
+    },
+    {
+      "question": "¿Puedo poner un disco SSD SATA en lugar de un disco duro mecánico dentro del NVR?",
+      "answer": "Físicamente el conector SATA es idéntico, pero los SSD de consumo normal tienen un límite de escrituras (TBW) mucho menor frente a la grabación continua 24/7 y cuestan mucho más por terabyte. Para un NVR 24/7, un disco mecánico CMR (WD Purple o Seagate SkyHawk) es más económico y duradero."
+    },
+    {
+      "question": "¿Qué hago con el disco duro antiguo de 2 TB después de cambiarlo?",
+      "answer": "Una vez pasados unos días y confirmado que no necesitas ningún vídeo antiguo, puedes conectarlo a un ordenador o meterlo en una carcasa USB 3.0 externa, eliminar sus particiones desde el Administrador de discos, darle formato NTFS y reutilizarlo como disco externo normal de copias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

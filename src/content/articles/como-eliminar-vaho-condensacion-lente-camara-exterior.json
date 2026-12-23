@@ -1,0 +1,135 @@
+{
+  "id": 206,
+  "slug": "como-eliminar-vaho-condensacion-lente-camara-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Condensación y Vaho en Cámaras Exteriores: Causas y Solución",
+  "metaDescription": "Por qué se empaña el cristal al amanecer, cómo revisar la junta tórica y el uso de sobres de gel de sílice internos para sellar la óptica.",
+  "primaryKeyword": "quitar vaho condensacion camara seguridad exterior",
+  "secondaryKeywords": [
+    "quitar vaho condensacion camara seguridad exterior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Óptica Exterior · IP65–IP67",
+    "storageSpec": "Gel de sílice + Junta tórica",
+    "connectivitySpec": "Evita niebla y reflejo IR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vaho en una cámara exterior aparece cuando aire húmedo atrapado dentro de la carcasa se condensa sobre el cristal frío al amanecer o tras llover. Para eliminarlo definitivamente, abre o seca la cámara en un ambiente seco, introduce un sobre nuevo de gel de sílice dentro del chasis (sin tapar la lente) y sella la junta tórica de goma o la ranura microSD.",
+  "sections": [
+    {
+      "id": "por-que-se-empana-la-camara",
+      "heading": "Por qué se forma condensación dentro de una cámara supuestamente estanca",
+      "level": 2,
+      "paragraphs": [
+        "Ver la imagen completamente nublada al salir el sol o justo después de una tormenta es uno de los fallos más habituales en cámaras exteriores. Ocurre por dos motivos: o bien la cámara se cerró en fábrica o en tu casa en un día húmedo dejando humedad atrapada en su interior, o bien existe una microfiltración por la tapa de la tarjeta microSD o por el pasacables trasero.",
+        "Durante la noche, el procesador y los LED infrarrojos mantienen el interior de la cámara templado. Al amanecer o al caer lluvia fría sobre el cristal exterior, la superficie del vidrio se enfría bruscamente y el vapor de agua del aire interior se condensa en microgotas exactamente igual que en el parabrisas de un coche. Si además la cámara tiene visión nocturna por infrarrojos, esa película de vaho dispersa la luz y deja la imagen totalmente blanca."
+      ]
+    },
+    {
+      "id": "diagnostico-exterior-vs-interior",
+      "heading": "Cómo saber si el vaho está por fuera o por dentro del cristal",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar nada, comprueba si la humedad está en la cara externa o en la interna pasando un paño suave de microfibra por el frontal. Si el rocío desaparece al limpiar por fuera, el problema es simplemente ambiental (colocar un pequeño tejadillo o visera sobre la cámara reduce mucho el rocío matinal). Si la mancha sigue intacta detrás del vidrio, la humedad está dentro."
+      ],
+      "table": {
+        "caption": "Causas de vaho interno y solución según el tipo de cámara exterior",
+        "headers": [
+          "Tipo de síntoma",
+          "Causa habitual",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Niebla solo al amanecer que se quita a mediodía",
+            "Humedad residual atrapada dentro del chasis",
+            "Secado con aire templado + sobre nuevo de gel de sílice"
+          ],
+          [
+            "Gotas permanentes tras días de lluvia",
+            "Tapa de microSD mal cerrada o junta pellizcada",
+            "Revisar junta tórica y aplicar grasa de silicona"
+          ],
+          [
+            "Vaho solo de noche con aro blanco brillante",
+            "Aro de goma del objetivo despegado del cristal",
+            "Recolocar anillo aislante entre lente y LED IR"
+          ],
+          [
+            "Agua líquida en el fondo de la cúpula domo",
+            "Entrada de agua por cable superior sin bucle",
+            "Desmontar, secar y hacer bucle de goteo inferior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-paso-a-paso-silice",
+      "heading": "Cómo secar la cámara y colocar gel de sílice paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si la cámara te permite abrir la carcasa o la cúpula domo (algo sencillo en cámaras PoE domo o bullet con tornillos Allen, y más delicado en cámaras Wi-Fi selladas con pegamento), desenchufa primero el equipo y llévalo a una habitación seca y templada.",
+        "Retira la tapa de la tarjeta microSD (o abre la cúpula) y deja la cámara abierta durante 12 a 24 horas en un lugar seco, o aplica aire templado muy suave con un secador a 30 centímetros de distancia sin sobrecalentar el plástico. Antes de volver a cerrarla, sustituye el sobrecito de gel de sílice viejo que traía de fábrica —que ya estará saturado— por uno o dos sobres nuevos de 1 g o 2 g pegados con cinta de doble cara en un lateral interno donde no estorben ni a la lente ni al motor."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca abras ni manipules la tapa de la tarjeta microSD de una cámara exterior bajo la lluvia o en días de niebla densa: el aire húmedo que entra en esos treinta segundos quedará atrapado dentro al volver a atornillar la tapa."
+      }
+    },
+    {
+      "id": "juntas-toricas-y-grado-ip",
+      "heading": "Revisión de juntas tóricas, tapón microSD y grado IP66/IP67",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil número uno en las <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y en las <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras exteriores con foco LED</a> suele ser la pequeña tapita de goma inferior que cubre la ranura microSD y el botón de reset. Si al insertar la tarjeta un borde de la goma quedó mordido o el tornillo no apretó plano, entrará humedad por capilaridad.",
+        "Al cerrar de nuevo la cámara, limpia la junta tórica de goma y aplica una capa finísima de grasa de silicona dieléctrica para hidratarla y asegurar el sellado. Si estás eligiendo cámara nueva para una fachada sin techo muy expuesta al agua, revisa nuestra guía sobre <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a> y cómo responde cada óptica nocturna en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>."
+      ],
+      "bullets": [
+        "<strong>Bucle de goteo obligatorio:</strong> El cable Ethernet o de alimentación nunca debe bajar recto hacia el interior de la cámara; haz una 'U' por debajo para que el agua escurra."
+      ]
+    },
+    {
+      "id": "impacto-en-deteccion-y-almacenamiento",
+      "heading": "Por qué el vaho dispara falsas grabaciones y llena la tarjeta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la óptica se empaña de noche, la luz de los infrarrojos rebotando en el vaho crea destellos cambiantes que muchas cámaras interpretan como movimiento continuo. Si grabas por eventos, esto llenará tu microSD de clips en blanco inutilizables. Mantener la óptica seca protege tanto la nitidez como el espacio calculado en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo quitar la condensación dejando la cámara encendida sin abrirla?",
+      "answer": "Si la cámara es sellada sin tornillos, puedes quitar la tapita de la tarjeta microSD dentro de casa, meterla en un recipiente hermético con varios sobres de gel de sílice (o arroz dentro de una bolsa de tela para no soltar polvo) durante 24 horas y volver a cerrar la tapa en ambiente seco."
+    },
+    {
+      "question": "¿Es normal que aparezca un poco de vaho los primeros días tras instalarla?",
+      "answer": "A veces ocurre durante las primeras 48 horas si la cámara se montó tras un cambio brusco de temperatura; el calor interno de los LED suele evaporarlo si la carcasa está bien sellada. Si reaparece tras cada lluvia, hay una filtración en una junta o en el cable."
+    },
+    {
+      "question": "¿La garantía cubre una cámara estropeada por condensación interna?",
+      "answer": "Si el equipo tiene certificación IP66 o IP67 y nunca has abierto la carcasa principal (salvo la tapa prevista para la microSD bien cerrada), la garantía suele cubrir fallos de estanqueidad de fábrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

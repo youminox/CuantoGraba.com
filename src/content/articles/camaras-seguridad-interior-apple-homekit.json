@@ -1,0 +1,253 @@
+{
+  "id": 225,
+  "slug": "camaras-seguridad-interior-apple-homekit",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-interior",
+  "title": "Mejores Cámaras de Interior Compatibles con Apple HomeKit",
+  "metaDescription": "Guía de compra de cámaras compatibles con Apple HomeKit Secure Video (HSV) para grabar en iCloud+ con cifrado de extremo a extremo y automatizaciones.",
+  "primaryKeyword": "camaras seguridad interior apple homekit",
+  "secondaryKeywords": [
+    "camaras seguridad interior apple homekit amazon",
+    "camaras seguridad interior apple homekit espana",
+    "aqara camera hub g3 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Camera Hub G3",
+    "Eufy Indoor Cam E220",
+    "Eve Cam",
+    "Aqara Camera Hub G2H Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p HSV (límite Apple) / 2K local",
+    "storageSpec": "iCloud+ (10 días cifrados) + microSD local",
+    "connectivitySpec": "Apple HomeKit · Cifrado extremo a extremo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1940,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si usas iPhone, iPad y Apple TV o HomePod como centralita, las mejores cámaras de interior compatibles con Apple HomeKit Secure Video (HSV) son la Aqara Camera Hub G3 (motorizada 360° y hub Zigbee) y la Eufy Indoor Cam E220 (mejor relación calidad-precio). Todas cifran los clips de 1080p en tu cuenta iCloud+ durante 10 días sin consumir tu espacio contratado, y modelos como Aqara o Eufy permiten además grabar 24/7 en microSD.",
+  "comparisonTable": {
+    "caption": "Comparativa de cámaras de interior compatibles con Apple HomeKit Secure Video",
+    "headers": [
+      "Modelo",
+      "Resolución HSV / Local",
+      "MicroSD local",
+      "Extra domótico",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Aqara Camera Hub G3",
+        "1080p HSV / 2K local",
+        "Sí (hasta 128 GB)",
+        "Hub Zigbee 3.0 + IR + 360°",
+        "Ecosistema completo Aqara + HomeKit y privacidad física"
+      ],
+      [
+        "Eufy Indoor Cam E220",
+        "1080p HSV / 2K local",
+        "Sí (hasta 128 GB)",
+        "Giro motorizado 360°",
+        "Máxima calidad-precio en HomeKit Secure Video"
+      ],
+      [
+        "Eve Cam",
+        "1080p HSV nativo",
+        "No",
+        "Solo Apple (sin nube propia)",
+        "Privacidad estricta sin apps ni servidores de terceros"
+      ],
+      [
+        "Aqara Camera Hub G2H Pro",
+        "1080p HSV / 1080p",
+        "Sí (hasta 512 GB)",
+        "Hub Zigbee 3.0 + imán",
+        "Vigilancia fija compacta con microSD de 512 GB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Camera Hub G3",
+      "badge": "🏆 Mejor Cámara HomeKit Avanzada",
+      "bestFor": "Hogares Apple que quieren cámara 360°, privacidad física y centralita Zigbee todo en uno",
+      "resolutionSpec": "2K (2304x1296) en microSD · 1080p en HomeKit Secure Video",
+      "storageSpec": "iCloud+ (10 días eventos) + microSD hasta 128 GB",
+      "connectivitySpec": "Wi-Fi Dual 2.4/5 GHz + USB-C + Hub Zigbee 3.0",
+      "priceRange": "95–119 € / $",
+      "keySpecs": [
+        "Certificación oficial Apple HomeKit Secure Video (HSV)",
+        "Motorizada 360° con modo privacidad físico (cara dormida ocultando lente)",
+        "Integra Hub Zigbee 3.0 para hasta 128 sensores Aqara y emisor infrarrojos",
+        "Reconocimiento local de gestos, rostros y mascotas"
+      ],
+      "pros": [
+        "Permite grabar simultáneamente en iCloud+ (HSV) y en tarjeta microSD local",
+        "Wi-Fi de doble banda (2,4 y 5 GHz) y conector USB-C moderno",
+        "Sirve de puente Zigbee para añadir sensores de puertas o movimiento a la app Casa"
+      ],
+      "cons": [
+        "Precio cercano a los 100 euros, más alto que cámaras sin hub Zigbee",
+        "Tope oficial de microSD de 128 GB (inferior a los 512 GB de la G2H Pro)"
+      ],
+      "analysis": "La Aqara Camera Hub G3 es la cámara de interior más completa para usuarios avanzados de Apple HomeKit. Además de integrarse de forma nativa en la app Casa de iOS con HomeKit Secure Video —permitiendo que tu Apple TV o HomePod analicen los rostros y paquetes localmente antes de subir los clips cifrados a iCloud+—, actúa como un puente Zigbee 3.0 completo capaz de conectar sensores de puertas, fugas de agua o enchufes a Apple Home. Un detalle muy cuidado es su obturador físico: cuando activas el modo privacidad desde HomeKit al llegar a casa, la lente gira hacia arriba ocultándose dentro de las orejas de silicona mientras dibuja unos ojos cerrados, garantizando tranquilidad visual. También admite grabación continua 24/7 en microSD de hasta 128 GB (unos 7–10 días en 2K), combinando así el respaldo cifrado en la nube de Apple con historial continuo local.",
+      "queryES": "Aqara Camera Hub G3 HomeKit",
+      "queryUS": "Aqara Camera Hub G3 HomeKit"
+    },
+    {
+      "name": "Eufy Indoor Cam E220",
+      "badge": "💡 Mejor Calidad-Precio HomeKit",
+      "bestFor": "Presupuestos ajustados que buscan HomeKit Secure Video fiable y rotación 360°",
+      "resolutionSpec": "2K local / 1080p en Apple HomeKit",
+      "storageSpec": "iCloud+ (10 días eventos) + microSD hasta 128 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz",
+      "priceRange": "39–49 € / $",
+      "keySpecs": [
+        "Compatible con Apple HomeKit y HomeKit Secure Video",
+        "Rotación horizontal 360° e inclinación 96° (controlable desde app Eufy)",
+        "Detección de personas, mascotas y llanto de bebé",
+        "Ranura microSD de hasta 128 GB para grabación 24/7 o por eventos"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la mayoría de cámaras certificadas para HomeKit",
+        "Admite grabación continua 24/7 en microSD mientras envía eventos a iCloud+",
+        "Muy compacta y fácil de configurar desde la app Eufy Security"
+      ],
+      "cons": [
+        "La app Casa de Apple no permite mover el motor 360° (para girarla debes usar la app Eufy)",
+        "Solo funciona en Wi-Fi de 2,4 GHz y requiere activar HomeKit desde la app del fabricante"
+      ],
+      "analysis": "La Eufy Indoor Cam E220 (evolución directa de la conocida Eufy Indoor Cam 2K Pan & Tilt) democratiza HomeKit Secure Video por debajo de los 50 euros. Si quieres equipar tres o cuatro estancias de casa dentro de la app Casa de Apple sin gastar cientos de euros, es la opción más racional del mercado. Como ocurre con todas las cámaras motorizadas en HomeKit —ya que el protocolo de Apple no estandarizó controles PTZ nativos en la interfaz de Casa—, el movimiento horizontal de 360° se controla desde la app de Eufy, pero la visualización en directo, el audio bidireccional y la grabación cifrada de clips en iCloud+ funcionan directamente desde tu iPhone, iPad o Apple TV sin pagar cuotas extra de Eufy.",
+      "queryES": "Eufy Indoor Cam E220 HomeKit",
+      "queryUS": "Eufy Indoor Cam E220 HomeKit"
+    },
+    {
+      "name": "Eve Cam",
+      "badge": "🔒 Privacidad Pura Apple (Sin Nube Propia)",
+      "bestFor": "Quienes exigen privacidad absoluta sin crear cuentas ni instalar servidores de terceros",
+      "resolutionSpec": "1080p Full HD · Campo visual 150°",
+      "storageSpec": "Solo iCloud+ (HomeKit Secure Video, 10 días)",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz · Base magnética",
+      "priceRange": "129–149 € / $",
+      "keySpecs": [
+        "Diseñada exclusivamente para Apple HomeKit (sin nube de Eve ni registro)",
+        "Gran angular de 150° con base magnética articulada 360°",
+        "Sensor infrarrojo de movimiento dedicado y visión nocturna hasta 5 m",
+        "LED de estado rojo/azul configurable para saber cuándo transmite"
+      ],
+      "pros": [
+        "Cero cuentas de terceros: se escanea el código HomeKit y funciona al instante",
+        "Ángulo fijo muy amplio (150°) que cubre habitaciones enteras sin motor",
+        "Excelente calidad de construcción y soporte continuo de Apple Home"
+      ],
+      "cons": [
+        "No tiene ranura microSD para grabación continua 24/7 (depende al 100 % de iCloud+)",
+        "Precio elevado frente a Aqara o Eufy"
+      ],
+      "analysis": "La Eve Cam juega en una liga aparte en materia de privacidad: es una cámara concebida desde cero exclusivamente para Apple HomeKit. No existe ninguna nube de Eve donde se alojen tus vídeos ni es obligatorio crear una cuenta de usuario en servidores externos; toda la comunicación viaja cifrada localmente hacia tu HomePod o Apple TV y de ahí a tu espacio privado en iCloud+. Su lente fija de 150 grados evita piezas mecánicas que puedan desgastarse y abarca casi cualquier salón desde una esquina. Su única limitación técnica respecto a Aqara o Eufy es la ausencia de ranura microSD, por lo que únicamente guarda clips por movimiento en iCloud+ (10 días de historial).",
+      "queryES": "Eve Cam Apple HomeKit",
+      "queryUS": "Eve Cam Apple HomeKit"
+    },
+    {
+      "name": "Aqara Camera Hub G2H Pro",
+      "badge": "💾 Mayor MicroSD (512 GB) + Zigbee",
+      "bestFor": "Estanterías o techos con cámara fija gran angular, hub Zigbee y mucho historial local",
+      "resolutionSpec": "1080p Full HD · Gran angular 146°",
+      "storageSpec": "iCloud+ (10 días) + microSD hasta 512 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Hub Zigbee 3.0 · Base imantada",
+      "priceRange": "65–79 € / $",
+      "keySpecs": [
+        "Admite tarjetas microSD de hasta 512 GB (más de un mes 24/7 en 1080p)",
+        "Compatible con HomeKit Secure Video y protocolo Samba NAS local",
+        "Hub Zigbee 3.0 integrado y base magnética orientable",
+        "Visión nocturna infrarroja invisible de 940 nm (sin brillo rojo)"
+      ],
+      "pros": [
+        "LEDs infrarrojos de 940 nm totalmente invisibles de noche (ideal para dormitorios)",
+        "Soporte oficial hasta 512 GB en microSD y respaldo a NAS local",
+        "Más económica y compacta que la G3 manteniendo el Hub Zigbee"
+      ],
+      "cons": [
+        "Resolución máxima de 1080p (no graba en 2K como la G3)",
+        "Lente fija sin rotación motorizada"
+      ],
+      "analysis": "La Aqara Camera Hub G2H Pro es una pequeña joya técnica para usuarios de Apple HomeKit que prefieren una cámara fija discreta en lugar de un robot motorizado. Destaca en tres aspectos clave: su ranura microSD admite tarjetas de hasta 512 GB (lo que en 1080p equivale a más de 30 días continuos 24/7), permite volcar copias hacia un NAS por Samba, y sus LEDs infrarrojos trabajan a 940 nm en lugar de 850 nm, es decir, no emiten ningún puntito rojo visible en la oscuridad, haciéndola perfecta para habitaciones de bebés o dormitorios. Además, hereda el Hub Zigbee 3.0 de Aqara a un precio más contenido que la G3.",
+      "queryES": "Aqara Camera Hub G2H Pro HomeKit",
+      "queryUS": "Aqara Camera Hub G2H Pro HomeKit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-homekit-secure-video",
+      "heading": "Cómo funciona Apple HomeKit Secure Video (HSV) y qué exige",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las cámaras convencionales que suben vídeo a servidores del fabricante, HomeKit Secure Video procesa la detección inteligente dentro de tu propia casa. Necesitas obligatoriamente una centralita de accesorios de Apple encendida en tu red Wi-Fi (un Apple TV 4K/HD o un HomePod / HomePod mini).",
+        "Cuando la cámara detecta movimiento, envía el flujo cifrado localmente a tu Apple TV o HomePod. Ese dispositivo analiza la imagen para decidir si hay una persona, un animal, un vehículo o un paquete, y solo entonces sube el clip de vídeo cifrado de extremo a extremo a iCloud+. Apple no puede ver tus grabaciones y, lo más importante, los clips de los últimos 10 días no restan espacio de tu almacenamiento contratado de iCloud+."
+      ],
+      "bullets": [
+        "<strong>Plan iCloud+ 50 GB (0,99 €/mes):</strong> permite grabar 1 cámara en HSV.",
+        "<strong>Plan iCloud+ 200 GB (2,99 €/mes):</strong> permite grabar hasta 5 cámaras en HSV.",
+        "<strong>Plan iCloud+ 2 TB o superior (9,99 €/mes):</strong> cámaras ilimitadas en HomeKit Secure Video."
+      ],
+      "callout": {
+        "label": "Limitación importante de resolución",
+        "text": "Apple limita todas las grabaciones de HomeKit Secure Video a 1080p Full HD por diseño. Si compras una cámara 2K como la Aqara G3 o Eufy E220, verás 1080p en la app Casa de Apple, pero podrás seguir grabando en 2K nativo en su tarjeta microSD."
+      }
+    },
+    {
+      "id": "grabar-en-icloud-y-microsd-a-la-vez",
+      "heading": "La ventaja de combinar iCloud+ con grabación continua en microSD",
+      "level": 2,
+      "paragraphs": [
+        "HomeKit Secure Video graba exclusivamente clips activados por movimiento (no ofrece grabación continua 24/7). Si quieres tener la tranquilidad de un historial continuo sin cortes además del respaldo cifrado en la nube de Apple, elige modelos híbridos como la Aqara G3, Aqara G2H Pro o Eufy E220.",
+        "De este modo, la cámara guarda 24 horas al día en la tarjeta microSD local —puedes calcular los días exactos según la capacidad en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a>— mientras envía los eventos clave a tu iPhone a través de la app Casa. Para ubicarlas correctamente en casa, consulta también <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a> y evita reflejos leyendo <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cómo poner una cámara detrás de un cristal</a>."
+      ]
+    },
+    {
+      "id": "otras-opciones-sin-homekit",
+      "heading": "Alternativas si no usas Apple TV ni HomePod como centralita",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un iPhone pero no dispones de un Apple TV ni de un HomePod en casa, no podrás activar la grabación de HomeKit Secure Video ni ver las cámaras desde fuera de tu red Wi-Fi mediante la app Casa. En ese escenario, conviene valorar las opciones de nuestra guía general de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi para interior</a> o modelos específicos en <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">cámaras para vigilar mascotas y bebés desde el móvil</a>, que graban gratis en microSD y ofrecen acceso remoto directo desde su propia app."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu cámara de interior compatible con Apple HomeKit",
+    "paragraphs": [
+      "Antes de comprar, confirma dos requisitos previos: tener un HomePod, HomePod mini o Apple TV en casa funcionando como central de accesorios, y contar con una suscripción activa de iCloud+ (desde el plan básico de 50 GB si solo vas a instalar una cámara). A partir de ahí, decide si buscas únicamente grabación por eventos en iCloud+ o si prefieres combinarla con grabación continua 24/7 en microSD.",
+      "Para la mayoría de usuarios, la Aqara Camera Hub G3 es la inversión más redonda por su privacidad física, Wi-Fi de 5 GHz y hub Zigbee integrado; si quieres ahorrar o instalar varias cámaras en distintas habitaciones, la Eufy Indoor Cam E220 ofrece la mejor relación calidad-precio. Por su parte, la Aqara G2H Pro es la campeona para dormitorios infantiles gracias a sus LEDs infrarrojos invisibles de 940 nm y su soporte microSD de 512 GB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar HomeKit Secure Video gratis sin pagar iCloud+?",
+      "answer": "No. Ver la imagen en directo en la app Casa dentro de tu Wi-Fi es gratis, pero para grabar clips en iCloud+ y recibir detecciones inteligentes necesitas al menos el plan iCloud+ de 50 GB (0,99 €/mes), aunque el vídeo no ocupa espacio de esos 50 GB."
+    },
+    {
+      "question": "¿Las cámaras de TP-Link Tapo o EZVIZ son compatibles con Apple HomeKit?",
+      "answer": "La gran mayoría de cámaras económicas de Tapo y EZVIZ no incluyen certificación nativa de Apple HomeKit (salvo modelos muy concretos con Matter/HomeKit recientes como la Tapo C125). Si buscas integración oficial directa en la app Casa, apuesta por Aqara, Eve o Eufy."
+    },
+    {
+      "question": "¿Qué pasa si se cae internet mientras tengo una cámara HomeKit?",
+      "answer": "Los clips no podrán subirse a iCloud+ durante el corte de internet. Por eso es muy recomendable elegir una cámara como Aqara o Eufy con ranura microSD, ya que seguirá grabando localmente en la tarjeta aunque falte conexión externa."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

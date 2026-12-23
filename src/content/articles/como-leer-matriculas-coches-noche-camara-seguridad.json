@@ -1,0 +1,142 @@
+{
+  "id": 94,
+  "slug": "como-leer-matriculas-coches-noche-camara-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Por Qué tu Cámara 4K No Lee Matrículas de Noche (y Cómo Lograrlo)",
+  "metaDescription": "El problema del reflejo blanco de los faros y la velocidad de obturación (shutter speed): ajustes WDR/HLC, ángulo lateral y lentes con zoom óptico.",
+  "primaryKeyword": "leer matriculas coches de noche camara vigilancia",
+  "secondaryKeywords": [
+    "leer matriculas coches de noche camara vigilancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Shutter rápido · HLC · Zoom",
+    "storageSpec": "Óptica varifocal vs gran angular",
+    "connectivitySpec": "Ángulo < 30° · Visión nocturna"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara 4K gran angular estándar no lee matrículas de noche por tres motivos: los LED infrarrojos rebotan en la pintura reflectante convirtiendo la placa en un rectángulo blanco, los faros ciegan el sensor y la velocidad de obturación lenta deja los números borrosos. Para lograrlo necesitas ángulo inferior a 30°, obturación rápida (1/250 s o más), HLC activo y lente con zoom óptico.",
+  "sections": [
+    {
+      "id": "por-que-salen-blancas-y-borrosas",
+      "heading": "Los 3 culpables: reflejo retroreflectante, faros y obturación lenta",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran una cámara 4K UHD convencidas de que por tener ocho megapíxeles podrán leer cualquier matrícula que pase por su calle. De día, con el coche aparcado, suele funcionar; pero de noche el resultado es casi siempre un rectángulo blanco brillante flanqueado por dos halos de luz.",
+        "Esto ocurre porque las placas de matrícula están fabricadas con láminas retroreflectantes diseñadas para devolver la luz exactamente hacia su fuente. Cuando los infrarrojos (IR) de tu cámara golpean la matrícula, esta devuelve toda la energía hacia la lente y quema los píxeles. A la vez, la cámara baja la velocidad de obturación (shutter speed) a 1/15 o 1/25 de segundo para captar más luz en la oscuridad, lo que convierte cualquier vehículo a 30 km/h en una estela borrosa."
+      ],
+      "bullets": [
+        "<strong>Lente gran angular (2.8 mm):</strong> Abarca toda la calle, pero deja la matrícula con apenas 15 o 20 píxeles de ancho a 10 metros.",
+        "<strong>Obturación lenta automática:</strong> Ideal para ver un patio quieto, pésima para congelar un coche en movimiento."
+      ]
+    },
+    {
+      "id": "ajustes-tecnicos-para-leer-matriculas",
+      "heading": "Ajustes clave en la cámara para capturar placas nocturnas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cámara permite configurar parámetros de imagen avanzados (algo habitual en cámaras IP PoE de marcas como Reolink, Hikvision, Dahua o Uniview, y en menos modelos Wi-Fi básicos), puedes mejorar drásticamente la lectura aplicando los valores de la tabla inferior. Ten en cuenta que ajustar la cámara exclusivamente para leer matrículas hará que el resto de la calle se vea casi negra de noche: es el sacrificio óptico necesario para que los faros no deslumbren el sensor."
+      ],
+      "table": {
+        "caption": "Parámetros recomendados de cámara para lectura nocturna de matrículas",
+        "headers": [
+          "Parámetro",
+          "Ajuste estándar (Vigilancia general)",
+          "Ajuste específico (Matrículas noche)"
+        ],
+        "rows": [
+          [
+            "Velocidad de obturación (Shutter)",
+            "Automático (1/12 – 1/25 s)",
+            "Fijo rápido: 1/250 s a 1/500 s"
+          ],
+          [
+            "Compensación de luz",
+            "WDR activo / BLC",
+            "HLC (High Light Compensation) activo"
+          ],
+          [
+            "Ángulo horizontal respecto al carril",
+            "Cualquiera (45° – 80°)",
+            "Menor de 25° – 30° frontal/trasero"
+          ],
+          [
+            "Distancia focal / Lente",
+            "2.8 mm (gran angular 110°)",
+            "6 mm a 12 mm (zoom óptico 3x–5x)"
+          ],
+          [
+            "Iluminación nocturna",
+            "IR 850 nm o foco LED suave",
+            "Luz blanca externa o IR sin sobreexponer"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "angulo-altura-y-zoom-optico",
+      "heading": "Colocación física: altura, ángulo lateral y zoom óptico",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor cámara LPR falla si está mal colocada. Si montas la cámara en un segundo piso a seis metros de altura mirando casi en vertical hacia la calle, la perspectiva aplastará las letras de la matrícula haciéndolas ilegibles. La altura óptima está entre 1.5 y 2.5 metros del suelo, y el ángulo respecto a la trayectoria del coche debe ser lo más frontal posible (idealmente por debajo de 30 grados).",
+        "Por otro lado, una lente fija de 2.8 mm no sirve más allá de 4 o 5 metros. Para leer matrículas a 10 o 15 metros necesitas una cámara con zoom óptico motorizado (varifocal de 2.8–12 mm o 5x óptico) que cierre el encuadre exclusivamente sobre el cuello de botella donde pasan o frenan los vehículos, como la entrada del garaje o un vado. Puedes revisar modelos exteriores adecuados en <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "La estrategia profesional consiste en usar dos cámaras complementarias: una gran angular panorámica (con sensor Starlight o ColorX) para ver el color del coche y toda la escena, y una segunda cámara con zoom óptico apuntando solo al punto de paso obligado de la matrícula."
+      }
+    },
+    {
+      "id": "iluminacion-ir-vs-luz-blanca",
+      "heading": "Infrarrojos (IR) frente a iluminación blanca y cámaras ColorX",
+      "level": 2,
+      "paragraphs": [
+        "Si la cámara tiene infrarrojos demasiado potentes apuntando a menos de cinco metros, quemará la placa blanca. En muchos casos funciona mejor aprovechar una farola de la calle o un foco LED exterior independiente situado a un par de metros de la cámara (fuera del eje óptico) y desactivar los infrarrojos de la propia cámara o bajar su potencia al 30%.",
+        "Para entender mejor cómo responde cada tecnología de sensor en oscuridad, consulta nuestra guía técnica sobre <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>. Si instalas la cámara en fachada expuesta a lluvia o polvo, verifica también <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">los grados de protección IP65, IP66, IP67 e IK10</a>."
+      ]
+    },
+    {
+      "id": "bitrate-y-fps-para-vehiculos",
+      "heading": "Fotogramas por segundo y bitrate para no perder el fotograma nítido",
+      "level": 2,
+      "paragraphs": [
+        "Si grabas a 10 o 15 fps y un coche pasa rápido por el encuadre estrecho de la cámara, es posible que solo aparezca en dos fotogramas y justo ambos coincidan con un bache o reflejo. Sube la tasa a 25 o 30 fps en esa cámara específica y asigna un bitrate generoso (al menos 4,096–6,144 kbps en H.265) para que la compresión no borre el trazo fino de las letras.",
+        "Recuerda que subir a 30 fps y bitrate alto aumentará el consumo diario de almacenamiento; puedes recalcular cuántos días guardará tu tarjeta microSD o disco NVR en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué leo la matrícula de día pero de noche sale un rectángulo blanco?",
+      "answer": "Porque la pintura de la matrícula es retroreflectante y devuelve directamente hacia la lente la luz infrarroja de la cámara, saturando el sensor. Para evitarlo, activa el modo HLC (High Light Compensation), usa una velocidad de obturación rápida o ilumina con luz ambiental lateral apagando el IR."
+    },
+    {
+      "question": "¿A qué distancia máxima lee matrículas una cámara estándar sin zoom?",
+      "answer": "Una cámara gran angular de 2.8 mm (incluso en 4K) solo consigue leer matrículas de noche de forma fiable entre 3 y 5 metros con el coche detenido o circulando muy despacio. A partir de 6 metros hace falta zoom óptico (lente de 8–12 mm o superior)."
+    },
+    {
+      "question": "¿Es legal apuntar una cámara hacia la calle pública para leer matrículas?",
+      "answer": "En España y la Unión Europea, las cámaras privadas no pueden captar la vía pública de forma indiscriminada; deben orientarse exclusivamente hacia el acceso privado o parcela propia, aplicando máscaras de privacidad sobre la acera y calzada públicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

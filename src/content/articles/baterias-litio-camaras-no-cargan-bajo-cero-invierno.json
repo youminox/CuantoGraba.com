@@ -1,0 +1,148 @@
+{
+  "id": 43,
+  "slug": "baterias-litio-camaras-no-cargan-bajo-cero-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Por Qué las Cámaras a Batería No Cargan Bajo 0 °C en Invierno",
+  "metaDescription": "Protección térmica BMS de celdas de litio, cómo afecta la helada a la autonomía solar y medidas prácticas para casas de montaña.",
+  "primaryKeyword": "camara solar no carga frio bajo cero invierno",
+  "secondaryKeywords": [
+    "camara solar no carga frio bajo cero invierno guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "BMS Litio-Ion · Corte < 0 °C",
+    "storageSpec": "Autonomía invernal · 30–60 días",
+    "connectivitySpec": "Panel Solar 3W–6W · Exterior"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras solares de seguridad dejan de cargar por debajo de 0 °C porque su circuito de gestión de batería (BMS) bloquea deliberadamente la entrada de corriente desde el panel solar para evitar daños químicos irreversibles en las celdas de litio. Aunque haga sol en invierno, si la batería no supera los 0–2 °C, el sistema solo permite descargar energía para seguir grabando hasta que sube la temperatura.",
+  "sections": [
+    {
+      "id": "que-ocurre-quimica-litio-bajo-cero",
+      "heading": "Qué ocurre dentro de una batería de litio cuando hiela",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cámaras inalámbricas y solares emplean celdas de iones de litio (18650 o 21700) o polímero de litio. Su química soporta relativamente bien la descarga en frío —pueden alimentar la cámara hasta -15 °C o -20 °C perdiendo solo algo de capacidad temporal—, pero la recarga bajo cero es un escenario completamente distinto. Cuando intentas inyectar corriente a una celda congelada, los iones de litio no logran intercalarse correctamente en el ánodo de grafito y se depositan en forma de litio metálico puro sobre la superficie.",
+        "Este fenómeno, conocido como metalizado o lithium plating, reduce de golpe la vida útil de la batería y, en casos repetidos, puede generar dendritas internas que provoquen cortocircuitos o hinchazón de la celda. Por seguridad, el controlador BMS (Battery Management System) integra un termistor NTC pegado a las celdas que corta el circuito de carga en cuanto detecta 0 °C o menos, aunque el panel fotovoltaico esté recibiendo sol directo de mediodía."
+      ],
+      "bullets": [
+        "<strong>Descarga permitida hasta -20 °C:</strong> la cámara sigue funcionando y grabando en microSD con normalidad usando la reserva almacenada.",
+        "<strong>Carga bloqueada por debajo de 0 °C:</strong> el icono de carga en la app desaparece o muestra aviso de temperatura demasiado baja."
+      ]
+    },
+    {
+      "id": "triple-penalizacion-invierno-autonomia-solar",
+      "heading": "La triple penalización del invierno en cámaras solares y 4G",
+      "level": 2,
+      "paragraphs": [
+        "El corte térmico del BMS rara vez llega solo. En meses fríos de diciembre a febrero, una cámara instalada en una finca, casa de montaña o patio sombrío sufre tres pérdidas simultáneas que explican por qué muchas baterías pasan del 80 % al 0 % en apenas dos semanas.",
+        "Por un lado, la resistencia interna de la celda aumenta con el frío, haciendo que la tensión caiga antes bajo picos de consumo (como encender el módem 4G o los LEDs infrarrojos de noche). Por otro, los días tienen muchas menos horas de sol y un ángulo solar bajo que reduce la cosecha del panel fotovoltaico, tema que detallamos en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de tu cámara en invierno</a>. Si a eso sumamos noches más largas con más horas de visión nocturna activa, el balance energético se vuelve negativo."
+      ],
+      "table": {
+        "caption": "Comportamiento típico de celdas Litio-Ion en cámaras exteriores según temperatura",
+        "headers": [
+          "Rango térmico",
+          "Estado de carga solar (BMS)",
+          "Capacidad útil en descarga",
+          "Riesgo para la batería"
+        ],
+        "rows": [
+          [
+            "+10 °C a +35 °C",
+            "Carga al 100 % de potencia",
+            "100 % nominal",
+            "Nulo (rango óptimo)"
+          ],
+          [
+            "0 °C a +5 °C",
+            "Carga lenta limitada por BMS",
+            "85 % – 90 %",
+            "Bajo (protegida)"
+          ],
+          [
+            "-10 °C a 0 °C",
+            "Carga bloqueada (0 W)",
+            "65 % – 75 %",
+            "Nulo si el BMS corta la carga"
+          ],
+          [
+            "Menos de -15 °C",
+            "Carga bloqueada (0 W)",
+            "45 % – 55 %",
+            "Apagados por caída de voltaje"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-es-fallo-panel-o-corte-bms",
+      "heading": "Cómo distinguir un fallo del panel solar de un bloqueo térmico BMS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar la instalación o tramitar una garantía pensando que el panel fotovoltaico se ha estropeado, conviene revisar tres síntomas claros desde la aplicación móvil. Si la cámara dejó de subir porcentaje justo coincidiendo con una ola de frío o heladas nocturnas, y vuelve a cargar al mediodía cuando la temperatura ambiental supera los 4–5 °C, el sistema está funcionando exactamente según diseño.",
+        "También debes vigilar la suciedad invernal: hojas mojadas, escarcha sobre el vidrio del panel o un cable USB-C mal encajado pueden simular un bloqueo térmico. En modelos de alta demanda como los analizados en <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>, el consumo en reposo del módem celular hace todavía más evidente cualquier interrupción de carga."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara solar marca 0 % tras varios días bajo cero, no la fuerces dejándola enchufada al cargador en el exterior congelado. Desmóntala, llévala al interior de casa durante 2 horas hasta que alcance unos 15–20 °C y cárgala entonces al 100 % con un adaptador USB de 5V/2A."
+      }
+    },
+    {
+      "id": "medidas-practicas-casas-montana-heladas",
+      "heading": "Soluciones prácticas para que no se apague en zonas de montaña",
+      "level": 2,
+      "paragraphs": [
+        "Si vigilas una segunda residencia en zona de heladas frecuentes, hay ajustes sencillos que multiplican la reserva invernal. El primero es reducir la duración de cada clip grabado y evitar falsas activaciones: bajar de 30 segundos a 10–15 segundos por evento recorta drásticamente el tiempo que el sensor, el Wi-Fi/4G y los infrarrojos permanecen despiertos. Puedes revisar cuánta energía real consume cada disparo en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>.",
+        "El segundo paso es aprovechar la inercia térmica del edificio: montar la cámara bajo un alero orientado al sur (en el hemisferio norte) protege el cuerpo de la helada nocturna directa y permite que el sol de mediodía caliente la carcasa oscura unos grados por encima de la temperatura del aire, desbloqueando la carga del BMS durante las horas centrales del día. Si buscas modelos con baterías de mayor capacidad (9.000 a 15.000 mAh) o paneles de 5–6W, consulta nuestra selección de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>."
+      ],
+      "bullets": [
+        "<strong>Desactiva la grabación continua:</strong> en cámaras a batería o solares, usa siempre detección por eventos PIR y nunca grabación 24/7.",
+        "<strong>Apaga las luces disuasorias LED nocturnas:</strong> sustitúyelas por visión infrarroja estándar durante el invierno para ahorrar hasta un 30 % de batería por clip.",
+        "<strong>Calcula tu retención microSD:</strong> aunque grabe menos horas al día, estima el tamaño ideal de tarjeta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "baterias-lifepo4-frente-litio-convencional",
+      "heading": "Alternativas con química LiFePO4 o alimentación cableada en climas extremos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando las temperaturas se mantienen bajo cero durante semanas enteras sin tregua al mediodía (por ejemplo, en estaciones de esquí o naves en alta montaña), ninguna cámara solar estándar con celdas de iones de litio logrará recargarse de forma autónoma. En esos escenarios extremos existen dos alternativas fiables: montar un pequeño sistema fotovoltaico independiente de 12V con batería LiFePO4 equipada con manta térmica autorregulable, o tirar un cable Ethernet PoE o de corriente continua desde el interior.",
+        "Algunas cámaras 4G profesionales permiten conectarse a una batería externa de 12V mediante regulador USB-C de grado industrial, manteniendo la cámara viva todo el invierno sin depender de la celda interna."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea la cámara si la dejo instalada fuera a -10 °C?",
+      "answer": "No se estropea por estar a -10 °C siempre que tenga certificación IP65/IP66 y su BMS corte la carga. Lo único que ocurrirá es que dejará de recargarse con el panel solar mientras siga helando y su autonomía caerá antes hasta que vuelva a subir la temperatura."
+    },
+    {
+      "question": "¿Por qué mi cámara solar no carga ni aunque haga un día soleado de enero?",
+      "answer": "Porque la luz solar directa no garantiza que el interior de la batería supere los 0 °C. Si el aire está a -3 °C y corre viento frío, el termistor interno sigue midiendo temperatura bajo cero y el BMS mantiene bloqueada la entrada eléctrica del panel."
+    },
+    {
+      "question": "¿A partir de qué temperatura vuelve a cargar una cámara con panel solar?",
+      "answer": "La mayoría de fabricantes (Reolink, Eufy, Tapo, EZVIZ) programan el desbloqueo del BMS entre +1 °C y +3 °C (histéresis térmica). En cuanto la celda alcanza esa temperatura, reanuda la carga automáticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

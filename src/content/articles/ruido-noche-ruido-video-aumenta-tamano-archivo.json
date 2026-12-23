@@ -1,0 +1,143 @@
+{
+  "id": 272,
+  "slug": "ruido-noche-ruido-video-aumenta-tamano-archivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Por Qué tus Cámaras Consumen Más Disco Duro de Noche que de Día",
+  "metaDescription": "Cómo el grano digital (ruido ISO) en escenas oscuras engaña a los códecs VBR disparando el bitrate hasta un 60% y cómo ajustarlo con DNR 3D.",
+  "primaryKeyword": "ruido nocturno aumenta consumo disco duro camaras",
+  "secondaryKeywords": [
+    "ruido nocturno aumenta consumo disco duro camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Códecs VBR vs CBR · Ruido ISO nocturno",
+    "storageSpec": "Impacto en HDD: +30 % a +60 % nocturno",
+    "connectivitySpec": "Reducción 3D-DNR · H.265 / H.265+"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras IP consumen hasta un 60 % más de disco duro por la noche porque el sensor sube la ganancia (ISO) en escenas oscuras, generando grano digital aleatorio en cada fotograma. Si el códec está en modo VBR (bitrate variable), interpreta ese grano cambiante como movimiento complejo constante y dispara los Mbps de grabación. Activar la reducción de ruido 3D-DNR y usar H.265+ estabiliza el consumo.",
+  "sections": [
+    {
+      "id": "como-engana-el-grano-digital-al-codec-vbr",
+      "heading": "Cómo engaña el grano digital nocturno a los códecs de vídeo VBR",
+      "level": 2,
+      "paragraphs": [
+        "Intuitivamente, cualquiera pensaría que una cámara apuntando a un patio vacío a las tres de la madrugada debería generar archivos diminutos en el disco duro del NVR: al fin y al cabo, no se mueve nada ni hay colores complejos. Sin embargo, al revisar el historial de grabación en discos de 2 TB o 4 TB, es frecuente comprobar que las horas nocturnas consumen bastante más gigabytes que las horas diurnas.",
+        "La explicación está en cómo comprimen los códecs H.264 y H.265. Para ahorrar espacio, el compresor solo guarda los cambios entre un fotograma y el siguiente. De día, con buena luz, la pared del jardín es idéntica segundo tras segundo y el bitrate cae a mínimos en modo <strong>VBR (Variable Bitrate)</strong>. De noche, la cámara sube la amplificación electrónica (ganancia/ISO), llenando la imagen de millones de puntitos parpadeantes de grano digital. Como ese ruido cambia aleatoriamente en cada fotograma, el códec VBR cree que toda la pantalla está en movimiento continuo y eleva el bitrate hasta el límite máximo."
+      ],
+      "bullets": [
+        "<strong>Escenas infrarrojas débiles:</strong> cuando el objeto está fuera del alcance de los LEDs IR, el fondo negro granulado es el peor enemigo del bitrate.",
+        "<strong>Lluvia y niebla nocturna:</strong> las gotas iluminadas por los infrarrojos multiplican aún más la entropía visual que el códec debe registrar."
+      ]
+    },
+    {
+      "id": "comparativa-consumo-diurno-vs-nocturno-tabla",
+      "heading": "Impacto real del ruido nocturno en el almacenamiento de un NVR",
+      "level": 2,
+      "paragraphs": [
+        "El incremento de consumo depende de la calidad del sensor, de la iluminación infrarroja y del nivel de reducción de ruido configurado. En cámaras económicas con sensores pequeños de 1/3\", el salto nocturno en modo VBR puede duplicar los megabits por segundo respecto a una tarde tranquila.",
+        "En la siguiente tabla comparamos el comportamiento típico de una cámara 4K (8 MP) configurada en H.265 a 20 fps con techo VBR de 6 Mbps:"
+      ],
+      "table": {
+        "caption": "Consumo estimado de almacenamiento (1 cámara 4K H.265) según iluminación y ajustes",
+        "headers": [
+          "Escenario de grabación",
+          "Bitrate medio real",
+          "Consumo en 12 horas",
+          "Impacto en días de un HDD 2 TB"
+        ],
+        "rows": [
+          [
+            "Día tranquilo sin movimiento (VBR)",
+            "1,8 – 2,4 Mbps",
+            "~10 – 13 GB",
+            "Referencia base"
+          ],
+          [
+            "Noche con IR pobre sin 3D-DNR (VBR)",
+            "4,5 – 5,8 Mbps",
+            "~24 – 31 GB",
+            "Reduce la retención total un 30–40 %"
+          ],
+          [
+            "Noche con 3D-DNR activo + buen IR",
+            "2,2 – 2,9 Mbps",
+            "~12 – 15,5 GB",
+            "Recupera casi toda la retención teórica"
+          ],
+          [
+            "Modo CBR fijo a 4 Mbps (día y noche)",
+            "4,0 Mbps constantes",
+            "21,6 GB fijos",
+            "Predecible al 100 %, sin picos nocturnos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ajustar-3d-dnr-y-ganancia-para-ahorrar-disco",
+      "heading": "Cómo ajustar 3D-DNR, ganancia y exposición para frenar el consumo",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta más eficaz dentro de los ajustes avanzados de imagen de tu cámara o NVR es el filtro <strong>3D-DNR (Digital Noise Reduction 3D)</strong>. A diferencia del 2D-DNR (que emborrona cada foto por separado), el 3D-DNR compara varios fotogramas consecutivos: si un píxel cambia de color de forma aleatoria sin seguir un patrón de movimiento coherente, lo filtra y lo deja estático.",
+        "Subir el nivel de 3D-DNR a un valor medio-alto (entre 50 % y 70 %, sin llegar al 100 % para no crear estelas borrosas en personas caminando) limpia el grano del fondo y hace que el códec H.265 vuelva a comprimir con enorme eficiencia durante toda la noche. También ayuda limitar la ganancia máxima (Max Gain) o mejorar la iluminación física de la escena."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si notas que tus cámaras consumen demasiado disco de noche, prueba a cambiar el control de bitrate de VBR a CBR (Constant Bitrate) en un valor equilibrado (por ejemplo, 2048 kbps para 2K o 4096 kbps para 4K en H.265), o activa el perfil inteligente H.265+ del grabador."
+      }
+    },
+    {
+      "id": "eleccion-disco-duro-y-calculo-realista",
+      "heading": "Por qué dimensionar el disco duro con margen y usar discos CMR",
+      "level": 2,
+      "paragraphs": [
+        "Cuando calculas cuántos días quieres conservar tus grabaciones, nunca tomes como referencia el consumo de una tarde soleada. Si en invierno las noches duran 14 horas, el consumo medio diario de tus cámaras será superior al de verano. Puedes simular distintos bitrates diurnos y nocturnos en nuestra <a href=\"/calculadora/\">calculadora de días de grabación</a> y revisar las tablas de retención en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a>.",
+        "Además, esos picos sostenidos de escritura nocturna ponen a prueba la electrónica del almacenamiento. Por eso es imprescindible montar discos específicos de videovigilancia de nuestra selección de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para NVR y DVR</a>, basados en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR frente a SMR</a>, y comparar qué modelo aguanta mejor la carga 24/7 en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ]
+    },
+    {
+      "id": "iluminacion-externa-y-codecs-inteligentes",
+      "heading": "Iluminación auxiliar y códecs H.265+: la solución definitiva",
+      "level": 2,
+      "paragraphs": [
+        "Por último, recuerda que la mejor forma de eliminar el ruido ISO es aportar luz real a la escena. Añadir una luz de cortesía LED tenue con sensor crepuscular en el porche o un iluminador infrarrojo externo permite que el sensor de la cámara baje la ganancia automáticamente, entregando imágenes nocturnas mucho más nítidas que además ocupan la mitad de espacio en el disco duro.",
+        "Si tu grabador NVR y tus cámaras soportan variantes inteligentes como <strong>H.265+</strong> (Hikvision), <strong>Smart H.265+</strong> (Dahua) o <strong>Zipstream</strong> (Axis), actívalos: mantienen una alta calidad en las zonas donde detectan personas o coches en movimiento mientras comprimen agresivamente las paredes y suelos estáticos aunque haya grano nocturno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Subir el filtro 3D-DNR al 100 % empeora la nitidez de las caras de noche?",
+      "answer": "Sí. Si pones el 3D-DNR al máximo (90–100 %), el procesador fusiona demasiados fotogramas seguidos y las personas que caminan rápido pueden dejar una ligera estela borrosa (ghosting). El punto óptimo suele estar entre el 50 % y el 70 %."
+    },
+    {
+      "question": "¿Por qué las cámaras en color nocturno (ColorX/Starlight) a veces consumen menos disco de noche que las IR?",
+      "answer": "Porque montan sensores más grandes (como 1/1.8\") y lentes F1.0 o F1.6 que captan mucha más luz real, por lo que necesitan subir mucho menos la ganancia ISO y generan menos grano digital aleatorio."
+    },
+    {
+      "question": "¿Es mejor usar CBR o VBR para que no se llene antes de tiempo el NVR?",
+      "answer": "Si necesitas garantizar exactamente 30 días de retención por normativa o seguro sin sorpresas, CBR (Constant Bitrate) te asegura un consumo idéntico cada día. Si prefieres máxima calidad cuando hay movimiento y ahorrar espacio de día, usa VBR con un techo máximo bien limitado y 3D-DNR activo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

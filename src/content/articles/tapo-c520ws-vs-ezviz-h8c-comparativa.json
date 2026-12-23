@@ -1,0 +1,203 @@
+{
+  "id": 301,
+  "slug": "tapo-c520ws-vs-ezviz-h8c-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Tapo C520WS vs EZVIZ H8c Pro 2K: Duelo Domo Exterior 360°",
+  "metaDescription": "Enfrentamos los dos domos motorizados exteriores más vendidos: Tapo C520WS y EZVIZ H8c Pro 2K. Analizamos app, nitidez nocturna y grabación sin cuotas.",
+  "primaryKeyword": "tapo c520ws vs ezviz h8c comparativa",
+  "secondaryKeywords": [
+    "tapo c520ws vs ezviz h8c comparativa amazon",
+    "tapo c520ws vs ezviz h8c comparativa espana",
+    "tp-link tapo c520ws opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C520WS",
+    "EZVIZ H8c Pro 2K"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K QHD (4MP) vs 2K+ (3MP/4MP)",
+    "storageSpec": "microSD hasta 512 GB · Sin cuotas",
+    "connectivitySpec": "Wi-Fi + Ethernet · IP66 / IP65"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La TP-Link Tapo C520WS es superior en visión nocturna gracias a su sensor Starlight F1.6, ofrece detección gratuita de personas, mascotas y vehículos, y una app más limpia sin insistencia comercial. La EZVIZ H8c Pro 2K compite muy bien en precio y añade retorno automático a puntos predefinidos (Auto-Zoom/Patrulla), siendo buena opción si ya usas el ecosistema EZVIZ.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: TP-Link Tapo C520WS vs EZVIZ H8c Pro 2K",
+    "headers": [
+      "Parámetro",
+      "TP-Link Tapo C520WS",
+      "EZVIZ H8c Pro 2K",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Resolución y Lente",
+        "2K QHD 4MP (2560×1440) · F1.6 Starlight",
+        "2K+ (3MP / 4MP según versión) · F1.6",
+        "Tapo C520WS (sensor Starlight)"
+      ],
+      [
+        "Giro motorizado PTZ",
+        "360° horizontal · 130° vertical",
+        "350° horizontal · 80° vertical",
+        "Tapo C520WS (más vertical)"
+      ],
+      [
+        "Almacenamiento local",
+        "microSD hasta 512 GB + RTSP/ONVIF",
+        "microSD hasta 512 GB + RTSP",
+        "Empate"
+      ],
+      [
+        "Detección IA gratuita",
+        "Personas, mascotas y vehículos",
+        "Personas y vehículos (sin cuotas)",
+        "Tapo C520WS"
+      ],
+      [
+        "Protección climática",
+        "IP66 + doble antena externa",
+        "Diseño resistente a la intemperie (IP65)",
+        "Tapo C520WS (IP66)"
+      ],
+      [
+        "Precio habitual",
+        "55–70 € / $",
+        "45–60 € / $",
+        "EZVIZ H8c Pro 2K"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C520WS",
+      "badge": "🏆 Mejor Domo Exterior 360°",
+      "bestFor": "Patios, entradas de chalet y fachadas que buscan gran visión nocturna Starlight y app sin publicidad",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · 25/30 fps · Starlight F1.6",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz (doble antena) + Puerto Ethernet RJ45 · IP66",
+      "priceRange": "55–70 € / $",
+      "keySpecs": [
+        "Sensor Starlight F1.6 de gran sensibilidad nocturna a color",
+        "Certificación IP66 real contra lluvia intensa y polvo",
+        "Giro vertical de 130° (cubre justo debajo de la pared)",
+        "Detección gratuita de personas, vehículos y mascotas + alarma personalizable"
+      ],
+      "pros": [
+        "Mejor alcance de color nocturno con poca luz ambiental",
+        "Doble antena externa que mejora la recepción Wi-Fi tras muros gruesos",
+        "Aplicación Tapo rápida y sin ventanas emergentes insistentes de nube"
+      ],
+      "cons": [
+        "Algo más cara que la EZVIZ H8c equivalente",
+        "El seguimiento automático en ráfagas rápidas de viento puede reencuadrar lento"
+      ],
+      "analysis": "La Tapo C520WS es una de las cámaras domo motorizadas exteriores más completas de Amazon en su rango de precio. Su lente Starlight F1.6 logra aguantar la imagen en color durante mucho más tiempo al anochecer antes de encender sus focos LED o los infrarrojos de 30 metros. Además, su inclinación vertical de hasta 130° permite mirar casi en perpendicular hacia el suelo justo debajo de la cámara, evitando puntos ciegos pegados a la fachada. En grabación continua 24/7 a 2K, una microSD de 128 GB retiene alrededor de 5 días y una de 256 GB supera los 10 días completos sin cuotas mensuales.",
+      "queryES": "TP-Link Tapo C520WS camara exterior 360 amazon",
+      "queryUS": "TP-Link Tapo C520WS outdoor pan tilt camera"
+    },
+    {
+      "name": "EZVIZ H8c Pro 2K",
+      "badge": "💶 Mejor Calidad-Precio EZVIZ",
+      "bestFor": "Quienes ya usan cámaras EZVIZ o quieren seguimiento automático con retorno rápido a punto fijo",
+      "resolutionSpec": "2K+ (4MP / 3MP según lote) · F1.6 · H.265",
+      "storageSpec": "microSD hasta 512 GB + EZVIZ CloudPlay opcional",
+      "connectivitySpec": "Wi-Fi 2.4 GHz (doble antena) + Puerto Ethernet RJ45",
+      "priceRange": "45–60 € / $",
+      "keySpecs": [
+        "Compresión H.265 muy eficiente que estira la tarjeta microSD",
+        "12 puntos predefinidos (presets) con retorno automático tras seguimiento",
+        "Defensa activa con sirena y focos LED estroboscópicos",
+        "Compatible con tarjetas microSD de hasta 512 GB"
+      ],
+      "pros": [
+        "El códec H.265 consume menos espacio de microSD que el H.264 de Tapo",
+        "Precio ligeramente más bajo en ofertas de Amazon",
+        "Muy buen sistema de puntos predefinidos (presets) de patrulla"
+      ],
+      "cons": [
+        "La app EZVIZ muestra recordatorios frecuentes para contratar CloudPlay",
+        "Menor ángulo de inclinación vertical (80° frente a 130° de la Tapo C520WS)"
+      ],
+      "analysis": "La EZVIZ H8c Pro 2K compite frente a la C520WS ofreciendo un códec H.265 nativo muy bien optimizado y un precio habitualmente 10 euros inferior. Gracias a la compresión H.265, una tarjeta microSD de 128 GB ofrece entre 7 y 9 días de grabación continua 24/7 (algo más que la Tapo por su mayor eficiencia de archivo). Incorpora detección por IA de personas y vehículos sin cuotas, doble antena externa y retorno automático a la posición inicial tras seguir a alguien.",
+      "queryES": "EZVIZ H8c Pro 2K camara exterior amazon",
+      "queryUS": "EZVIZ H8c Pro 2K outdoor pan tilt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-nocturna-y-angulo-ptz",
+      "heading": "Visión nocturna Starlight y cobertura vertical (130° vs 80°)",
+      "level": 2,
+      "paragraphs": [
+        "En exteriores, la diferencia entre 80 grados y 130 grados de giro vertical se nota mucho si instalas la cámara a tres metros de altura sobre una puerta. La Tapo C520WS puede inclinar la cabeza mucho más hacia abajo para vigilar justo debajo de ella, mientras la EZVIZ H8c Pro 2K deja un pequeño ángulo muerto vertical pegado a la pared.",
+        "De noche, ambas combinan visión infrarroja de 30 metros con focos LED blancos para visión en color y sirena disuasoria. La Tapo C520WS aprovecha mejor la luz tenue ambiental gracias al sensor Starlight. Puedes profundizar en estos modos en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a> y verificar su resistencia al clima en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ]
+    },
+    {
+      "id": "almacenamiento-h264-vs-h265",
+      "heading": "Almacenamiento sin cuotas: H.265 de EZVIZ frente a Tapo",
+      "level": 2,
+      "paragraphs": [
+        "Ambas admiten tarjetas microSD High Endurance de hasta 512 GB y permiten ver la línea temporal completa desde el móvil sin pagar cuotas mensuales. Aquí la EZVIZ H8c Pro 2K tiene un punto a favor en eficiencia: graba en H.265 de serie, lo que alarga un 30–35% los días continuos frente a H.264 en la misma tarjeta. Calcula tus días exactos en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Para comparar estos domos motorizados con cámaras fijas o modelos de marcas como Reolink o Imou, revisa <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si conectas cualquiera de estas dos cámaras exteriores por cable Ethernet RJ45 usando su puerto trasero, recuerda usar la caperuza impermeable incluida en la caja; es el punto por donde más humedad entra si se deja suelto."
+      }
+    },
+    {
+      "id": "app-y-deteccion-ia",
+      "heading": "Experiencia de aplicación y falsas alarmas por IA",
+      "level": 2,
+      "paragraphs": [
+        "La aplicación Tapo destaca por ser más limpia, rápida al cargar notificaciones y menos intrusiva con anuncios de su nube. Ambas incluyen detección gratuita de personas y vehículos, pero la C520WS suma además detección gratuita de mascotas. En ambas puedes dibujar zonas de actividad personalizadas para ignorar la acera o árboles movidos por el viento, configurar máscaras de privacidad negras sobre ventanas vecinas y activar alertas sonoras o sirenas automáticas cuando detectan intrusos en horario nocturno."
+      ],
+      "bullets": [
+        "<strong>Doble conexión en ambas:</strong> Tanto la Tapo C520WS como la EZVIZ H8c Pro 2K ofrecen Wi-Fi 2.4 GHz y puerto Ethernet RJ45 por si la fachada está lejos del router.",
+        "<strong>Soporte de techo o pared:</strong> Las dos incluyen soporte versátil para atornillar en fachada vertical o bajo el alero horizontal del tejado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: Tapo C520WS o EZVIZ H8c Pro 2K",
+    "paragraphs": [
+      "Elige la TP-Link Tapo C520WS si buscas la mejor experiencia global: sensor nocturno Starlight superior, protección IP66, mayor ángulo vertical de 130° para evitar puntos ciegos bajo la pared, detección de mascotas gratuita y una app más limpia.",
+      "Quédate con la EZVIZ H8c Pro 2K si la encuentras unos 10–15 euros más barata, si ya tienes otras cámaras EZVIZ en la misma app o si valoras especialmente el códec H.265 para estirar al máximo los días continuos en una tarjeta de 128 GB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Ambas cámaras hacen seguimiento automático cuando pasa alguien por el jardín?",
+      "answer": "Sí. Tanto la Tapo C520WS como la EZVIZ H8c Pro 2K siguen automáticamente el movimiento de personas detectadas y regresan después a su punto de vigilancia principal."
+    },
+    {
+      "question": "¿Se pueden instalar bajo lluvia directa sin tejadillo?",
+      "answer": "Sí. La Tapo C520WS cuenta con certificación IP66 contra lluvia fuerte y polvo, y la EZVIZ H8c Pro está diseñada para intemperie (IP65). No obstante, montarlas bajo un pequeño alero siempre alarga la vida de las juntas y evita gotas sobre la lente."
+    },
+    {
+      "question": "¿Cuál de las dos es compatible con grabadores NVR por ONVIF?",
+      "answer": "La Tapo C520WS ofrece una compatibilidad RTSP y ONVIF muy sencilla de activar en los ajustes avanzados de la app; la EZVIZ también soporta RTSP local desactivando el cifrado de imagen en la app."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

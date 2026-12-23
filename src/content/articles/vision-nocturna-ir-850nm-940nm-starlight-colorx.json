@@ -1,0 +1,148 @@
+{
+  "id": 38,
+  "slug": "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Visión Nocturna IR (850/940 nm) vs Starlight vs ColorX F1.0",
+  "metaDescription": "Diferencias reales de alcance, luz roja visible, consumo eléctrico y reconocimiento de colores y matrículas según el tipo de sensor nocturno.",
+  "primaryKeyword": "vision nocturna ir 850nm 940nm starlight colorx",
+  "secondaryKeywords": [
+    "vision nocturna ir 850nm 940nm starlight colorx guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "IR 850/940 nm vs F1.0 ColorX",
+    "storageSpec": "Impacto en bitrate nocturno H.265",
+    "connectivitySpec": "Exterior día y noche"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los LEDs infrarrojos de 850 nm alcanzan hasta 30 metros con un ligero brillo rojo visible, mientras que los de 940 nm son 100% invisibles pero pierden un 40% de alcance. Por su parte, las ópticas Starlight y ColorX F1.0 capturan color real con mínima luz ambiental sin encender infrarrojos, evitando atraer insectos y permitiendo identificar el color de ropa y vehículos.",
+  "sections": [
+    {
+      "id": "infrarrojos-850nm-vs-940nm",
+      "heading": "Infrarrojos de 850 nm frente a 940 nm: alcance contra discreción",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las cámaras de seguridad exteriores utilizan LEDs infrarrojos de 850 nanómetros (nm). Esta longitud de onda es altamente eficiente para los sensores CMOS económicos y permite iluminar patios o fachadas hasta 25 o 30 metros de distancia en blanco y negro. Su única pega es que, al mirar directamente la cámara en la oscuridad, se distingue un tenue halo rojo oscuro en la corona de LEDs.",
+        "Los LEDs de 940 nm están pensados para vigilancia discreta o cámaras interiores de dormitorio y vigilancia infantil: no emiten ningún brillo rojo detectable por el ojo humano. Sin embargo, los sensores digitales son mucho menos sensibles a 940 nm, por lo que el alcance útil cae a unos 10 o 15 metros y la imagen nocturna presenta mayor grano si el entorno está muy abierto."
+      ],
+      "bullets": [
+        "<strong>850 nm:</strong> Máximo alcance nocturno (20–30 m), efecto disuasorio por el leve punto rojo.",
+        "<strong>940 nm:</strong> Invisibilidad total sin reflejos rojos, ideal tras cristales o en interiores."
+      ]
+    },
+    {
+      "id": "starlight-y-colorx-f10",
+      "heading": "Cómo funcionan los sensores Starlight y las lentes ColorX F1.0",
+      "level": 2,
+      "paragraphs": [
+        "Un sensor Starlight estándar combina una apertura moderada (F1.6 o F1.4) con un tamaño de píxel mayor para exprimir la luz de las estrellas o de una farola lejana antes de activar los infrarrojos. No obstante, cuando cae la oscuridad cerrada en un jardín sin alumbrado público, acaba conmutando igualmente a infrarrojos en blanco y negro.",
+        "La tecnología ColorX (como las lentes F1.0 sobre sensores grandes de 1/1,8 pulgadas) da un salto físico mucho más agresivo: deja entrar hasta cuatro veces más fotones que una lente F2.0 convencional. Con apenas 0,0005 lux —equivalente al resplandor urbano o una farola a 40 metros— mantiene la imagen en color real durante toda la noche sin usar LEDs IR ni focos blancos cegadores."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-nocturna",
+      "heading": "Tabla comparativa: alcance, colores, consumo y matrículas",
+      "level": 2,
+      "paragraphs": [
+        "Cada tecnología nocturna responde de forma distinta ante matrículas reflectantes, consumo eléctrico y generación de falsas alarmas. Si estás valorando modelos concretos para fachada, puedes contrastar estas características en nuestra comparativa de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> o en <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a>."
+      ],
+      "table": {
+        "caption": "Rendimiento real según tecnología de visión nocturna en exteriores",
+        "headers": [
+          "Tecnología",
+          "Luz visible",
+          "Alcance útil",
+          "Color nocturno",
+          "Lectura de matrículas"
+        ],
+        "rows": [
+          [
+            "IR 850 nm",
+            "Halo rojo tenue",
+            "20–30 metros",
+            "No (Blanco y negro)",
+            "Regular (suele reflejar blanco)"
+          ],
+          [
+            "IR 940 nm",
+            "100% invisible",
+            "10–15 metros",
+            "No (Blanco y negro)",
+            "Baja a media distancia"
+          ],
+          [
+            "Foco LED blanco",
+            "Foco brillante",
+            "10–18 metros",
+            "Sí (al activarse)",
+            "Buena si no deslumbra"
+          ],
+          [
+            "Starlight / ColorX F1.0",
+            "Ninguna (con luz tenue)",
+            "Depende de luz ambiente",
+            "Sí (Color real 24/7)",
+            "Buena con velocidad rápida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-en-almacenamiento-y-falsas-alarmas",
+      "heading": "Cómo afecta la visión nocturna al espacio de grabación y a las falsas alarmas",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto técnico poco comentado es que la visión nocturna infrarroja genera mucho ruido digital (grano) cuando hay poca luz. Para el códec H.264 o H.265, ese grano aleatorio equivale a movimiento constante en cada fotograma, lo que dispara el bitrate nocturno y puede consumir entre un 20% y un 35% más de gigabytes por hora en tu tarjeta microSD o grabador NVR.",
+        "Además, los LEDs IR de 850 nm atraen polillas, mosquitos y arañas hacia el frontal de la cámara, provocando decenas de avisos falsos. Si sufres este problema, revisa nuestra guía sobre <a href=\"/evitar-falsas-alarmas-lluvia-insectos-telas-arana/\">cómo evitar falsas alarmas por lluvia, insectos y telas de araña</a>. Para calcular exactamente cuántos días caben en tu tarjeta o disco teniendo en cuenta la variación de bitrate, utiliza la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si colocas una cámara ColorX F1.0 frente a una calle con farolas, desactiva el foco blanco auxiliar o déjalo al 15% de brillo mínimo: ahorrarás consumo, evitarás atraer insectos y obtendrás matrículas legibles sin sobreexposición."
+      }
+    },
+    {
+      "id": "que-tecnologia-elegir-segun-escenario",
+      "heading": "Qué sistema nocturno elegir según tu patio, calle o garaje",
+      "level": 2,
+      "paragraphs": [
+        "En garajes cerrados, sótanos o fincas rurales sin ninguna farola cercana, el infrarrojo de 850 nm sigue siendo insustituible porque no necesita luz residual alguna para ver hasta 30 metros. En cambio, en calles residenciales, porches con luz de cortesía o jardines urbanos, las ópticas ColorX F1.0 o los sistemas duales (IR en reposo + foco LED al detectar persona) ofrecen pruebas judiciales mucho más útiles al mostrar colores reales de vehículos y prendas.",
+        "Recuerda también que la estanqueidad de la carcasa protege el cristal frontal frente a condensación interna que arruinaría cualquier sensor nocturno, un factor que explicamos en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10 en cámaras</a>.",
+        "Por último, al comparar fichas técnicas en Amazon, desconfía de las cifras exageradas de alcance nocturno cuando no especifican el tamaño del sensor o la apertura focal. Un modelo con lente F1.0 y sensor grande de 1/1,8 pulgadas siempre ofrecerá rostros más definidos y menos estelas de movimiento que una cámara genérica con treinta LEDs infrarrojos baratos. Si necesitas identificar personas caminando rápido en un porche o entrada, ajusta la velocidad de obturación máxima (shutter) en el menú de imagen a 1/50 o 1/100 segundos siempre que exista algo de luz de apoyo, evitando así el clásico efecto fantasma borroso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las cámaras con infrarrojos queman en blanco las matrículas de noche?",
+      "answer": "Las matrículas modernas están recubiertas con pintura retroreflectante diseñada para devolver la luz hacia los faros. Cuando los LEDs infrarrojos de 850 nm iluminan la placa de frente, esta rebota casi el 100% de la energía hacia el sensor de la cámara, saturando la exposición en un rectángulo blanco ilegible."
+    },
+    {
+      "question": "¿Puedo poner una cámara con infrarrojos detrás del cristal de una ventana mirando hacia fuera?",
+      "answer": "No con los infrarrojos encendidos. El haz de 850 nm o 940 nm rebota contra el vidrio de la ventana y ciega por completo la imagen con un círculo blanco. Si debes vigilar a través de un cristal, desactiva los LEDs IR en la app y utiliza una cámara Starlight o ColorX F1.0 aprovechando la luz exterior de la calle."
+    },
+    {
+      "question": "¿Los LEDs infrarrojos de 850 nm consumen mucha electricidad extra por la noche?",
+      "answer": "En cámaras cableadas PoE o enchufe el aumento es mínimo, pasando de unos 3–4 W diurnos a 6–7 W nocturnos. Sin embargo, en cámaras de batería o solares, encender los infrarrojos o el foco blanco durante muchas activaciones nocturnas puede duplicar la velocidad de descarga de la batería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "evitar-falsas-alarmas-lluvia-insectos-telas-arana"
+  ]
+}

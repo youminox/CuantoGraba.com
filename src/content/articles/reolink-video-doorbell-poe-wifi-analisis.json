@@ -1,0 +1,248 @@
+{
+  "id": 16,
+  "slug": "reolink-video-doorbell-poe-wifi-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "timbres-video-mirillas",
+  "title": "Reolink Video Doorbell PoE y WiFi: Análisis 2K+ 24/7",
+  "metaDescription": "Análisis técnico del Reolink Video Doorbell (PoE y Wi-Fi): grabación continua 24/7 en microSD o NVR, pre-grabación de 6 segundos, chime incluido y cero cuotas.",
+  "primaryKeyword": "reolink video doorbell poe wifi analisis",
+  "secondaryKeywords": [
+    "reolink video doorbell poe wifi analisis amazon",
+    "reolink video doorbell poe wifi analisis espana",
+    "reolink video doorbell poe opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink Video Doorbell PoE",
+    "Reolink Video Doorbell WiFi",
+    "Eufy Video Doorbell E340"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K+ 5MP (2560×1920) · 20 fps",
+    "storageSpec": "microSD 256 GB + NVR 24/7",
+    "connectivitySpec": "PoE 802.3af o Wi-Fi Dual Band"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1705,
+  "requiresImage": true,
+  "image": "/images/articles/reolink-video-doorbell-poe-wifi-analisis.webp",
+  "imageAlt": "Vista lateral de perfil del timbre inteligente negro Reolink Video Doorbell 2K con anillo luminoso junto a un marco de piedra gris",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Reolink Video Doorbell (disponible en versión PoE y Wi-Fi cableada) es el mejor videoportero del mercado para grabación continua 24/7 sin suscripciones. Ofrece resolución 2K+ de 5 MP, pre-grabación de 6 segundos, timbre interior (Chime) incluido en la caja y compatibilidad directa con tarjetas microSD de 256 GB o grabadores NVR mediante ONVIF/RTSP. Solo debes elegir otro modelo como el Eufy E340 si necesitas batería.",
+  "comparisonTable": {
+    "caption": "Reolink Video Doorbell PoE vs Reolink Video Doorbell WiFi vs Eufy E340",
+    "headers": [
+      "Modelo",
+      "Alimentación y Red",
+      "Grabación 24/7",
+      "Almacenamiento local",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink Video Doorbell PoE",
+        "1 cable Ethernet PoE 802.3af",
+        "Sí (24/7 real + pre-buffer 6s)",
+        "microSD 256 GB + NVR/NAS/RTSP",
+        "Obra nueva o casas con cable de red en puerta"
+      ],
+      [
+        "Reolink Video Doorbell WiFi",
+        "Cable 12–24V + Wi-Fi 2.4/5 GHz",
+        "Sí (24/7 real + pre-buffer 6s)",
+        "microSD 256 GB + NVR/NAS/RTSP",
+        "Reemplazar timbre antiguo de 2 hilos"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "Batería extraíble o 8–24V + Wi-Fi",
+        "No (solo eventos)",
+        "8 GB internos o HomeBase 3",
+        "Puertas sin ningún cableado eléctrico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Video Doorbell PoE",
+      "badge": "🏆 Máxima Estabilidad 24/7",
+      "bestFor": "Puertas con cable Ethernet y usuarios de NVR",
+      "resolutionSpec": "2K+ 5MP (2560×1920) · 20 fps · H.264",
+      "storageSpec": "microSD hasta 256 GB · NVR · ONVIF/RTSP/FTP",
+      "connectivitySpec": "PoE IEEE 802.3af (datos + energía en 1 cable)",
+      "priceRange": "85–105 € / $",
+      "keySpecs": [
+        "Pre-grabación real de 6 segundos antes de la alerta",
+        "Timbre interior (Chime) RF incluido en la caja",
+        "Resistencia exterior IP65 con cuña angular de 15°",
+        "Audio bidireccional con cancelación de ruido"
+      ],
+      "pros": [
+        "Inmune a inhibidores o cortes de Wi-Fi gracias al cable Ethernet",
+        "Latencia mínima: la llamada llega al móvil en menos de 2 segundos",
+        "Integración perfecta con grabadores NVR Reolink y Home Assistant"
+      ],
+      "cons": [
+        "Requiere llevar un cable Cat5e/Cat6 hasta la puerta",
+        "No hace sonar el timbre mecánico antiguo de la casa (usa el Chime incluido)"
+      ],
+      "analysis": "La versión PoE del Reolink Video Doorbell es el estándar de oro si tienes posibilidad de pasar un cable de red hasta la entrada. Al transmitir energía y datos por un único cable Ethernet, elimina de raíz las desconexiones por muros gruesos o puertas blindadas que tanto castigan a los videoporteros inalámbricos. Su sensor de 5 megapíxeles (2560×1920) entrega una nitidez sobresaliente, y al estar siempre alimentado mantiene un búfer continuo en memoria: cuando alguien se acerca, guarda los 6 segundos previos al evento para que nunca te pierdas el inicio de la escena. Si además lo conectas a un NVR en casa o insertas una microSD High Endurance de 256 GB, graba de forma continua 24/7 sin pagar ni un céntimo de suscripción. Incluye en la caja un Chime inalámbrico para enchufar en cualquier habitación, cuña de 15° y tornillería completa.",
+      "queryES": "Reolink Video Doorbell PoE timbre 2k",
+      "queryUS": "Reolink Video Doorbell PoE 2K"
+    },
+    {
+      "name": "Reolink Video Doorbell WiFi",
+      "badge": "🔌 Mejor Reemplazo 2 Hilos",
+      "bestFor": "Sustituir un timbre cableado antiguo sin tirar Ethernet",
+      "resolutionSpec": "2K+ 5MP (2560×1920) · 20 fps · H.264",
+      "storageSpec": "microSD hasta 256 GB · NVR · ONVIF/RTSP/FTP",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz + 12–24V AC/DC",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Funciona con cableado de timbre antiguo (12–24V AC) o adaptador 24V incl.",
+        "Wi-Fi de doble banda 2,4 GHz y 5 GHz",
+        "Misma grabación 24/7 y pre-grabación de 6 segundos que el PoE",
+        "Incluye Chime interior inalámbrico en la caja"
+      ],
+      "pros": [
+        "Aprovecha los dos hilos de corriente existentes junto a la puerta",
+        "Permite grabar 24/7 en NVR o microSD vía Wi-Fi 5 GHz estable",
+        "Incluye transformador de enchufe de 24V por si no usas el antiguo"
+      ],
+      "cons": [
+        "Si tu timbre antiguo funciona a 8V, puede necesitar cambiar el transformador",
+        "Depende de que llegue buena cobertura Wi-Fi a la fachada"
+      ],
+      "analysis": "El Reolink Video Doorbell WiFi ofrece exactamente las mismas prestaciones ópticas, de grabación continua 24/7 y de cero cuotas que su hermano PoE, pero pensado para el 90% de las viviendas que solo tienen dos cables de electricidad en el pulsador de la entrada. Admite alimentación de 12 a 24V AC o 24V DC, e incluye en la caja tanto un puente para anular la campana mecánica antigua como un adaptador de corriente directa por si prefieres enchufarlo. Su Wi-Fi de doble banda permite conectarlo en 5 GHz si el router está cerca para mover los flujos 2K sin tirones, o en 2,4 GHz para atravesar paredes gruesas. Al igual que el modelo PoE, es compatible con Home Assistant, Frigate y grabadores NVR.",
+      "queryES": "Reolink Video Doorbell WiFi timbre 2k",
+      "queryUS": "Reolink Video Doorbell WiFi 2K"
+    },
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "🔋 Mejor Alternativa Con Batería",
+      "bestFor": "Puertas sin ningún cableado y control de paquetes",
+      "resolutionSpec": "2K frontal + 1080p inferior · HDR",
+      "storageSpec": "8 GB internos eMMC + compatible HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería extraíble o cable",
+      "priceRange": "150–180 € / $",
+      "keySpecs": [
+        "Doble cámara para ver rostro y suelo simultáneamente",
+        "Batería recargable desmontable de larga duración",
+        "Visión nocturna en color con focos LED duales",
+        "Cero cuotas con memoria local integrada"
+      ],
+      "pros": [
+        "Instalación en 10 minutos sin cables ni electricista",
+        "Segunda cámara dedicada para paquetes en el felpudo",
+        "Almacenamiento interno cifrado sin comprar microSD"
+      ],
+      "cons": [
+        "Sin grabación continua 24/7 (solo graba clips por movimiento)",
+        "No soporta RTSP, ONVIF ni grabadores NVR estándar"
+      ],
+      "analysis": "Si tras revisar tu entrada confirmas que no tienes cable de red ni hilos eléctricos de 12–24V, los modelos de Reolink quedan descartados y el Eufy Video Doorbell E340 pasa a ser tu mejor opción sin cuotas. Su batería extraíble se instala sin obras y añade una segunda lente inferior que apunta directamente al suelo para vigilar entregas. No iguala la grabación 24/7 ni la apertura RTSP/ONVIF del Reolink, pero resuelve con nota la vigilancia por eventos sin suscripciones mensuales.",
+      "queryES": "Eufy Video Doorbell E340 timbre",
+      "queryUS": "Eufy Security Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-poe-vs-wifi",
+      "heading": "Versión PoE frente a versión Wi-Fi: cuál elegir para tu puerta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera la carcasa negra del Reolink Video Doorbell PoE y la del Wi-Fi son idénticas, su conectividad interna cambia por completo el tipo de instalación. El modelo PoE cuenta con un puerto RJ45 trasero y no dispone de chip Wi-Fi: recibe los 48V de alimentación y transmite el vídeo por un único cable Ethernet conectado a un switch PoE o a un NVR.",
+        "El modelo Wi-Fi sustituye el puerto Ethernet por dos bornes de tornillo para corriente continua o alterna (12–24V) y añade antenas Wi-Fi de doble banda. Si vas a reutilizar el cableado existente en la pared, revisa nuestra guía práctica de <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>."
+      ],
+      "bullets": [
+        "<strong>Elige PoE si:</strong> Tienes cable Ethernet hasta la entrada, buscas la máxima fiabilidad anti-inhibidores o ya usas un NVR PoE.",
+        "<strong>Elige Wi-Fi si:</strong> Solo llegan dos hilos de timbre convencionales a la puerta y no puedes pasar cable de red."
+      ]
+    },
+    {
+      "id": "almacenamiento-24-7-y-pregrabacion",
+      "heading": "Grabación continua 24/7, pre-grabación de 6 segundos y consumo en GB",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja diferencial de este videoportero frente al 90% de sus rivales es la grabación continua 24/7 real sin cuotas. Con un bitrate típico de 4.096 kbps (4 Mbps) en su resolución 2K+ 5MP, genera aproximadamente 43,2 GB de vídeo al día. En una tarjeta microSD High Endurance de 256 GB, esto se traduce en unos 5,5 días de grabación ininterrumpida antes de sobrescribir los archivos más antiguos.",
+        "Si prefieres guardar únicamente eventos de personas o llamadas, puedes configurar la tarjeta de 256 GB para conservar varios meses de clips manteniendo activa la pre-grabación de 6 segundos, que captura el momento exacto previo a que el visitante entre en el encuadre. Calcula tu retención exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ],
+      "table": {
+        "caption": "Días reales de grabación del Reolink Video Doorbell (bitrate 4 Mbps)",
+        "headers": [
+          "Medio de almacenamiento",
+          "Grabación 24/7 continua",
+          "Solo eventos IA (30/día + 6s pre-buffer)"
+        ],
+        "rows": [
+          [
+            "microSD 64 GB",
+            "~1,4 días",
+            "~35–45 días"
+          ],
+          [
+            "microSD 128 GB",
+            "~2,8 días",
+            "~75–90 días"
+          ],
+          [
+            "microSD 256 GB",
+            "~5,5 días",
+            "+150 días"
+          ],
+          [
+            "NVR con HDD 2 TB (dedicado)",
+            "~42 días",
+            "+2 años"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a grabar 24/7 en microSD dentro del propio timbre, utiliza siempre tarjetas High Endurance o MAX Endurance preparadas para temperaturas exteriores y escritura constante; una tarjeta estándar suele fallar en pocos meses."
+      }
+    },
+    {
+      "id": "chime-incluido-y-angulos",
+      "heading": "Chime interior incluido, ángulo de visión y normativa en comunidad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas que cobran aparte por el timbre interior, Reolink incluye un Chime RF enchufable en la caja con 10 melodías y volumen regulable. Puedes emparejar varios Chime adicionales si tienes una casa de varias plantas. En cuanto a la lente, la versión negra estándar ofrece un formato 4:3 horizontal muy amplio (134° H × 97° V, 180° diagonal) ideal para entradas anchas; si buscas ver paquetes justo pegados al marco, existe también una variante blanca con relación 3:4 vertical.",
+        "Antes de atornillarlo en un rellano compartido o hacia la acera, recuerda verificar la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirillas digitales y timbres en comunidades de vecinos</a>. Y si buscas comparar este modelo con otras opciones de batería o Apple HomeKit, visita nuestro ranking de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi sin cuotas</a> o alternativas interiores en <a href=\"/mejores-mirillas-digitales-camara-grabacion/\">mejores mirillas digitales con grabación</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica: cuándo comprar el Reolink Video Doorbell",
+    "paragraphs": [
+      "El Reolink Video Doorbell PoE o Wi-Fi es la compra más inteligente si quieres un videoportero serio que funcione como una cámara de seguridad real las 24 horas del día. Su calidad 2K+ de 5 MP, la rapidez de respuesta en notificaciones locales, el Chime incluido en el precio y la ausencia total de suscripciones mensuales lo sitúan por delante de opciones mucho más caras de Ring o Nest.",
+      "Para acertar con la versión, comprueba hoy mismo qué hay detrás de tu pulsador actual: si puedes llevar un cable Ethernet desde tu router o switch PoE, elige sin dudarlo la versión PoE; si solo hay dos cables eléctricos finos de un timbre antiguo (comprobando con un polímetro que entreguen entre 12V y 24V AC), la versión Wi-Fi se instalará en quince minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Reolink Video Doorbell hace sonar el timbre mecánico antiguo de mi casa?",
+      "answer": "No. Tanto la versión PoE como la versión Wi-Fi anulan el timbre mecánico antiguo (la versión Wi-Fi incluye un cable puente para puentearlo en la caja de registro) y utilizan en su lugar el timbre inalámbrico Chime que viene incluido para enchufar en cualquier toma de casa, además de poder avisar por Alexa o Google Home."
+    },
+    {
+      "question": "¿Puedo conectar el Reolink Video Doorbell a un grabador NVR de Reolink?",
+      "answer": "Sí. Tanto el modelo PoE como el modelo Wi-Fi (siempre que esté en la misma red local que el router) son 100% compatibles con los grabadores NVR RLN8-410, RLN16-410 y RLN36 de Reolink para grabar las 24 horas en disco duro sin necesidad de usar tarjeta microSD."
+    },
+    {
+      "question": "¿Qué versión tiene menos retraso al responder una llamada desde el móvil?",
+      "answer": "La versión PoE ofrece la respuesta más instantánea y constante porque no sufre interferencias inalámbricas ni caídas de señal por paredes gruesas. No obstante, la versión Wi-Fi conectada a la banda de 5 GHz con buena cobertura también abre el vídeo en menos de 2 segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "mejores-mirillas-digitales-camara-grabacion"
+  ]
+}

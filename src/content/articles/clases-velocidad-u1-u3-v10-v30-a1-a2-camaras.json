@@ -1,0 +1,143 @@
+{
+  "id": 72,
+  "slug": "clases-velocidad-u1-u3-v10-v30-a1-a2-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Qué Significan U1, U3, V30, A1 y A2 en Tarjetas MicroSD para Cámaras",
+  "metaDescription": "Qué símbolo importa de verdad para grabación sostenida de vídeo 2K y 4K (Video Speed Class V30) y cuáles son puro marketing.",
+  "primaryKeyword": "clases velocidad microsd u1 u3 v30 a1 a2 camaras",
+  "secondaryKeywords": [
+    "clases velocidad microsd u1 u3 v30 a1 a2 camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p / 2K / 4K · Flujo 2–10 MB/s",
+    "storageSpec": "U1/V10 (10 MB/s) · U3/V30 (30 MB/s)",
+    "connectivitySpec": "High Endurance · Sobrescritura 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En tarjetas microSD para cámaras de vigilancia, los símbolos U1 y V10 garantizan una velocidad mínima de escritura sostenida de 10 MB/s (80 Mbps), suficiente para grabar vídeo 1080p, 2K e incluso 4K doméstico. U3 y V30 aseguran 30 MB/s sostenidos (recomendados en 4K multicámara o bitrates altos). A1 y A2 miden IOPS para apps móviles y son irrelevantes en cámaras; lo verdaderamente crítico es la resistencia High Endurance.",
+  "sections": [
+    {
+      "id": "velocidad-sostenida-vs-velocidad-lectura-marketing",
+      "heading": "La trampa del 'hasta 160 MB/s': velocidad de lectura vs escritura sostenida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras el blíster de una tarjeta microSD en Amazon, el número gigante que aparece arriba ('140 MB/s' o '170 MB/s') suele indicar únicamente la velocidad máxima de lectura en ráfagas cortas. A una cámara de vigilancia esa cifra le da prácticamente igual: lo único que necesita es que la tarjeta mantenga una velocidad mínima de escritura constante (sin caídas a cero) durante las 24 horas del día.",
+        "Para medir esa escritura mínima garantizada existen dos escalas paralelas impresas en la tarjeta: la clase UHS (U1 y U3) y la Video Speed Class (V10 y V30). En realidad, U1 equivale técnicamente a V10 (mínimo 10 MB/s sostenidos) y U3 equivale a V30 (mínimo 30 MB/s sostenidos)."
+      ],
+      "bullets": [
+        "<strong>Cuánto escribe realmente una cámara:</strong> Una cámara 2K graba a unos 2–4 Mbps (apenas 0,25 a 0,5 MB/s). Una 4K doméstica ronda los 6–8 Mbps (menos de 1 MB/s).",
+        "<strong>Por qué sobra velocidad en papel:</strong> Incluso la tarjeta V10/U1 más modesta supera en más de 10 veces el flujo de datos de una cámara 4K."
+      ]
+    },
+    {
+      "id": "tabla-completa-simbolos-microsd-videovigilancia",
+      "heading": "Tabla completa: qué significa cada símbolo en tu microSD",
+      "level": 2,
+      "paragraphs": [
+        "Además de U1/U3 y V10/V30, verás logotipos como Class 10 (C10) y Application Performance Class (A1 / A2). Los símbolos A1 y A2 miden operaciones de entrada/salida aleatorias por segundo (IOPS) pensadas para ejecutar aplicaciones Android o juegos desde la tarjeta en un móvil o Nintendo Switch; en una cámara IP que escribe archivos de vídeo secuenciales, A1 o A2 no aportan absolutamente ninguna ventaja.",
+        "Para elegir tarjetas probadas específicamente para grabaciones ininterrumpidas, consulta nuestra selección de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> o modelos compatibles con marcas populares en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ],
+      "table": {
+        "caption": "Significado real de las clases de velocidad microSD aplicadas a videovigilancia",
+        "headers": [
+          "Símbolo impreso",
+          "Velocidad mínima sostenida",
+          "Uso real en cámaras IP",
+          "Importancia para vigilar"
+        ],
+        "rows": [
+          [
+            "C10 / U1 / V10",
+            "10 MB/s (80 Mbps)",
+            "Suficiente para 1080p, 2K y 4K doméstico",
+            "Mínimo obligatorio actual"
+          ],
+          [
+            "U3 / V30",
+            "30 MB/s (240 Mbps)",
+            "Ideal para 4K de alto bitrate y doble lente",
+            "Recomendada (da margen térmico)"
+          ],
+          [
+            "A1 / A2",
+            "IOPS aleatorios (1500–4000)",
+            "Pensado para apps en móviles/consolas",
+            "Irrelevante en cámaras IP"
+          ],
+          [
+            "High / PRO / Max Endurance",
+            "V10 o V30 con NAND resistente",
+            "Soporta miles de ciclos de sobrescritura 24/7",
+            "CRÍTICA (el factor más importante)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Una tarjeta ultra rápida V30 A2 estándar diseñada para cámaras de fotos morirá en pocos meses dentro de una cámara de seguridad 24/7, mientras que una tarjeta V10/V30 High Endurance aguantará años enteros de bucle continuo."
+      }
+    },
+    {
+      "id": "por-que-importa-v30-en-calor-y-doble-lente",
+      "heading": "Cuándo sí conviene elegir V30/U3 frente a V10/U1",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por puro cálculo matemático una tarjeta U1/V10 (10 MB/s) tiene ancho de banda de sobra para grabar un flujo 4K (1 MB/s), las tarjetas más modernas de gama High Endurance (como Samsung PRO Endurance o SanDisk Max Endurance de 128 GB y 256 GB) ya vienen certificadas directamente como U3 / V30.",
+        "Elegir V30 resulta especialmente útil en dos casos: en cámaras de doble lente (que escriben dos flujos de vídeo simultáneos en el mismo archivo o carpeta) y al revisar o descargar clips largos de forma remota desde la app, donde una mejor controladora evita cuellos de botella mientras la cámara sigue grabando en segundo plano."
+      ]
+    },
+    {
+      "id": "el-error-de-comprar-por-velocidad-y-no-por-endurance",
+      "heading": "Por qué las tarjetas rápidas estándar dan error en cámaras de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno de fallos de grabación en cámaras Wi-Fi domésticas es comprar una tarjeta microSD barata de gran velocidad (como las típicas SanDisk Ultra o Kingston Canvas Select) solo porque lleva el sello A1 o U3. Esas memorias están fabricadas con celdas TLC/QLC optimizadas para guardar fotos ocasionales, no para soportar escritura continua día y noche.",
+        "Cuando la cámara llena la tarjeta por primera vez y comienza el borrado en bucle para seguir grabando, esas celdas sufren desgaste prematuro y aparecen sectores corruptos. Si tu cámara ya ha empezado a fallar o no reconoce la memoria, te explicamos cómo diagnosticarlo en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y su solución</a>."
+      ]
+    },
+    {
+      "id": "elegir-capacidad-junto-a-la-clase",
+      "heading": "Combina la clase adecuada con la capacidad correcta",
+      "level": 2,
+      "paragraphs": [
+        "Además de verificar el sello High Endurance (y al menos U1/V10 o U3/V30), elegir una capacidad mayor alarga físicamente la vida útil de la tarjeta. ¿Por qué? Porque si compras una tarjeta de 256 GB en lugar de una de 32 GB, cada celda de memoria se sobrescribe ocho veces menos veces al año.",
+        "Puedes comprobar la retención exacta según el tamaño de tarjeta en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a>, o hacer el cálculo exacto para tu modelo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito una tarjeta microSD V30 o U3 para una cámara de seguridad 2K?",
+      "answer": "No es obligatorio: una tarjeta U1 / V10 (10 MB/s) ya es más de diez veces más rápida que el flujo de datos de una cámara 2K. Sin embargo, muchas tarjetas High Endurance actuales de 128 GB o 256 GB ya incluyen certificación U3 / V30 al mismo precio."
+    },
+    {
+      "question": "¿Importa si la tarjeta microSD es A1 o A2 en una cámara de vigilancia?",
+      "answer": "No importa en absoluto. Los estándares A1 y A2 miden el rendimiento aleatorio para abrir aplicaciones en smartphones o tablets. En videovigilancia la escritura es secuencial continua, por lo que debes fijarte en que sea High/Max/PRO Endurance y clase U1/U3 o V10/V30."
+    },
+    {
+      "question": "¿Puedo usar una tarjeta V60 o V90 en mi cámara de vigilancia?",
+      "answer": "Técnicamente funciona, pero es tirar el dinero y contraproducente. Las tarjetas V60/V90 están pensadas para cámaras de cine profesional 8K RAW, cuestan muchísimo más y, si no son de gama Endurance, se desgastarán antes en grabación continua 24/7."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

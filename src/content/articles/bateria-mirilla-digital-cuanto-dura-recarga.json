@@ -1,0 +1,141 @@
+{
+  "id": 180,
+  "slug": "bateria-mirilla-digital-cuanto-dura-recarga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cuánto Dura la Batería de una Mirilla Digital Wi-Fi y Cómo Optimizarla",
+  "metaDescription": "Diferencia real entre usar detección PIR continua en pasillos transitados frente a activar la grabación solo al tocar el timbre.",
+  "primaryKeyword": "cuanto dura bateria mirilla digital wifi",
+  "secondaryKeywords": [
+    "cuanto dura bateria mirilla digital wifi guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p / 2K · Batería 4.600–8.000 mAh",
+    "storageSpec": "Eventos en microSD · 15–90 días",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Carga USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1032,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La batería de una mirilla digital Wi-Fi (como EZVIZ DP2C o CP4) dura entre 15 y 90 días reales por carga dependiendo de cómo configures la detección. En un rellano comunitario con 20 o 30 pasos diarios de vecinos y el sensor PIR activo, la batería suele agotarse en 2 o 3 semanas; si en cambio desactivas el PIR y solo graba al pulsar el timbre, puede superar los 3 meses.",
+  "sections": [
+    {
+      "id": "por-que-rellano-vecinos-agota-bateria-mirilla",
+      "heading": "El factor decisivo: cuántos vecinos pasan delante de tu puerta al día",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes suelen anunciar autonomías optimistas de «hasta 90 días» en sus mirillas digitales Wi-Fi con baterías de 4.600 a 5.000 mAh. Esa cifra se mide en laboratorio con apenas 3 o 5 activaciones diarias de 10 segundos y sin abrir la pantalla interior ni el directo desde el móvil. En la vida real de un bloque de pisos, la historia es muy distinta.",
+        "Si vives frente al ascensor o en una planta con cuatro o seis viviendas donde pasan vecinos, repartidores y puertas abriéndose 25 veces al día, y dejas activada la detección automática de movimiento PIR, la mirilla despierta su procesador, conecta al router Wi-Fi, enciende los LEDs infrarrojos (el rellano suele estar a oscuras) y graba en microSD decenas de veces diarias. Con ese ritmo, es completamente normal tener que recargar la pantalla interior cada 15 a 25 días."
+      ],
+      "bullets": [
+        "<strong>Pasillos oscuros = más gasto:</strong> cuando la luz automática del rellano está apagada, cada activación enciende los infrarrojos de la mirilla consumiendo un 25 % extra.",
+        "<strong>Abrir la vista en directo consume mucho:</strong> mirar 2 minutos en directo desde el móvil gasta lo mismo que 10 clips automáticos cortos."
+      ]
+    },
+    {
+      "id": "tabla-autonomia-real-mirilla-digital-wifi",
+      "heading": "Autonomía real estimada según modo de uso y tráfico en el rellano",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre tener que cargar la mirilla dos veces al mes o cuatro veces al año está casi por completo en dos ajustes de la aplicación: la sensibilidad/distancia del sensor PIR y la duración de los clips. Si estás valorando alternativas cableadas frente a modelos a batería, puedes comparar en <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> y en el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">análisis del Reolink Video Doorbell</a>."
+      ],
+      "table": {
+        "caption": "Duración real estimada de una batería de 4.600 mAh en mirilla digital Wi-Fi",
+        "headers": [
+          "Escenario de uso en el portal",
+          "Activaciones diarias",
+          "Duración real estimada",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "PIR continuo frente al ascensor",
+            "25 – 40 disparos/día",
+            "12 – 20 días",
+            "Bajar distancia PIR o desactivar PIR"
+          ],
+          [
+            "PIR moderado en rellano tranquilo",
+            "6 – 12 disparos/día",
+            "35 – 50 días",
+            "Equilibrio estándar cómodo"
+          ],
+          [
+            "Solo al pulsar el timbre (PIR off)",
+            "1 – 3 llamadas/día",
+            "75 – 100 días",
+            "Máxima autonomía sin recargas"
+          ],
+          [
+            "Uso sin Wi-Fi (solo pantalla interior)",
+            "Solo al mirar por dentro",
+            "4 – 6 meses",
+            "Sin alertas móviles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-para-duplicar-duracion-bateria",
+      "heading": "Cinco ajustes clave para duplicar la duración de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar convertir la recarga en una rutina quincenal sin perder protección en tu puerta, aplica estos cinco ajustes en la app de la mirilla: primero, reduce la distancia de detección del PIR a «Cerca» (1 a 1,5 metros) para que solo grabe cuando alguien se planta frente a tu felpudo, ignorando a quienes caminan hacia el ascensor.",
+        "Segundo, activa el modo de espera o tiempo de enfriamiento entre alertas (por ejemplo, 30 o 60 segundos) para que no grabe tres clips seguidos del mismo repartidor. Tercero, limita la grabación de cada clip a 10–15 segundos. Cuarto, asegúrate de que la señal Wi-Fi llegue fuerte junto a la puerta acorazada: una señal débil obliga al chip Wi-Fi a retransmitir a máxima potencia vaciando la pila. Y quinto, revisa las implicaciones legales de grabar pasillos comunitarios en <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirilla digital y timbre en comunidad de vecinos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu mirilla digital tiene batería extraíble o pantalla interior desmontable por USB-C, cárgala siempre con un cargador estándar de 5V/2A (evita cargadores ultrarrápidos de móvil si el fabricante no los soporta). Calcula cuántos meses caben en tu microSD en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      }
+    },
+    {
+      "id": "alternativa-cableado-vs-bateria-mirilla",
+      "heading": "Cuándo conviene pasar de una mirilla a batería a un videotimbre cableado",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un timbre antiguo de dos hilos junto a la puerta y quieres olvidarte para siempre de cargar baterías —o necesitas grabación continua 24/7—, sustituir el pulsador por un videotimbre cableado es una solución definitiva. Te explicamos paso a paso cómo aprovechar el cableado existente en <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>."
+      ]
+    },
+    {
+      "id": "impacto-frio-y-degradacion-bateria",
+      "heading": "Degradación de la batería tras 2 años de recargas",
+      "level": 2,
+      "paragraphs": [
+        "Como la pantalla interior y la batería de la mirilla quedan dentro de casa a temperatura ambiente estable (18–24 °C), no sufren el desgaste extremo de las cámaras solares de exterior bajo cero o al sol de verano. Una buena batería de mirilla conserva más del 80 % de su capacidad tras 300 ciclos de carga, equivalente a entre 4 y 6 años de uso normal.",
+        "Para alargar aún más esa vida útil, evita dejar la batería descargada al 0 % durante semanas si te vas de vacaciones largas y procura cargarla cuando baje al 15–20 %. Algunos modelos permiten además comprar una segunda batería intercambiable para cambiarla en diez segundos sin dejar la puerta sin vigilancia mientras cargas la otra en cualquier enchufe del salón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dejar conectada la mirilla digital siempre a un enchufe o powerbank?",
+      "answer": "Algunas mirillas permiten dejar un cable USB-C largo hasta un enchufe cercano, aunque estéticamente queda un cable colgando por la hoja de la puerta que puede dañarse al abrir y cerrar. Es más seguro cargarla cada pocas semanas desmontando la pantalla."
+    },
+    {
+      "question": "¿Se pierden los vídeos de la microSD si se agota la batería del todo?",
+      "answer": "No. Las grabaciones ya guardadas en la tarjeta microSD permanecen intactas aunque la batería llegue al 0 %. Simplemente dejará de grabar nuevos eventos hasta que la vuelvas a cargar."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse por completo una mirilla digital Wi-Fi?",
+      "answer": "Con una batería habitual de 4.600 a 5.000 mAh y un cargador USB estándar de 5V/2A, una carga completa del 0 % al 100 % tarda entre 3,5 y 5 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

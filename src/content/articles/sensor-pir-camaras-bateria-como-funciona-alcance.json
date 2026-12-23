@@ -1,0 +1,142 @@
+{
+  "id": 44,
+  "slug": "sensor-pir-camaras-bateria-como-funciona-alcance",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cómo Funciona el Sensor PIR en Cámaras a Batería (y Por Qué Falla)",
+  "metaDescription": "Por qué las cámaras sin cables no detectan a través de cristales y cómo colocar la cámara en ángulo perpendicular al paso para acelerar el disparo.",
+  "primaryKeyword": "sensor pir camara bateria como funciona alcance",
+  "secondaryKeywords": [
+    "sensor pir camara bateria como funciona alcance guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "PIR Pasivo 100°–120° · 7–10 m",
+    "storageSpec": "Disparo por evento · 0,5–1,5 s",
+    "connectivitySpec": "Sin cables · Batería / Solar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sensor PIR (infrarrojo pasivo) de una cámara a batería funciona midiendo cambios bruscos de radiación térmica infrarroja frente al fondo para despertar la cámara en menos de un segundo sin gastar energía. Falla cuando se coloca detrás de un cristal —porque el vidrio bloquea el infrarrojo lejano—, cuando la persona camina de frente hacia la lente o cuando supera los 8–10 metros efectivos.",
+  "sections": [
+    {
+      "id": "diferencia-deteccion-pir-vs-analisis-pixel",
+      "heading": "PIR térmico frente a detección por píxeles: por qué las baterías lo necesitan",
+      "level": 2,
+      "paragraphs": [
+        "Una cámara enchufada a la corriente analiza continuamente cada fotograma de vídeo buscando cambios entre píxeles o siluetas mediante inteligencia artificial. Si una cámara a batería mantuviera encendido su sensor de imagen y su procesador las 24 horas para detectar movimiento por píxeles, agotaría la pila en menos de 48 horas. Por eso todas las cámaras inalámbricas y solares duermen en estado de reposo profundo consumiendo apenas unos microamperios, y confían el despertar al sensor PIR.",
+        "La pequeña ventana blanca translúcida (lente de Fresnel) situada bajo el objetivo no emite ninguna luz: es un sensor infrarrojo pasivo que divide el campo de visión en zonas térmicas alternas. Cuando un cuerpo caliente (persona, perro o motor de coche) cruza de una zona a otra, genera una diferencia rápida de temperatura respecto al entorno que despierta al procesador principal para empezar a grabar en microSD y enviar la alerta. Puedes ver cómo afecta la frecuencia de estos disparos al consumo en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>."
+      ],
+      "bullets": [
+        "<strong>Alcance real de 7 a 10 metros:</strong> más allá de esa distancia, la variación térmica de una persona resulta demasiado pequeña para disparar el PIR.",
+        "<strong>Tiempo de despertar (wake-up):</strong> tarda entre 0,4 y 1,5 segundos desde que cruzas el haz hasta que graba el primer fotograma."
+      ]
+    },
+    {
+      "id": "por-que-no-detecta-detras-de-cristales",
+      "heading": "Por qué el sensor PIR queda ciego detrás de un cristal o ventana",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar una cámara a batería para vigilar la calle o el coche aparcado es colocarla en el alféizar interior mirando a través del cristal de la ventana. Al probarla, el usuario comprueba sorprendido que pueden pasar diez personas por delante sin que la cámara grabe un solo clip.",
+        "La explicación es puramente física: el vidrio común es transparente a la luz visible que capta el objetivo de vídeo, pero completamente opaco a la radiación infrarroja de onda larga (8 a 14 micrómetros) que emite el cuerpo humano y que necesita leer el sensor PIR. Para el sensor térmico, una ventana cerrada es exactamente igual que un muro de ladrillo. Si necesitas vigilar desde el interior hacia fuera tras un cristal, debes usar una cámara enchufada con detección por imagen (píxeles/IA) y con los infrarrojos apagados."
+      ]
+    },
+    {
+      "id": "regla-angulo-perpendicular-para-acelerar-disparo",
+      "heading": "La regla del ángulo perpendicular: cómo evitar grabar solo espaldas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso instalada en el exterior, mucha gente se queja de que su cámara solar empieza a grabar tarde, cuando el repartidor ya se ha dado la vuelta. Esto ocurre porque el sensor PIR detecta mucho peor a alguien que avanza en línea recta hacia la lente que a alguien que cruza lateralmente.",
+        "Como la lente de Fresnel divide el espacio en abanicos laterales, caminar perpendicularmente al campo de visión hace que la persona salte rápidamente de una zona térmica a la siguiente, disparando el sensor al instante. Si en cambio camina de frente hacia la cámara, permanece dentro del mismo sector térmico durante varios metros antes de provocar un cambio suficiente. Colocar la cámara en una esquina a unos 2,4–2,7 metros de altura, ligeramente inclinada en diagonal respecto al pasillo o entrada, reduce drásticamente las grabaciones tardías."
+      ],
+      "table": {
+        "caption": "Guía de instalación óptima del sensor PIR en cámaras sin cables",
+        "headers": [
+          "Parámetro de montaje",
+          "Configuración recomendada",
+          "Configuración a evitar",
+          "Impacto en la grabación"
+        ],
+        "rows": [
+          [
+            "Ángulo respecto al paso",
+            "Diagonal o perpendicular (45°–90°)",
+            "De frente en línea recta (0°)",
+            "Disparo 2–3 metros antes"
+          ],
+          [
+            "Altura de instalación",
+            "2,3 a 2,8 metros",
+            "Más de 3,5 metros",
+            "Mejor cobertura entre 2 y 9 m"
+          ],
+          [
+            "Barreras intermedias",
+            "Aire libre directo",
+            "Detrás de cristal o mosquitera densa",
+            "Evita ceguera total del PIR"
+          ],
+          [
+            "Temperatura ambiental",
+            "Diferencia clara cuerpo vs aire",
+            "Paredes al sol a >35 °C",
+            "Mantiene alcance de 8–10 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "falsas-alarmas-calor-verano-soluciones",
+      "heading": "Falsas alarmas por calor, plantas al sol y cómo filtrarlas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el PIR ignora sombras simples o el movimiento de una cortina interior, sí puede dispararse en verano cuando una ráfaga de viento agita ramas calientes iluminadas por el sol, o cuando el tubo de escape de un coche o la salida de un aire acondicionado expulsan aire caliente frente a la lente. También ocurre el efecto inverso en días de calor extremo por encima de 36 °C: al igualarse la temperatura del aire con la del cuerpo humano (~37 °C), el sensor pierde sensibilidad.",
+        "Para equilibrar batería y precisión, las cámaras modernas incluidas en <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras 4G con tarjeta SIM</a> combinan dos fases: primero el PIR despierta la cámara y, acto seguido, un algoritmo de IA analiza los primeros fotogramas para decidir si envía notificación o descarta el evento si solo era una planta."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara solar gasta demasiada batería en verano por falsas alarmas térmicas, baja la sensibilidad del PIR al 50–60 % y activa la detección solo para personas en la app. Además, puedes estimar cuánto durará tu tarjeta microSD con clips cortos en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      }
+    },
+    {
+      "id": "radares-pregrabacion-camaras-bateria",
+      "heading": "Sensores combinados PIR + Radar y pre-grabación en batería",
+      "level": 2,
+      "paragraphs": [
+        "Para superar la limitación histórica del segundo de retardo al despertar, algunas marcas de gama alta incorporan hoy dos mejoras. La primera es combinar el PIR con un micro-radar de baja potencia (presente en ciertos modelos premium) que confirma distancia y velocidad antes de activar el vídeo. La segunda es la pre-grabación (Pre-Roll) en búfer continuo a baja tasa de fotogramas, aunque esta función consume bastante más energía y exige paneles solares generosos bien orientados, como explicamos en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de tu cámara en invierno</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cámara a batería no graba nada si la pongo mirando por la ventana?",
+      "answer": "Porque el sensor PIR que despierta la cámara detecta radiación infrarroja térmica, y el cristal de la ventana bloquea por completo ese tipo de infrarrojos. Aunque la lente vea perfectamente la calle, el PIR no detecta ningún movimiento y la cámara nunca se activa."
+    },
+    {
+      "question": "¿Cuál es la distancia máxima real a la que detecta un sensor PIR?",
+      "answer": "En la mayoría de cámaras domésticas sin cables (Eufy, Reolink, Tapo, Ring), el alcance fiable del PIR se sitúa entre 7 y 10 metros en condiciones normales. En verano con más de 35 °C de temperatura ambiente puede reducirse a 5–6 metros."
+    },
+    {
+      "question": "¿Los perros y gatos pequeños disparan el sensor PIR?",
+      "answer": "Sí, cualquier animal de sangre caliente que cruce el haz térmico a menos de 6–7 metros puede despertar el sensor PIR. Para evitar notificaciones molestas, activa en la app el filtro de IA para humanos o sube ligeramente la inclinación de la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "id": 283,
+  "slug": "camaras-xiaomi-vigilancia-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "camaras-interior",
+  "title": "Cámaras Xiaomi Mi Home: Comparativa de Modelos y Cuál Elegir",
+  "metaDescription": "Analizamos todo el catálogo de cámaras inteligentes Xiaomi (C300, C400, C500 Pro, C700 y exteriores AW300/CW400): resolución, H.265 y grabación en NAS.",
+  "primaryKeyword": "camaras xiaomi vigilancia comparativa modelos",
+  "secondaryKeywords": [
+    "camaras xiaomi vigilancia comparativa modelos amazon",
+    "camaras xiaomi vigilancia comparativa modelos espana",
+    "xiaomi smart camera c300 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Smart Camera C300",
+    "Xiaomi Smart Camera C400",
+    "Xiaomi Smart Camera C500 Pro",
+    "Xiaomi Smart Camera C700",
+    "Xiaomi CW400"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K (3MP) a 4K (8MP) · Códec H.265 eficiente",
+    "storageSpec": "microSD hasta 256 GB + Respaldo NAS SMB",
+    "connectivitySpec": "App Xiaomi Home · Wi-Fi 2.4/5 GHz (C400+)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1816,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo Xiaomi Mi Home, la Xiaomi Smart Camera C400 (2.5K 4MP y Wi-Fi 5 GHz) es la mejor compra calidad-precio para interiores, mientras que la Xiaomi C500 Pro añade obturador físico de privacidad y mayor calidad en baja luz. Si buscas nitidez 4K real para salones amplios destaca la Xiaomi C700, y para exteriores sin cableado Ethernet la Xiaomi Outdoor Camera CW400 ofrece 2.5K motorizada IP66.",
+  "comparisonTable": {
+    "caption": "Comparativa del catálogo actual de cámaras Xiaomi Smart Camera",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Wi-Fi / Privacidad",
+      "Almacenamiento",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Xiaomi Smart Camera C300",
+        "2K (3MP · 2304x1296)",
+        "2.4 GHz · Sin tapa física",
+        "microSD hasta 256 GB + NAS",
+        "Presupuesto económico en interior"
+      ],
+      [
+        "Xiaomi Smart Camera C400",
+        "2.5K (4MP · 2560x1440)",
+        "2.4 y 5 GHz · Sin tapa física",
+        "microSD hasta 256 GB + NAS",
+        "Mejor calidad-precio interior"
+      ],
+      [
+        "Xiaomi Smart Camera C500 Pro",
+        "3K (5MP · 2960x1666)",
+        "2.4 y 5 GHz · Tapa física lente",
+        "microSD hasta 256 GB + NAS",
+        "Privacidad física y baja luz HDR"
+      ],
+      [
+        "Xiaomi Smart Camera C700",
+        "4K (8MP · 3840x2160)",
+        "Wi-Fi 6 · Tapa física lente",
+        "microSD hasta 256 GB + NAS",
+        "Máximo detalle 4K en interiores"
+      ],
+      [
+        "Xiaomi Outdoor CW400",
+        "2.5K (4MP) Exterior IP66",
+        "2.4 GHz · Doble antena",
+        "microSD hasta 256 GB + Nube",
+        "Jardines y fachadas motorizadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Smart Camera C400",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Salones, recibidores y habitaciones con Wi-Fi moderno de doble banda",
+      "resolutionSpec": "2.5K 4MP (2560x1440) · Giro 360° / 106° · IR 940 nm invisible",
+      "storageSpec": "microSD hasta 256 GB + Copia automática en NAS (SMB)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz y 5 GHz · Alimentación USB 5V/2A",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "Sensor 4MP (2.5K) con códec H.265 para ahorrar la mitad de espacio",
+        "Infrarrojos de 940 nm completamente invisibles (no brillan en rojo de noche)",
+        "Wi-Fi de doble banda 2,4 y 5 GHz para evitar saturación en pisos",
+        "Copia de seguridad directa hacia un NAS doméstico (Synology/QNAP)"
+      ],
+      "pros": [
+        "LEDs nocturnos de 940 nm totalmente discretos, ideales para dormitorios o bebés",
+        "El códec H.265 permite guardar casi el doble de días que cámaras H.264 rivales",
+        "Soporte nativo para volcar grabaciones a un servidor NAS por red local"
+      ],
+      "cons": [
+        "No incluye tapa física motorizada para cubrir la lente",
+        "No trae adaptador de enchufe USB en muchas cajas recientes (solo cable)"
+      ],
+      "analysis": "La Xiaomi Smart Camera C400 es el punto de equilibrio perfecto dentro de la gama Xiaomi Mi Home. Frente a la veterana C300, sube la resolución a 2.5K (4 megapíxeles), incorpora Wi-Fi de 5 GHz para evitar cortes en edificios con muchas redes de vecinos y mejora notablemente la nitidez del audio bidireccional. Su gran baza frente a competidoras económicas como TP-Link Tapo es doble: utiliza compresión H.265 por defecto (reduciendo el peso diario en 2.5K a apenas 6–8 GB continuos, lo que da unos 16 días en 128 GB) y permite enviar copias automáticas a un NAS de red local sin cuotas mensuales.",
+      "queryES": "Xiaomi Smart Camera C400 amazon",
+      "queryUS": "Xiaomi Smart Camera C400 2.5K"
+    },
+    {
+      "name": "Xiaomi Smart Camera C500 Pro",
+      "badge": "🔒 Mejor Privacidad y 3K",
+      "bestFor": "Usuarios que exigen obturador físico de lente y mejor rango dinámico HDR",
+      "resolutionSpec": "3K 5MP (2960x1666) · Giro 360° · IR 940 nm",
+      "storageSpec": "microSD hasta 256 GB + NAS",
+      "connectivitySpec": "Wi-Fi 2.4/5 GHz · Bluetooth para emparejamiento rápido",
+      "priceRange": "55–68 € / $",
+      "keySpecs": [
+        "Escudo físico motorizado que oculta la lente hacia arriba cuando estás en casa",
+        "Sensor 3K de 5 megapíxeles con modo HDR para contraluces en ventanas",
+        "Chip de seguridad MJA1 integrado para cifrar comunicaciones",
+        "Detección local de mascotas, bebés llorando y silueta humana"
+      ],
+      "pros": [
+        "Tranquilidad total al ver físicamente la lente tapada dentro de la carcasa",
+        "Excelente manejo de ventanas muy iluminadas gracias al HDR",
+        "Incluye detección gratuita de llanto de bebé y mascotas"
+      ],
+      "cons": [
+        "Un poco más cara que la C400",
+        "No soporta RTSP/ONVIF abierto para grabadores NVR de terceros"
+      ],
+      "analysis": "La Xiaomi C500 Pro introduce dos mejoras que marcan la diferencia en viviendas habitadas: un obturador físico que esconde la lente cuando activas el modo privacidad desde el móvil y un sensor 3K (5MP) con HDR real que evita que las personas salgan oscuras cuando tienen una ventana soleada detrás. Mantiene el infrarrojo invisible de 940 nm y el respaldo a NAS, siendo la opción ideal para salones y habitaciones principales.",
+      "queryES": "Xiaomi Smart Camera C500 Pro amazon",
+      "queryUS": "Xiaomi Smart Camera C500 Pro"
+    },
+    {
+      "name": "Xiaomi Smart Camera C700",
+      "badge": "🎥 Máxima Nitidez 4K",
+      "bestFor": "Salones grandes o comercios que buscan resolución 4K UHD y Wi-Fi 6",
+      "resolutionSpec": "4K 8MP (3840x2160) · Giro 360° · IR 940 nm",
+      "storageSpec": "microSD hasta 256 GB + NAS",
+      "connectivitySpec": "Wi-Fi 6 (2.4/5 GHz) · Alimentación USB-C",
+      "priceRange": "75–92 € / $",
+      "keySpecs": [
+        "Resolución real 4K de 8 megapíxeles con gran detalle al hacer zoom",
+        "Conectividad Wi-Fi 6 para transmitir flujos 4K sin latencia",
+        "Tapa física de privacidad integrada",
+        "Visión nocturna invisible hasta 10 metros"
+      ],
+      "pros": [
+        "Nitidez sobresaliente para leer detalles pequeños en habitaciones amplias",
+        "Wi-Fi 6 y USB-C moderno",
+        "Mantiene la discreción del infrarrojo 940 nm"
+      ],
+      "cons": [
+        "En 4K continuo 24/7 llena una tarjeta de 128 GB en unos 5–7 días",
+        "Precio cercano a cámaras PoE exteriores"
+      ],
+      "analysis": "La Xiaomi C700 lleva el 4K real a las cámaras motorizadas de interior. Es especialmente recomendable si colocas la cámara en una esquina alta de un salón grande o tienda y necesitas hacer zoom digital sobre cajas registradoras o accesos lejanos. Recuerda acompañarla de una microSD High Endurance de 256 GB para tener al menos dos semanas de grabación continua en 4K H.265.",
+      "queryES": "Xiaomi Smart Camera C700 amazon",
+      "queryUS": "Xiaomi Smart Camera C700 4K"
+    },
+    {
+      "name": "Xiaomi Smart Camera C300",
+      "badge": "💸 Económica de Entrada",
+      "bestFor": "Presupuestos ajustados o habitaciones secundarias",
+      "resolutionSpec": "2K 3MP (2304x1296) · Giro 360° · IR 940 nm",
+      "storageSpec": "microSD hasta 256 GB + NAS",
+      "connectivitySpec": "Wi-Fi 2.4 GHz",
+      "priceRange": "30–38 € / $",
+      "keySpecs": [
+        "Resolución 2K (3MP) con códec H.265",
+        "Detección de personas por IA en local",
+        "Visión nocturna invisible 940 nm",
+        "Precio muy económico en ofertas"
+      ],
+      "pros": [
+        "Muy barata y fiable para uso básico",
+        "Compatible con copia en NAS SMB igual que sus hermanas mayores",
+        "No deslumbra de noche"
+      ],
+      "cons": [
+        "Solo funciona en Wi-Fi de 2,4 GHz",
+        "Puerto micro-USB antiguo en lugar de USB-C"
+      ],
+      "analysis": "La Xiaomi C300 sigue vendiéndose muy bien por debajo de los 35 euros. Cumple sobradamente en pasillos o cuartos secundarios donde la señal 2,4 GHz es estable, aunque por apenas 10 euros más la C400 ofrece mejor sensor y Wi-Fi 5 GHz.",
+      "queryES": "Xiaomi Smart Camera C300 amazon",
+      "queryUS": "Xiaomi Smart Camera C300"
+    },
+    {
+      "name": "Xiaomi Outdoor Camera CW400",
+      "badge": "🌦️ Exterior Motorizada 2.5K",
+      "bestFor": "Jardines y patios que quieren mantenerse dentro de la app Xiaomi Home",
+      "resolutionSpec": "2.5K 4MP · Giro 360° / 160° · IP66",
+      "storageSpec": "microSD hasta 256 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz con doble antena externa · Cable 12V",
+      "priceRange": "60–75 € / $",
+      "keySpecs": [
+        "Certificación IP66 resistente a lluvia y polvo",
+        "Doble antena externa de alta ganancia para atravesar paredes",
+        "Visión nocturna a color con focos LED y sirena disuasoria",
+        "Cable de alimentación de 3 metros incluido"
+      ],
+      "pros": [
+        "Misma app Xiaomi Home para unificar interior y exterior",
+        "Buena cobertura Wi-Fi gracias a sus dos antenas exteriores",
+        "Precio competitivo para ser motorizada IP66"
+      ],
+      "cons": [
+        "No tiene puerto Ethernet ni PoE",
+        "Requiere enchufe cercano protegido de la lluvia"
+      ],
+      "analysis": "Si ya tienes todo tu hogar domótico en Xiaomi Home y quieres añadir una cámara exterior motorizada, la CW400 ofrece 2.5K reales, sellado IP66 y doble antena Wi-Fi para jardines cercanos a la fachada. Graba 24/7 en microSD de hasta 256 GB sin cuotas.",
+      "queryES": "Xiaomi Outdoor Camera CW400 amazon",
+      "queryUS": "Xiaomi CW400 Outdoor Camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "h265-y-respaldo-nas-xiaomi",
+      "heading": "La gran ventaja oculta de Xiaomi: códec H.265 y copia automática en NAS",
+      "level": 2,
+      "paragraphs": [
+        "Frente a rivales directos de precio similar que siguen grabando en H.264, todas las cámaras interiores Xiaomi modernas (C300, C400, C500 Pro y C700) utilizan compresión H.265 de serie. En la práctica, esto reduce a la mitad el peso de cada hora de vídeo sin perder nitidez, permitiendo que una tarjeta microSD de 128 GB retenga casi el doble de días continuos.",
+        "Además, las cámaras interiores Xiaomi incluyen en Ajustes > Almacenamiento la función 'Almacenamiento en red NAS': una vez insertada una microSD, la cámara puede volcar copias automáticas cada hora o cada día hacia cualquier carpeta compartida SMB de un NAS Synology, QNAP o router con disco USB. Eso sí, no uses Xiaomi detrás de cristales con los infrarrojos encendidos; revisa cómo evitar reflejos en <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámaras detrás de un cristal por la noche</a>."
+      ],
+      "bullets": [
+        "<strong>Infrarrojos 940 nm:</strong> toda la gama interior Xiaomi usa LEDs de 940 nm totalmente invisibles al ojo humano, perfectos para dormitorios infantiles.",
+        "<strong>Sin ONVIF/RTSP:</strong> las cámaras Xiaomi no se pueden añadir a grabadores NVR estándar de otras marcas."
+      ]
+    },
+    {
+      "id": "dias-grabacion-xiaomi-c300-c400-c700",
+      "heading": "Cuántos días graban las cámaras Xiaomi en 64 GB, 128 GB y 256 GB",
+      "level": 2,
+      "paragraphs": [
+        "Con el códec H.265 de Xiaomi, una C300 (2K) o C400 (2.5K) en grabación continua 24/7 consume entre 5 GB y 8 GB diarios según el movimiento de la escena. En el caso de la C700 en 4K real, el consumo sube a unos 16–22 GB al día. Si configuras la grabación únicamente cuando detecta movimiento, cualquier tarjeta de 64 GB supera varios meses.",
+        "Puedes calcular el consumo exacto para tu instalación en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o comparar estas opciones con otras marcas en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a>."
+      ],
+      "table": {
+        "caption": "Días reales de grabación continua 24/7 en cámaras Xiaomi (H.265)",
+        "headers": [
+          "Capacidad microSD",
+          "Xiaomi C300 / C400 (2K–2.5K)",
+          "Xiaomi C500 Pro (3K)",
+          "Xiaomi C700 (4K)"
+        ],
+        "rows": [
+          [
+            "64 GB (~58 GB útiles)",
+            "~7 – 9 días",
+            "~5 – 6 días",
+            "~2,5 – 3 días"
+          ],
+          [
+            "128 GB (~117 GB útiles)",
+            "~15 – 19 días",
+            "~10 – 12 días",
+            "~5 – 6,5 días"
+          ],
+          [
+            "256 GB (~235 GB útiles)",
+            "~30 – 38 días",
+            "~20 – 25 días",
+            "~10 – 13 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "uso-vigilabebes-ubicacion-xiaomi",
+      "heading": "Cámaras Xiaomi como vigilabebés y ubicación sin puntos ciegos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la C400 como la C500 Pro integran detección gratuita de llanto de bebé y seguimiento de mascotas, convirtiéndose en alternativas muy populares frente a los monitores dedicados. Puedes conocer sus pros y contras frente a otros modelos en <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>.",
+        "Para cubrir toda una estancia sin ángulos muertos, colócalas invertidas en el techo o en una estantería alta de esquina (todas incluyen la base giratoria y opción de rotar la imagen 180° en la app). Tienes la guía de ángulos en <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Todas las cámaras Xiaomi admiten un máximo de 256 GB en tarjeta microSD (no insertes tarjetas de 512 GB porque darán error de formato). Usa tarjetas High Endurance de 128 GB o 256 GB para evitar fallos tras meses de grabación 24/7."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cámara Xiaomi comprar según tu habitación y presupuesto",
+    "paragraphs": [
+      "Para el 80 % de los hogares, la Xiaomi Smart Camera C400 es la compra más redonda: por unos 45 euros te llevas resolución 2.5K nítida, Wi-Fi de doble banda 5 GHz (clave en pisos con mucha saturación de señal), infrarrojos invisibles de 940 nm y respaldo automático a NAS sin pagar suscripciones.",
+      "Da el salto a la Xiaomi C500 Pro si la cámara va a estar en el salón o dormitorio principal y quieres ver la lente tapada físicamente cuando estás en casa, o sube a la Xiaomi C700 4K si necesitas hacer zoom digital en estancias muy grandes. Recuerda que muchos modelos recientes de Xiaomi ya no incluyen el cabezal de enchufe USB en la caja (solo el cable), por lo que te hará falta un cargador de 5V/2A."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cámaras Xiaomi Mi Home obligan a pagar suscripción en la nube?",
+      "answer": "No. Todas permiten grabar de forma gratuita en una tarjeta microSD de hasta 256 GB (y las de interior también hacen copia automática hacia un NAS en tu red local)."
+    },
+    {
+      "question": "¿Puedo conectar una cámara Xiaomi C300 o C400 a un grabador NVR por ONVIF?",
+      "answer": "No. Xiaomi utiliza un protocolo propietario dentro de la app Mi Home y no ofrece soporte oficial ONVIF ni RTSP abierto para grabadores NVR de terceros."
+    },
+    {
+      "question": "¿Brillan en rojo las luces nocturnas de las cámaras interiores Xiaomi?",
+      "answer": "No. Los modelos C300, C400, C500 Pro y C700 utilizan LEDs infrarrojos de 940 nm totalmente invisibles a simple vista, por lo que no molestan en dormitorios a oscuras."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

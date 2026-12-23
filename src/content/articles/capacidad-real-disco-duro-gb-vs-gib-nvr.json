@@ -1,0 +1,155 @@
+{
+  "id": 118,
+  "slug": "capacidad-real-disco-duro-gb-vs-gib-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Por Qué un Disco Duro de 4 TB Solo Muestra 3,63 TB Útiles en tu NVR",
+  "metaDescription": "Conversión decimal (TB) frente a binaria (TiB) más espacio reservado por el sistema de archivos del grabador: cómo afecta a tus días de grabación.",
+  "primaryKeyword": "por que disco duro 4tb muestra 3.6tb en nvr",
+  "secondaryKeywords": [
+    "por que disco duro 4tb muestra 3.6tb en nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Decimal (TB = 10¹²) vs Binario (TiB = 2⁴⁰)",
+    "storageSpec": "Diferencia real ~7,3 % + Reserva sistema",
+    "connectivitySpec": "NVR / DVR · WD Purple / SkyHawk"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un disco duro vendido como 4 TB muestra unos 3,63 TB (en realidad TiB) en tu grabador NVR porque los fabricantes miden la capacidad en base decimal (1 TB = 1.000.000.000.000 bytes), mientras que los sistemas operativos y NVRs calculan en base binaria (1 TiB = 1.099.511.627.776 bytes). A esa diferencia matemática del 7,3 % se suma un pequeño porcentaje reservado para las tablas de índice de vídeo del grabador.",
+  "sections": [
+    {
+      "id": "diferencia-decimal-tb-frente-binario-tib",
+      "heading": "La diferencia entre Terabytes decimales (TB) y Tebibytes binarios (TiB)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un disco duro de videovigilancia de 4 TB (como un WD Purple o un Seagate SkyHawk), lo instalas en tu NVR y entras en el menú de almacenamiento, es muy común pensar que te han estafado o que el disco tiene sectores dañados al leer «Capacidad total: 3,63 TB» o «3725 GB». Sin embargo, no falta ni un solo byte físico en los platos magnéticos.",
+        "El desajuste proviene de dos formas distintas de contar la misma cantidad de bytes. Los fabricantes de almacenamiento siguen el Sistema Internacional decimal (potencias de 10): para ellos, un kilobyte son 1.000 bytes y un terabyte son exactamente 1.000.000.000.000 bytes (10¹²). Por el contrario, los sistemas operativos embebidos de los grabadores NVR, DVR, Windows y Linux cuentan en sistema binario (potencias de 2): 1 KiB son 1.024 bytes, y 1 TiB son 1.024⁴ = 1.099.511.627.776 bytes. Si divides 4.000.000.000.000 entre 1.099.511.627.776, el resultado exacto es <strong>3,6379 TiB</strong>, aunque el menú del NVR siga poniendo «TB» por costumbre."
+      ],
+      "bullets": [
+        "<strong>No es un fallo de fábrica:</strong> ocurre exactamente igual en discos de 1 TB, 2 TB, 4 TB, 8 TB, 16 TB y también en tarjetas microSD.",
+        "<strong>Escala creciente:</strong> a mayor capacidad del disco, mayor parece la pérdida en cifras absolutas: en 1 TB pierdes 69 GB visuales, pero en 10 TB ves 9,09 TB útiles."
+      ]
+    },
+    {
+      "id": "tabla-capacidad-real-discos-1tb-a-10tb",
+      "heading": "Tabla de capacidad real útil en NVR para discos de 1 TB a 10 TB",
+      "level": 2,
+      "paragraphs": [
+        "Además de la conversión decimal-binaria (~7,3 % en terabytes), al inicializar el disco desde el menú del NVR el firmware formatea la unidad creando particiones ocultas de sistema, registros de eventos de alarma y tablas de índice de grabación cíclica. Ese formato suele consumir entre un 1 % y un 3 % adicional según la marca del grabador (Hikvision, Dahua, Reolink o Uniview).",
+        "En la siguiente tabla puedes consultar la capacidad real aproximada que verás en pantalla y que quedará disponible para tus vídeos:"
+      ],
+      "table": {
+        "caption": "Capacidad anunciada en etiqueta vs capacidad útil real en grabadores NVR/DVR",
+        "headers": [
+          "Capacidad comercial (etiqueta)",
+          "Capacidad binaria exacta (TiB)",
+          "Espacio útil aproximado tras formato NVR",
+          "Diferencia total aparente"
+        ],
+        "rows": [
+          [
+            "1 TB",
+            "0,91 TiB (931 GiB)",
+            "890 – 915 GiB",
+            "~8,5 – 11 % menos"
+          ],
+          [
+            "2 TB",
+            "1,82 TiB (1.862 GiB)",
+            "1,78 – 1,80 TiB",
+            "~10 – 11 % menos"
+          ],
+          [
+            "4 TB",
+            "3,64 TiB (3.725 GiB)",
+            "3,55 – 3,63 TiB",
+            "~9 – 11 % menos"
+          ],
+          [
+            "6 TB",
+            "5,46 TiB (5.587 GiB)",
+            "5,35 – 5,45 TiB",
+            "~9 – 11 % menos"
+          ],
+          [
+            "8 TB",
+            "7,28 TiB (7.450 GiB)",
+            "7,10 – 7,25 TiB",
+            "~9 – 11 % menos"
+          ],
+          [
+            "10 TB",
+            "9,09 TiB (9.313 GiB)",
+            "8,90 – 9,05 TiB",
+            "~9,5 – 11 % menos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-afecta-a-tus-dias-de-grabacion",
+      "heading": "Cómo afecta este 9–10 % menos a tus días reales de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Si calculaste sobre el papel que cuatro cámaras 2K grabando a 2 Mbps consumían 86 GB diarios y dividiste 4.000 GB entre 86 esperando 46,5 días de historial, la realidad tras la conversión binaria y la reserva del sistema de archivos (unos 3.630 GiB disponibles) te dará alrededor de <strong>42 días reales</strong>, es decir, cuatro días menos de lo previsto.",
+        "En instalaciones domésticas ese margen de tres o cuatro días suele ser asumible, pero en comercios o comunidades obligadas por ley o seguro a conservar un mínimo estricto de 30 días de grabación continua, olvidarse de este 10 % puede hacer que te quedes en 27 o 28 días. Por eso en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a> y en la guía sobre <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a> aplicamos siempre márgenes realistas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cálculo teórico para cumplir 30 días de retención te da justo 3,8 TB necesarios, no compres un disco de 4 TB porque con sus 3,55–3,63 TiB reales te quedarás corto por dos días. Da el salto directo a un disco de 6 TB."
+      }
+    },
+    {
+      "id": "reserva-archivos-y-tecnologia-cmr-vs-smr",
+      "heading": "Por qué el NVR reserva bloques y el papel de la tecnología CMR",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un pendrive donde copias archivos sueltos, un grabador NVR preasigna bloques continuos de gran tamaño (a menudo de 256 MB o 1 GB cada uno) en cuanto formateas el disco. Este método evita que el disco se fragmente tras meses de sobrescritura en bucle y garantiza que las cabezas lectoras escriban de forma secuencial y fluida.",
+        "Para que esa escritura continua no pierda rendimiento cuando el disco está lleno y empieza a sobrescribir los días antiguos, es vital que el disco utilice grabación magnética convencional (CMR) y no SMR. Puedes profundizar en cómo influye esto en nuestra comparativa de <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros de videovigilancia</a>, o revisar qué modelos concretos ofrecen mejor fiabilidad en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para NVR y DVR</a> y en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ]
+    },
+    {
+      "id": "cuando-si-hay-un-problema-real-de-capacidad",
+      "heading": "Cuándo sí debes preocuparte por una capacidad inferior a la normal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ver 3,63 TB en un disco de 4 TB es completamente normal, hay un caso en el que la cifra reducida sí delata un problema de compatibilidad: cuando un NVR antiguo muestra exactamente <strong>2,00 TB (o 2.048 GB)</strong> en un disco de 4 TB, 6 TB u 8 TB.",
+        "Eso ocurre porque el firmware del grabador antiguo utiliza tablas de partición MBR en lugar de GPT (o un controlador SATA de 32 bits), lo que le impide direccionar más de 2,19 TB. En ese caso, actualizar el firmware del NVR suele desbloquear la capacidad completa; si el fabricante ya no da soporte, el disco quedará limitado a 2 TB útiles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me han vendido un disco usado o defectuoso si mi NVR marca 3,63 TB en un disco de 4 TB?",
+      "answer": "No. Es la conversión matemática exacta de 4 terabytes decimales (4 × 10¹² bytes) a tebibytes binarios (3,6379 TiB). Todos los discos duros de 4 TB nuevos del mercado —sean WD Purple, Seagate SkyHawk o Toshiba S300— muestran esa misma cifra al formatearlos."
+    },
+    {
+      "question": "¿Cuánto espacio real tiene un disco duro de 2 TB y uno de 8 TB en un NVR?",
+      "answer": "Un disco de 2 TB ofrece alrededor de 1,80 TB útiles (1.820–1.860 GiB), mientras que un disco de 8 TB ofrece aproximadamente entre 7,15 y 7,27 TB útiles tras el formato y la reserva de índices del grabador."
+    },
+    {
+      "question": "¿Por qué mi NVR dice que el disco está al 100 % ocupado el mismo día que lo instalé?",
+      "answer": "Algunos grabadores (como ciertos modelos Hikvision o Dahua) preasignan todo el espacio libre en archivos contenedores vacíos justo al formatear para evitar fragmentación futura. Eso es normal: el espacio está reservado para vídeo y el historial de días irá avanzando correctamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

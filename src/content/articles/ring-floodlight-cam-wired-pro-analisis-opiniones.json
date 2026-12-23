@@ -1,0 +1,246 @@
+{
+  "id": 179,
+  "slug": "ring-floodlight-cam-wired-pro-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Ring Floodlight Cam Wired Pro: Análisis Radar 3D y Focos",
+  "metaDescription": "Análisis honesto de la Ring Floodlight Cam Wired Pro: detección por radar 3D, vista aérea, focos de 2000 lúmenes y coste real del plan Ring Home.",
+  "primaryKeyword": "ring floodlight cam wired pro analisis opiniones",
+  "secondaryKeywords": [
+    "ring floodlight cam wired pro analisis opiniones amazon",
+    "ring floodlight cam wired pro analisis opiniones espana",
+    "ring floodlight cam wired pro opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Ring Floodlight Cam Wired Pro",
+    "Eufy Floodlight Cam E340",
+    "Reolink Duo Floodlight WiFi"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p HDR · Radar 3D · 2000 lm",
+    "storageSpec": "Solo Nube (Requiere Ring Home)",
+    "connectivitySpec": "Wi-Fi Dual Band · 220V Cableado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1625,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Ring Floodlight Cam Wired Pro ofrece la detección de movimiento más precisa de su categoría gracias a su radar 3D con vista aérea (Bird's Eye View), focos LED de 2000 lúmenes, sirena de 110 dB e integración nativa con Alexa. Sin embargo, tiene un inconveniente decisivo: no admite tarjeta microSD ni grabación local, obligando a pagar la suscripción mensual Ring Home para guardar vídeos; si buscas cero cuotas, la Eufy Floodlight E340 es mejor compra.",
+  "comparisonTable": {
+    "caption": "Ring Floodlight Cam Wired Pro frente a sus rivales sin cuotas",
+    "headers": [
+      "Modelo",
+      "Resolución y Foco",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ring Floodlight Cam Wired Pro",
+        "1080p HDR · Radar 3D · 2000 lm",
+        "Solo Nube Ring Home",
+        "No (requiere plan para grabar)",
+        "Ecosistema Alexa y alertas radar 3D"
+      ],
+      [
+        "Eufy Floodlight Cam E340",
+        "Dual 3K + 2K · 360° · 2000 lm",
+        "microSD hasta 128 GB + HomeBase 3",
+        "Sí (cero cuotas)",
+        "Garajes sin suscripciones y 360°"
+      ],
+      [
+        "Reolink Duo Floodlight WiFi",
+        "4K UHD 180° · 1800 lm",
+        "microSD hasta 256 GB + NVR/FTP",
+        "Sí (cero cuotas)",
+        "Fachadas anchas 4K en local"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Floodlight Cam Wired Pro",
+      "badge": "🏆 Protagonista Analizada",
+      "bestFor": "Hogares con Alexa/Echo Show y plan Ring activo que priorizan cero falsas alarmas",
+      "resolutionSpec": "1080p Full HD HDR · Audio+",
+      "storageSpec": "Solo Nube Ring Home (hasta 180 días)",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz · 220V",
+      "priceRange": "210–249 € / $",
+      "keySpecs": [
+        "Detección de movimiento 3D por radar que mide distancia y trayectoria real",
+        "Vista aérea (Bird's Eye View) sobre mapa satélite de la propiedad",
+        "Dos proyectores LED regulables de 2000 lúmenes y sirena de 110 dB",
+        "Pre-Roll en color de hasta 6 segundos antes de dispararse la alerta"
+      ],
+      "pros": [
+        "El radar 3D filtra ramas, sombras y coches lejanos mejor que cualquier cámara óptica",
+        "Focos muy potentes (2000 lm) y audio bidireccional nítido con cancelación de ruido",
+        "Integración instantánea en Echo Show y Fire TV mediante Alexa"
+      ],
+      "cons": [
+        "Cero grabación local: sin suscripción Ring Home mensual/anual no guarda vídeos",
+        "Resolución anclada en 1080p mientras rivales más baratos ya ofrecen 3K y 4K"
+      ],
+      "analysis": "La Ring Floodlight Cam Wired Pro destaca por su ingeniería de detección, no por su sensor de vídeo. Al combinar el análisis visual con un radar de radiofrecuencia de 24 GHz, la cámara calcula exactamente a cuántos metros de la pared se encuentra una persona y solo dispara la alerta cuando cruza el umbral exacto que tú dibujaste (por ejemplo, a 5 metros dentro del jardín, ignorando la acera pública). Además, dibuja el recorrido del intruso en una vista aérea sobre el mapa de la parcela y guarda 6 segundos previos en color (Pre-Roll). Ahora bien, su talón de Aquiles es el modelo de negocio: carece de ranura microSD y de protocolo RTSP/ONVIF. Si no pagas la cuota Ring Home (desde unos 4,99 €/mes para 1 cámara o 9,99 €/mes para toda la casa), te quedas únicamente con vídeo en directo y notificaciones sin poder ver qué pasó hace diez minutos.",
+      "queryES": "Ring Floodlight Cam Wired Pro amazon",
+      "queryUS": "Ring Floodlight Cam Wired Pro"
+    },
+    {
+      "name": "Eufy Floodlight Cam E340",
+      "badge": "🥇 Alternativa 3K Sin Cuotas",
+      "bestFor": "Quienes quieren 2000 lúmenes, cobertura 360° y grabación 24/7 sin pagar cuotas",
+      "resolutionSpec": "Dual 3K + 2K (Zoom 8x) · 2000 lm",
+      "storageSpec": "microSD hasta 128 GB + HomeBase 3",
+      "connectivitySpec": "Wi-Fi Dual Band · 220V Cableado",
+      "priceRange": "195–230 € / $",
+      "keySpecs": [
+        "Triple panel LED regulable hasta 2000 lúmenes",
+        "Cabezal motorizado 360° con seguimiento automático de intrusos",
+        "Doble lente 3K gran angular + 2K teleobjetivo",
+        "Grabación continua 24/7 en microSD o HomeBase 3 sin suscripciones"
+      ],
+      "pros": [
+        "Cero cuotas obligatorias y grabación continua 24/7 real",
+        "Cubre 360° alrededor de la fachada frente a la lente fija de Ring",
+        "Mayor resolución (3K) y zoom óptico/híbrido integrado"
+      ],
+      "cons": [
+        "No tiene radar 3D con mapa aéreo de trayectoria",
+        "La microSD integrada topa en 128 GB (para meses hace falta HomeBase 3)"
+      ],
+      "analysis": "La Eufy Floodlight Cam E340 es la alternativa directa más recomendable frente a la Ring Wired Pro para la mayoría de compradores. Entrega los mismos 2000 lúmenes de potencia lumínica y funciona directamente a 220V, pero añade doble lente 3K+2K con giro motorizado 360° y, lo más importante, graba en tarjeta microSD o HomeBase 3 de forma continua 24/7 sin cobrarte una suscripción mensual.",
+      "queryES": "Eufy Floodlight Cam E340 amazon",
+      "queryUS": "Eufy Floodlight Cam E340"
+    },
+    {
+      "name": "Reolink Duo Floodlight WiFi",
+      "badge": "📐 Alternativa 4K 180° Sin Cuotas",
+      "bestFor": "Fachadas anchas que prefieren 4K panorámico de 180° y grabación en microSD o NVR",
+      "resolutionSpec": "4K UHD (180°) · 1800 lm",
+      "storageSpec": "microSD hasta 256 GB + NVR/FTP",
+      "connectivitySpec": "Wi-Fi Dual Band · DC 12V",
+      "priceRange": "155–185 € / $",
+      "keySpecs": [
+        "Doble sensor 4K cosido en panorámica real de 180°",
+        "Doble proyector de 1800 lúmenes y sirena integrada",
+        "microSD hasta 256 GB, servidor FTP y compatibilidad NVR",
+        "Cero cuotas mensuales de por vida"
+      ],
+      "pros": [
+        "Resolución 4K muy superior al 1080p de Ring y cobertura de 180°",
+        "Más económica y totalmente libre de suscripciones",
+        "Permite respaldar las grabaciones en un NVR o FTP dentro de casa"
+      ],
+      "cons": [
+        "Se alimenta con transformador DC 12V incluido, no directo a clema de 220V",
+        "No incluye radar 3D"
+      ],
+      "analysis": "Si quieres máxima nitidez 4K en un plano ancho de 180° y libertad absoluta para guardar vídeo en microSD de 256 GB o un NVR local, la Reolink Duo Floodlight WiFi ofrece mucho más detalle de imagen por menos dinero que la Ring Pro, aunque requiere enchufar su adaptador de 12V en lugar de empalmar cables de 220V.",
+      "queryES": "Reolink Duo Floodlight WiFi amazon",
+      "queryUS": "Reolink Duo Floodlight WiFi 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "radar-3d-vista-aerea-como-funciona",
+      "heading": "Cómo funciona el radar 3D y la vista aérea (Bird's Eye View)",
+      "level": 2,
+      "paragraphs": [
+        "La principal razón por la que alguien sigue eligiendo la Ring Floodlight Cam Wired Pro frente a rivales 3K o 4K es su sensor radar de 24 GHz. Mientras las cámaras tradicionales detectan movimiento analizando cambios de píxeles en la imagen —lo que provoca avisos falsos cuando una nube tapa el sol o el viento agita un seto—, el radar mide la distancia física real y la velocidad de los objetos dentro de un radio de hasta 9 metros.",
+        "Al configurar la cámara, puedes marcar sobre un mapa aéreo real de tu vivienda la zona exacta donde quieres que salte la alerta y los focos de 2000 lúmenes. En la línea de tiempo de la app verás sobre el mapa la trayectoria exacta en puntos de por dónde caminó la persona. Si quieres comparar este enfoque con otras cámaras disuasorias, consulta nuestra guía de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exterior con foco LED y sirena</a> y <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>."
+      ],
+      "bullets": [
+        "<strong>Focos de 2000 lúmenes (3000K):</strong> luz blanca cálida regulable en intensidad desde la app, muy agradable para entradas de garaje y jardines.",
+        "<strong>Audio+ con cancelación de ruido:</strong> uno de los mejores sistemas de audio bidireccional del mercado para hablar desde el móvil sin eco."
+      ]
+    },
+    {
+      "id": "coste-real-suscripcion-ring-home-sin-microsd",
+      "heading": "El coste real a 3 años: por qué el plan Ring Home lo cambia todo",
+      "level": 2,
+      "paragraphs": [
+        "En CuantoGraba analizamos siempre el coste total de propiedad, no solo el precio de compra en Amazon. La Ring Floodlight Cam Wired Pro no tiene ranura microSD ni soporta RTSP/ONVIF. Sin pagar la suscripción Ring Home (aproximadamente 49,99 € al año por una cámara o 99,99 € al año para todas las cámaras de la vivienda), no guarda ningún historial de vídeo ni permite revisar alertas pasadas.",
+        "Si sumas el precio inicial (~220 €) más 3 o 5 años de suscripción para una sola cámara (~150–250 €), terminas pagando cerca de 400–470 € por vídeo en 1080p. En cambio, una cámara local sin cuotas con microSD o NVR cuesta la mitad a medio plazo y conserva grabación continua 24/7 sin depender de servidores externos. Puedes comprobar cuánto ahorro supone calcular tu propio almacenamiento local en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de coste total a 3 años (Equipo + Almacenamiento)",
+        "headers": [
+          "Modelo",
+          "Precio equipo aprox.",
+          "Coste almacenamiento 3 años",
+          "Total a 3 años"
+        ],
+        "rows": [
+          [
+            "Ring Floodlight Wired Pro (1080p)",
+            "~225 €",
+            "~150 € (Ring Home Basic 3 años)",
+            "~375 € (solo eventos nube)"
+          ],
+          [
+            "Eufy Floodlight E340 (3K+2K)",
+            "~210 €",
+            "~20 € (microSD 128 GB Endurance)",
+            "~230 € (24/7 sin cuotas)"
+          ],
+          [
+            "Reolink Duo Floodlight (4K)",
+            "~170 €",
+            "~30 € (microSD 256 GB Endurance)",
+            "~200 € (24/7 sin cuotas)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si te decides por la Ring Floodlight Cam Wired Pro, asegúrate de instalarla sobre una caja estanca IP65/IP66 conectada a línea de 220V con toma de tierra y revisa nuestros consejos en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP en cámaras exteriores</a>."
+      }
+    },
+    {
+      "id": "calidad-1080p-hdr-frente-a-4k",
+      "heading": "Vídeo 1080p HDR de noche frente a sensores Starlight y 4K",
+      "level": 2,
+      "paragraphs": [
+        "La resolución Full HD 1080p con HDR de la Ring Wired Pro ofrece colores equilibrados cuando hay contraluces fuertes y se ve muy bien en la pantalla del móvil a distancias cortas (hasta 6–8 metros). Sin embargo, al ampliar rostros o matrículas a más de 10 metros, la falta de megapíxeles frente a cámaras 3K o 4K se nota claramente. Para entender cómo influyen los distintos sensores en condiciones nocturnas, repasa <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto honesto: cuándo comprar la Ring Floodlight Cam Wired Pro",
+    "paragraphs": [
+      "La Ring Floodlight Cam Wired Pro solo es recomendable si ya tienes otros dispositivos Ring en casa (pagando el plan multi-cámara Ring Home que cubre todo el hogar) o si tu prioridad absoluta es la integración automática con pantallas Echo Show de Alexa y la precisión de su radar 3D para evitar falsas alarmas junto a una calle transitada.",
+      "Para cualquier otro usuario que busque videovigilancia sin cuotas mensuales, mayor nitidez 3K/4K y grabación continua 24/7 en tarjeta microSD o grabador local, la Eufy Floodlight Cam E340 y la Reolink Duo Floodlight WiFi son opciones técnicamente superiores y mucho más económicas a medio plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Ring Floodlight Cam Wired Pro si no pago la suscripción?",
+      "answer": "Funciona de forma muy limitada: podrás ver la imagen en directo cuando recibas una notificación, hablar por el micrófono y encender los focos, pero no se guardará ningún vídeo grabado ni podrás consultar qué ocurrió minutos antes."
+    },
+    {
+      "question": "¿Tiene ranura para tarjeta microSD?",
+      "answer": "No. Ninguna cámara Ring doméstica incorpora ranura microSD; todo el almacenamiento de grabaciones se realiza exclusivamente en la nube de Amazon/Ring."
+    },
+    {
+      "question": "¿Necesita instalación eléctrica profesional?",
+      "answer": "Al conectarse directamente a cables de red eléctrica de 220V (como un aplique de pared exterior), es imprescindible cortar el interruptor general antes de montarla. Si no tienes punto de luz en la fachada o no estás familiarizado con electricidad, conviene que la instale un electricista."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

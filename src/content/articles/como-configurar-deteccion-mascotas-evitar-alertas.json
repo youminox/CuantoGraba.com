@@ -1,0 +1,138 @@
+{
+  "id": 76,
+  "slug": "como-configurar-deteccion-mascotas-evitar-alertas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Configurar la Detección de Mascotas sin Llenar el Móvil de Alertas",
+  "metaDescription": "Ajustes de sensibilidad, zonas de exclusión a baja altura y filtros de IA humana para convivir con perros y gatos sin falsas alarmas constantes.",
+  "primaryKeyword": "configurar deteccion mascotas evitar falsas alertas",
+  "secondaryKeywords": [
+    "configurar deteccion mascotas evitar falsas alertas guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Filtrado IA Persona vs Mascota",
+    "storageSpec": "Reduce clips falsos un 80%",
+    "connectivitySpec": "Zonas de exclusión en interior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convivir con perros o gatos sin recibir decenas de notificaciones falsas en el móvil, debes desactivar la detección de movimiento genérica por píxeles, activar exclusivamente las alertas de Persona por inteligencia artificial y situar la cámara por encima de 1,8 metros. Si además usas zonas de exclusión sobre el sofá o el comedero y el modo privacidad en casa, las alertas caerán casi a cero.",
+  "sections": [
+    {
+      "id": "por-que-mascota-dispara-camara",
+      "heading": "Por qué las cámaras económicas confunden a tu perro o gato con un intruso",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras de interior básicas utilizan detección de movimiento clásica: comparan dos fotogramas consecutivos y, si cambia un porcentaje determinado de píxeles, disparan una alarma. Para ese algoritmo simple, un gato cruzando la alfombra o un perro saltando al sofá equivale exactamente a una persona entrando por la ventana.",
+        "Incluso en cámaras con sensor térmico PIR, un perro mediano o grande emite suficiente calor corporal como para activar el sensor si camina cerca de la lente. La única forma fiable de separar animales de intrusos es utilizar modelos con procesamiento de forma humana por inteligencia artificial integrada, como los que analizamos en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> y <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés</a>."
+      ],
+      "bullets": [
+        "<strong>Movimiento genérico:</strong> Reacciona ante mascotas, robots aspiradores, cortinas movidas y cambios de luz solar.",
+        "<strong>Detección de Personas (IA):</strong> Analiza cabeza, hombros y postura vertical antes de enviar la notificación."
+      ]
+    },
+    {
+      "id": "ajustes-app-paso-a-paso",
+      "heading": "Cuatro ajustes en la aplicación para silenciar alertas sin perder seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso es entrar en los ajustes de detección de tu cámara y separar dos conceptos: qué eventos quieres que se **graben** en la microSD y qué eventos quieres que envíen una **notificación push** al teléfono. Puedes dejar activa la grabación de mascotas (si te gusta revisar qué hizo tu perro mientras trabajabas) pero restringir las notificaciones exclusivamente a \"Detección de Personas\".",
+        "En segundo lugar, reduce la sensibilidad de detección al nivel medio o bajo (entre 40% y 60%) y activa el filtro de tamaño mínimo de objeto si tu cámara lo incluye. Tercero, desactiva las alertas por sonido fuerte o ladrido cuando salgas de casa, o acabarás silenciando la aplicación entera a los dos días. Cuarto, programa el modo \"En Casa\" por geolocalización o horario para que la cámara no te avise mientras paseas por el pasillo."
+      ]
+    },
+    {
+      "id": "ubicacion-y-zonas-exclusion",
+      "heading": "Altura de montaje y zonas de detección para ignorar el suelo",
+      "level": 2,
+      "paragraphs": [
+        "La colocación física influye tanto como el software. Si dejas la cámara sobre una mesa baja a 60 cm del suelo, un gato pasando a un metro ocupará media pantalla y la inteligencia artificial puede confundirlo con la pierna o el torso de una persona. Colocarla en una estantería alta a unos 2 metros de altura ayuda al algoritmo a ver la perspectiva completa.",
+        "En el mapa de zonas de actividad de la app, dibuja el área de vigilancia cubriendo puertas, ventanas y la mitad superior de la estancia, dejando fuera el comedero, la cama del perro o el sofá donde suele dormir el gato. Si tienes dudas sobre cómo encuadrar el salón, revisa <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "table": {
+        "caption": "Configuración recomendada según el tipo de mascota y cámara interior",
+        "headers": [
+          "Escenario en casa",
+          "Grabación en microSD",
+          "Notificación al móvil",
+          "Ajuste físico / Zona"
+        ],
+        "rows": [
+          [
+            "Gatos / perros pequeños (<12 kg)",
+            "Solo movimiento / Eventos",
+            "Solo Persona (IA)",
+            "Excluir sofás y estanterías altas"
+          ],
+          [
+            "Perros grandes (>25 kg)",
+            "Continua 24/7 o Eventos",
+            "Solo Persona (IA) + Sensibilidad 50%",
+            "Cámara a 2,1 m; excluir zona de suelo"
+          ],
+          [
+            "Robot aspirador diario",
+            "Solo Persona (IA)",
+            "Solo Persona (IA)",
+            "Horario de silencio durante limpieza"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tienes un perro grande que se apoya sobre las patas traseras frente a una ventana, la IA de algunas cámaras puede identificarlo puntualmente como persona. En ese caso, apunta la cámara hacia la puerta de entrada desde un lateral en lugar de centrar el sofá."
+      }
+    },
+    {
+      "id": "impacto-en-microsd-y-nube",
+      "heading": "Cuánto espacio de grabación ahorras al filtrar bien a tus mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cámara graba únicamente por detección de movimiento en tarjeta microSD, un gato inquieto o dos perros jugando en el salón pueden disparar entre 80 y 150 clips diarios. Eso llena una tarjeta pequeña en pocos días y te obliga a perder diez minutos buscando entre falsas alarmas cuando realmente necesitas localizar un evento concreto.",
+        "Al activar la grabación filtrada por IA humana (o dejar una microSD High Endurance de 128 GB grabando 24/7 con marcadores de persona en la línea de tiempo), encuentras cualquier entrada en segundos. Calcula cuántos días exactos te dura tu tarjeta según el modo elegido en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "seguimiento-automatico-y-cristales",
+      "heading": "Cuidado con el seguimiento automático (Auto-Tracking) y los reflejos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras motorizadas de 360° incluyen seguimiento automático de movimiento. Si tienes mascotas en casa, desactiva el Auto-Tracking genérico o limítalo estrictamente a seguimiento humano: de lo contrario, el motor pasará el día girando detrás del perro o del robot aspirador, generando desgaste mecánico y ruido constante de engranajes.",
+        "Del mismo modo, si colocas una cámara interior mirando hacia el jardín a través de una ventana, el reflejo de tus mascotas en el cristal por la noche disparará alertas continuas; te explicamos cómo evitarlo en <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara de seguridad detrás de un cristal y reflejos de noche</a>.",
+        "Revisar los clips falsos de la primera semana tras instalar la cámara te ayudará a afinar el umbral exacto de sensibilidad y las zonas de exclusión. Dedicar cinco minutos a pulir estos dos ajustes desde el principio transforma una cámara ruidosa e inútil en una herramienta de vigilancia fiable que solo te avisa cuando realmente entra una persona en la estancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las cámaras con IA para mascotas cobran suscripción mensual por ese filtro?",
+      "answer": "Depende de la marca. Fabricantes como TP-Link Tapo, Reolink o Eufy ofrecen la detección de personas y mascotas integrada gratis en el chip de la propia cámara sin pagar cuotas. En cambio, marcas como Ring, Arlo o Blink suelen exigir suscripción mensual para desbloquear el filtrado inteligente."
+    },
+    {
+      "question": "¿Puedo usar la detección de mascotas para que me avise si mi perro sube al sofá?",
+      "answer": "Sí. En cámaras con detección de mascotas (como varios modelos recientes de Tapo y Reolink), puedes dibujar una zona de actividad exclusiva sobre el sofá o la cocina y activar la alerta de Mascota únicamente para esa zona, manteniendo el resto del salón sin avisos."
+    },
+    {
+      "question": "¿Por qué mi cámara sigue enviando alertas de movimiento si activé solo Personas?",
+      "answer": "En muchas aplicaciones (como Tapo o EZVIZ), activar \"Detección de personas\" no apaga automáticamente la casilla general de \"Detección de movimiento\". Debes entrar en el menú de tipos de notificación o detección y desmarcar expresamente el interruptor genérico de Movimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

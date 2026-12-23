@@ -1,0 +1,150 @@
+{
+  "id": 132,
+  "slug": "cuna-angular-timbre-video-corregir-encuadre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Usar Cuñas Angulares (15°–45°) en tu Timbre con Vídeo",
+  "metaDescription": "Corrige paredes laterales que queman la visión nocturna por rebote infrarrojo y apunta correctamente hacia el visitante y los paquetes.",
+  "primaryKeyword": "cuna angular timbre video corregir encuadre puerta",
+  "secondaryKeywords": [
+    "cuna angular timbre video corregir encuadre puerta guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Corrección óptica 15° a 45° · Horizontal y Vertical",
+    "storageSpec": "Evita falsas grabaciones y rebote IR",
+    "connectivitySpec": "Compatible Ring, Reolink, Tapo, Eufy y Blink"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1342,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cuña angular inclina el timbre con vídeo entre 15° y 45° hacia el centro del pasillo o hacia el suelo para eliminar la pared lateral del encuadre. Con ello evitas que el rebote de los LED infrarrojos queme la imagen nocturna, mejoras el ángulo de detección del sensor PIR y capturas tanto el rostro del visitante como los paquetes dejados en el felpudo.",
+  "sections": [
+    {
+      "id": "por-que-necesitas-cuna-angular",
+      "heading": "Por qué un montaje plano arruina la visión nocturna y el encuadre",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de viviendas y portales, el pulsador del timbre antiguo no está colocado frente a la puerta, sino en la pared perpendicular izquierda o derecha del marco. Cuando instalas un videotimbre directamente plano sobre esa jamba, entre el 35% y el 50% de la imagen queda ocupada por ladrillo, yeso o metal a escasos centímetros del objetivo.",
+        "De día esto simplemente desperdicia campo de visión, pero al caer la noche provoca el efecto más molesto en videovigilancia: el rebote infrarrojo (IR glare). Los LED de visión nocturna rebotan con violencia contra esa pared cercana, obligando al sensor de la cámara a bajar su exposición automática para no saturar el blanco de la pared. El resultado es un muro brillante perfectamente visible y un visitante completamente oscuro e irreconocible a un metro de distancia."
+      ],
+      "bullets": [
+        "<strong>Pérdida de rostros:</strong> si la puerta está a 90° respecto al timbre, quien llama queda cortado en el borde del encuadre.",
+        "<strong>Falsas alertas y desperdicio de batería:</strong> la cámara detecta sombras o reflejos de faros sobre la pared cercana y graba clips vacíos.",
+        "<strong>Puntos ciegos en el suelo:</strong> los paquetes depositados bajo el timbre quedan fuera del ángulo vertical estándar."
+      ]
+    },
+    {
+      "id": "tipos-cunas-angulares-15-30-45",
+      "heading": "Qué ángulo elegir: cuñas de 15°, 30° o 45° (horizontales y verticales)",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los fabricantes incluyen al menos una cuña básica de 15° en la caja, pero en entradas estrechas o esquinas pronunciadas ese ángulo resulta insuficiente. Antes de taladrar, conviene presentar el timbre encendido viendo la transmisión en directo en el móvil para medir exactamente cuánto muro aparece en pantalla.",
+        "Las cuñas se dividen en horizontales (giran el timbre hacia izquierda o derecha) y verticales o de inclinación inferior (apuntan entre 5° y 15° hacia abajo). Muchos kits avanzados permiten apilar una cuña horizontal con una vertical si tu timbre está instalado a más de 1,50 metros de altura o sobre un escalón elevado. Si estás evaluando cambiar de equipo, puedes revisar qué accesorios trae cada modelo en nuestra comparativa de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a>."
+      ],
+      "table": {
+        "caption": "Guía rápida para elegir el ángulo de cuña según la posición del timbre",
+        "headers": [
+          "Ángulo de cuña",
+          "Escenario típico de instalación",
+          "Resultado en el encuadre",
+          "Disponibilidad habitual"
+        ],
+        "rows": [
+          [
+            "15° Horizontal",
+            "Timbre paralelo a la puerta pero desplazado 30-50 cm",
+            "Centra el camino de acceso y reduce un 20% la pared",
+            "Incluida de serie en casi todas las cajas"
+          ],
+          [
+            "30° a 35° Horizontal",
+            "Timbre en pared lateral cercana a la jamba",
+            "Elimina el rebote IR y enfoca al visitante de frente",
+            "Kit de terceros o soporte ajustable"
+          ],
+          [
+            "45° Horizontal",
+            "Timbre totalmente perpendicular (90°) en pasillo estrecho",
+            "Gira la óptica hacia el centro del rellano o porche",
+            "Cuñas específicas de 45° o soporte giratorio"
+          ],
+          [
+            "5°–15° Vertical (abajo)",
+            "Instalación alta (>1,45 m) o escalera frente a la puerta",
+            "Incluye felpudo y paquetes sin cortar la cabeza",
+            "Incluida en algunos kits (Reolink, Tapo, Ring)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-deteccion-pir-almacenamiento",
+      "heading": "Cómo mejora la detección de movimiento y el ahorro de almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Corregir el ángulo no solo mejora la estética del vídeo, sino que optimiza el funcionamiento interno del sistema. Los timbres a batería dependen de sensores infrarrojos pasivos (PIR) cuyo cono de detección funciona mejor cuando una persona cruza el campo de visión de lado a lado y no cuando aparece de golpe por un borde pegado al muro. Al orientar el timbre con una cuña de 30° o 45°, el sensor detecta la llegada unos segundos antes, capturando al mensajero desde que sube los escalones.",
+        "Además, eliminar una pared cercana evita que la cámara dispare grabaciones nocturnas cada vez que un coche gira en la calle e ilumina el ladrillo con sus faros. Menos falsos eventos significan mayor duración de batería y menos espacio ocupado en la tarjeta o en la nube, algo que puedes estimar con precisión en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Un ejemplo muy bien resuelto de serie lo analizamos en la review del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE y Wi-Fi</a>, que incluye cuña de 15° con encaje limpio."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu timbre cableado sustituye un pulsador antiguo y los cables salen justos por el centro, elige una cuña con canal trasero hueco o pasa primero los cables por el orificio de la placa antes de atornillarla al muro; de lo contrario, el cable rígido impedirá que la cuña asiente plana."
+      }
+    },
+    {
+      "id": "instalacion-paso-a-paso-fachada",
+      "heading": "Pasos para instalar una cuña angular sin dañar cables ni perder estabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de fijar definitivamente el soporte, realiza siempre una prueba en vivo con el timbre encendido y sujeto temporalmente con cinta de carrocero en el punto exacto. Comprueba el encuadre tanto de día como tapando el sensor de luz para forzar los infrarrojos y verificar que ninguna esquina de la jamba brilla en blanco.",
+        "Si sustituyes un timbre tradicional con transformador, revisa nuestra guía sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo aprovechando los cables del timbre antiguo</a> para trabajar sin tensión eléctrica y dejar la junta sellada con silicona neutra si queda expuesta a la lluvia. En comunidades de vecinos, orientar la cuña ligeramente hacia tu propia puerta o hacia abajo ayuda además a cumplir la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de privacidad en comunidades de vecinos</a> al evitar enfocar directamente la puerta de enfrente."
+      ],
+      "bullets": [
+        "<strong>Paso 1:</strong> Verifica en la app en tiempo real si necesitas 15°, 30° o 45° antes de marcar los agujeros.",
+        "<strong>Paso 2:</strong> Atornilla la cuña angular al muro con tacos adecuados (6 mm en ladrillo o piedra) sin apretar en exceso para no deformar el plástico.",
+        "<strong>Paso 3:</strong> Fija la placa trasera metálica o plástica del timbre sobre la cara inclinada de la cuña usando los tornillos cortos del kit.",
+        "<strong>Paso 4:</strong> Encaja el timbre y revisa que el tornillo antirrobo inferior quede accesible para futuras recargas de batería."
+      ]
+    },
+    {
+      "id": "soluciones-sin-taladro-alquiler",
+      "heading": "Alternativas sin taladro para pisos de alquiler y puertas metálicas",
+      "level": 2,
+      "paragraphs": [
+        "Si vives de alquiler y no puedes perforar la fachada o el marco de aluminio, existen soportes angulares que combinan adhesivo industrial 3M VHB de alta densidad con ajuste de inclinación entre 20° y 45°. Para que este adhesivo soporte años de calor y frío sin despegarse, la superficie debe ser completamente lisa (metal lacado, PVC o azulejo esmaltado) y limpiarse previamente con alcohol isopropílico.",
+        "En paredes rugosas de ladrillo visto o gotelé exterior, el adhesivo falla a medio plazo; en esos casos resulta mucho más seguro utilizar una abrazadera antirrobo que abraza la propia hoja de la puerta de entrada sin hacer un solo agujero, añadiendo entre el soporte y el timbre una cuña estándar de 15° o 30° para corregir la perspectiva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo apilar dos cuñas de 15° para conseguir un ángulo de 30°?",
+      "answer": "Sí, muchos fabricantes permiten apilar un máximo de dos cuñas si usas tornillos más largos para atravesar ambas piezas hasta la pared. Sin embargo, para ángulos de 30° o 45° es mucho más sólido y estético comprar una única cuña rígida de ese ángulo."
+    },
+    {
+      "question": "¿Las cuñas angulares son universales entre marcas como Ring, Tapo o Reolink?",
+      "answer": "No suelen ser intercambiables de forma directa porque cada timbre tiene un ancho y un patrón de tornillos distinto. Al comprar una cuña en Amazon, verifica siempre que indique compatibilidad exacta con tu modelo específico."
+    },
+    {
+      "question": "¿Qué hago si tras poner la cuña de 15° la pared sigue quemando la visión nocturna?",
+      "answer": "Necesitas mayor ángulo (pasar a 30° o 45°) o adelantar el timbre unos milímetros respecto a la esquina usando un espaciador plano detrás de la cuña. También ayuda reducir el brillo IR en la app si tu cámara permite ajustarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

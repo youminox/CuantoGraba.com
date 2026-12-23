@@ -1,0 +1,219 @@
+{
+  "id": 199,
+  "slug": "synology-ds224-plus-videovigilancia-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Synology DS224+ para Videovigilancia: Surveillance Station",
+  "metaDescription": "Evaluamos el NAS Synology DS224+ como grabador NVR profesional en casa: licencias de cámaras IP ONVIF, RAID 1, discos WD Purple/Red Plus y consumo.",
+  "primaryKeyword": "synology ds224+ videovigilancia surveillance station",
+  "secondaryKeywords": [
+    "synology ds224+ videovigilancia surveillance station amazon",
+    "synology ds224+ videovigilancia surveillance station espana",
+    "synology diskstation ds224+ opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Synology DiskStation DS224+",
+    "Synology DiskStation DS223j",
+    "Reolink RLN8-410"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Intel Celeron J4125 · Hasta 25 cámaras IP",
+    "storageSpec": "2 bahías SATA (RAID 1 / SHR) + 2 licencias incl.",
+    "connectivitySpec": "2× Gigabit RJ45 · Surveillance Station"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1707,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Synology DiskStation DS224+ es la mejor alternativa profesional a un grabador NVR tradicional si quieres unir cámaras IP de distintas marcas (Tapo, Reolink, Hikvision, Dahua) bajo una interfaz impecable como Surveillance Station, con redundancia RAID 1 por si falla un disco duro y consumo eléctrico de apenas 15 W. Incluye 2 licencias gratuitas de cámara para siempre; a partir de la tercera cámara requiere comprar licencias adicionales (~55 € por cámara).",
+  "comparisonTable": {
+    "caption": "Synology DS224+ frente a Synology DS223j y un NVR dedicado como Reolink RLN8-410",
+    "headers": [
+      "Modelo",
+      "Capacidad de cámaras",
+      "Almacenamiento / Redundancia",
+      "Licencias incluidas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Synology DiskStation DS224+",
+        "Hasta 25 cámaras IP (Intel x86)",
+        "2 bahías 3,5\" (RAID 1 espejo)",
+        "2 licencias gratis (extra ~55 €/cám.)",
+        "Usuarios avanzados con cámaras multimarca y RAID"
+      ],
+      [
+        "Synology DiskStation DS223j",
+        "Hasta 12 cámaras IP (ARM)",
+        "2 bahías 3,5\" (RAID 1 espejo)",
+        "2 licencias gratis (extra ~55 €/cám.)",
+        "NAS básico con 1 o 2 cámaras económicas"
+      ],
+      [
+        "Reolink RLN8-410 (NVR)",
+        "Hasta 8 cámaras PoE Reolink",
+        "1 bahía interna + eSATA (sin RAID)",
+        "8 canales incluidos (0 € extra)",
+        "Plug & Play PoE económico sin pagar licencias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Synology DiskStation DS224+",
+      "badge": "🏆 Mejor NAS para Videovigilancia",
+      "bestFor": "Sistemas multimarca con redundancia RAID 1 y backup en la nube",
+      "resolutionSpec": "Intel Celeron J4125 (4 núcleos) · H.265/H.264",
+      "storageSpec": "2 bahías SATA hasta 36 TB brutos (RAID 1 / SHR)",
+      "connectivitySpec": "2× 1GbE RJ45 · Surveillance Station 9",
+      "priceRange": "325–365 € / $ (sin discos)",
+      "keySpecs": [
+        "Procesador Intel x86 capaz de gestionar hasta 25 flujos 1080p o ~10–15 en 4K",
+        "Software Synology Surveillance Station con app DS Cam y cliente PC",
+        "Redundancia RAID 1 (si muere un disco duro, no pierdes ni un vídeo)",
+        "Compatible con más de 8.300 cámaras IP mediante ONVIF/RTSP"
+      ],
+      "pros": [
+        "La interfaz de revisión de grabaciones (Surveillance Station) es infinitamente superior a la de cualquier NVR barato",
+        "Permite mezclar cámaras Tapo, Reolink, Hikvision y Dahua en una sola app",
+        "Redundancia RAID 1 y copia automática de eventos críticos a nube externa o segundo NAS"
+      ],
+      "cons": [
+        "Solo incluye 2 licencias de cámara gratis; añadir 4 cámaras más cuesta ~220 € extra en licencias",
+        "No tiene puertos PoE integrados (necesitas un switch PoE externo)",
+        "Se vende sin discos duros (debes sumar 2 discos WD Red Plus o WD Purple)"
+      ],
+      "analysis": "Convertir un NAS Synology DS224+ en el cerebro de tu videovigilancia mediante Surveillance Station cambia por completo la experiencia respecto a los grabadores NVR convencionales. Gracias a su procesador Intel Celeron J4125 de 4 núcleos, el DS224+ mueve con soltura múltiples flujos 2K y 4K simultáneos, permite buscar eventos en la línea de tiempo con fluidez instantánea desde PC o móvil (DS Cam) y soporta más de 8.300 modelos de cámaras IP de distintos fabricantes vía ONVIF/RTSP. Además, al disponer de dos bahías en RAID 1 (espejo), si uno de los discos duros se estropea tras años de uso 24/7, tus grabaciones siguen intactas en el segundo disco. En cuanto a consumo, gasta alrededor de 14 a 18 W con dos discos girando, y puede compartir espacio para tus fotos y copias de seguridad personales. El único factor económico a calcular es el sistema de licencias de Synology: la caja incluye 2 licencias perpetuas de cámara; si tienes 4 u 8 cámaras, el coste total con licencias y discos supera claramente al de un NVR tradicional.",
+      "queryES": "Synology DiskStation DS224+ amazon",
+      "queryUS": "Synology DS224+ NAS"
+    },
+    {
+      "name": "Synology DiskStation DS223j",
+      "badge": "💶 NAS de Entrada (1–2 Cámaras)",
+      "bestFor": "Quien solo necesita 2 cámaras y uso doméstico ligero de archivos",
+      "resolutionSpec": "Realtek RTD1619B (ARM) · Hasta 12 cámaras",
+      "storageSpec": "2 bahías 3,5\" (RAID 1 / SHR)",
+      "connectivitySpec": "1× 1GbE RJ45 · 1 GB RAM",
+      "priceRange": "195–225 € / $ (sin discos)",
+      "keySpecs": [
+        "Precio unos 130 € inferior al DS224+",
+        "Incluye las mismas 2 licencias gratuitas de Surveillance Station",
+        "Consumo eléctrico muy reducido (~11–14 W)",
+        "Ideal para grabar 2 cámaras 2K/4K en RAID 1"
+      ],
+      "pros": [
+        "Mucho más económico si no vas a pasar de 2 o 3 cámaras",
+        "Silencioso y con soporte completo de Surveillance Station",
+        "Mantiene la seguridad de doble bahía RAID 1"
+      ],
+      "cons": [
+        "Solo 1 GB de RAM no ampliable y CPU ARM (lento si abres muchas cámaras en directo a la vez)",
+        "No soporta contenedores Docker ni máquinas virtuales como el DS224+"
+      ],
+      "analysis": "Si tu instalación consta únicamente de 2 cámaras IP (con lo que aprovechas las 2 licencias incluidas sin pagar nada extra) y no necesitas transcodificación ni virtualización, el Synology DS223j hace el trabajo básico de grabación 24/7 por bastante menos dinero. Eso sí, en cuanto quieras conectar 4 o más cámaras 4K o revisar grabaciones mientras haces copias de archivos en el NAS, su 1 GB de RAM se quedará justo frente a la soltura del DS224+.",
+      "queryES": "Synology DS223j amazon",
+      "queryUS": "Synology DS223j NAS"
+    },
+    {
+      "name": "Reolink RLN8-410 (NVR PoE)",
+      "badge": "🔌 Mejor Plug & Play Sin Licencias",
+      "bestFor": "Instalaciones de 4 a 8 cámaras PoE con presupuesto contenido",
+      "resolutionSpec": "NVR 8 canales PoE hasta 12MP · H.265",
+      "storageSpec": "1× HDD 2 TB incluido (ampliable hasta 6 TB + eSATA)",
+      "connectivitySpec": "8 puertos PoE 802.3af/at integrados",
+      "priceRange": "210–255 € / $ (con disco 2 TB)",
+      "keySpecs": [
+        "8 puertos PoE integrados que alimentan las cámaras directamente",
+        "Cero costes de licencias por cámara (los 8 canales vienen incluidos)",
+        "Disco duro de 2 TB preinstalado listo para enchufar y grabar",
+        "Salida HDMI 4K directa para monitor de vigilancia"
+      ],
+      "pros": [
+        "Cuesta menos que el Synology vacío e incluye disco duro, switch PoE y 8 canales",
+        "Instalación inmediata en 5 minutos sin configurar redes ni licencias",
+        "Consumo muy contenido"
+      ],
+      "cons": [
+        "Funciona de forma óptima solo con cámaras Reolink (soporte limitado a terceros)",
+        "Sin redundancia RAID 1 en la bahía interna ni funciones de NAS doméstico"
+      ],
+      "analysis": "El Reolink RLN8-410 representa la compra racional si solo quieres grabar 4 u 8 cámaras PoE sin complicarte la vida ni pagar 55 euros por cada licencia adicional. Por unos 230 euros ya incluye el switch PoE, el disco de 2 TB y los 8 canales activos. Pierdes la versatilidad multimarca y el RAID 1 del Synology DS224+, pero ahorras varios cientos de euros en una instalación de 8 cámaras.",
+      "queryES": "Reolink RLN8-410 amazon",
+      "queryUS": "Reolink RLN8-410 8CH PoE NVR"
+    }
+  ],
+  "sections": [
+    {
+      "id": "licencias-surveillance-station-coste-real",
+      "heading": "El sistema de licencias de Synology Surveillance Station: haz cuentas antes",
+      "level": 2,
+      "paragraphs": [
+        "El aspecto que todo comprador debe conocer antes de elegir un NAS Synology como grabador NVR es su política de licencias. Cada Synology DS224+ incluye <strong>2 licencias perpetuas de cámara</strong> integradas en el precio. Si tienes una o dos cámaras IP, no pagarás ni un euro adicional nunca.",
+        "Sin embargo, a partir de la tercera cámara necesitarás comprar paquetes de licencias oficiales (1, 4 u 8 licencias, a un precio medio de unos 55–60 € por cámara). Para un sistema de 4 cámaras, el desembolso en licencias suma ~115 €; para 8 cámaras, supera los 330 €. A cambio, esas licencias son transferibles de por vida si dentro de diez años cambias tu DS224+ por otro Synology más moderno, y te permiten mezclar cualquier marca compatible con ONVIF sin ataduras."
+      ],
+      "bullets": [
+        "<strong>Ventaja multimarca:</strong> puedes tener una cámara exterior PoE Reolink, un timbre PoE y dos cámaras interiores Tapo C225 grabando juntos en la misma línea de tiempo.",
+        "<strong>Sin cuotas recurrentes:</strong> pagas la licencia una sola vez en la vida, nunca suscripciones mensuales."
+      ]
+    },
+    {
+      "id": "que-discos-duros-montar-en-el-ds224-plus",
+      "heading": "Qué discos duros montar en el Synology DS224+ (WD Purple vs Red Plus)",
+      "level": 2,
+      "paragraphs": [
+        "El Synology DS224+ tiene dos bahías SATA de 3,5 pulgadas. Si vas a dedicar el NAS exclusivamente a videovigilancia 24/7, los discos ideales son los específicos de CCTV como <strong>WD Purple</strong> o <strong>Seagate SkyHawk</strong> (en su versión CMR). Si además vas a usar el mismo volumen para guardar tus fotos familiares, copias de Time Machine o documentos compartidos en RAID 1, la opción más equilibrada son los <strong>WD Red Plus</strong> o <strong>Seagate IronWolf</strong> (también CMR, optimizados para entornos NAS multiusuario).",
+        "Con dos discos de 4 TB configurados en RAID 1 (espejo) tendrás ~3,6 TB útiles con tolerancia a fallo de un disco. Cuatro cámaras 2K grabando 24/7 en H.265 a 2 Mbps ocupan unos 86 GB diarios, lo que te dará más de 40 días de historial continuo. Puedes afinar este cálculo según tus cámaras en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si quieres conectar un switch PoE externo y el Synology DS224+ al mismo SAI (UPS), recuerda que el DS224+ soporta conexión USB directa con el SAI para apagarse de forma ordenada automáticamente antes de que se agote la batería, protegiendo el sistema de archivos Btrfs/EXT4."
+      }
+    },
+    {
+      "id": "como-conectar-camaras-poe-al-ds224-plus",
+      "heading": "Cómo conectar cámaras PoE al DS224+ y funciones avanzadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un NVR con puertos PoE traseros, el Synology DS224+ se conecta a tu router o a un switch Gigabit mediante sus dos puertos de red RJ45. Para alimentar cámaras PoE, basta con conectarlas a un switch PoE independiente en la misma red local (puedes ver cómo funciona esta arquitectura en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>).",
+        "Además de grabar en local, Surveillance Station permite crear reglas de acción automática (por ejemplo, enviar una instantánea por Telegram o correo al detectar intrusión), ocultar el NAS dentro de un armario cerrado lejos de las cámaras y revisar todo desde su cliente nativo de Windows/Mac o móvil. Si quieres comparar este enfoque con otras opciones del mercado, visita nuestras guías de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a>, <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits PoE 24/7</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo compensa comprar un Synology DS224+ frente a un NVR clásico",
+    "paragraphs": [
+      "El Synology DS224+ es la elección ganadora si ya tienes o quieres comprar un NAS doméstico para tus copias de seguridad personales y, de paso, centralizar entre 2 y 6 cámaras IP de distintas marcas con una aplicación móvil y de escritorio de primer nivel, redundancia RAID 1 frente a roturas de disco duro y soporte ONVIF universal.",
+      "Por el contrario, si solo quieres instalar un sistema económico de 4 u 8 cámaras PoE de la misma marca (como Reolink o Hikvision) y no necesitas funciones de NAS ni redundancia RAID, un grabador NVR dedicado te saldrá mucho más barato al ahorrarte el coste de las licencias adicionales por cámara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas cámaras puedo grabar gratis en el Synology DS224+ sin comprar licencias?",
+      "answer": "El Synology DS224+ incluye 2 licencias de cámara gratuitas de por vida dentro de Surveillance Station. A partir de la tercera cámara necesitarás adquirir paquetes de licencias adicionales de Synology (pago único, sin cuotas mensuales)."
+    },
+    {
+      "question": "¿Puedo usar un disco para mis archivos personales y el otro disco solo para las cámaras en el DS224+?",
+      "answer": "Sí. En lugar de configurarlos en RAID 1, puedes crear dos volúmenes independientes (Básico/JBOD): por ejemplo, Bahía 1 con un WD Red Plus para tus documentos y Bahía 2 con un WD Purple dedicado exclusivamente a la grabación continua 24/7 de las cámaras."
+    },
+    {
+      "question": "¿Qué consumo eléctrico tiene el Synology DS224+ grabando 24/7?",
+      "answer": "Con dos discos duros de 3,5\" girando de forma continua grabando varias cámaras IP, el consumo real medido en enchufe ronda los 14 a 18 vatios, lo que equivale a menos de 2–3 euros al mes en la factura eléctrica según tarifa."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

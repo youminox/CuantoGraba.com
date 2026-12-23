@@ -1,0 +1,253 @@
+{
+  "id": 87,
+  "slug": "reolink-duo-3-poe-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Reolink Duo 3 PoE: Análisis 16MP UHD Panorámica 180°",
+  "metaDescription": "Probamos la Reolink Duo 3 PoE de 16 megapíxeles: ángulo completo de 180° sin distorsión, bitrate real en NVR y cuánto disco duro necesita grabando 24/7.",
+  "primaryKeyword": "reolink duo 3 poe analisis opiniones",
+  "secondaryKeywords": [
+    "reolink duo 3 poe analisis opiniones amazon",
+    "reolink duo 3 poe analisis opiniones espana",
+    "reolink duo 3 poe opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink Duo 3 PoE",
+    "Reolink TrackMix PoE",
+    "Reolink RLC-810A"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "16MP UHD (7680×2160) · 180°",
+    "storageSpec": "microSD 256 GB + NVR PoE 24/7",
+    "connectivitySpec": "PoE IEEE 802.3at/af · IP67"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Reolink Duo 3 PoE es la cámara panorámica más nítida del mercado doméstico al unir dos sensores 4K en una única imagen de 16 megapíxeles (7680×2160) con ángulo real de 180° sin distorsión ojo de pez. Alimentada por un único cable Ethernet PoE, graba 24/7 en NVR o microSD hasta 256 GB sin cuotas y añade rastreo Motion Track en imagen; frente a la TrackMix PoE cubre toda la fachada a la vez sin partes móviles.",
+  "comparisonTable": {
+    "caption": "Reolink Duo 3 PoE frente a otras cámaras PoE clave de Reolink",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink Duo 3 PoE",
+        "16MP UHD (7680×2160) · 180°",
+        "microSD hasta 256 GB + NVR/FTP",
+        "Sí (cero cuotas)",
+        "Fachadas anchas y patios de 180°"
+      ],
+      [
+        "Reolink TrackMix PoE",
+        "4K 8MP + Teleobjetivo Zoom 6x",
+        "microSD hasta 256 GB + NVR/FTP",
+        "Sí (cero cuotas)",
+        "Parcelas largas y seguimiento PTZ"
+      ],
+      [
+        "Reolink RLC-810A",
+        "4K UHD 8MP · Lente fija 87°",
+        "microSD hasta 256 GB + NVR",
+        "Sí (cero cuotas)",
+        "Puntos concretos a bajo precio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Duo 3 PoE",
+      "badge": "🏆 Protagonista Analizada",
+      "bestFor": "Fachadas largas, naves y patios amplios que necesitan 180° en 16MP sin motores",
+      "resolutionSpec": "16MP UHD (7680×2160) · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR PoE / FTP",
+      "connectivitySpec": "Ethernet PoE (802.3at/af) · IP67",
+      "priceRange": "175–210 € / $",
+      "keySpecs": [
+        "Doble sensor 4K cosido por hardware en imagen panorámica 180° de 16MP",
+        "Función Motion Track: marca el recorrido temporal del intruso en una sola foto",
+        "Certificación exterior IP67 contra inmersión temporal y lluvia intensa",
+        "Focos LED cálidos, sirena integrada y audio bidireccional por un cable Ethernet"
+      ],
+      "pros": [
+        "Sustituye a dos cámaras 4K independientes con un único cable Ethernet",
+        "Imagen plana de 180° sin efecto barril ni ángulos muertos laterales",
+        "Detalle brutal al hacer zoom digital sobre cualquier punto de la escena"
+      ],
+      "cons": [
+        "Bitrate alto (hasta 10–14 Mbps) que exige buen disco duro en NVR para 24/7",
+        "El formato ultra panorámico 32:9 se ve estrecho en vertical en móviles si no giras la pantalla"
+      ],
+      "analysis": "La Reolink Duo 3 PoE lleva el concepto de cámara panorámica a un nivel que hasta hace poco solo existía en equipos profesionales de más de 600 euros. Combina dos sensores 4K independientes dentro de una carcasa IP67 y fusiona ambos campos en una imagen continua de 180 grados horizontales y 55 grados verticales con 16 megapíxeles reales (7680×2160). A diferencia de las lentes ojo de pez de 180° que deforman las caras en las esquinas, aquí las líneas rectas de muros y vallas se mantienen naturales y el zoom digital conserva una nitidez sorprendente a 15–20 metros. Al conectarse por PoE mediante un único cable Cat5e/Cat6, no sufre caídas de Wi-Fi pese a su elevado flujo de datos. Además, estrena Motion Track, una función que dibuja en una sola captura cronológica la trayectoria exacta de quien cruzó el jardín. Soporta microSD hasta 256 GB, servidor FTP y grabadores NVR Reolink compatibles con 16MP.",
+      "queryES": "Reolink Duo 3 PoE 16MP amazon",
+      "queryUS": "Reolink Duo 3 PoE 16MP 180"
+    },
+    {
+      "name": "Reolink TrackMix PoE",
+      "badge": "🔭 Alternativa Zoom Óptico PTZ",
+      "bestFor": "Caminos largos o accesos donde necesitas acercar matrículas a 30 metros",
+      "resolutionSpec": "4K 8MP + Teleobjetivo Zoom 6x",
+      "storageSpec": "microSD hasta 256 GB + NVR",
+      "connectivitySpec": "PoE IEEE 802.3af/at · IP66",
+      "priceRange": "155–185 € / $",
+      "keySpecs": [
+        "Doble lente sincronizada: gran angular 4K + teleobjetivo con zoom híbrido 6x",
+        "Seguimiento motorizado 355° horizontal en pantalla dividida",
+        "Alimentación PoE estable por un solo cable Ethernet",
+        "Cero cuotas y compatibilidad con NVR y FTP"
+      ],
+      "pros": [
+        "El teleobjetivo acerca mucho más los detalles lejanos que la Duo 3",
+        "Cobertura 355° alrededor de una esquina o poste central",
+        "Precio habitualmente algo inferior al de la Duo 3 PoE"
+      ],
+      "cons": [
+        "Mientras sigue a alguien a la izquierda, deja de vigilar el lado derecho",
+        "Tiene partes móviles mecánicas sometidas a desgaste con los años"
+      ],
+      "analysis": "La decisión entre la Reolink Duo 3 PoE y la TrackMix PoE depende de la forma de tu parcela. Si quieres vigilar una fachada recta o un patio ancho sin perder nunca de vista ninguno de los dos extremos al mismo tiempo, la Duo 3 PoE es superior porque sus 180° fijos nunca apartan la mirada. Si en cambio instalas la cámara en una esquina o poste para vigilar una entrada larga de 30–40 metros donde importa hacer zoom sobre coches y personas, la TrackMix PoE con su teleobjetivo 6x y giro 355° es más adecuada.",
+      "queryES": "Reolink TrackMix PoE amazon",
+      "queryUS": "Reolink TrackMix PoE 4K PTZ"
+    },
+    {
+      "name": "Reolink RLC-810A",
+      "badge": "💶 Alternativa Bala 4K Económica",
+      "bestFor": "Quienes solo necesitan vigilar un pasillo o puerta concreta al menor coste PoE",
+      "resolutionSpec": "4K UHD 8MP (3840×2160) · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR",
+      "connectivitySpec": "PoE IEEE 802.3af · IP66",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Cámara fija tipo bala 4K de 8MP con ángulo de 87°",
+        "Detección inteligente de personas, vehículos y mascotas",
+        "Visión nocturna infrarroja hasta 30 metros",
+        "Compatible con cualquier NVR Reolink y estándar ONVIF"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Reolink Duo 3 PoE",
+        "Consume menos disco duro al tener un único flujo 4K",
+        "Muy discreta y fácil de montar en paredes estrechas"
+      ],
+      "cons": [
+        "Campo de visión de 87°, menos de la mitad que los 180° de la Duo 3",
+        "Sin focos LED blancos integrados (solo infrarrojos IR)"
+      ],
+      "analysis": "La Reolink RLC-810A es la cámara PoE 4K de batalla por excelencia cuando solo necesitas cubrir un punto concreto como una puerta de garaje o un pasillo lateral. Cuesta menos de la mitad que la Duo 3 PoE, aunque para lograr los mismos 180° de visión necesitarías comprar e instalar dos RLC-810A tirando dos cables Ethernet distintos, momento en el que la Duo 3 PoE resulta más limpia y práctica.",
+      "queryES": "Reolink RLC-810A 4K PoE amazon",
+      "queryUS": "Reolink RLC-810A 4K PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cosido-16mp-180-grados-sin-distorsion",
+      "heading": "Cómo logra 16MP y 180° reales sin distorsión ojo de pez",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras gran angular tradicionales que prometen 180° con una sola lente sufren una curvatura severa en los bordes: las personas que caminan por las esquinas aparecen encorvadas y borrosas. La Reolink Duo 3 PoE evita ese problema montando dos sensores 4K independientes ligeramente angulados entre sí y aplicando una calibración óptica en tiempo real que une ambas imágenes en una sola vista panorámica de 7680×2160 píxeles.",
+        "La línea de unión central está tan bien resuelta que apenas se percibe a partir de 2 metros de distancia de la pared. Además, su campo vertical de 55° abarca desde el suelo cercano hasta el horizonte si la montas a unos 2,8–3 metros de altura sobre una fachada."
+      ],
+      "bullets": [
+        "<strong>Focos cálidos y sirena:</strong> integra 8 focos LED de luz blanca que iluminan el patio en color cuando detecta personas o vehículos.",
+        "<strong>Protección IP67:</strong> un paso por encima del IP66 habitual, soportando lluvia torrencial continua."
+      ]
+    },
+    {
+      "id": "compatibilidad-nvr-bitrate-16mp",
+      "heading": "Bitrate real en 16MP y compatibilidad con grabadores NVR",
+      "level": 2,
+      "paragraphs": [
+        "Un flujo de 16 megapíxeles en H.265 exige bastante ancho de banda de escritura y decodificación. Por defecto, la Reolink Duo 3 PoE trabaja entre 8 y 12 Mbps (ajustable hasta 14 Mbps según escena). Para que la experiencia sea fluida necesitas una red cableada PoE estable —como explicamos en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y por qué es superior al Wi-Fi</a>— y comprobar que tu grabador soporte resolución 16MP.",
+        "Los grabadores actuales de Reolink (RLN8-410 y RLN16-410 con versiones de hardware recientes N6MB01 / N7MB01) la reconocen al instante sin configuración adicional. Si piensas usar un NVR de otra marca o un NAS, recuerda verificar que admita flujos H.265 de 16MP y consulta <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> o <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si conectas la Reolink Duo 3 PoE a un NVR antiguo que solo decodifica hasta 8MP (4K), puede que no muestre la imagen principal en pantalla HDMI aunque sí la grabe. Revisa la versión de hardware de tu NVR antes de comprarla."
+      }
+    },
+    {
+      "id": "cuanto-disco-duro-necesita-duo-3-poe-24-7",
+      "heading": "Cuánto disco duro y microSD consume la Reolink Duo 3 PoE grabando 24/7",
+      "level": 2,
+      "paragraphs": [
+        "A un bitrate medio realista de 10 Mbps en H.265, una sola Reolink Duo 3 PoE genera aproximadamente 108 GB diarios en grabación continua 24/7 (unos 4,5 GB por hora). Esto equivale al consumo de casi dos cámaras 4K estándar juntas, algo lógico al ser dos sensores 4K fusionados.",
+        "En tarjeta microSD interna (hasta 256 GB), la grabación continua 24/7 dura apenas unos 2,3 días, por lo que si usas microSD conviene configurarla solo por eventos IA o usar un NVR con disco duro CMR de 4 TB a 8 TB dentro de casa. Calcula el tamaño exacto de disco duro para tu instalación completa en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Retención continua 24/7 de 1× Reolink Duo 3 PoE a 10 Mbps (H.265)",
+        "headers": [
+          "Soporte de grabación",
+          "Capacidad",
+          "Días continuos 24/7",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "microSD High Endurance",
+            "256 GB",
+            "~2,3 días",
+            "Usar mejor solo por eventos IA"
+          ],
+          [
+            "HDD NVR CMR",
+            "2 TB",
+            "~18 días",
+            "Mínimo recomendado para 1 cámara"
+          ],
+          [
+            "HDD NVR CMR",
+            "4 TB",
+            "~36 días",
+            "Más de un mes continuo"
+          ],
+          [
+            "HDD NVR CMR",
+            "8 TB",
+            "~72 días",
+            "Ideal si añades más cámaras PoE"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: cuándo comprar la Reolink Duo 3 PoE",
+    "paragraphs": [
+      "La Reolink Duo 3 PoE es la mejor solución en Amazon si quieres cubrir una fachada larga, un jardín abierto o una nave con un solo cable PoE y la máxima nitidez panorámica de 16MP sin cuotas mensuales. Evita puntos ciegos, prescinde de motores que puedan averiarse y ofrece una calidad de detalle sobresaliente.",
+      "Solo conviene optar por la TrackMix PoE si tu prioridad es hacer seguimiento con zoom óptico a vehículos a 30 metros de distancia, o por dos cámaras fijas RLC-810A si los ángulos que quieres vigilar están en esquinas opuestas de la casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Reolink Duo 3 PoE sin un grabador NVR?",
+      "answer": "Sí. Puedes alimentarla con un inyector o switch PoE conectado a tu router y grabar en una tarjeta microSD de hasta 256 GB dentro de la propia cámara, viendo todo desde la app Reolink sin cuotas. Aun así, para grabación continua 24/7 se recomienda un NVR."
+    },
+    {
+      "question": "¿Qué consumo PoE tiene la Reolink Duo 3 PoE?",
+      "answer": "Su consumo máximo con los focos LED encendidos ronda los 12–15 vatios, por lo que funciona con switches PoE estándar IEEE 802.3af o 802.3at (PoE+)."
+    },
+    {
+      "question": "¿Tiene distorsión ojo de pez en los bordes?",
+      "answer": "No. Al utilizar dos lentes independientes fusionadas por software en lugar de un único gran angular extremo, mantiene líneas rectas mucho más naturales en los 180 grados."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

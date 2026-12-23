@@ -1,0 +1,138 @@
+{
+  "id": 80,
+  "slug": "pre-grabacion-pre-roll-camaras-bateria-vs-cable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Pre-Grabación (Pre-Roll): Por Qué las Cámaras a Batería Cortan el Inicio",
+  "metaDescription": "Diferencia entre el despertar de 1–2 segundos de una cámara PIR clásica frente al búfer continuo de cámaras cableadas o modelos solares de gran batería.",
+  "primaryKeyword": "pre-grabacion pre-roll camaras bateria vs cable",
+  "secondaryKeywords": [
+    "pre-grabacion pre-roll camaras bateria vs cable guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Pre-Roll 2 a 6 segundos previos",
+    "storageSpec": "Búfer en RAM · Sin desgaste extra",
+    "connectivitySpec": "Cableado 24/7 vs PIR batería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1118,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras a batería tradicionales cortan el inicio de los vídeos porque duermen en reposo profundo y tardan entre 1 y 2 segundos en despertar tras activarse el sensor PIR. En cambio, las cámaras cableadas (y algunos modelos solares modernos con Pre-Roll de baja potencia) mantienen un búfer continuo en memoria RAM que guarda entre 3 y 6 segundos previos al movimiento.",
+  "sections": [
+    {
+      "id": "por-que-cortan-inicio-camaras-bateria",
+      "heading": "Qué ocurre durante ese segundo perdido en una cámara a batería clásica",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has revisado un clip grabado por una cámara inalámbrica de batería y has visto únicamente la espalda de alguien saliendo del plano o un coche ya alejándose, no es un fallo de tu unidad: es una limitación física de su arquitectura de ahorro energético.",
+        "Para lograr que una batería dure dos o tres meses, el procesador principal, el sensor de imagen y el chip Wi-Fi están completamente apagados el 99% del tiempo. Solo permanece encendido un diminuto sensor infrarrojo pasivo (PIR) que consume microamperios. Cuando detecta calor en movimiento, envía una señal de despertar, el sistema operativo arranca, calibra la exposición de luz y comienza a escribir el primer fotograma en la microSD. Todo ese proceso tarda entre 1 y 2,5 segundos críticos."
+      ],
+      "bullets": [
+        "<strong>Pasillos cortos o aceras rápidas:</strong> Una persona caminando a paso ligero recorre 3 metros en 2 segundos, saliendo del encuadre antes de empezar a grabar.",
+        "<strong>Vehículos en entrada:</strong> Un coche entrando en un camino puede quedar completamente fuera de cámara en los clips iniciales."
+      ]
+    },
+    {
+      "id": "como-funciona-pre-roll-bufer-ram",
+      "heading": "Cómo funciona la pre-grabación (Pre-Roll) en cámaras cableadas",
+      "level": 2,
+      "paragraphs": [
+        "En una cámara alimentada por cable (PoE o enchufe), el sensor de vídeo nunca duerme. Aunque la configures para grabar únicamente clips cuando detecte personas o vehículos, la cámara mantiene un búfer circular en su memoria RAM interna donde guarda continuamente los últimos 3 a 6 segundos de vídeo en bucle.",
+        "En el instante en que ocurre la detección, la cámara vuelca primero esos segundos previos guardados en RAM hacia la tarjeta microSD o el NVR y continúa grabando la escena en directo. El resultado es un vídeo completo donde ves llegar a la persona desde el borde del encuadre antes de acercarse a la puerta."
+      ]
+    },
+    {
+      "id": "excepciones-solares-pre-grabacion-bajo-consumo",
+      "heading": "La nueva generación: cámaras solares con Pre-Roll y grabación continua AOV",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años han aparecido cámaras solares de gran batería (10.000 a 20.000 mAh) con modos de pre-grabación de baja potencia o grabación AOV (Always-On Video). En lugar de apagar el sensor por completo, toman 1 o 2 fotogramas por segundo a baja tasa de bits en modo reposo y, en cuanto detectan una persona, suben al instante a 15–20 fps completos.",
+        "Aunque este avance reduce mucho los cortes iniciales, exige paneles solares generosos y buen sol diario para no vaciar la batería en invierno. Puedes ver qué modelos implementan estas tecnologías en <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>, y entender cómo orientar su panel en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar un panel solar en invierno</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de latencia de arranque y Pre-Roll según alimentación",
+        "headers": [
+          "Arquitectura de cámara",
+          "Tiempo hasta grabar",
+          "Segundos previos (Pre-Roll)",
+          "Impacto en autonomía"
+        ],
+        "rows": [
+          [
+            "Batería PIR clásica",
+            "1,0 – 2,5 segundos tarde",
+            "0 segundos (corta inicio)",
+            "Máxima autonomía (60–120 días)"
+          ],
+          [
+            "Solar / Batería con Pre-Roll / AOV",
+            "Instantáneo (búfer activo)",
+            "2 – 5 segundos previos",
+            "Consumo alto (exige panel solar 5–6W)"
+          ],
+          [
+            "Cableada (Enchufe / PoE)",
+            "Instantáneo (0 ms)",
+            "4 – 6 segundos previos (o 24/7)",
+            "Sin límite (corriente continua)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-reducir-corte-en-bateria",
+      "heading": "Cómo colocar una cámara a batería para que no corte el inicio de la escena",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una cámara a batería clásica sin Pre-Roll, el truco de instalación más eficaz es no apuntarla nunca de forma perpendicular a un camino estrecho. Los sensores PIR térmicos reaccionan mucho más rápido cuando el objeto cruza horizontalmente de un lado a otro del encuadre que cuando camina de frente directo hacia la lente.",
+        "Coloca la cámara en diagonal respecto a la puerta o el sendero, a unos 2,4 metros de altura y unos 4 o 5 metros antes del punto clave que quieres vigilar. Así, cuando el visitante cruce el borde del campo PIR, la cámara tendrá ese segundo y medio de margen para despertar justo antes de que llegue al centro de la escena. Revisa también <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara sin cables</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "El búfer de Pre-Roll se almacena temporalmente en memoria RAM volátil y no escribe en la tarjeta microSD hasta que hay un evento real; por tanto, activar la pre-grabación en una cámara cableada NO desgasta la tarjeta microSD ni reduce su vida útil."
+      }
+    },
+    {
+      "id": "impacto-en-almacenamiento",
+      "heading": "Cuánto espacio extra ocupan los segundos de pre-grabación",
+      "level": 2,
+      "paragraphs": [
+        "Añadir 5 segundos de Pre-Roll a un clip de movimiento estándar de 20 segundos apenas suma unos 2,5 a 3,5 MB por vídeo (en flujo 2K a 4 Mbps). En un hogar con 20 eventos diarios, eso supone menos de 70 MB adicionales al día, una cifra insignificante para cualquier tarjeta microSD de 64 GB o 128 GB.",
+        "Si quieres calcular con precisión cuánto espacio necesitas tanto para clips con Pre-Roll como para grabación continua 24/7, prueba nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>.",
+        "En definitiva, si la zona a vigilar tiene un recorrido muy corto —como un portal estrecho, un rellano o la entrada directa desde la acera— prioriza siempre un modelo cableado con Pre-Roll activo para garantizar que el rostro del visitante quede registrado desde el primer segundo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Pre-Roll funciona también cuando la cámara de batería está conectada a un panel solar?",
+      "answer": "En las cámaras de batería tradicionales, conectar un panel solar únicamente recarga la batería, pero la cámara sigue funcionando en modo ahorro PIR y sin Pre-Roll. Solo los modelos diseñados específicamente con función Pre-Roll o grabación continua de bajo consumo (AOV) conservan segundos previos."
+    },
+    {
+      "question": "¿Puedo activar la pre-grabación de 6 segundos si grabo en una microSD local?",
+      "answer": "Sí, en cámaras cableadas compatibles (como Reolink PoE/WiFi o modelos avanzados de Tapo y Hikvision) la pre-grabación de 4 a 6 segundos funciona directamente sobre la tarjeta microSD local sin necesidad de grabador NVR ni suscripción en la nube."
+    },
+    {
+      "question": "¿Por qué algunas cámaras anuncian \"Pre-Roll de 4 segundos\" en blanco y negro a baja resolución?",
+      "answer": "Algunas marcas (como ciertos modelos antiguos de Ring con batería) implementan un truco intermedio: mantienen encendida una segunda cámara auxiliar de muy baja resolución en blanco y negro para el búfer Pre-Roll y solo encienden el sensor principal HD cuando salta el PIR, ahorrando batería a costa de perder detalle en los primeros segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

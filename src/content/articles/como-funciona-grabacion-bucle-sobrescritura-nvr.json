@@ -1,0 +1,138 @@
+{
+  "id": 102,
+  "slug": "como-funciona-grabacion-bucle-sobrescritura-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Grabación en Bucle (Loop Recording): Cómo Funciona y Cómo Proteger Clips",
+  "metaDescription": "Qué ocurre al llenarse el 100% del disco duro o microSD, cómo bloquear un archivo importante contra borrado automático y ajuste de retención máxima.",
+  "primaryKeyword": "grabacion en bucle sobrescritura automatica nvr",
+  "secondaryKeywords": [
+    "grabacion en bucle sobrescritura automatica nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "FIFO: First-In, First-Out",
+    "storageSpec": "Bloqueo manual · Retención 30 d",
+    "connectivitySpec": "NVR / DVR / microSD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La grabación en bucle (Loop Recording o sobrescritura automática) permite que un NVR o una tarjeta microSD grabe indefinidamente sin detenerse: cuando el disco alcanza el 100 % de su capacidad, el grabador borra automáticamente los bloques de vídeo más antiguos (método FIFO) para escribir los nuevos encima. Para no perder un incidente importante, debes exportar el clip a un pendrive USB o marcarlo como «Bloqueado / Protegido» en el menú de reproducción del NVR.",
+  "sections": [
+    {
+      "id": "como-opera-fifo-en-discos-y-microsd",
+      "heading": "Cómo funciona exactamente la sobrescritura automática (FIFO)",
+      "level": 2,
+      "paragraphs": [
+        "En un sistema de videovigilancia 24/7, la memoria nunca debería quedarse bloqueada con un aviso de «disco lleno». Para garantizar la continuidad, tanto los grabadores NVR/DVR como las cámaras Wi-Fi con tarjeta microSD utilizan una cola circular llamada FIFO (First-In, First-Out: lo primero que entra es lo primero que sale).",
+        "En lugar de grabar un archivo gigante infinito, el NVR divide el disco duro en bloques preasignados (por ejemplo, segmentos de 256 MB o 1 GB, o archivos de 15 a 60 minutos). Cuando el disco se llena por primera vez, el sistema simplemente apunta al bloque número 1 —el más antiguo— y lo sobrescribe con el vídeo de hoy. Este proceso se repite sin cesar mientras el equipo esté encendido, por lo que la calidad del soporte físico es crítica: si usas un disco SMR en lugar de uno CMR, la sobrescritura cíclica provoca cuellos de botella graves, tal como explicamos en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros de videovigilancia</a>."
+      ],
+      "bullets": [
+        "<strong>¿Qué pasa si desactivas la sobrescritura?</strong> El grabador se detendrá en seco al llegar al 100 % y dejarás de grabar hasta que formatees el disco.",
+        "<strong>Preasignación en NVR:</strong> Muchos grabadores formatean el disco mostrando 99 % ocupado desde el día 1 porque reservan los bloques físicamente para evitar fragmentación.",
+        "<strong>Desgaste en microSD:</strong> Cada ciclo completo de sobrescritura consume 1 ciclo P/E de las celdas NAND; por eso son obligatorias las tarjetas High Endurance."
+      ]
+    },
+    {
+      "id": "como-proteger-clips-importantes",
+      "heading": "Cómo proteger un vídeo importante antes de que el bucle lo borre",
+      "level": 2,
+      "paragraphs": [
+        "Si ha ocurrido un robo, un golpe en un coche aparcado o cualquier incidencia que quieras entregar a la policía o al seguro, el reloj juega en tu contra: si tu disco retiene 14 días y tardas dos semanas en actuar, el bucle sobrescribirá la prueba automáticamente.",
+        "Para evitarlo, tienes dos mecanismos inmediatos. El más seguro es realizar una copia de seguridad externa (Backup): entra en el menú de reproducción del NVR, selecciona la fecha y hora exacta, recorta el tramo y expórtalo en formato MP4 o AVI hacia un pendrive USB o descárgalo directamente a tu móvil/PC desde la app. El segundo método es activar el «Bloqueo de archivo» (Lock File) en el propio NVR (disponible en Hikvision, Dahua y varios grabadores profesionales): ese bloque queda marcado como de solo lectura y el bucle saltará por encima de él sin borrarlo hasta que tú lo desbloquees."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "No confíes únicamente en el bloqueo de archivo dentro del propio disco duro del NVR: si el disco sufre una avería física o roban el grabador, perderás el vídeo. Exporta siempre cualquier prueba crítica a un pendrive USB y guárdala en la nube o en otro ordenador."
+      }
+    },
+    {
+      "id": "retencion-maxima-legal-30-dias",
+      "heading": "Ajuste de retención máxima (límite legal de 30 días en España)",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que muchos usuarios desconocen es que la grabación en bucle puede combinarse con una regla de expiración por días. En España, la normativa de protección de datos establece que las imágenes de videovigilancia en comercios, comunidades de vecinos o cámaras con incidencia hacia accesos no pueden conservarse más de 30 días (salvo bloqueo por requerimiento policial o judicial).",
+        "Si instalas un disco grande —por ejemplo un <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple o Seagate SkyHawk</a> de 8 TB con 4 cámaras— podrías acumular 80 días de historial antes de llenar el disco. Para cumplir la ley sin desperdiciar dinero ni arriesgarte a sanciones, entra en los ajustes de Almacenamiento del NVR y configura el parámetro «Tiempo máximo de retención / Días de expiración» en 30 días (o 15–20 días). El sistema borrará automáticamente cualquier vídeo que supere esa antigüedad aunque sobre espacio libre."
+      ],
+      "table": {
+        "caption": "Opciones habituales de configuración del bucle en grabadores NVR y cámaras",
+        "headers": [
+          "Ajuste en el menú",
+          "Comportamiento",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Sobrescritura: Activada (Loop)",
+            "Borra lo más antiguo al llegar al 100 %",
+            "Siempre ACTIVADA"
+          ],
+          [
+            "Sobrescritura: Detener al llenar",
+            "Deja de grabar al llenar el disco",
+            "Desaconsejada (riesgo de quedar ciego)"
+          ],
+          [
+            "Días máximos de retención (Expire Time)",
+            "Borra clips tras X días aunque haya espacio",
+            "Fijar en 30 días máx. en negocios/comunidades"
+          ],
+          [
+            "Bloqueo de archivo (Lock)",
+            "Protege un evento concreto contra el bucle",
+            "Usar + exportar copia a USB externa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dimensionar-el-disco-para-tener-margen",
+      "heading": "Cómo calcular el tamaño de disco para no quedarte corto de días",
+      "level": 2,
+      "paragraphs": [
+        "Para que la grabación en bucle trabaje con holgura sin borrar pruebas demasiado rápido, dimensiona el disco duro para retener al menos entre 15 y 30 días completos en grabación 24/7. Si necesitas saber cuántos días exactos aguantará tu sistema antes de empezar a sobrescribir, revisa nuestras tablas en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a> o introduce tus cámaras en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Y si aún estás eligiendo unidad SATA para tu grabador, consulta nuestra comparativa de los <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a> para asegurar compatibilidad continua 24/7."
+      ]
+    },
+    {
+      "id": "errores-comunes-en-bucle",
+      "heading": "Por qué a veces falla el bucle y deja de sobrescribir",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que tu cámara o NVR ha dejado de grabar de repente pese a tener activada la sobrescritura automática, revisa dos posibles causas: en tarjetas microSD, la memoria puede haber entrado en modo de solo lectura al agotar su vida útil (impidiendo borrar bloques antiguos); en discos duros de NVR, la causa suele ser sectores defectuosos por cortes de luz bruscos o por haber instalado un disco de PC convencional que no soporta escritura circular continua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borra todo el disco de golpe cuando se llena al 100 %?",
+      "answer": "No. El grabador nunca borra todo el disco de golpe; va sobrescribiendo únicamente los bloques más antiguos (por ejemplo, de 15 en 15 minutos o de 1 en 1 hora) conforme necesita espacio para el vídeo nuevo que está entrando."
+    },
+    {
+      "question": "¿La grabación en bucle desgasta más el disco duro?",
+      "answer": "En un disco duro mecánico CMR de videovigilancia (como WD Purple o SkyHawk), escribir de forma cíclica entra dentro de su diseño normal para 180 a 550 TB/año. En cambio, en una tarjeta microSD estándar sí provoca desgaste rápido si no es de tipo High Endurance."
+    },
+    {
+      "question": "¿Se puede recuperar un vídeo que ya ha sido sobrescrito por el bucle?",
+      "answer": "Prácticamente nunca. Una vez que el grabador escribe nuevos datos de vídeo encima de los sectores físicos donde estaba el clip antiguo, la información anterior queda destruida de forma irreversible, incluso en laboratorios forenses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

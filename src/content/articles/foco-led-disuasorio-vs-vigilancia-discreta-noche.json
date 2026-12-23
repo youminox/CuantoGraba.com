@@ -1,0 +1,139 @@
+{
+  "id": 238,
+  "slug": "foco-led-disuasorio-vs-vigilancia-discreta-noche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Foco LED Disuasorio vs Vigilancia Discreta: Qué Protege Más",
+  "metaDescription": "Ventajas psicológicas de encender luz blanca y sirena al detectar un intruso frente a grabar discretamente sin alertar al ladrón.",
+  "primaryKeyword": "foco led disuasorio vs camara discreta noche",
+  "secondaryKeywords": [
+    "foco led disuasorio vs camara discreta noche guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Foco blanco 400–2000 lm vs IR 940 nm / ColorX",
+    "storageSpec": "Evita sobreexposición de matrículas nocturnas",
+    "connectivitySpec": "Disuasión activa vs Identificación discreta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En viviendas habituales, el foco LED disuasorio protege más porque ahuyenta al intruso antes de que fuerce una puerta o ventana, además de permitir grabar el rostro y la ropa en color real. La vigilancia discreta (infrarrojos invisibles de 940 nm o sensores ColorX sin luz) es preferible en zonas urbanas con vecinos cerca o cuando necesitas identificar a reincidentes sin que oculten la cara.",
+  "sections": [
+    {
+      "id": "psicologia-disuasion-activa-vs-identificacion",
+      "heading": "Prevención inmediata frente a prueba forense: el dilema nocturno",
+      "level": 2,
+      "paragraphs": [
+        "Al configurar una cámara exterior de noche te enfrentas a dos objetivos distintos: evitar que el robo ocurra en ese momento o conseguir la mejor grabación posible para identificar al autor después. Las cámaras con foco LED disuasorio (desde pequeños focos integrados de 400 lúmenes hasta proyectores Floodlight de 2.000 lúmenes) apuestan por la prevención activa.",
+        "Cuando un merodeador salta la valla de un jardín a oscuras y de golpe se enciende un foco blanco potente sobre su cabeza —acompañado opcionalmente de una sirena o un mensaje de voz—, el factor sorpresa y la sensación de haber sido descubierto hacen que la mayoría desista en segundos. Puedes explorar qué modelos destacan en esta función en nuestra guía de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exterior con foco LED y sirena</a>."
+      ],
+      "bullets": [
+        "<strong>Ventaja del foco blanco:</strong> convierte una imagen infrarroja en blanco y negro en vídeo en color real (distingues el color exacto de chaqueta, coche o pelo).",
+        "<strong>Riesgo de la disuasión:</strong> si el intruso es profesional o va encapuchado, el foco le indica exactamente dónde está instalada la cámara para evitarla o taparse."
+      ]
+    },
+    {
+      "id": "cuando-gana-la-vigilancia-discreta",
+      "heading": "Cuándo conviene apostar por vigilancia discreta sin luz visible",
+      "level": 2,
+      "paragraphs": [
+        "Encender un foco blanco cada vez que pasa un gato o sopla una rama puede convertirse en una pesadilla en adosados, patios interiores o calles estrechas donde la luz entra por las ventanas de tus vecinos. En esos entornos, la vigilancia discreta evita conflictos vecinales y además resulta más útil para cazar vandalismo recurrente (como rayazos de coche o robos de paquetería).",
+        "Hoy existen dos formas de vigilar de noche sin focos llamativos: los infrarrojos invisibles de 940 nm (sin el clásico aro de puntitos rojos brillantes de 850 nm) y los nuevos sensores ultra luminosos F1.0 (como ColorX, ColorPro o Starlight), capaces de grabar en color real aprovechando apenas la luz residual de una farola lejana. Te explicamos sus diferencias técnicas en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>."
+      ],
+      "table": {
+        "caption": "Comparativa práctica: Foco LED Disuasorio vs Vigilancia Discreta Nocturna",
+        "headers": [
+          "Criterio",
+          "Foco LED Disuasorio + Sirena",
+          "Vigilancia Discreta (940nm / ColorX)"
+        ],
+        "rows": [
+          [
+            "Capacidad de ahuyentar",
+            "Muy alta: interrumpe el intento de robo",
+            "Baja: el intruso no sabe que está grabado"
+          ],
+          [
+            "Calidad de color nocturno",
+            "Excelente en corto/medio alcance (5–12 m)",
+            "Solo con luz ambiental (ColorX) o B/N (IR)"
+          ],
+          [
+            "Molestia a vecinos / insectos",
+            "Alta si hay falsas alarmas; atrae polillas",
+            "Nula: no emite luz blanca visible"
+          ],
+          [
+            "Lectura de matrículas de noche",
+            "Puede deslumbrar si el foco da de frente",
+            "Mejor control con IR calibrado o luz ambiental"
+          ],
+          [
+            "Consumo en cámaras a batería",
+            "Alto si se enciende muchas veces por noche",
+            "Moderado o muy bajo (especialmente Starlight)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problema-insectos-y-deslumbramiento",
+      "heading": "El efecto secundario de los focos: insectos, lluvia y matrículas quemadas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos menos comentados al usar focos LED integrados en la propia cámara es el impacto sobre la grabación continua y el almacenamiento. La luz blanca potente atrae mosquitos, polillas y arañas directamente hacia la lente; cada insecto cruzando a cinco centímetros del objetivo dispara una alerta de movimiento falsa que llena tu tarjeta microSD o consume la batería.",
+        "Algo similar sucede con las matrículas reflectantes de los coches cuando entran en un camino de acceso: un foco blanco directo a la altura de la placa puede sobreexponerla en blanco puro. Si buscas cámaras Wi-Fi equilibradas para fachada, consulta <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y verifica la resistencia climática adecuada en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66 e IP67</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "La mejor estrategia en chalets y garajes es combinar ambos mundos: instala un foco LED independiente con sensor de movimiento en un punto distinto de la pared y mantén la cámara en modo discreto (Starlight o IR) unos metros apartada. Así iluminas la escena sin atraer insectos hacia la lente ni delatar dónde está la cámara."
+      }
+    },
+    {
+      "id": "estrategia-hibrida-por-horarios",
+      "heading": "La solución inteligente: configurar modos híbridos por horario e IA",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras modernas con foco integrado permiten configurar un comportamiento inteligente para no tener que elegir un extremo todo el año. Por ejemplo, entre las 20:00 y las 00:00 (cuando aún hay movimiento familiar o de vecinos) puedes dejar la cámara en modo infrarrojo discreto o Starlight sin encender focos.",
+        "De madrugada (de 00:30 a 06:30), cuando nadie debería estar en tu patio, activas la regla de disuasión estricta: si la inteligencia artificial detecta específicamente una silueta humana (ignorando mascotas o coches en la calle), enciende el foco blanco durante 30 segundos y dispara una alerta prioritaria al móvil. Recuerda que grabar más clips de alta resolución en color nocturno exige algo más de bitrate; calcula tu capacidad real en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "bullets": [
+        "<strong>Zonas privadas:</strong> delimita el área de disparo del foco únicamente dentro de tu parcela para no iluminar la acera.",
+        "<strong>Sirena con retardo:</strong> úsala solo tras verificar la alerta o en horarios de madrugada para evitar sustos innecesarios.",
+        "<strong>Regulación de intensidad:</strong> muchos modelos de Reolink y Tapo permiten bajar el brillo del foco LED al 30% o 50% para iluminar sin deslumbrar a los vecinos ni quemar rostros a corta distancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cámara con foco LED consume mucha más electricidad o batería?",
+      "answer": "En cámaras cableadas apenas supone unos 3 a 5 vatios adicionales solo mientras el foco está encendido (céntimos al mes). En cámaras a batería o solares, encender el foco blanco decenas de veces por noche sí reduce notablemente la autonomía."
+    },
+    {
+      "question": "¿Los LEDs infrarrojos de 850 nm delatan la cámara en la oscuridad?",
+      "answer": "Sí, si alguien mira directamente hacia la cámara en plena oscuridad verá un anillo de pequeños puntos rojos tenues. Si necesitas invisibilidad total frente a intrusos, busca modelos con infrarrojos de 940 nm o apaga el IR usando sensores ColorX con luz ambiente."
+    },
+    {
+      "question": "¿Es legal encender un foco LED disuasorio que ilumine hacia la calle?",
+      "answer": "Debe orientarse hacia el interior de tu propiedad privada. Si un foco potente se dispara al paso de peatones por la acera y deslumbra a conductores o entra en ventanas vecinas, puede ser objeto de denuncia por contaminación lumínica o molestias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

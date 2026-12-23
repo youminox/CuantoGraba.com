@@ -1,0 +1,132 @@
+{
+  "id": 312,
+  "slug": "backup-hibrido-microsd-mas-nvr-redundancia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Doble Grabación Simultánea (MicroSD + NVR): Cómo Crear Redundancia Real",
+  "metaDescription": "Aprende a configurar grabación paralela en cámara y grabador para que ni un corte de red ni el robo de una unidad te dejen sin vídeo.",
+  "primaryKeyword": "grabar simultaneo microsd y nvr redundancia",
+  "secondaryKeywords": [
+    "grabar simultaneo microsd y nvr redundancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Redundancia local dual",
+    "storageSpec": "HDD 24/7 en NVR + Eventos en microSD",
+    "connectivitySpec": "PoE / Wi-Fi · Cero cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar la doble grabación simultánea en microSD dentro de la cámara y en el disco duro del grabador NVR crea una redundancia física imbatible sin pagar cuotas. Si un fallo del disco duro o un robo del NVR dentro de casa elimina el archivo central, la tarjeta microSD exterior conserva los clips clave; y si alguien arranca o rompe la cámara exterior, todo lo ocurrido hasta ese segundo ya está a salvo dentro del NVR.",
+  "sections": [
+    {
+      "id": "por-que-un-solo-almacenamiento-tiene-riesgos",
+      "heading": "Por qué depender solo de microSD o solo de NVR deja puntos débiles",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación doméstica habitual solemos elegir entre dos extremos: o grabar únicamente en tarjetas microSD dentro de cada cámara, o enviar todo a un grabador NVR centralizado. Ambos sistemas funcionan bien en condiciones normales, pero presentan vulnerabilidades opuestas ante un incidente grave.",
+        "Si solo usas microSD en la fachada, un intruso que alcance la cámara puede destruirla o llevársela junto con la tarjeta. Si solo grabas en un grabador NVR dentro de casa y ocurre un fallo silencioso del disco duro —o un robo rápido donde el ladrón desenchufa y se lleva el propio NVR de la estantería—, te quedas sin ninguna prueba. Combinar ambos almacenamientos en paralelo cierra esa brecha por apenas 20 euros por cámara."
+      ],
+      "bullets": [
+        "<strong>Fallo del disco duro NVR:</strong> Las tarjetas microSD de las cámaras siguen guardando vídeo de respaldo sin interrupción.",
+        "<strong>Sabotaje o corte de cable en cámara:</strong> El NVR dentro de casa conserva todo el vídeo grabado hasta el instante del corte.",
+        "<strong>Reinicio del router/switch:</strong> Una cámara Wi-Fi con microSD sigue grabando aunque se reinicie el router o el NVR."
+      ]
+    },
+    {
+      "id": "arquitectura-optima-24-7-mas-eventos",
+      "heading": "La configuración maestra: 24/7 continuo en NVR y solo eventos IA en microSD",
+      "level": 2,
+      "paragraphs": [
+        "Grabar vídeo 4K continuo las 24 horas tanto en el NVR como en la microSD es innecesario y desgasta demasiado rápido la memoria flash de la tarjeta. La estrategia híbrida más inteligente consiste en delegar la grabación continua 24/7 al disco duro CMR del grabador NVR (pensado para escritura ininterrumpida durante años) y configurar la tarjeta microSD interna de cada cámara únicamente para grabar eventos de Persona y Vehículo por IA.",
+        "De este modo, la tarjeta microSD apenas escribe unos pocos megabytes al día, dura prácticamente toda la vida útil de la cámara sin corromperse y, con apenas 64 GB o 128 GB, retiene varios meses de detecciones importantes como segunda copia. Puedes comprobar qué kits y cámaras admiten ambas ranuras a la vez en <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE 4K con NVR</a> y <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>."
+      ],
+      "table": {
+        "caption": "Esquema recomendado de doble grabación híbrida (NVR + microSD)",
+        "headers": [
+          "Soporte de grabación",
+          "Modo recomendado",
+          "Capacidad ideal",
+          "Qué amenaza cubre"
+        ],
+        "rows": [
+          [
+            "Disco duro NVR (interior)",
+            "Continuo 24/7 (H.265)",
+            "2 TB – 8 TB CMR",
+            "Robo o destrucción física de la cámara exterior"
+          ],
+          [
+            "microSD en cámara (exterior)",
+            "Solo Eventos IA (Personas/Coches)",
+            "64 GB – 128 GB High Endurance",
+            "Fallo del disco del NVR, corte de red o robo del NVR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "requisitos-hardware-para-doble-grabacion",
+      "heading": "Qué cámaras y grabadores permiten grabar en ambos sitios a la vez",
+      "level": 2,
+      "paragraphs": [
+        "No todos los kits cerrados permiten la doble grabación simultánea. En paquetes económicos simplificados (como algunas cámaras básicas de kits cerrados sin ranura SD), la cámara carece de lector de tarjetas físico. Por el contrario, cámaras individuales PoE como la Reolink RLC-810A, modelos Wi-Fi Tapo C520WS o cámaras Hikvision y Dahua sí integran ranura microSD propia además de enviar el flujo principal al NVR.",
+        "Si estás montando una red PoE desde cero, revisa <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>, ya que los sistemas coaxiales DVR antiguos no permiten tarjetas microSD locales en las cámaras."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si conectas tus cámaras directamente a los puertos PoE traseros de un NVR Reolink, recuerda que puedes gestionar el horario de grabación de la tarjeta microSD de cada cámara de forma independiente desde la pestaña de Almacenamiento de la aplicación o del cliente de PC."
+      }
+    },
+    {
+      "id": "ancho-de-banda-y-almacenamiento",
+      "heading": "Impacto en la red local y cómo calcular la retención de ambos soportes",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente es si activar la grabación en microSD duplica el tráfico de red hacia el NVR. La respuesta es no: la grabación en la tarjeta ocurre internamente dentro del chip de la propia cámara sin salir por el cable Ethernet ni por el Wi-Fi. La cámara únicamente envía un flujo de vídeo al NVR.",
+        "Para planificar exactamente cuántos días tendrás en el disco duro del NVR en modo 24/7 y cuántos meses en la microSD en modo eventos, introduce tus parámetros en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ]
+    },
+    {
+      "id": "anr-recuperacion-automatica-de-red",
+      "heading": "Tecnología ANR: sincronización automática tras cortes de red",
+      "level": 2,
+      "paragraphs": [
+        "En gamas profesionales (como Hikvision, HiWatch o Dahua) y en grabadores modernos compatibles con ANR (Automatic Network Replenishment), la redundancia va un paso más allá: si se desconecta el switch o el cable entre la cámara y el NVR durante dos horas, la cámara graba ese tramo en su tarjeta microSD y, en cuanto vuelve la conexión, el NVR descarga automáticamente esos bloques perdidos para rellenar el hueco en la línea temporal del disco duro.",
+        "Incluso si tu grabador doméstico no soporta descarga automática ANR, conservar la microSD grabando eventos te garantiza poder consultar igualmente esos clips desde la app móvil o extrayendo la tarjeta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo ver las grabaciones de la microSD y las del NVR desde la misma app?",
+      "answer": "Sí, en marcas como Reolink o Hikvision. Cuando la cámara está vinculada directamente al NVR y además tiene microSD, en la aplicación móvil suele aparecer un selector de fuente o dos iconos en la reproducción para elegir si quieres consultar la línea temporal del disco duro del NVR o la tarjeta interna de la cámara."
+    },
+    {
+      "question": "¿Hace falta usar tarjetas High Endurance si la microSD solo graba eventos de respaldo?",
+      "answer": "Aunque el desgaste en modo eventos es mucho menor que en 24/7 continuo, sigue siendo muy recomendable usar tarjetas High Endurance o MAX Endurance en cámaras exteriores porque soportan mucho mejor el calor de verano y las heladas invernales sin corromperse."
+    },
+    {
+      "question": "¿Qué pasa si alguien corta la luz de la casa en un sistema híbrido NVR + microSD?",
+      "answer": "Si cortan la luz sin un SAI/UPS, tanto la cámara PoE como el NVR se apagan al instante. Para que la redundancia funcione también frente a cortes eléctricos, conecta el NVR o switch PoE a un SAI dentro de casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

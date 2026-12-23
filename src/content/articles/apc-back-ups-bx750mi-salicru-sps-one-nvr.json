@@ -1,0 +1,243 @@
+{
+  "id": 111,
+  "slug": "apc-back-ups-bx750mi-salicru-sps-one-nvr",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "energia-poe-accesorios",
+  "title": "APC Back-UPS BX750MI y Salicru SPS One: SAI para NVR PoE",
+  "metaDescription": "Evaluamos los dos SAI interactivos con AVR más vendidos para proteger grabadores NVR, switches PoE y discos WD Purple contra apagones y picos de voltaje.",
+  "primaryKeyword": "apc back-ups bx750mi salicru sps one nvr",
+  "secondaryKeywords": [
+    "apc back-ups bx750mi salicru sps one nvr amazon",
+    "apc back-ups bx750mi salicru sps one nvr espana",
+    "apc back-ups bx750mi opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "APC Back-UPS BX750MI",
+    "Salicru SPS One 900VA",
+    "CyberPower UT850EG"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "SAI Line-Interactive con AVR · 750VA–900VA",
+    "storageSpec": "410 W a 495 W · Protege NVR, switch PoE y router",
+    "connectivitySpec": "Tomas Schuko / IEC · Silencio en red normal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1688,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el APC Back-UPS BX750MI (750VA / 410W) como el Salicru SPS One 900VA (900VA / 480W) son excelentes SAI interactivos con regulación automática de voltaje (AVR) para proteger un grabador NVR, un switch PoE y el router durante apagones y picos eléctricos. El Salicru SPS One ofrece mayor potencia y tomas Schuko directas en España a menor precio, mientras que el APC BX750MI destaca por su fiabilidad de marca, puerto USB de gestión y compatibilidad con NAS Synology.",
+  "comparisonTable": {
+    "caption": "Comparativa APC Back-UPS BX750MI vs. Salicru SPS One 900VA vs. CyberPower UT850EG",
+    "headers": [
+      "Modelo",
+      "Potencia (VA / W)",
+      "Tomas Traseras",
+      "USB / Software",
+      "Autonomía típica (50 W)"
+    ],
+    "rows": [
+      [
+        "APC Back-UPS BX750MI",
+        "750 VA / 410 W",
+        "4x Schuko (o IEC)",
+        "Sí (PowerChute / NAS)",
+        "~45–55 min"
+      ],
+      [
+        "Salicru SPS One 900VA",
+        "900 VA / 480 W",
+        "2x Schuko (o 4x en 1100VA+)",
+        "Sí (USB HID)",
+        "~55–65 min"
+      ],
+      [
+        "CyberPower UT850EG",
+        "850 VA / 495 W",
+        "4x Schuko",
+        "No (en serie UT básica)",
+        "~50–60 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "APC Back-UPS BX750MI (Versión Schuko -GR)",
+      "badge": "🏆 Líder en Fiabilidad y NAS",
+      "bestFor": "Sistemas NVR + Switch PoE + NAS Synology que necesitan apagado ordenado USB",
+      "resolutionSpec": "Line-Interactive con AVR · Onda pseudo-sinusoidal",
+      "storageSpec": "750 VA / 410 W · Batería 12V 7Ah/9Ah reemplazable",
+      "connectivitySpec": "4 tomas Schuko con respaldo y protección + Puerto USB-B + RJ45",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Regulador automático de voltaje (AVR) contra subidas y bajadas sin gastar batería",
+        "4 enchufes Schuko completos respaldados por batería",
+        "Puerto USB compatible de forma nativa con Synology DSM y QNAP",
+        "Fácil sustitución de batería interna cuando cumple 3–4 años"
+      ],
+      "pros": [
+        "4 tomas Schuko traseras para enchufar directamente router, switch PoE, NVR y ONT sin regletas",
+        "Reconocimiento inmediato por USB en NAS y mini-PCs",
+        "Silencioso en modo red normal (solo pita o zumba brevemente al entrar en batería)"
+      ],
+      "cons": [
+        "Precio algo superior por vatio frente a Salicru",
+        "Asegúrate de elegir la referencia BX750MI-GR (Schuko) y no la IEC si usas enchufes de pared españoles"
+      ],
+      "analysis": "El APC Back-UPS BX750MI-GR es el estándar de referencia para proteger una instalación doméstica de videovigilancia. Al contar con 4 tomas Schuko reales respaldadas por batería, permite conectar de forma ordenada la fuente del switch PoE, el grabador NVR, el router de fibra y la ONT sin tener que comprar cables adaptadores IEC ni encadenar regletas. Su circuito AVR corrige automáticamente pequeñas fluctuaciones de tensión de la red eléctrica sin pasar a modo batería, alargando la vida útil del plomo interno. Con un consumo conjunto de unos 45–55 W (un NVR de 4–8 canales con disco WD Purple más 4 cámaras PoE nocturnas y router), ofrece alrededor de 45 a 55 minutos de grabación continua ininterrumpida durante un apagón, tiempo más que suficiente para cubrir cortes habituales o enviar alertas al móvil antes de apagarse.",
+      "queryES": "APC Back-UPS BX750MI-GR amazon",
+      "queryUS": "APC Back-UPS 750VA UPS"
+    },
+    {
+      "name": "Salicru SPS One 900VA",
+      "badge": "💸 Mejor Relación VA/Euro",
+      "bestFor": "Presupuestos ajustados en España que buscan máxima capacidad por euro",
+      "resolutionSpec": "Line-Interactive con AVR · Control por microprocesador",
+      "storageSpec": "900 VA / 480 W · Batería interna 12V 9Ah",
+      "connectivitySpec": "2 tomas Schuko (en 900VA) + USB HID + Protección RJ11/RJ45",
+      "priceRange": "72–90 € / $",
+      "keySpecs": [
+        "Mayor capacidad (900 VA / 480 W) a precio inferior al APC de 750 VA",
+        "Función Cold-Start (arranque en frío desde batería sin red eléctrica)",
+        "Puerto USB con interfaz HID estándar y software ViewPower",
+        "Silenciador de alarma acústica mediante pulsación corta del botón"
+      ],
+      "pros": [
+        "Excelente relación potencia-precio y soporte técnico rápido en España",
+        "Batería de 9Ah que aporta unos minutos extra de autonomía frente a baterías de 7Ah",
+        "Permite silenciar el pitido de corte de luz fácilmente"
+      ],
+      "cons": [
+        "La versión de 900VA solo trae 2 enchufes Schuko traseros (necesitarás una regleta sencilla sin interruptor)",
+        "Las versiones de 700VA/900VA tienen un diseño plástico más básico"
+      ],
+      "analysis": "Salicru es la marca española por excelencia en protección eléctrica, y su serie SPS One de 900VA compite directamente con APC ofreciendo más vatios (480 W) y una batería de 9Ah por unos 20–25 euros menos. Para un NVR PoE y un router, ese extra de batería supone entre 55 y 65 minutos de autonomía real. Su único punto mejorable frente al APC BX750MI-GR es que el modelo de 900VA incluye únicamente 2 tomas Schuko (para conectar 3 o 4 aparatos necesitarás una regleta convencional conectada a una de las tomas, nunca una regleta con protección de sobretensión activa antes o después del SAI).",
+      "queryES": "Salicru SPS One 900VA amazon",
+      "queryUS": "Salicru SPS One 900VA UPS"
+    },
+    {
+      "name": "CyberPower UT850EG",
+      "badge": "🔌 4 Tomas y Bajo Consumo",
+      "bestFor": "Instalaciones sencillas sin necesidad de conexión USB a servidor",
+      "resolutionSpec": "Line-Interactive con AVR · Tecnología GreenPower",
+      "storageSpec": "850 VA / 495 W",
+      "connectivitySpec": "4 tomas Schuko · Sin puerto USB en versión básica",
+      "priceRange": "75–92 € / $",
+      "keySpecs": [
+        "495 W de salida real con 4 tomas Schuko traseras",
+        "Tecnología GreenPower UPS para reducir el consumo propio en reposo",
+        "Carcasa ignífuga de plástico resistente",
+        "Alarma configurable"
+      ],
+      "pros": [
+        "4 enchufes Schuko directos por debajo de 90 euros",
+        "Muy bajo consumo propio en espera (ahorra electricidad 24/7)",
+        "Buena potencia de 495 W"
+      ],
+      "cons": [
+        "La variante UT850EG básica prescinde de puerto USB de comunicaciones",
+        "Batería interna algo más justa para cargas pesadas prolongadas"
+      ],
+      "analysis": "El CyberPower UT850EG combina las 4 tomas Schuko cómodas del APC con un precio cercano al de Salicru. Si únicamente vas a enchufar un NVR dedicado, un switch PoE y el router de fibra —equipos que no requieren comunicación USB para apagado ordenado— es una alternativa muy práctica y eficiente energéticamente.",
+      "queryES": "CyberPower UT850EG amazon",
+      "queryUS": "CyberPower 850VA AVR UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-nvr-discos-necesitan-sai",
+      "heading": "Por qué un NVR con discos WD Purple necesita un SAI interactivo",
+      "level": 2,
+      "paragraphs": [
+        "Un corte de luz repentino no solo deja tus cámaras ciegas justo cuando alguien podría estar manipulando el cuadro eléctrico exterior; también es el enemigo número uno de los discos duros mecánicos CMR (como WD Purple o Seagate SkyHawk) que giran 24/7 dentro del NVR. Si la corriente cae mientras los cabezales están escribiendo vídeo continuo, el apagado brusco puede corromper la tabla de particiones o provocar sectores defectuosos.",
+        "Un SAI interactivo con AVR (Automatic Voltage Regulator) filtra microcortes, estabiliza subidas y bajadas de tensión sin desgastar la batería y mantiene el grabador, el switch PoE y el router encendidos. Puedes ver otros modelos recomendados en nuestra guía de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS y switches PoE para cámaras sin luz</a>."
+      ],
+      "bullets": [
+        "<strong>Cuidado con los ladrones:</strong> nunca enchufes una regleta con filtro de sobretensión a la salida de un SAI; usa una regleta básica sin varistores si te faltan tomas.",
+        "<strong>Apagado de alarma nocturna:</strong> si el SAI está cerca de un dormitorio, asegúrate de silenciar el pitido desde su software o botón para que no te despierte en un microcorte de madrugada."
+      ]
+    },
+    {
+      "id": "autonomia-real-apc-vs-salicru",
+      "heading": "Cuántos minutos reales aguantan el APC BX750MI y el Salicru SPS One",
+      "level": 2,
+      "paragraphs": [
+        "La etiqueta de '750VA' o '900VA' suele llevar a engaño: no mide la capacidad de la batería en minutos, sino la potencia máxima instantánea que puede entregar el inversor. La autonomía real depende de los amperios-hora (Ah) de la batería interna de 12V y del consumo en vatios de tus equipos conectados.",
+        "En un kit doméstico típico (1 switch PoE con 4 cámaras nocturnas = ~32 W + 1 NVR con 1 disco duro = ~15 W + 1 router fibra = ~10 W, total ~57 W), ambos SAI ofrecen entre 40 y 60 minutos de respaldo real. Para calcular exactamente tu instalación según el número de cámaras y discos, consulta nuestra guía para <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">calcular la autonomía de un SAI para router, cámaras y NVR</a>."
+      ],
+      "table": {
+        "caption": "Autonomía estimada en modo batería según carga conectada",
+        "headers": [
+          "Carga conectada",
+          "APC BX750MI (750VA)",
+          "Salicru SPS One (900VA)"
+        ],
+        "rows": [
+          [
+            "Solo Router + 1 Cámara Wi-Fi (~18 W)",
+            "~110–130 min",
+            "~130–150 min"
+          ],
+          [
+            "NVR 4ch + Switch PoE + 4 Cámaras + Router (~55 W)",
+            "~42–50 min",
+            "~50–60 min"
+          ],
+          [
+            "NVR 8ch + Switch PoE + 8 Cámaras + NAS (~110 W)",
+            "~18–22 min",
+            "~22–28 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "baterias-reemplazo-mantenimiento",
+      "heading": "Mantenimiento y cambio de batería cada 3–4 años",
+      "level": 2,
+      "paragraphs": [
+        "Todos los SAI de este rango de precios utilizan baterías selladas de plomo-ácido (AGM) de 12V y 7Ah o 9Ah. Su vida útil media oscila entre 3 y 4 años si están en un cuarto fresco (20–25 °C), o unos 2 años si el SAI está encerrado en un altillo caluroso a 35 °C. Pasado ese tiempo, la batería se degrada y el sistema se apagará al instante en cuanto falte la luz.",
+        "La buena noticia es que tanto en el APC BX750MI como en el Salicru SPS One 900VA el reemplazo cuesta entre 20 y 28 euros y se realiza en cinco minutos con un destornillador. También conviene revisar que tu <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">switch PoE y su presupuesto de vatios</a> estén bien dimensionados y elegir un modelo fanless de nuestra guía de <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a> para mantener el conjunto eficiente."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de dar por bueno el montaje, simula un corte de luz real desenchufando el SAI de la pared durante 5 minutos mientras miras las cámaras en tu móvil: así compruebas que ni el NVR ni el switch PoE se reinician en la conmutación."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar: APC Back-UPS BX750MI o Salicru SPS One 900VA",
+    "paragraphs": [
+      "Elige el APC Back-UPS BX750MI-GR si valoras tener 4 tomas Schuko traseras desde el primer día sin añadir regletas, o si utilizas un NAS Synology/QNAP como grabador y quieres que el puerto USB ordene automáticamente un apagado seguro antes de que se agote la batería. Su acabado y soporte de software PowerChute lo convierten en la opción más cómoda para el hogar.",
+      "Elige el Salicru SPS One 900VA si buscas la mejor relación entre capacidad eléctrica y precio en España: cuesta unos 20 euros menos, incorpora batería de 9Ah para arañar unos minutos extra de grabación durante apagones y permite silenciar la alarma acústica con facilidad. Si te faltan tomas detrás del Salicru (solo trae 2 en 900VA), añade una regleta sencilla de 3 tomas sin interruptor luminoso ni varistores. Y recuerda calcular cuánto almacenamiento necesita tu grabador en nuestra <a href=\"/calculadora/\">calculadora de CuantoGraba</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El APC BX750MI o el Salicru SPS One hacen ruido cuando hay luz normal?",
+      "answer": "No. Al ser SAI interactivos sin ventilador permanente en estos vatajes, son completamente silenciosos mientras hay corriente eléctrica normal. Solo emiten un zumbido leve y pitidos avisadores cuando se va la luz y entran en modo batería."
+    },
+    {
+      "question": "¿Cuántos enchufes necesito detrás del SAI para un kit PoE?",
+      "answer": "Lo habitual son 3 enchufes: uno para el grabador NVR, otro para el switch PoE (si es externo) y otro para el router/ONT de fibra si quieres seguir recibiendo alertas en el móvil cuando se vaya la luz."
+    },
+    {
+      "question": "¿Se puede apagar la alarma sonora si se va la luz de noche?",
+      "answer": "Sí. En el Salicru SPS One puedes silenciar el pitido pulsando brevemente el botón frontal, y en el APC BX750MI puedes desactivar permanentemente la alarma acústica conectándolo por USB a un PC con el software PowerChute."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

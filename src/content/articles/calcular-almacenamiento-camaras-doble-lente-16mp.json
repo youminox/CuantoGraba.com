@@ -1,0 +1,137 @@
+{
+  "id": 284,
+  "slug": "calcular-almacenamiento-camaras-doble-lente-16mp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cuánto Espacio Ocupan las Cámaras de Doble Lente (TrackMix y Duo 16MP)",
+  "metaDescription": "Cómo calcular correctamente el almacenamiento cuando una cámara genera dos flujos independientes o un lienzo panorámico ultra ancho.",
+  "primaryKeyword": "cuanto ocupa grabar camara doble lente 16mp",
+  "secondaryKeywords": [
+    "cuanto ocupa grabar camara doble lente 16mp guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Doble Flujo (TrackMix) vs. Lienzo 180° (Duo 16MP)",
+    "storageSpec": "80 a 160 GB diarios por cámara en H.265",
+    "connectivitySpec": "Requiere discos CMR en NVR (4 TB – 8 TB)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1072,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara de doble lente consume entre 1,5 y 2,5 veces más almacenamiento que una cámara 4K convencional. Modelos de doble flujo independiente como la Reolink TrackMix graban dos pistas simultáneas (4K gran angular + 1080p teleobjetivo), sumando unos 75–95 GB diarios en 24/7. En cámaras panorámicas de 16 MP unidas (como la Reolink Duo 3 PoE), el flujo único de 7680x2160 en H.265 consume entre 110 y 150 GB al día.",
+  "sections": [
+    {
+      "id": "dos-tipos-de-doble-lente-flujo",
+      "heading": "Doble flujo independiente (TrackMix) frente a imagen panorámica unida (Duo)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cámaras de doble lente guardan el vídeo de la misma forma en la microSD o en el grabador NVR, y entender esa diferencia evita quedarte sin disco duro a la mitad de la semana. Existen dos arquitecturas principales en el mercado actual.",
+        "Por un lado están las cámaras de <strong>doble vista simultánea</strong> (como la Reolink TrackMix o el timbre Eufy E340): generan dos flujos de vídeo separados dentro del archivo o en dos canales del NVR, uno para el plano general gran angular y otro para el zoom de seguimiento. Por otro lado están las cámaras <strong>panorámicas cosidas de 180°</strong> (como la Reolink Duo 2 de 8MP o la Duo 3 de 16MP), que unen ambos sensores en un único lienzo ultra ancho sin costuras. Para dimensionar discos adecuados a estos flujos, revisa <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>."
+      ],
+      "bullets": [
+        "<strong>Consumo en NVR:</strong> una cámara TrackMix ocupa a veces 2 canales lógicos en grabadores antiguos o suma dos bitrates en un solo canal.",
+        "<strong>Códec H.265 obligatorio:</strong> en resoluciones de 16 MP (7680x2160), casi todos los fabricantes fuerzan H.265 porque H.264 dispararía el consumo por encima de 250 GB diarios."
+      ]
+    },
+    {
+      "id": "consumo-diario-y-tabla-dias",
+      "heading": "Gigabytes diarios y días reales en discos de 2 TB, 4 TB y 8 TB",
+      "level": 2,
+      "paragraphs": [
+        "Mientras una cámara fija 4K (8 MP) estándar configurada a 6 Mbps en H.265 consume unos 65 GB diarios en grabación continua 24/7, una cámara panorámica de 16 MP trabaja habitualmente entre 10 Mbps y 14 Mbps para mantener la nitidez en todo el ancho de 7680 píxeles. Eso equivale a entre 108 GB y 151 GB cada 24 horas por una sola cámara.",
+        "Si montas cuatro cámaras panorámicas de 16 MP grabando 24/7 en un NVR, necesitarás alrededor de 500 GB diarios: un disco de 2 TB apenas retendría 3,5 días. Puedes ajustar tus propios bitrates en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisar <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1TB a 8TB</a>."
+      ],
+      "table": {
+        "caption": "Consumo continuo 24/7 en cámaras de doble lente (códec H.265)",
+        "headers": [
+          "Tipo de cámara doble lente",
+          "Bitrate típico combinado",
+          "GB por día (1 cámara)",
+          "Días en microSD 256 GB / Disco 4 TB"
+        ],
+        "rows": [
+          [
+            "Doble flujo (4K + 1080p, ej. TrackMix)",
+            "7 – 9 Mbps",
+            "~75 – 97 GB/día",
+            "~2,5 días (SD) / ~40 días (4 TB)"
+          ],
+          [
+            "Panorámica 8MP (ej. Duo 2)",
+            "6 – 8 Mbps",
+            "~65 – 86 GB/día",
+            "~3 días (SD) / ~45 días (4 TB)"
+          ],
+          [
+            "Panorámica 16MP (ej. Duo 3 PoE)",
+            "10 – 14 Mbps",
+            "~108 – 151 GB/día",
+            "~1,7 días (SD) / ~26 días (4 TB)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-microsd-se-queda-corta-en-16mp",
+      "heading": "Por qué una tarjeta microSD se queda corta en cámaras 16 MP 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Como refleja la tabla superior, grabar de forma continua las 24 horas en una cámara de 16 MP sobre una tarjeta microSD de 128 GB o 256 GB ofrece menos de dos días de historial. Además, escribir 130 GB diarios sin descanso acelera el desgaste de las celdas NAND de cualquier tarjeta flash.",
+        "Por ese motivo, en cámaras de doble lente de alta resolución recomendamos usar la tarjeta microSD únicamente para grabar eventos de detección (personas, vehículos y animales) o como respaldo de emergencia, y enviar la grabación continua 24/7 hacia un grabador NVR equipado con un disco duro mecánico CMR de 4 TB u 8 TB. Consulta las diferencias entre <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs. Seagate SkyHawk</a> y por qué es vital usar <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR frente a SMR</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de conectar una cámara panorámica de 16 MP a un NVR antiguo, comprueba su ficha técnica: muchos grabadores económicos solo decodifican hasta 8 MP (4K) o 12 MP por canal y mostrarán pantalla negra o 'Resolución no soportada'."
+      }
+    },
+    {
+      "id": "optimizar-bitrate-sin-perder-detalle",
+      "heading": "Cómo reducir un 30 % el espacio sin perder nitidez en doble lente",
+      "level": 2,
+      "paragraphs": [
+        "Si el espacio en tu NVR se llena más rápido de lo previsto, no bajes la resolución de 16 MP a la mitad: en lugar de eso, reduce ligeramente la tasa de fotogramas de 20/25 fps a 15 fps (en videovigilancia fija 15 imágenes por segundo son totalmente fluidas para identificar rostros y matrículas) y activa el modo de bitrate variable (VBR) con calidad Media-Alta.",
+        "Al bajar de 20 fps a 15 fps en escenas nocturnas estáticas, ahorras entre un 25 % y un 35 % de gigabytes diarios sin sacrificar la definición de cada fotograma individual."
+      ]
+    },
+    {
+      "id": "resumen-capacidad-recomendada",
+      "heading": "Capacidad de disco recomendada si instalas varias cámaras Duo",
+      "level": 2,
+      "paragraphs": [
+        "Como regla rápida para planificar tu sistema: si vas a instalar 2 cámaras de doble lente 16 MP más 2 cámaras fijas 4K estándar en un chalet con grabación continua 24/7, tu consumo diario rondará los 380 GB diarios.",
+        "En ese escenario, un disco duro de 2 TB apenas cubriría 5 días; necesitarás un mínimo de 4 TB (unos 9–10 días) o idealmente 8 TB CMR (casi tres semanas completas) para viajar tranquilo. Recuerda además comprobar que el ancho de banda de entrada total de tu grabador NVR (habitualmente entre 80 y 160 Mbps) soporta la suma simultánea de todas las cámaras panorámicas sin saturar el procesador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cámara de 16 MP ocupa exactamente el doble que una 4K de 8 MP?",
+      "answer": "En la práctica ocupa entre un 60 % y un 110 % más, dependiendo del bitrate configurado (10–14 Mbps en 16 MP frente a 6 Mbps en 8 MP) y de la cantidad de movimiento continuo en la escena."
+    },
+    {
+      "question": "¿Puedo grabar solo eventos en la TrackMix y continuo en el NVR?",
+      "answer": "Sí. Es una configuración muy recomendable: configuras la tarjeta microSD interna para guardar únicamente clips de personas/vehículos y dejas el NVR grabando 24/7 en el disco duro."
+    },
+    {
+      "question": "¿Cualquier disco duro sirve para grabar varias cámaras 16 MP?",
+      "answer": "No. Evita discos de PC convencionales SMR; utiliza discos CMR específicos de videovigilancia (WD Purple o Seagate SkyHawk) de al menos 4 TB u 8 TB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

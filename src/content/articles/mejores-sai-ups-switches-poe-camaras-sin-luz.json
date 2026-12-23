@@ -1,0 +1,324 @@
+{
+  "id": 20,
+  "slug": "mejores-sai-ups-switches-poe-camaras-sin-luz",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "energia-poe-accesorios",
+  "title": "Mejores SAI (UPS) y Switches PoE para Grabar Sin Luz",
+  "metaDescription": "Ranking de sistemas de alimentación ininterrumpida (Mini UPS DC 12V, SAI APC/Salicru) y switches PoE+ silenciosos para que tus cámaras nunca se apaguen.",
+  "primaryKeyword": "mejores sai ups y switches poe camaras seguridad",
+  "secondaryKeywords": [
+    "mejores sai ups y switches poe camaras seguridad amazon",
+    "mejores sai ups y switches poe camaras seguridad espana",
+    "tp-link tl-sg1005p opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1005P",
+    "TP-Link TL-SG1008MP",
+    "Marsriva KP3 Mini UPS",
+    "APC Back-UPS BX750MI",
+    "Salicru SPS One 900VA"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "PoE+ 802.3af/at · Hasta 150 W",
+    "storageSpec": "Autonomía 30 min a 6 horas",
+    "connectivitySpec": "Gigabit / 220–240 V / 12 V DC"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "12 min de lectura",
+  "wordCount": 2451,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-sai-ups-switches-poe-camaras-sin-luz.webp",
+  "imageAlt": "Switch PoE Gigabit negro compacto junto a un sistema de alimentación ininterrumpida SAI y cables de red ordenados",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Para mantener tus cámaras grabando durante un corte eléctrico, combina un switch PoE+ silencioso como el TP-Link TL-SG1005P (65 W) con un SAI de sobremesa como el APC Back-UPS BX750MI o el Salicru SPS One 900VA, logrando entre 45 y 90 minutos de autonomía para router, switch y NVR. Si solo alimentas un router y una o dos cámaras Wi-Fi de 12 V, un Mini UPS DC como el Marsriva KP3 ofrece hasta 4 horas en formato de bolsillo.",
+  "comparisonTable": {
+    "caption": "Comparativa de switches PoE+ y SAI (UPS) para sistemas de videovigilancia",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Potencia / Capacidad",
+      "Ventilador / Ruido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG1005P",
+        "Switch PoE+ 5 puertos",
+        "4 PoE+ (65 W totales)",
+        "Sin ventilador (0 dB)",
+        "1 a 4 cámaras PoE + 1 uplink"
+      ],
+      [
+        "TP-Link TL-SG1008MP",
+        "Switch PoE+ 8 puertos",
+        "8 PoE+ (153 W totales)",
+        "1 ventilador interno",
+        "Hasta 8 cámaras PTZ o focos LED"
+      ],
+      [
+        "Marsriva KP3 Mini UPS",
+        "Mini UPS DC (LiFePO4)",
+        "10.000 mAh / 18 W",
+        "Sin ventilador (0 dB)",
+        "Router + 1–2 cámaras Wi-Fi 12 V"
+      ],
+      [
+        "APC Back-UPS BX750MI",
+        "SAI AC Interactiva",
+        "750 VA / 410 W",
+        "Silencioso (solo en corte)",
+        "NVR + Switch PoE + Router"
+      ],
+      [
+        "Salicru SPS One 900VA",
+        "SAI AC Interactiva",
+        "900 VA / 480 W",
+        "Silencioso (solo en corte)",
+        "NVR + 8 cámaras + Router"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P",
+      "badge": "🏆 Mejor Switch PoE Silencioso",
+      "bestFor": "Instalaciones de 1 a 4 cámaras IP PoE en viviendas",
+      "resolutionSpec": "5 puertos Gigabit (4 PoE+ 802.3af/at)",
+      "storageSpec": "Presupuesto PoE total de 65 W",
+      "connectivitySpec": "10/100/1000 Mbps · Sin ventilador",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Hasta 30 W por puerto (802.3at) con 65 W globales compartidos",
+        "Chasis metálico compacto sin ventiladores (0 dBA)",
+        "Función QoS 802.1p para priorizar tráfico de vídeo en tiempo real",
+        "Recuperación automática PoE (Auto Recovery) si una cámara se cuelga"
+      ],
+      "pros": [
+        "Absolutamente silencioso y frío para colocar en salones o pasillos",
+        "65 W reales bastan para 4 cámaras 4K con visión nocturna IR activa",
+        "Auto Recovery reinicia automáticamente puertos bloqueados sin intervención"
+      ],
+      "cons": [
+        "Solo 4 puertos PoE (el puerto 5 es únicamente para enlazar al router/NVR)",
+        "Fuente de alimentación externa tipo ladrillo algo voluminosa"
+      ],
+      "analysis": "El TP-Link TL-SG1005P es el switch PoE de referencia para montar entre 2 y 4 cámaras IP cableadas sin complicarse ni soportar ruido de ventiladores. Sus cuatro puertos PoE+ cumplen los estándares IEEE 802.3af y 802.3at, entregando hasta 30 W en un solo puerto y un máximo de 65 W combinados. Como una cámara fija estándar como la Reolink RLC-810A o RLC-811A consume entre 4 W de día y 9–12 W de noche con focos encendidos, cuatro cámaras rondan los 40 W pico, dejando margen térmico de sobra. Además, su función PoE Auto Recovery detecta si una cámara deja de responder al ping y le corta un segundo la corriente para reiniciarla sola. Si conectas este switch a un SAI de 750 VA junto al NVR, mantendrás toda la red de cámaras grabando aunque corten la luz de la calle.",
+      "queryES": "TP-Link TL-SG1005P switch poe amazon",
+      "queryUS": "TP-Link TL-SG1005P 5 port PoE switch"
+    },
+    {
+      "name": "TP-Link TL-SG1008MP",
+      "badge": "⚡ Mejor para 6–8 Cámaras PoE+",
+      "bestFor": "Viviendas grandes y negocios con hasta 8 cámaras PoE",
+      "resolutionSpec": "8 puertos Gigabit PoE+ (802.3af/at)",
+      "storageSpec": "Presupuesto PoE masivo de 153 W",
+      "connectivitySpec": "10/100/1000 Mbps · Montaje escritorio/rack",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "8 puertos PoE+ activos simultáneos con hasta 30 W cada uno",
+        "153 W de presupuesto total para cámaras PTZ motorizadas y focos",
+        "Fuente de alimentación interna (cable directo a 220 V)",
+        "Incluye soportes metálicos para rack de 19 pulgadas"
+      ],
+      "pros": [
+        "Potencia sobrada para 8 cámaras 4K con focos LED o seguimiento PTZ",
+        "Sin transformador externo; cable estándar IEC directo al SAI",
+        "Construcción robusta en acero con excelente disipación"
+      ],
+      "cons": [
+        "Integra un ventilador interno audible (no apto para dormitorios)",
+        "No tiene puerto uplink dedicado adicional (si usas 1 puerto para router, quedan 7 para cámaras)"
+      ],
+      "analysis": "Cuando superas las cuatro cámaras o instalas cámaras PTZ motorizadas con calefactores o focos potentes, un switch de 60 W se queda corto en cuanto cae la noche y se encienden todos los infrarrojos a la vez. El TP-Link TL-SG1008MP resuelve ese cuello de botella ofreciendo 8 puertos Gigabit PoE+ respaldados por 153 W de presupuesto energético real. Otra ventaja práctica es su fuente de alimentación integrada: en lugar de ocupar dos huecos en la regleta o el SAI con un ladrillo externo, se conecta con un cable estándar C13 directamente a la salida IEC del SAI. Eso sí, su ventilador trasero gira de forma continua para refrigerar los 153 W, por lo que conviene instalarlo en un armario de comunicaciones, garaje o cuarto técnico.",
+      "queryES": "TP-Link TL-SG1008MP switch poe amazon",
+      "queryUS": "TP-Link TL-SG1008MP 8 port PoE switch"
+    },
+    {
+      "name": "Marsriva KP3 Mini UPS",
+      "badge": "🔋 Mejor Mini UPS para Router y Wi-Fi",
+      "bestFor": "Mantener encendido el router 4G/fibra y cámaras DC 12 V",
+      "resolutionSpec": "Salidas DC 5 V / 9 V / 12 V + PoE pasivo",
+      "storageSpec": "Batería 10.000 mAh (32 Wh) · LFP",
+      "connectivitySpec": "Sin latencia (0 ms en corte) · 18 W máx.",
+      "priceRange": "38–52 € / $",
+      "keySpecs": [
+        "Batería interna LiFePO4 (fosfato de hierro y litio) de larga vida útil",
+        "Conmutación instantánea sin reinicio del router ni microcortes",
+        "Múltiples salidas DC simultáneas (9 V / 12 V) + USB 5 V",
+        "Tamaño compacto sin ruidos ni mantenimiento de baterías de plomo"
+      ],
+      "pros": [
+        "Autonomía real de 3 a 5 horas para un router doméstico estándar",
+        "Cero ruido y consumo mínimo en reposo comparado con un SAI de plomo",
+        "Química LiFePO4 mucho más segura y duradera que el litio convencional"
+      ],
+      "cons": [
+        "Limitado a 18 W totales: no sirve para NVR con discos de 3,5 pulgadas ni switches PoE grandes",
+        "No incluye enchufes Schuko AC de 220 V"
+      ],
+      "analysis": "Si tu instalación se compone de un router de fibra (o router 4G) y una o dos cámaras Wi-Fi interiores que graban en microSD, comprar un SAI pesado de 900 VA es matar moscas a cañonazos y perder eficiencia en la conversión de corriente. El Marsriva KP3 es un Mini UPS de corriente continua diseñado específicamente para electrónica de red de 12 V y 9 V. Al evitar la doble conversión DC-AC-DC, aprovecha prácticamente toda su batería LiFePO4 de 10.000 mAh, manteniendo un router y una cámara Wi-Fi operativos entre 3 y 4 horas seguidas durante un apagón, sin el más mínimo pitido ni ventilador. Gracias a su tecnología LiFePO4, además, soporta miles de ciclos de carga sin hincharse.",
+      "queryES": "Marsriva KP3 Mini UPS router amazon",
+      "queryUS": "Marsriva KP3 Mini UPS DC 12V"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🛡️ SAI Clásico Más Fiable",
+      "bestFor": "Proteger NVR + Switch PoE de 4 cámaras + Router",
+      "resolutionSpec": "750 VA / 410 W · Onda simulada",
+      "storageSpec": "Autonomía típica 35–60 min con NVR + 4 cámaras",
+      "connectivitySpec": "4 salidas Schuko o IEC (según versión) · AVR",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Regulación automática de voltaje (AVR) contra subidas y bajadas de tensión",
+        "410 W de capacidad real, suficiente para equipos de red y NVR",
+        "Batería de plomo sellada fácilmente reemplazable por el usuario",
+        "Puerto USB para apagado ordenado si se conecta a un NAS"
+      ],
+      "pros": [
+        "Marca líder mundial con repuestos de batería económicos en cualquier tienda",
+        "Protege el disco duro del NVR frente a picos de tensión y microcortes",
+        "Permite silenciar la alarma acústica mediante software o botón"
+      ],
+      "cons": [
+        "Pesa más de 5 kg y ocupa espacio en el suelo o estantería",
+        "Las baterías de plomo suelen requerir sustitución cada 3 a 4 años"
+      ],
+      "analysis": "Un grabador NVR con disco duro de 3,5 pulgadas y un switch PoE no pueden conectarse a un Mini UPS de 12 V porque suman entre 35 W y 65 W reales y requieren tomas de corriente alterna. El APC Back-UPS BX750MI (disponible en versión Schuko para enchufes españoles o IEC) ofrece 410 W de respaldo y estabilización automática de voltaje (AVR). En un escenario típico —un NVR de 8 canales con 1 disco WD Purple, un switch TL-SG1005P con 4 cámaras PoE y el router de fibra, que en conjunto consumen unos 45 W— este SAI proporciona alrededor de 50 a 65 minutos de grabación ininterrumpida sin luz eléctrica. Más importante aún: evita que los microcortes de la red dañen los sectores del disco duro en plena escritura.",
+      "queryES": "APC Back-UPS BX750MI Schuko amazon",
+      "queryUS": "APC Back-UPS BX750MI UPS"
+    },
+    {
+      "name": "Salicru SPS One 900VA",
+      "badge": "🇪🇸 Mejor Relación VA / Precio",
+      "bestFor": "Sistemas completos de 6–8 cámaras PoE + NVR + Router",
+      "resolutionSpec": "900 VA / 480 W · Tecnología Line-Interactive",
+      "storageSpec": "Autonomía típica 45–80 min en red de vigilancia",
+      "connectivitySpec": "2 o 4 tomas Schuko (según revisión) · AVR",
+      "priceRange": "75–98 € / $",
+      "keySpecs": [
+        "480 W de potencia útil con estabilización AVR integrada",
+        "Tomas tipo Schuko directas sin necesidad de regletas adaptadoras",
+        "Función Cold-Start para encender el sistema aunque ya no haya luz",
+        "Indicadores LED claros y protección RJ-45 / RJ-11"
+      ],
+      "pros": [
+        "Excelente precio por vatio en el mercado español y europeo",
+        "Tomas Schuko muy cómodas para enchufar transformadores de NVR y router",
+        "Mayor autonomía que modelos de 650–700 VA por apenas unos euros más"
+      ],
+      "cons": [
+        "Solo incluye 2 tomas Schuko en algunas variantes (requiere regleta simple sin protección)",
+        "Pitido de batería baja algo intenso si no se desactiva por USB"
+      ],
+      "analysis": "El Salicru SPS One 900VA es uno de los sistemas de alimentación ininterrumpida más vendidos en España por una razón sencilla: entrega 900 VA (480 W reales) con tecnología interactiva AVR a un precio habitual por debajo de los 90 euros. Para una instalación con un NVR de 8 canales, un switch PoE como el TL-SG1008MP alimentando 6 cámaras y el router de fibra (consumo combinado de unos 65–75 W), ofrece cerca de 45 minutos de autonomía limpia. Sus tomas Schuko permiten conectar directamente los alimentadores sin adaptadores IEC, aunque si tienes más de dos enchufes te bastará añadir una regleta sencilla (sin supresor de picos interno) a una de sus salidas.",
+      "queryES": "Salicru SPS One 900VA SAI amazon",
+      "queryUS": "Salicru SPS One 900VA UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-combinar-poe-y-sai",
+      "heading": "Por qué un switch PoE conectado a un SAI es el estándar anti-sabotaje",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier intruso con conocimientos básicos sabe que bajar el diferencial general de la vivienda o cortar la luz en la caja exterior apaga al instante las cámaras Wi-Fi enchufadas a la pared y el router de internet. Sin embargo, si tus cámaras reciben tanto los datos como la electricidad a través del cable Ethernet desde un switch PoE centralizado, basta con proteger ese único punto con un SAI (Sistema de Alimentación Ininterrumpida) para que toda la casa siga grabando.",
+        "Al centralizar la energía en el cuarto técnico o junto al router, ni siquiera importa que las cámaras estén en el jardín o en la fachada a treinta metros de distancia: seguirán alimentadas por el cable de red durante todo el corte eléctrico. Para entender los estándares de potencia necesarios, consulta nuestra guía sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y cálculo de PoE budget</a>."
+      ],
+      "bullets": [
+        "<strong>Un solo punto de respaldo:</strong> No necesitas un SAI por cada cámara; solo uno junto al switch PoE y el NVR.",
+        "<strong>Protección del disco duro:</strong> Evita que los microcortes corrompan las grabaciones en el NVR.",
+        "<strong>Conectividad activa:</strong> Si también enchufas el router de fibra al SAI, seguirás recibiendo alertas en el móvil mientras la caja de fibra del edificio tenga batería."
+      ]
+    },
+    {
+      "id": "calcular-autonomia-real-sai",
+      "heading": "Cómo calcular cuántos minutos u horas durará tu SAI según los vatios",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar un SAI es fijarse solo en los VA (voltiamperios) sin revisar los vatios reales ni la curva de eficiencia con cargas pequeñas. Un sistema de videovigilancia consume relativamente poco (entre 25 W y 80 W), pero los SAI AC con baterías de plomo pierden parte de la energía en el inversor al convertir 12 V DC a 220 V AC.",
+        "Como referencia práctica, un SAI de 750–900 VA (con una batería típica de 12 V y 9 Ah, es decir, unos 108 Wh teóricos) entrega alrededor de 70 a 80 Wh útiles a baja carga. Si tu NVR + switch PoE + 4 cámaras + router consumen 50 W reales, tendrás aproximadamente 1 hora y 20 minutos de grabación continua sin luz. Si quieres ajustar este cálculo al detalle para tu equipo, visita <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, cámaras y NVR</a>."
+      ],
+      "table": {
+        "caption": "Autonomía estimada en corte eléctrico según carga y tipo de UPS",
+        "headers": [
+          "Equipo protegido",
+          "Consumo aproximado",
+          "Con Mini UPS (32 Wh)",
+          "Con SAI 900 VA (108 Wh)"
+        ],
+        "rows": [
+          [
+            "Router fibra + 1 cámara Wi-Fi 12 V",
+            "12–15 W",
+            "2 h – 2 h 30 min",
+            "3 h 30 min – 4 h"
+          ],
+          [
+            "Router + Switch PoE + 4 cámaras (microSD)",
+            "32 W",
+            "No compatible (AC)",
+            "1 h 45 min – 2 h 15 min"
+          ],
+          [
+            "Router + NVR + Switch PoE + 4 cámaras",
+            "48 W",
+            "No compatible (AC)",
+            "1 h 10 min – 1 h 30 min"
+          ],
+          [
+            "Router + NVR + Switch PoE + 8 cámaras",
+            "78 W",
+            "No compatible (AC)",
+            "40 – 55 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "elegir-switch-poe-silencioso",
+      "heading": "Claves para elegir el switch PoE adecuado sin ruido molesto",
+      "level": 2,
+      "paragraphs": [
+        "Si el switch va a convivir contigo en el salón, un despacho o un recibidor, la regla de oro es exigir un modelo fanless (sin ventilador). Los switches de 4 puertos PoE como el TP-Link TL-SG1005P disipan el calor mediante su propia carcasa metálica y son completamente inaudibles. Puedes ver otras alternativas silenciosas en nuestro análisis de los <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a> o leer la review completa en el <a href=\"/tp-link-tl-sg1005p-switch-poe-analisis/\">análisis del TP-Link TL-SG1005P</a>.",
+        "Comprueba también siempre dos cifras antes de comprar: el presupuesto PoE total (PoE Budget) y la potencia por puerto. Cuatro cámaras convencionales consumen unos 35–45 W de noche, pero si añades una cámara con focos LED potentes o motorización PTZ, necesitarás al menos 65 W en 4 puertos o saltar a los 153 W de un modelo de 8 puertos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca conectes una regleta con protección contra sobretensiones delante ni detrás de un SAI: puede interferir con el inversor durante el corte eléctrico y reducir la autonomía o disparar falsas sobrecargas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar tu respaldo eléctrico paso a paso según tu tipo de cámaras",
+    "paragraphs": [
+      "Lo primero que debes identificar es si tus cámaras son Wi-Fi alimentadas por adaptador DC de 5 V / 12 V o si forman parte de una red cableada PoE con grabador NVR. Para cámaras Wi-Fi independientes repartidas por la casa, un único SAI central en el router no evitará que las cámaras enchufadas en otras habitaciones se apaguen; en ese caso solo tiene sentido respaldar el router y las cámaras cercanas al cuadro con un Mini UPS como el Marsriva KP3, o bien optar por cámaras con batería interna.",
+      "En cambio, si tienes un sistema PoE cableado —que es la opción profesional por excelencia—, la inversión en un switch PoE+ fiable y un SAI interactivo de 750 a 900 VA blindará toda tu vivienda o negocio. Conecta al SAI únicamente los equipos críticos (NVR, switch PoE y router), dejando fuera monitores, televisores o impresoras que devorarían la batería en cinco minutos. Con esa configuración limpia, dispondrás de entre 45 y 90 minutos de grabación continua garantizada ante cualquier apagón o sabotaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un NVR PoE con sus puertos integrados directamente a un SAI?",
+      "answer": "Sí, exactamente igual que un switch PoE independiente. Como el NVR PoE alimenta las cámaras a través de los cables Ethernet traseros, al enchufar el NVR al SAI mantendrás activos tanto el grabador y su disco duro como todas las cámaras conectadas a él."
+    },
+    {
+      "question": "¿Cuánto dura la batería de un SAI APC o Salicru antes de tener que cambiarla?",
+      "answer": "Las baterías internas de plomo sellado (AGM) suelen durar entre 3 y 4 años en condiciones ambientales normales (20–25 °C). El cambio es muy sencillo, cuesta entre 20 y 30 euros y devuelve al SAI su autonomía original de fábrica."
+    },
+    {
+      "question": "¿Qué pasa si conecto una cámara de 12 V a un switch PoE sin que sea compatible?",
+      "answer": "Los switches PoE estándar 802.3af/at (como los TP-Link TL-SG1005P y TL-SG1008MP) son inteligentes: primero envían un pulso de comprobación y solo inyectan los 48 V si el dispositivo responde que es PoE. No quemarán un equipo no compatible, pero tampoco lo encenderán sin un splitter PoE."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "tp-link-tl-sg1005p-switch-poe-analisis"
+  ]
+}

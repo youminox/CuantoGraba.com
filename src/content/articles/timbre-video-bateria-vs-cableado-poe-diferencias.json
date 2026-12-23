@@ -1,0 +1,150 @@
+{
+  "id": 51,
+  "slug": "timbre-video-bateria-vs-cableado-poe-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Timbre con Vídeo a Batería vs Cableado vs PoE: Diferencias en Grabación",
+  "metaDescription": "Por qué los timbres cableados ofrecen pre-grabación real y menor retraso al abrir la app frente a los modelos a batería.",
+  "primaryKeyword": "timbre video bateria vs cableado poe ventajas",
+  "secondaryKeywords": [
+    "timbre video bateria vs cableado poe ventajas guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Eventos cortos vs 24/7 + Pre-roll",
+    "storageSpec": "Solo clips vs microSD / NVR continuo",
+    "connectivitySpec": "Batería · 8–24 V CA · PoE 802.3af"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1212,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia decisiva entre un timbre a batería y uno cableado o PoE está en cómo graban y responden: los modelos a batería permanecen dormidos para ahorrar energía y suelen perder los primeros 2 a 4 segundos de la visita mientras despiertan. En cambio, los timbres cableados (8–24 V CA) y PoE están siempre activos, permiten grabación continua 24/7 en NVR o microSD, ofrecen pre-grabación de hasta 6 segundos antes del evento y abren el vídeo en directo casi al instante.",
+  "sections": [
+    {
+      "id": "el-problema-del-modo-reposo-en-bateria",
+      "heading": "Por qué un timbre a batería siempre llega tarde a la escena",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr que una batería de litio dure entre tres y seis meses sin recargarse, un timbre inalámbrico apaga por completo su sensor de imagen y su módulo Wi-Fi la mayor parte del día. Únicamente deja encendido un sensor infrarrojo pasivo (PIR) de ultrabajo consumo. Cuando un repartidor se acerca a la puerta, el sensor PIR detecta el cambio térmico, despierta al procesador, arranca la cámara, se conecta al router Wi-Fi y empieza a grabar.",
+        "Ese proceso de arranque tarda entre 1,5 y 4 segundos en la mayoría de modelos del mercado. En la práctica, muchas veces abres el clip de vídeo y solo ves la espalda del repartidor alejándose por el pasillo o el paquete ya depositado en el suelo. Además, si la puerta da a una calle con mucho paso, los falsos disparos del sensor PIR vacían la batería en apenas tres semanas."
+      ],
+      "bullets": [
+        "<strong>Sin grabación continua 24/7:</strong> Ningún timbre a batería permite grabar todo el día; solo graba clips de 10 a 30 segundos por movimiento.",
+        "<strong>Degradación térmica:</strong> Por debajo de 0 °C en invierno o con sol directo a 45 °C, las baterías de litio pierden autonomía rápidamente.",
+        "<strong>Mantenimiento periódico:</strong> Obliga a desmontar el timbre o extraer la batería cada pocos meses."
+      ]
+    },
+    {
+      "id": "pre-grabacion-y-24-7-en-cableados-y-poe",
+      "heading": "Pre-grabación real (Pre-Roll) y vídeo 24/7 en timbres cableados y PoE",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas el timbre a los cables del timbre antiguo (8–24 V CA) o mediante un cable Ethernet PoE, la alimentación es ilimitada. Eso cambia por completo la arquitectura de grabación: la cámara está capturando vídeo de forma constante en una memoria intermedia (búfer RAM). Si configuras la grabación por detección de personas, el timbre guarda automáticamente los 4 a 6 segundos anteriores al momento en que el visitante entró en la zona de alerta.",
+        "Por ejemplo, en el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE y Wi-Fi</a>, esa pre-grabación de 6 segundos te permite ver desde qué dirección llegó la persona y qué hizo antes de tocar el botón. Y si prefieres no depender de algoritmos de detección, tanto las variantes cableadas Wi-Fi como las PoE permiten grabación continua 24/7 en tarjeta microSD High Endurance o directamente hacia un grabador NVR doméstico sin cuotas mensuales."
+      ],
+      "table": {
+        "caption": "Comparativa de capacidades reales según el tipo de alimentación del timbre",
+        "headers": [
+          "Característica",
+          "Timbre a Batería",
+          "Cableado (8–24 V CA + Wi-Fi)",
+          "PoE (Cable Ethernet 802.3af)"
+        ],
+        "rows": [
+          [
+            "Grabación continua 24/7",
+            "No disponible",
+            "Sí (microSD / NVR)",
+            "Sí (microSD / NVR)"
+          ],
+          [
+            "Pre-grabación (Pre-Roll)",
+            "No (o en muy baja resolución)",
+            "Sí (4–6 segundos en HD)",
+            "Sí (6 segundos en 2K+)"
+          ],
+          [
+            "Tiempo al abrir directo",
+            "3 a 7 segundos",
+            "1,5 a 2,5 segundos",
+            "Menos de 1 segundo"
+          ],
+          [
+            "Vulnerabilidad a inhibidores Wi-Fi",
+            "Alta",
+            "Media (graba en SD si cae Wi-Fi)",
+            "Inmune (cable Ethernet)"
+          ],
+          [
+            "Dificultad de instalación",
+            "Muy fácil (10 min)",
+            "Media (requiere 2 hilos 8–24 V)",
+            "Alta (pasar cable de red a puerta)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "la-superioridad-del-poe-en-estabilidad",
+      "heading": "Por qué el PoE es el estándar de oro si puedes pasar cable de red",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el timbre cableado de 2 hilos soluciona el problema de la energía, sigue transmitiendo el vídeo por Wi-Fi a través de la puerta blindada y los muros de ladrillo de la entrada, que suelen atenuar mucho la señal del router. Un timbre PoE (Power over Ethernet) elimina esa debilidad de raíz: un único cable Cat5e/Cat6 transporta electricidad estable desde un switch PoE o NVR y devuelve el vídeo sin pérdidas ni interferencias.",
+        "Al estar conectado por cable físico, la apertura del vídeo en directo cuando llaman al timbre es prácticamente instantánea (menos de un segundo) y las notificaciones llegan sin retrasos. Además, si proteges el switch PoE y el router con un SAI en el interior de la vivienda, el timbre seguirá grabando aunque corten la luz exterior."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si estás reformando tu casa o construyendo una vivienda unifamiliar, deja siempre un tubo corrugado con cable de red Cat6 hasta la caja del timbre exterior. Aunque hoy uses un modelo Wi-Fi, tener ese cable preparado te permitirá instalar un timbre PoE profesional en el futuro."
+      }
+    },
+    {
+      "id": "cuando-elegir-bateria-sin-remordimientos",
+      "heading": "Cuándo sí tiene sentido comprar un timbre a batería",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de sus limitaciones en grabación continua, los timbres a batería cumplen una función insustituible en pisos de alquiler o puertas donde no existe cableado previo ni posibilidad de hacer rozas en la pared. En esos casos, modelos de gama media-alta con doble cámara o almacenamiento local en base interior (como los incluidos en nuestra selección de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a>) ofrecen un resultado muy digno para atender entregas de paquetería.",
+        "Eso sí, recuerda revisar antes la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa sobre mirillas y timbres en comunidades de vecinos</a> si vives en un edificio compartido, y si finalmente descubres dos hilos antiguos tras tu pulsador actual, aprovecha nuestra guía sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo conectar un timbre con vídeo al cableado antiguo</a> para dar el salto a la alimentación continua."
+      ]
+    },
+    {
+      "id": "calculo-de-espacio-segun-modalidad",
+      "heading": "Diferencia de espacio en microSD: eventos vs 24/7",
+      "level": 2,
+      "paragraphs": [
+        "La modalidad de grabación también cambia drásticamente la tarjeta microSD que necesitas. Un timbre a batería que graba 15 clips diarios de 20 segundos apenas consume unos 100 MB al día, por lo que una tarjeta de 64 GB dura meses. En cambio, un timbre cableado o PoE 2K+ grabando las 24 horas en continuo consume entre 20 y 28 GB diarios, llenando una tarjeta de 128 GB en unos 5 días y una de 256 GB en unos 10 días.",
+        "Si vas a optar por grabación continua en un timbre cableado o PoE, utiliza siempre tarjetas High Endurance y calcula tu retención exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si conecto un timbre a batería a los cables del timbre antiguo, ¿se convierte en un timbre con grabación 24/7?",
+      "answer": "En la mayoría de modelos, no. Los timbres diseñados para batería utilizan esos dos cables únicamente como cargador lento de mantenimiento (trickle charge) para no tener que desmontar la batería, pero su hardware interno sigue operando en modo ahorro por eventos y sin grabación continua 24/7."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería de un timbre inteligente en un piso con paso normal?",
+      "answer": "Con unas 10 a 15 activaciones diarias y grabación de eventos cortos, una batería estándar de 5.000 a 6.500 mAh suele durar entre 2 y 4 meses. Si la puerta da a una zona muy transitada y se dispara 50 veces al día, la autonomía puede caer a 3 semanas."
+    },
+    {
+      "question": "¿Qué cable necesito para instalar un timbre PoE?",
+      "answer": "Cualquier cable de red Ethernet estándar Cat5e o Cat6 de cobre puro (evita cables CCA de aluminio bañado en cobre) conectado a un inyector PoE 802.3af, un switch PoE o un NVR PoE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

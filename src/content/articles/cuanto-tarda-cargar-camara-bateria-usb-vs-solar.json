@@ -1,0 +1,141 @@
+{
+  "id": 256,
+  "slug": "cuanto-tarda-cargar-camara-bateria-usb-vs-solar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cuánto Tarda en Cargar una Cámara a Batería (USB vs Placa Solar)",
+  "metaDescription": "Tiempos reales de recarga para baterías de 5.200 mAh, 10.000 mAh y 20.000 mAh, y qué cargador 5V/2A usar sin degradar las celdas.",
+  "primaryKeyword": "cuanto tarda cargar camara seguridad bateria",
+  "secondaryKeywords": [
+    "cuanto tarda cargar camara seguridad bateria guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "5.200 mAh a 20.000 mAh · USB-C",
+    "storageSpec": "Carga segura 5V/2A vs Panel 6W",
+    "connectivitySpec": "Autonomía sin cables · BMS Litio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cargar al 100 % una cámara de seguridad a batería por cable USB (5V/2A) tarda entre 4 y 6 horas en baterías estándar de 5.200 mAh, entre 7 y 10 horas en modelos de 10.000 mAh y hasta 14–18 horas en baterías gigantes de 20.000 mAh. Con un panel solar de 5W–6W a pleno sol, recuperar una descarga completa requiere entre 2 y 4 días soleados porque la placa solo mantiene el consumo diario más un excedente gradual.",
+  "sections": [
+    {
+      "id": "tiempos-reales-carga-usb-segun-capacidad",
+      "heading": "Tiempos reales de carga por USB según capacidad (5.200 a 20.000 mAh)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cámaras inalámbricas y solares no admiten carga rápida de smartphone (como 30W o 65W Power Delivery). Su circuito interno de gestión de batería (BMS) limita la entrada eléctrica a unos 5 voltios y 1,5 o 2 amperios (entre 7,5 W y 10 W máximo) para evitar que las celdas de litio selladas dentro de la carcasa impermeable se sobrecalienten.",
+        "Además, el último 20 % de carga (del 80 % al 100 %) se realiza en fase de voltaje constante mucho más lenta para proteger la química de la batería. Por eso una cámara típica de 5.200 mAh (como Tapo C420 o Blink) tarda unas 5 horas reales con un cargador 5V/2A, mientras que modelos de gran autonomía de 10.000 mAh (como Reolink Argus PT o Tapo C425) necesitan toda la noche enchufados. Puedes ver cuánto rinde cada carga en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>."
+      ],
+      "table": {
+        "caption": "Tiempos de carga estimados del 0 % al 100 % (USB 5V/2A vs Panel Solar)",
+        "headers": [
+          "Capacidad de batería",
+          "Carga por USB 5V/2A",
+          "Carga con Panel Solar 3W",
+          "Carga con Panel Solar 6W"
+        ],
+        "rows": [
+          [
+            "5.200 mAh (~19 Wh)",
+            "4 – 5,5 horas",
+            "3 – 4 días de sol",
+            "1,5 – 2 días de sol"
+          ],
+          [
+            "10.000 mAh (~37 Wh)",
+            "7 – 9,5 horas",
+            "6 – 8 días de sol",
+            "3 – 4 días de sol"
+          ],
+          [
+            "13.400 mAh (eufyCam / 4G)",
+            "9 – 12 horas",
+            "8 – 10 días de sol",
+            "4 – 5 días de sol"
+          ],
+          [
+            "20.000 mAh (~74 Wh)",
+            "14 – 18 horas",
+            "Insuficiente en invierno",
+            "6 – 8 días de sol"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-placa-solar-tarda-dias-y-como-acelerarla",
+      "heading": "Por qué una placa solar tarda días en llenar la batería desde cero",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al estrenar una cámara solar es colgarla en la pared con un 15 % de batería esperando que el panel la llene esa misma tarde. Un panel fotovoltaico de 6W solo entrega esos 6 vatios en condiciones ideales de laboratorio al mediodía; en una fachada real entrega entre 2W y 4,5W efectivos durante 4 o 5 horas centrales del día.",
+        "De esa energía cosechada, la cámara gasta parte en seguir vigilando y grabando eventos, por lo que el excedente neto que entra en la batería ronda los 10–15 Wh diarios. Por eso conviene cargar siempre la cámara al 100 % en casa por USB antes de subirla a la pared, dejando que el panel solar se encargue únicamente de reponer el gasto diario. Si quieres maximizar la cosecha fotovoltaica en meses fríos, consulta <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a> y compara equipos en <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>."
+      ],
+      "bullets": [
+        "<strong>Carga inicial al 100 % por USB:</strong> evita que la cámara arranque con poca reserva si los primeros días tras el montaje llueve o está nublado.",
+        "<strong>Cámaras 4G con SIM:</strong> al consumir más en reposo, necesitan paneles de al menos 5W–6W; revisa opciones en <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras 4G con tarjeta SIM</a>."
+      ]
+    },
+    {
+      "id": "que-cargador-usb-usar-sin-danar-camara",
+      "heading": "Qué cargador USB usar (y cuáles evitar) para no dañar la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente ninguna cámara a batería incluye ya el adaptador de corriente en la caja, solo el cable USB-C o MicroUSB. Utiliza siempre un cargador estándar de 5V y 2A (10W) de marca fiable. Aunque los cargadores rápidos USB-C Power Delivery (PD) de móviles modernos negocian 5V por defecto si el receptor no pide más, algunos cargadores muy baratos sin certificación o cables en mal estado generan picos térmicos o ni siquiera inician la carga en baterías que cayeron al 0 % absoluto.",
+        "Si ves que la cámara no enciende el LED de carga al enchufarla tras haberse descargado del todo, déjala conectada al cargador de 5V/2A durante 30 minutos antes de pulsar el botón de encendido: el BMS necesita un tiempo de precarga lenta para despertar las celdas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca cargues una cámara de seguridad a batería en el exterior si la temperatura ambiente está por debajo de 0 °C: el circuito de protección bloqueará la carga para no dañar el litio. Llévala dentro de casa, espera a que alcance 15–20 °C y cárgala entonces. Además, calcula la capacidad microSD ideal para tus eventos en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      }
+    },
+    {
+      "id": "carga-continua-vs-ciclos-bateria",
+      "heading": "¿Puedo dejar la cámara a batería enchufada siempre a la corriente?",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un enchufe cerca y decides dejar una cámara a batería conectada permanentemente por USB, comprueba primero que el tapón de goma del puerto no deje entrar lluvia. Ten en cuenta que la mayoría de cámaras a batería no activan la grabación continua 24/7 aunque estén enchufadas (siguen grabando por sensor PIR), y mantener celdas de litio al 100 % con calor continuo reduce su vida útil al cabo de 2 o 3 años."
+      ]
+    },
+    {
+      "id": "mantenimiento-panel-solar-y-eficiencia",
+      "heading": "Limpieza del panel solar y pérdida de eficiencia por polvo o polen",
+      "level": 2,
+      "paragraphs": [
+        "En zonas rurales o cerca de carreteras, una fina capa de polvo, polen primaveral o excrementos de aves sobre el vidrio del panel solar puede reducir la corriente de carga hasta en un 40 %. Pasar un paño húmedo suave cada dos o tres meses devuelve la eficiencia original al panel y evita que los tiempos de recarga solar se alarguen innecesariamente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cargador rápido de 65W de portátil o móvil para cargar mi cámara?",
+      "answer": "En cargadores USB-C PD certificados de marca sí, porque negocian 5V automáticamente y la cámara solo tomará 1,5–2A. Sin embargo, algunas cámaras económicas con puerto USB-C mal implementado no cargan con cables USB-C a USB-C y requieren un cargador clásico USB-A a USB-C de 5V/2A."
+    },
+    {
+      "question": "¿La cámara sigue grabando mientras se está cargando por USB?",
+      "answer": "Sí, la gran mayoría de cámaras (Reolink, Tapo, Eufy) siguen operativas y detectando eventos mientras están conectadas al cargador o a una powerbank."
+    },
+    {
+      "question": "¿Puedo cargar la cámara en el exterior usando una batería portátil (powerbank)?",
+      "answer": "Sí, es un truco muy práctico cuando la cámara está atornillada en alto sin panel solar: subes con una powerbank de 10.000 mAh, la conectas unas horas en un día seco (con temperatura sobre cero) y evitas desmontar la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

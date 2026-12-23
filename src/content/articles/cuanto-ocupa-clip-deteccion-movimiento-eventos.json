@@ -1,0 +1,148 @@
+{
+  "id": 216,
+  "slug": "cuanto-ocupa-clip-deteccion-movimiento-eventos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cuánto Ocupa Cada Clip de Movimiento (15 s, 30 s y 60 s) en MicroSD",
+  "metaDescription": "Ejemplos prácticos para calcular cuántos cientos de eventos diarios caben en 64 GB o 128 GB en pisos tranquilos y comercios.",
+  "primaryKeyword": "cuanto ocupa clip deteccion movimiento camara",
+  "secondaryKeywords": [
+    "cuanto ocupa clip deteccion movimiento camara guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p / 2K / 4K · H.264 / H.265",
+    "storageSpec": "3 MB a 45 MB por evento",
+    "connectivitySpec": "microSD 64 GB / 128 GB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un clip de detección de movimiento en una cámara 2K (4 MP) comprimida en H.265 a 2048 kbps ocupa aproximadamente 3,8 MB si dura 15 segundos, 7,5 MB si dura 30 segundos y 15 MB si dura 60 segundos. En una tarjeta microSD de 64 GB (unos 58 GB útiles) caben cerca de 7.700 clips de 30 segundos: más de un año de historial en un piso tranquilo (15 eventos/día) y unos 38 días en un comercio con 200 eventos diarios.",
+  "sections": [
+    {
+      "id": "formula-exacta-para-calcular-megabytes-por-clip",
+      "heading": "La fórmula rápida para saber cuánto pesa cada vídeo de evento",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular cuánto ocupa un clip suelto de tu cámara de seguridad, solo necesitas conocer dos datos: la tasa de bits (bitrate en kbps) y la duración del evento en segundos. Como 1 byte equivale a 8 bits, basta con multiplicar los kilobits por segundo por los segundos de duración y dividir entre 8.192 para obtener el peso exacto en megabytes (MB).",
+        "Por ejemplo, una cámara 2K moderna que graba en H.265 a 2048 kbps genera exactamente 0,25 MB por cada segundo de vídeo (2048 / 8192). Un evento corto de 15 segundos pesa 3,75 MB; uno de 30 segundos pesa 7,5 MB; y uno de un minuto completo alcanza 15 MB. Si tu cámara es 1080p en H.264 o 2K en H.264 (como muchas TP-Link Tapo), el bitrate suele situarse entre 1500 y 3000 kbps, por lo que los pesos son muy parecidos o ligeramente superiores."
+      ],
+      "bullets": [
+        "<strong>1080p estándar (~1536 kbps):</strong> ~2,8 MB (15 s) · ~5,6 MB (30 s) · ~11,2 MB (60 s).",
+        "<strong>2K QHD (~2048 kbps):</strong> ~3,8 MB (15 s) · ~7,5 MB (30 s) · ~15 MB (60 s).",
+        "<strong>4K UHD (~4096 kbps):</strong> ~7,5 MB (15 s) · ~15 MB (30 s) · ~30 MB (60 s)."
+      ]
+    },
+    {
+      "id": "tabla-cuantos-clips-caben-en-64gb-y-128gb",
+      "heading": "Cuántos clips y días caben en 64 GB y 128 GB según el tráfico",
+      "level": 2,
+      "paragraphs": [
+        "Una tarjeta microSD de 64 GB deja unos 58 GB reales tras formatear (~59.300 MB), mientras que una de 128 GB ofrece unos 116 GB (~118.700 MB). Con esas cifras en la mano, la diferencia entre un piso tranquilo donde solo entras tú dos veces al día y una tienda o portal comunitario es abismal.",
+        "Puedes ver también qué ocurre si pasas a grabación continua 24/7 en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a>, o introducir tu propio número de eventos diarios en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Capacidad en clips y días reales (cámara 2K a 2048 kbps, clips de 30 s = 7,5 MB)",
+        "headers": [
+          "Escenario de uso",
+          "Eventos / día",
+          "Consumo diario",
+          "Días en 64 GB",
+          "Días en 128 GB"
+        ],
+        "rows": [
+          [
+            "Piso tranquilo / segunda residencia",
+            "15 clips",
+            "~112 MB/día",
+            "~529 días",
+            "> 2 años"
+          ],
+          [
+            "Chalet con mascotas y jardín",
+            "60 clips",
+            "~450 MB/día",
+            "~131 días",
+            "~263 días"
+          ],
+          [
+            "Comercio / oficina pequeña",
+            "200 clips",
+            "~1,5 GB/día",
+            "~39 días",
+            "~79 días"
+          ],
+          [
+            "Calle con tráfico sin filtros IA",
+            "600 clips",
+            "~4,5 GB/día",
+            "~13 días",
+            "~26 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-varia-el-tamano-con-vbr",
+      "heading": "Por qué un clip nocturno o con lluvia pesa más que uno de día",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cámaras IP utilizan tasa de bits variable (VBR). Eso significa que si la escena está casi quieta —por ejemplo, un pasillo vacío donde solo camina una persona—, el códec H.265 comprime mucho el fondo y el clip de 30 segundos puede pesar apenas 4 MB. En cambio, si llueve con fuerza de noche o el viento agita decenas de hojas iluminadas por infrarrojos, el ruido digital de la imagen obliga a la cámara a subir el bitrate al máximo y ese mismo clip de 30 segundos puede dispararse a 12 o 16 MB.",
+        "Para evitar que las falsas alarmas meteorológicas llenen la tarjeta y acorten su vida útil, activa siempre la detección inteligente de personas o vehículos en lugar de la detección genérica por cambio de píxeles."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara graba por detección de movimiento, configura un tiempo de pre-grabación y post-grabación de al menos 5–10 segundos. Ahorrar unos pocos megabytes acortando los clips a 10 segundos no compensa si luego el vídeo se corta justo antes de ver la cara del intruso."
+      }
+    },
+    {
+      "id": "que-tarjeta-microsd-elegir-para-eventos",
+      "heading": "Qué tarjeta microSD comprar cuando grabas solo por eventos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque grabar por eventos desgasta mucho menos la memoria flash que grabar en continuo 24/7, sigue siendo escritura cíclica en un entorno encendido todo el año (y a menudo bajo el calor del sol en exteriores). Por eso te recomendamos seguir eligiendo modelos de nuestra selección de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> o, si usas cámaras TP-Link, revisar <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>.",
+        "Si alguna vez ves en la app que los eventos recientes dejan de guardarse, consulta <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>."
+      ]
+    },
+    {
+      "id": "resumen-practico-capacidad",
+      "heading": "Qué capacidad elegir sin gastar de más",
+      "level": 2,
+      "paragraphs": [
+        "Para una cámara interior o exterior que graba únicamente por detección inteligente de personas en una vivienda normal, 64 GB son suficientes para retener varios meses de historial (superando incluso el límite legal habitual de 30 días en accesos compartidos). Si la cámara es 4K o está en un comercio con cientos de entradas diarias, sube a 128 GB para mantener un margen cómodo y prolongar los ciclos de vida de la tarjeta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los clips de movimiento de 15 o 30 segundos incluyen audio en el mismo peso?",
+      "answer": "Sí, el audio comprimido (AAC o G.711) apenas consume entre 16 y 64 kbps, lo que añade menos de 0,2 MB a un clip de 30 segundos. El peso total viene marcado casi al 98 % por la resolución y el bitrate del vídeo."
+    },
+    {
+      "question": "¿Cuántos eventos caben en una microSD de 32 GB?",
+      "answer": "En una tarjeta de 32 GB (~29 GB útiles) caben alrededor de 3.800 clips de 30 segundos en calidad 2K H.265 (7,5 MB por clip). En una casa tranquila con 20 eventos diarios, eso equivale a unos 6 meses de historial."
+    },
+    {
+      "question": "¿Puedo limitar los días máximos que se guardan los clips por ley?",
+      "answer": "Sí. Muchas cámaras y grabadores permiten fijar un tiempo máximo de retención (por ejemplo 30 días) en los ajustes de almacenamiento para borrar automáticamente clips antiguos aunque la microSD esté al 20 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

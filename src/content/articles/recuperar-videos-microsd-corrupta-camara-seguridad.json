@@ -1,0 +1,144 @@
+{
+  "id": 248,
+  "slug": "recuperar-videos-microsd-corrupta-camara-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Recuperar Grabaciones de una Tarjeta MicroSD Corrupta",
+  "metaDescription": "Herramientas gratuitas seguras (PhotoRec / TestDisk) para rescatar clips MP4 tras un apagón brusco antes de reemplazar la tarjeta.",
+  "primaryKeyword": "recuperar videos tarjeta microsd corrupta camara",
+  "secondaryKeywords": [
+    "recuperar videos tarjeta microsd corrupta camara guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Rescate de archivos MP4 / H.264 / H.265",
+    "storageSpec": "PhotoRec · TestDisk · CHKDSK seguro",
+    "connectivitySpec": "Lector USB en Windows / Mac / Linux"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cámara da error de tarjeta microSD tras un apagón o no ves las grabaciones, NO la formatees ni ejecutes reparaciones automáticas de escritura. Extrae la tarjeta de la cámara, insértala en un PC mediante un lector USB fiable y utiliza software gratuito de solo lectura como PhotoRec (incluido en TestDisk) o Disk Drill para escanear los bloques RAW y rescatar los clips MP4 antes de sustituir la tarjeta por una High Endurance.",
+  "sections": [
+    {
+      "id": "primeros-pasos-emergencia-no-formatear",
+      "heading": "Regla número uno: qué NO hacer cuando la cámara pide formatear la microSD",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se produce un corte de luz brusco mientras la cámara está escribiendo un bloque de vídeo, el sistema de archivos (FAT32 o exFAT) queda inconsistente. Al volver la electricidad, la app de la cámara muestra el aviso 'Tarjeta SD dañada, por favor formatee' o deja de mostrar el historial en la línea temporal.",
+        "Si pulsas 'Formatear' desde la app, la cámara sobrescribirá la tabla de asignación y en muchos modelos ejecutará un borrado rápido o completo que dificultará muchísimo el rescate. Igualmente, si al conectar la microSD al ordenador Windows te pregunta '¿Desea formatear el disco antes de usarlo?', pulsa siempre <strong>Cancelar</strong>."
+      ],
+      "bullets": [
+        "<strong>Saca la tarjeta inmediatamente:</strong> si la cámara sigue encendida intentando escribir encima, sobrescribirá los clips antiguos que quieres recuperar.",
+        "<strong>Usa un lector USB directo:</strong> evita lectores antiguos o adaptadores SD defectuosos que desconectan la tarjeta a mitad del escaneo."
+      ]
+    },
+    {
+      "id": "metodos-recuperacion-testdisk-photorec",
+      "heading": "Cómo rescatar los vídeos MP4 paso a paso con TestDisk y PhotoRec",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta gratuita y de código abierto más segura y potente para tarjetas de cámaras de seguridad es la suite <strong>TestDisk & PhotoRec</strong> (disponible para Windows, macOS y Linux). A diferencia de programas comerciales llenos de límites de pago, PhotoRec realiza un escaneo en modo de solo lectura buscando las cabeceras binarias de archivos MP4, MOV o AVI directamente en los sectores de memoria flash.",
+        "Para usar PhotoRec sin riesgo: descarga el paquete oficial, abre <code>photorec_win.exe</code> (o <code>qphotorec</code> si prefieres interfaz gráfica con botones), selecciona tu tarjeta microSD (identifícala por su tamaño en GB), elige 'Whole disk' o la partición principal, selecciona 'Other' (para FAT/exFAT) y marca una carpeta de destino dentro de tu disco duro del ordenador (nunca dentro de la propia microSD)."
+      ],
+      "table": {
+        "caption": "Herramientas recomendadas según el tipo de fallo en la microSD",
+        "headers": [
+          "Situación de la tarjeta",
+          "Herramienta recomendada",
+          "Riesgo para los datos",
+          "Efectividad en cámaras IP"
+        ],
+        "rows": [
+          [
+            "Pide formatear al conectar al PC",
+            "PhotoRec / QPhotoRec (gratuita)",
+            "Nulo (solo lectura)",
+            "Muy alta para clips MP4/JPG"
+          ],
+          [
+            "Partición perdida o RAW",
+            "TestDisk (reconstrucción tabla)",
+            "Bajo si se sigue guía",
+            "Alta si solo falló el arranque"
+          ],
+          [
+            "Archivos MP4 recuperados pero no abren",
+            "Untrunc (repara cabecera MP4)",
+            "Nulo (trabaja sobre copias)",
+            "Alta tras cortes de luz bruscos"
+          ],
+          [
+            "Tarjeta no aparece ni en Administrador de discos",
+            "Fallo físico de controladora NAND",
+            "Irrecuperable por software",
+            "Solo laboratorio especializado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reparar-mp4-corruptos-untrunc",
+      "heading": "Qué hacer si recuperas los archivos MP4 pero no se reproducen",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común que el último vídeo grabado justo en el segundo del apagón se recupere con un tamaño correcto (por ejemplo 45 MB), pero al hacer doble clic en VLC o Windows Media Player dé error y no abra. Esto ocurre porque las cámaras graban el flujo H.264/H.265 de forma continua y escriben el índice final del archivo MP4 ('átomo moov') solo cuando cierran el clip.",
+        "Para repararlo, utiliza una utilidad gratuita como <strong>Untrunc</strong>: solo tienes que darle un vídeo MP4 sano grabado previamente por esa misma cámara como archivo de referencia y el vídeo corrupto. Untrunc reconstruye el índice faltante y te devuelve el vídeo totalmente reproducible."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Algunas cámaras (como ciertos modelos antiguos de Xiaomi o EZVIZ) fragmentan los vídeos o cifran la tarjeta microSD con la clave de tu cuenta. Si tu cámara cifra los archivos en local, PhotoRec recuperará archivos ilegibles que solo la propia cámara puede descifrar."
+      }
+    },
+    {
+      "id": "cuando-reemplazar-tarjeta-microsd-definitivamente",
+      "heading": "Por qué se corrompen las microSD en cámaras y cómo evitar que vuelva a pasar",
+      "level": 2,
+      "paragraphs": [
+        "Si una tarjeta microSD se ha corrompido una vez tras un corte de luz, puedes formatearla en el PC y probar si sigue funcionando, pero si el error vuelve a aparecer a las pocas semanas es señal inequívoca de que las celdas de memoria flash NAND han agotado sus ciclos de escritura o se han quedado en modo solo lectura.",
+        "Nunca reutilices una tarjeta estándar de fotografía en cámaras con grabación continua 24/7, ya que los ciclos constantes de sobrescritura degradan la memoria en pocos meses y multiplican el riesgo de corrupción tras cualquier corte de luz. Para evitar pérdidas de pruebas críticas, revisa nuestra guía sobre <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué una cámara da error de tarjeta SD</a> y elige siempre modelos diseñados para escritura continua de nuestra comparativa de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance</a> o <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas recomendadas para cámaras Tapo</a>. También puedes calcular cuánto durará su vida útil según los días de retención en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD</a>.",
+        "Como medida preventiva adicional en instalaciones importantes, combina la tarjeta microSD con un pequeño SAI/UPS para la cámara o activa el envío de capturas de alerta por correo electrónico o servidor FTP local; así, aunque la tarjeta falle por un apagón eléctrico o sea sustraída junto con la cámara, conservarás las imágenes clave del incidente fuera de la memoria flash."
+      ]
+    },
+    {
+      "id": "comprobar-tarjeta-falsa-o-degradada",
+      "heading": "Cómo detectar si la tarjeta microSD era falsa o llegó al fin de su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Si una tarjeta microSD recién comprada empieza a corromper vídeos en cuanto supera los 16 GB o 32 GB grabados, es posible que hayas adquirido una tarjeta falsificada con capacidad manipulada por software. Puedes comprobar su capacidad real gratuita con herramientas como H2testw (Windows) o F3 (Mac/Linux).",
+        "Por el contrario, si la tarjeta tenía más de un año grabando 24/7, simplemente ha agotado sus ciclos de escritura NAND y debes reemplazarla por una High Endurance nueva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el comando 'chkdsk /f' de Windows para recuperar vídeos de una microSD de cámara?",
+      "answer": "Es arriesgado usarlo de entrada. Aunque chkdsk puede reparar errores menores del sistema de archivos, a menudo convierte fragmentos de vídeo perdidos en archivos '.chk' ilegibles. Haz primero una copia o escaneo de solo lectura con PhotoRec."
+    },
+    {
+      "question": "¿Se pueden recuperar vídeos si ya formateé la tarjeta dentro de la app de la cámara?",
+      "answer": "Depende del tipo de formateo. Si fue un formateo rápido, PhotoRec suele rescatar gran parte de los clips antiguos; si la cámara realizó un formateo completo a ceros o siguió grabando encima durante horas, los datos antiguos se habrán perdido."
+    },
+    {
+      "question": "¿Por qué mi tarjeta microSD de 128 GB no me deja borrar ni formatear archivos en el ordenador?",
+      "answer": "Cuando una tarjeta microSD detecta un fallo crítico interno de sus celdas NAND, su controladora activa un bloqueo permanente de 'solo lectura' para proteger lo que queda grabado. Te permitirá copiar los vídeos existentes, pero deberás desechar la tarjeta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

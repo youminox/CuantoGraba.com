@@ -1,0 +1,143 @@
+{
+  "id": 66,
+  "slug": "como-grabar-camaras-ip-en-pc-nas-home-assistant",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Cómo Grabar Cámaras Wi-Fi o PoE en un PC, NAS o Home Assistant",
+  "metaDescription": "Guía práctica de arquitecturas locales abiertas usando Synology Surveillance Station, Frigate NVR, Scrypted o Blue Iris mediante RTSP.",
+  "primaryKeyword": "grabar camaras ip en pc nas home assistant",
+  "secondaryKeywords": [
+    "grabar camaras ip en pc nas home assistant guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "RTSP · ONVIF · Substream + Mainstream",
+    "storageSpec": "HDD NAS / NVR / SSD · 100% local",
+    "connectivitySpec": "LAN Ethernet / Wi-Fi · Sin nube"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1059,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar cámaras IP Wi-Fi o PoE en un PC, NAS o Home Assistant sin depender de la nube del fabricante necesitas cámaras compatibles con los protocolos abiertos RTSP u ONVIF. Mediante la URL del flujo RTSP de cada cámara puedes centralizar el vídeo en software especializado como Synology Surveillance Station, Frigate NVR (con IA local), Scrypted o Blue Iris en Windows.",
+  "sections": [
+    {
+      "id": "requisitos-previos-rtsp-onvif-substream",
+      "heading": "El requisito indispensable: cámaras con RTSP / ONVIF y doble flujo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de montar un servidor doméstico, debes comprobar que tus cámaras soportan RTSP (Real Time Streaming Protocol) u ONVIF. Marcas como Reolink, TP-Link Tapo (modelos enchufados), Hikvision, Dahua y Amcrest lo ofrecen de serie, mientras que casi todas las cámaras a batería o solares quedan descartadas porque permanecen dormidas para ahorrar energía y no emiten flujo continuo.",
+        "También es clave configurar una IP estática (reserva DHCP en tu router) para cada cámara, de modo que el servidor no pierda la conexión tras un corte de luz. Además, aprovecha el doble flujo de vídeo: usa el flujo secundario (substream de baja resolución, 640×360) para que el servidor analice movimiento o IA con mínimo consumo de CPU, y reserva el flujo principal (mainstream 2K/4K) para la grabación pura en disco duro."
+      ],
+      "bullets": [
+        "<strong>Ejemplo URL RTSP típica en Tapo:</strong> <code>rtsp://usuario:contraseña@IP_CAMARA:554/stream1</code> (y <code>/stream2</code> para baja resolución).",
+        "<strong>Ejemplo URL RTSP típica en Reolink:</strong> <code>rtsp://usuario:contraseña@IP_CAMARA:554/h264Preview_01_main</code>."
+      ]
+    },
+    {
+      "id": "comparativa-software-pc-nas-home-assistant",
+      "heading": "PC vs NAS vs Home Assistant: qué software elegir según tu hardware",
+      "level": 2,
+      "paragraphs": [
+        "Cada plataforma responde a un perfil de usuario y presupuesto eléctrico distinto. Dejar un PC de sobremesa antiguo encendido 24 horas con Blue Iris funciona muy bien y ofrece una potencia enorme, pero puede consumir entre 45 W y 80 W constantes. En cambio, un NAS Synology o un mini PC con Frigate NVR bajo Docker apenas gastan entre 10 W y 20 W.",
+        "Si prefieres evitar el mantenimiento de servidores y contenedores Docker, siempre puedes optar por un grabador dedicado de nuestra guía de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> o estudiar <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">la diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de plataformas para grabar cámaras IP en red local",
+        "headers": [
+          "Software / Plataforma",
+          "Sistema donde corre",
+          "Licencia / Coste",
+          "Punto fuerte principal"
+        ],
+        "rows": [
+          [
+            "Frigate NVR",
+            "Docker / Home Assistant / Mini PC",
+            "Gratis (Open Source)",
+            "Detección IA ultrarrápida (Coral TPU / iGPU) e integración HA"
+          ],
+          [
+            "Synology Surveillance Station",
+            "NAS Synology",
+            "2 cámaras gratis (luego ~55 € por licencia)",
+            "Interfaz muy pulida, cero configuración compleja"
+          ],
+          [
+            "Scrypted NVR",
+            "Docker / Mac / Linux / Mini PC",
+            "Gratis (básico) o ~10 $/cámara/año NVR",
+            "Baja latencia extrema y puente Apple HomeKit Secure Video"
+          ],
+          [
+            "Blue Iris",
+            "PC con Windows 10/11",
+            "~70 $ licencia única",
+            "Máxima personalización y soporte de cientos de cámaras"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si montas Frigate NVR en un mini PC con procesador Intel (N100 o similar), activa la aceleración por hardware OpenVINO o VAAPI para decodificar los flujos RTSP sin saturar el procesador."
+      }
+    },
+    {
+      "id": "frigate-y-home-assistant-arquitectura",
+      "heading": "Integración en Home Assistant con Frigate NVR",
+      "level": 2,
+      "paragraphs": [
+        "Para quienes ya automatizan su vivienda con Home Assistant, Frigate se ha convertido en el estándar de facto. Funciona como un contenedor Docker (o Add-on dentro de Home Assistant OS) que ingiere los flujos RTSP mediante go2rtc, analiza los fotogramas del substream usando inteligencia artificial local y graba automáticamente el flujo mainstream en máxima calidad cuando detecta personas, coches o perros.",
+        "Lo mejor de esta arquitectura es que puedes crear automatizaciones reales sin tocar la nube: por ejemplo, encender las luces del jardín cuando Frigate detecta una persona de noche, o enviar una notificación con foto instantánea a tu Telegram en menos de un segundo. Para conexiones estables hacia estas grabaciones continuas, conviene usar cableado Ethernet como explicamos en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ]
+    },
+    {
+      "id": "synology-surveillance-station-y-blue-iris",
+      "heading": "Synology Surveillance Station y Blue Iris: opciones listas para usar",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un NAS Synology en casa para copias de seguridad, Surveillance Station es la vía más sencilla: instalas el paquete desde el centro de aplicaciones, pulsas en añadir cámara y detecta automáticamente por ONVIF casi cualquier cámara IP de tu red. Incluye dos licencias gratuitas de por vida; si quieres conectar 4 u 8 cámaras, deberás comprar licencias adicionales o valorar un kit completo de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>.",
+        "Por su parte, Blue Iris sigue siendo el rey indiscutible en entornos Windows. Permite grabación directa a disco sin recodificar (Direct-to-Disk) para no desperdiciar CPU, integración con DeepStack/CodeProject.AI para reconocimiento facial o de matrículas y una aplicación móvil muy completa."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-discos-para-servidor-local",
+      "heading": "Qué disco duro usar y cuánto espacio reservar en tu servidor",
+      "level": 2,
+      "paragraphs": [
+        "Grabar 2, 4 o 6 cámaras IP de forma continua sobre el mismo disco duro donde guardas el sistema operativo de tu PC o los documentos de trabajo de tu NAS acaba degradando el rendimiento y acortando la vida del disco. Siempre que sea posible, dedica un volumen o disco independiente de tipo CMR específico para videovigilancia (como WD Purple o Seagate SkyHawk) a las grabaciones.",
+        "Antes de elegir la capacidad del disco duro (2 TB, 4 TB u 8 TB), calcula con precisión cuántos gigabytes generan tus cámaras al día según su resolución y códec en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar cámaras Tapo o Reolink en un PC sin pagar licencias?",
+      "answer": "Sí. Usando software gratuito de código abierto como Frigate NVR (en Linux/Docker), Agent DVR o iSpy puedes grabar todas las cámaras compatibles con RTSP/ONVIF que soporte tu ordenador sin pagar licencias por cámara."
+    },
+    {
+      "question": "¿Sirve un ordenador antiguo o una Raspberry Pi para grabar 4 cámaras 4K?",
+      "answer": "Para grabar simplemente el flujo directo sin recodificar, una Raspberry Pi 4/5 o un mini PC básico bastan porque el trabajo de red es ligero. Sin embargo, si quieres detección de objetos por IA en tiempo real sobre 4 flujos, necesitarás un mini PC Intel con iGPU (ej. N100) o un acelerador Google Coral TPU."
+    },
+    {
+      "question": "¿Es mejor grabar en la microSD de la cámara o en un NAS/NVR?",
+      "answer": "Lo ideal es combinar ambos o priorizar el NAS/NVR dentro de casa. La microSD es barata y sigue grabando si cae el router, pero si alguien roba o rompe la cámara pierdes los vídeos; un NAS o NVR guarda las pruebas a salvo en el interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": 274,
+  "slug": "usb-blink-sync-module-2-como-configurar-limites",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Configurar el Almacenamiento Local USB en Blink Sync Module 2",
+  "metaDescription": "Pasos exactos de formato, límite de 256 GB, diferencia entre clips locales y nube y por qué las miniaturas tardan un poco más.",
+  "primaryKeyword": "configurar usb blink sync module 2 sin suscripcion",
+  "secondaryKeywords": [
+    "configurar usb blink sync module 2 sin suscripcion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Pendrive USB 16 GB a 256 GB (exFAT)",
+    "storageSpec": "Mínimo 375 MB libres · Sin cuotas",
+    "connectivitySpec": "Blink Sync Module 2 · Transferencia Wi-Fi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar el almacenamiento local sin suscripción en el Blink Sync Module 2, inserta un pendrive USB de entre 16 GB y 256 GB en su puerto lateral (formateado en exFAT o desde la propia app Blink), espera a que termine el mes de prueba gratuito de la nube y asegúrate de seleccionar «Almacenamiento local» en la pestaña Clips. Ten en cuenta que, sin nube, los vídeos tardan unos segundos extra en cargar y no muestran miniaturas previas.",
+  "sections": [
+    {
+      "id": "requisitos-pendrive-usb-sync-module-2",
+      "heading": "Requisitos del pendrive USB: capacidad máxima, formato y marca recomendada",
+      "level": 2,
+      "paragraphs": [
+        "El Blink Sync Module 2 no utiliza tarjetas microSD en las cámaras, sino una memoria USB conectada directamente a su puerto lateral USB-A. Según las especificaciones oficiales de Blink, la unidad USB debe tener entre <strong>16 GB y 256 GB</strong> de capacidad (con al menos 375 MB libres) y estar formateada en sistema de archivos <strong>exFAT</strong>.",
+        "Aunque cualquier pendrive USB 2.0 o 3.0 de marca reconocida (SanDisk, Kingston, Samsung) funciona correctamente, conviene evitar unidades de más de 256 GB o discos duros mecánicos externos alimentados por el propio puerto USB, ya que el pequeño transformador de 5 V del Sync Module 2 no entrega amperaje suficiente para mover un disco duro giratorio. Si prefieres usar una tarjeta microSD High Endurance de las que recomendamos en <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance</a>, también puedes insertarla en un adaptador lector USB compacto y conectarla al Sync Module 2."
+      ],
+      "bullets": [
+        "<strong>¿Cuánto dura un USB de 64 GB o 128 GB?</strong> Los clips de Blink (1080p por eventos de 10–30 s) pesan apenas 2 a 4 MB cada uno; un pendrive de 64 GB almacena más de 15.000 clips de movimiento.",
+        "<strong>No lo retires en caliente:</strong> usa siempre el botón «Expulsar de forma segura» dentro de la app Blink antes de desenchufar el USB para llevarlo al PC."
+      ]
+    },
+    {
+      "id": "paso-a-paso-activar-almacenamiento-local",
+      "heading": "Pasos exactos para activar el almacenamiento local en la app Blink",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios conectan el pendrive el primer día y se confunden al ver que sus vídeos siguen yendo a la nube. Esto es completamente normal: al registrar una cámara Blink nueva, Amazon activa automáticamente 30 días de prueba gratuita de Blink Subscription. Mientras la prueba esté activa, el USB solo realiza una copia de seguridad nocturna diaria (Clip Backup) en lugar de guardar los eventos al instante.",
+        "Para dejarlo configurado correctamente desde el primer minuto y comprobar que funciona cuando caduque la prueba:"
+      ],
+      "bullets": [
+        "<strong>1. Conecta el USB:</strong> inserta el pendrive en el puerto lateral del Sync Module 2 encendido. El LED pasará a verde fijo tras unos segundos.",
+        "<strong>2. Verifica en la app:</strong> entra en <em>Ajustes > Dispositivo y sistema > Sync Module > Almacenamiento local</em> y confirma que aparece la capacidad libre del pendrive.",
+        "<strong>3. Cambia de Nube a Local:</strong> cuando termine el periodo de prueba de 30 días, ve a la pestaña <em>Clips</em> y pulsa el selector superior para cambiar de «Nube» a <strong>«Almacenamiento local»</strong>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "El almacenamiento local en USB del Sync Module 2 NO admite grabación continua 24/7 y tampoco guarda automáticamente los vídeos si pulsas «Ver en directo» manualmente; únicamente guarda los clips disparados por detección de movimiento o timbre."
+      }
+    },
+    {
+      "id": "diferencias-clips-locales-vs-nube-miniaturas",
+      "heading": "Diferencias reales entre usar USB local sin cuotas y pagar la nube Blink",
+      "level": 2,
+      "paragraphs": [
+        "Es importante conocer de antemano qué cambia en la experiencia diaria al pasar al almacenamiento local gratuito en USB para evitar frustraciones. La diferencia principal está en la velocidad de carga y en las funciones de inteligencia artificial:",
+        "En el almacenamiento local USB, cada vez que abres la lista de clips en la app Blink, tu teléfono solicita el archivo a través de Internet hasta tu Sync Module 2 en casa y lee el vídeo desde el pendrive. Por ello, cada clip tarda entre 3 y 6 segundos en empezar a reproducirse, y la lista solo muestra la hora y el nombre de la cámara sin generar miniaturas de imagen previa."
+      ],
+      "table": {
+        "caption": "Comparativa funcional: Blink Sync Module 2 en USB Local (0 €/mes) vs Blink Plan (Nube)",
+        "headers": [
+          "Característica",
+          "Almacenamiento Local USB (Gratis)",
+          "Suscripción Blink Plan (De pago)"
+        ],
+        "rows": [
+          [
+            "Coste mensual",
+            "0 € / $ para siempre",
+            "Desde ~3 €/mes (1 cám.) o 10 €/mes (ilimitadas)"
+          ],
+          [
+            "Grabación de clips de movimiento",
+            "Sí (hasta llenar 256 GB)",
+            "Sí (historial rotativo de 30–60 días)"
+          ],
+          [
+            "Miniaturas visuales en lista de clips",
+            "No (solo hora y cámara)",
+            "Sí (vista rápida instantánea)"
+          ],
+          [
+            "Detección inteligente de personas",
+            "No (solo movimiento general)",
+            "Sí (filtrado IA en la nube)"
+          ],
+          [
+            "¿Qué ocurre al llenarse el USB?",
+            "NO sobrescribe: deja de grabar al 100 %",
+            "Rotación automática en la nube"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limite-critico-no-sobrescribe-al-llenarse",
+      "heading": "El detalle crítico que nadie te cuenta: el USB NO sobrescribe en bucle",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las cámaras TP-Link Tapo, Reolink o EZVIZ —que borran automáticamente los clips más antiguos cuando la tarjeta microSD se llena—, el Sync Module 2 de Blink <strong>NO sobrescribe los archivos antiguos del pendrive USB</strong> en almacenamiento local.",
+        "Cuando el pendrive alcanza el 100 % de ocupación (o baja de 375 MB libres), el sistema deja de guardar clips nuevos y te envía un aviso para que liberes espacio. Con un USB de 128 GB o 256 GB pueden pasar años antes de llenarlo, pero conviene revisar el porcentaje ocupado cada seis meses y vaciar o formatear la unidad desde la app o el PC. Si buscas entender cuánto ocupa realmente cada hora o evento de vídeo, puedes consultarlo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una memoria según su capacidad</a>."
+      ]
+    },
+    {
+      "id": "solucion-errores-comunes-usb-blink",
+      "heading": "Qué hacer si el Sync Module 2 no reconoce el pendrive USB",
+      "level": 2,
+      "paragraphs": [
+        "Si al insertar la memoria USB la aplicación Blink indica «Memoria no compatible» o «Error al montar almacenamiento local», casi siempre se debe a que el pendrive venía formateado de fábrica en FAT32 o NTFS, o a que el módulo necesita un reinicio limpio tras conectarlo.",
+        "Desenchufa el Sync Module 2 de la corriente 10 segundos, formatea el pendrive en tu ordenador en <strong>exFAT</strong> (asegurándote de que no tenga particiones ocultas) y vuelve a probar. Si sigue fallando tras varios intentos, comprueba si el pendrive está dañado o bloqueado siguiendo los diagnósticos de <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">errores de almacenamiento en cámaras</a>, o considera pasar a cámaras con ranura microSD directa como las analizadas en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un disco duro externo de 1 TB al Blink Sync Module 2?",
+      "answer": "No es recomendable ni está soportado oficialmente. El límite oficial es de 256 GB en memoria flash USB (pendrive). Un disco duro mecánico de 1 TB suele pedir más corriente eléctrica de la que entrega el puerto USB del Sync Module 2 y además excede la capacidad reconocida."
+    },
+    {
+      "question": "¿Las cámaras Blink Outdoor 4 o Mini 2 siguen grabando si se cae Internet en casa?",
+      "answer": "No. Como el Sync Module 2 depende del router Wi-Fi y de los servidores de Blink para coordinar las cámaras y autenticar la sesión, si se corta la conexión a Internet o la luz en casa, las cámaras no podrán transferir clips al pendrive USB."
+    },
+    {
+      "question": "¿Puedo ver los vídeos guardados en el USB del Sync Module 2 desde el ordenador?",
+      "answer": "Sí. Pulsa «Expulsar de forma segura» en la app Blink, retira el pendrive y conéctalo a cualquier PC o Mac. Encontrarás una carpeta llamada «blink» con los archivos MP4 estándar organizados por fecha y nombre de cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

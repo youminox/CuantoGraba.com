@@ -1,0 +1,279 @@
+{
+  "id": 245,
+  "slug": "camaras-solares-motorizadas-360-microsd-local",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Mejores Cámaras Solares Motorizadas 360° con MicroSD Local",
+  "metaDescription": "Modelos panorámicos con placa solar y ranura microSD directa para cubrir jardines o patios grandes sin centralitas ni cuotas mensuales.",
+  "primaryKeyword": "camaras solares motorizadas 360 microsd local",
+  "secondaryKeywords": [
+    "camaras solares motorizadas 360 microsd local amazon",
+    "camaras solares motorizadas 360 microsd local espana",
+    "eufy solocam s340 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy SoloCam S340",
+    "Reolink Argus PT Ultra",
+    "Reolink Altas PT Ultra",
+    "EZVIZ EB8 4G"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K / 3K / 4K · Giro 355° + Inclinación",
+    "storageSpec": "microSD hasta 512 GB / eMMC · Sin cuotas",
+    "connectivitySpec": "Wi-Fi Dual / 4G LTE · Panel Solar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "10 min de lectura",
+  "wordCount": 1886,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores cámaras solares motorizadas 360° con almacenamiento local sin cuotas son la Eufy SoloCam S340 (doble lente 3K con zoom 8x y 8 GB eMMC internos), la Reolink Argus PT Ultra (4K con microSD hasta 128/512 GB), la Reolink Altas PT Ultra (batería gigante de 20.000 mAh con pre-grabación) y la EZVIZ EB8 4G para fincas sin Wi-Fi.",
+  "comparisonTable": {
+    "caption": "Comparativa de cámaras solares motorizadas 360° con almacenamiento local sin cuotas",
+    "headers": [
+      "Modelo",
+      "Resolución y Giro",
+      "Almacenamiento local",
+      "Conectividad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Eufy SoloCam S340",
+        "3K + 2K Dual (Zoom 8x) · 360°",
+        "8 GB eMMC internos (sin microSD)",
+        "Wi-Fi 2.4 GHz + Solar desmontable",
+        "Patios grandes y detalles a larga distancia"
+      ],
+      [
+        "Reolink Argus PT Ultra",
+        "4K UHD 8MP · 355° / 140°",
+        "microSD hasta 128/512 GB + Home Hub",
+        "Wi-Fi Dual 2.4/5 GHz + Solar 6W",
+        "Máxima resolución 4K en microSD directa"
+      ],
+      [
+        "Reolink Altas PT Ultra",
+        "2K ColorX F1.0 · 355° / 90°",
+        "microSD hasta 512 GB + Pre-grabación",
+        "Wi-Fi 6 Dual + Batería 20.000 mAh",
+        "Grabación continua temporal o pre-grabación"
+      ],
+      [
+        "EZVIZ EB8 4G",
+        "2K 3MP · 340° / 65° + GPS",
+        "microSD hasta 512 GB",
+        "4G LTE (Tarjeta SIM) + Solar",
+        "Fincas, obras o parcelas sin router Wi-Fi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy SoloCam S340",
+      "badge": "🏆 Mejor Doble Lente 360°",
+      "bestFor": "Jardines y entradas amplias donde necesitas ver el plano general en 3K y hacer zoom óptico 8x sobre matrículas o rostros",
+      "resolutionSpec": "3K gran angular + 2K teleobjetivo (Zoom 8x)",
+      "storageSpec": "8 GB eMMC internos (compatible HomeBase 3)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Panel Solar 2.2W desmontable",
+      "priceRange": "150–185 € / $",
+      "keySpecs": [
+        "Giro panorámico 360° horizontal y 70° vertical",
+        "Seguimiento automático por IA de personas y vehículos",
+        "Panel solar desmontable con cable de extensión incluido",
+        "Memoria interna cifrada de 8 GB sin suscripción"
+      ],
+      "pros": [
+        "Doble cámara que permite ver vista general y zoom simultáneo",
+        "Panel solar integrado o separable para buscar el sol",
+        "Funciona sola desde el primer minuto sin comprar centralitas"
+      ],
+      "cons": [
+        "No tiene ranura microSD extraíble (solo 8 GB internos salvo con HomeBase 3)",
+        "Solo Wi-Fi 2.4 GHz"
+      ],
+      "analysis": "La Eufy SoloCam S340 destaca en Amazon por integrar dos cámaras en una sola esfera motorizada: una lente gran angular 3K para controlar todo el jardín y un teleobjetivo 2K que ofrece un zoom híbrido de 8 aumentos muy superior al recorte digital de otras cámaras solares. Al girar 360° automáticamente siguiendo a quien entra en la parcela, cubre ángulos que normalmente exigirían dos cámaras fijas. Incluye 8 GB de memoria eMMC integrada (suficiente para unos 60-90 días de clips de movimiento sin pagar cuotas), aunque si quieres ampliar el historial a terabytes puedes vincularla opcionalmente a una Eufy HomeBase 3. Su panel solar de 2,2W puede montarse directamente encima de la cámara o separarse varios metros con el cable incluido para buscar el punto más soleado de la fachada o el tejado.",
+      "queryES": "Eufy SoloCam S340",
+      "queryUS": "Eufy SoloCam S340"
+    },
+    {
+      "name": "Reolink Argus PT Ultra",
+      "badge": "🎥 Mejor 4K con MicroSD Directa",
+      "bestFor": "Quienes exigen ranura microSD física accesible en la propia cámara y resolución 4K UHD sin centralitas",
+      "resolutionSpec": "4K UHD (3840x2160) · 355° / 140°",
+      "storageSpec": "microSD hasta 128/512 GB + FTP/Home Hub",
+      "connectivitySpec": "Wi-Fi Dual 2.4/5 GHz · Panel Solar 6W",
+      "priceRange": "140–170 € / $ (con panel)",
+      "keySpecs": [
+        "Resolución real 4K de 8 megapíxeles",
+        "Wi-Fi de doble banda 2.4 GHz y 5 GHz",
+        "Ranura microSD directa en el cabezal",
+        "Foco LED y sirena disuasoria integrados"
+      ],
+      "pros": [
+        "Calidad 4K real con gran nivel de detalle diurno",
+        "Admite microSD directa sin depender de memoria interna cerrada",
+        "Panel solar de 6W muy potente para recuperar batería tras movimientos"
+      ],
+      "cons": [
+        "Al ser cámara de batería no graba 24/7 continuo",
+        "Cuerpo algo voluminoso en fachada"
+      ],
+      "analysis": "La Reolink Argus PT Ultra es la elección directa si quieres una cámara solar motorizada con ranura microSD tradicional y resolución 4K real. Su cabezal gira 355° en horizontal y 140° en vertical, permitiendo inspeccionar desde la app todo el perímetro alrededor de la casa. Al usar el Reolink Solar Panel 2 de 6W incluido en el kit, mantiene la batería operativa durante todo el año con apenas 2-3 horas de sol directo al día, compensando el consumo extra del motor de giro. Sus clips en 4K H.265 se guardan directamente en la tarjeta microSD sin cuotas.",
+      "queryES": "Reolink Argus PT Ultra panel solar",
+      "queryUS": "Reolink Argus PT Ultra solar panel"
+    },
+    {
+      "name": "Reolink Altas PT Ultra",
+      "badge": "🔋 Batería Gigante + Pre-Grabación",
+      "bestFor": "Instalaciones sin cables que necesitan pre-grabación de 10 segundos antes del evento o grabación continua temporal",
+      "resolutionSpec": "4K UHD / ColorX F1.0 · 355° / 90°",
+      "storageSpec": "microSD hasta 512 GB + Home Hub",
+      "connectivitySpec": "Wi-Fi 6 Dual · Batería 20.000 mAh + Solar 6W",
+      "priceRange": "190–230 € / $",
+      "keySpecs": [
+        "Batería masiva de 20.000 mAh (el triple que una cámara estándar)",
+        "Pre-grabación de 10 segundos para no perder el inicio de la intrusión",
+        "Visión nocturna ColorX F1.0 sin focos",
+        "Soporte microSD hasta 512 GB"
+      ],
+      "pros": [
+        "Resuelve el fallo típico de las cámaras de batería que graban tarde",
+        "Permite grabación continua programada de hasta varios días seguidos",
+        "Visión nocturna en color muy limpia sin gastar energía en LEDs"
+      ],
+      "cons": [
+        "Precio más alto y peso considerable al montar en pared",
+        "Necesita buena exposición solar si activas grabación continua diaria"
+      ],
+      "analysis": "La Reolink Altas PT Ultra rompe las reglas habituales de las cámaras solares motorizadas gracias a su batería interna de 20.000 mAh. Gracias a esa enorme reserva energética, incorpora función de pre-grabación real (guarda los 10 segundos previos a que el sensor detecte a la persona) e incluso permite activar grabación continua durante franjas horarias concretas en su tarjeta microSD de hasta 512 GB. Combinada con su óptica ColorX F1.0 y Wi-Fi 6, es lo más cercano a una cámara cableada funcionando 100% sin cables.",
+      "queryES": "Reolink Altas PT Ultra",
+      "queryUS": "Reolink Altas PT Ultra"
+    },
+    {
+      "name": "EZVIZ EB8 4G",
+      "badge": "📡 Mejor 360° 4G Sin Wi-Fi",
+      "bestFor": "Terrenos rurales, huertos, almacenes agrícolas o barcos donde no existe conexión Wi-Fi ni enchufes",
+      "resolutionSpec": "2K 3MP (2304x1296) · 340° / 65°",
+      "storageSpec": "microSD hasta 512 GB + GPS integrado",
+      "connectivitySpec": "4G LTE (Nano-SIM) · Batería 10.400 mAh + Solar",
+      "priceRange": "150–190 € / $",
+      "keySpecs": [
+        "Conectividad 4G LTE independiente de routers",
+        "Localizador GPS integrado en la cámara contra robos",
+        "Ranura microSD hasta 512 GB",
+        "Batería de 10.400 mAh compatible con panel solar EZVIZ"
+      ],
+      "pros": [
+        "Funciona en cualquier punto con cobertura móvil 4G",
+        "El GPS integrado permite rastrear la cámara si la roban",
+        "Giro de 340° ideal para vigilar naves o fincas abiertas"
+      ],
+      "cons": [
+        "Requiere contratar una tarjeta SIM de datos móviles",
+        "El seguimiento motorizado en 4G consume algo más de batería"
+      ],
+      "analysis": "Si necesitas vigilar un terreno donde no llega el Wi-Fi de casa, la EZVIZ EB8 4G es la cámara solar motorizada más completa del mercado. Integra un módem 4G LTE para tarjeta Nano-SIM, batería de 10.400 mAh y un módulo GPS interno que muestra su ubicación exacta en la app por si alguien intenta sustraerla de la finca. Graba en 2K directamente sobre tarjetas microSD de hasta 512 GB sin pagar cuotas en la nube.",
+      "queryES": "EZVIZ EB8 4G",
+      "queryUS": "EZVIZ EB8 4G"
+    }
+  ],
+  "sections": [
+    {
+      "id": "consumo-bateria-camaras-motorizadas-solares",
+      "heading": "Cuánto consume el motor 360° en una cámara solar de batería",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cámara fija, una cámara solar motorizada incorpora dos pequeños motores paso a paso para girar en horizontal y vertical. Si activas el seguimiento automático continuo en una calle con mucho paso de coches o mascotas, la cámara estará girando decenas de veces al día y la batería puede agotarse incluso con panel solar en semanas nubladas.",
+        "Para lograr autonomía todo el año, limita la detección únicamente a personas y vehículos, define zonas de actividad para ignorar la acera exterior y orienta correctamente la placa siguiendo nuestra guía de <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a>. También puedes comprobar las cifras reales en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara de seguridad</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a instalar la cámara bajo la sombra de un porche o árbol, elige un modelo cuyo panel solar sea separable con cable de 3 a 4 metros (como Reolink Argus PT Ultra o Eufy S340). Los paneles fijos pegados al techo de la cámara fallan en zonas sombreadas."
+      }
+    },
+    {
+      "id": "microsd-vs-emmc-y-opciones-4g",
+      "heading": "Almacenamiento en microSD vs memoria interna y cuándo elegir 4G",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios prefiere una ranura física microSD (hasta 512 GB en Reolink y EZVIZ) porque permite ampliar el espacio por pocos euros y extraer la tarjeta si falla la conexión. Eufy apuesta por 8 GB de memoria eMMC soldada en la SoloCam S340: es muy segura contra manipulaciones, pero no ampliable a menos que compres la centralita HomeBase 3.",
+        "Calcula siempre el espacio necesario según la frecuencia de paso en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Si tu parcela no tiene cobertura Wi-Fi del router doméstico, descarta los modelos Wi-Fi y consulta nuestras selecciones de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras de seguridad 4G con SIM</a> y <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">cámaras solares sin cables</a>."
+      ],
+      "table": {
+        "caption": "Autonomía y capacidad recomendada según el uso de la cámara solar 360°",
+        "headers": [
+          "Escenario de uso",
+          "Eventos diarios aprox.",
+          "Panel solar recomendado",
+          "Memoria local ideal"
+        ],
+        "rows": [
+          [
+            "Jardín trasero / paso bajo",
+            "10 – 20 clips/día",
+            "2W – 3W integrado o separable",
+            "8 GB eMMC o microSD 64 GB"
+          ],
+          [
+            "Entrada chalet / patio medio",
+            "25 – 50 clips/día",
+            "5W – 6W orientado al Sur",
+            "microSD High Endurance 128 GB"
+          ],
+          [
+            "Finca abierta / Pre-grabación",
+            "60+ clips o continuo parcial",
+            "6W o doble panel",
+            "microSD High Endurance 256-512 GB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puntos-predefinidos-patrulla-y-privacidad",
+      "heading": "Puntos predefinidos (Presets) y posición de reposo tras el seguimiento",
+      "level": 2,
+      "paragraphs": [
+        "Una función muy útil en las cámaras motorizadas 360° de Reolink y Eufy es la configuración de puntos predefinidos (Presets) y posición de retorno automático. Cuando la cámara gira para seguir a una persona que cruza el jardín, si no configuras un punto de retorno, se quedará mirando hacia un muro o hacia la esquina equivocada hasta que tú la muevas manualmente desde la app.",
+        "Configura siempre el punto de vigilancia principal (por ejemplo, la cancela de entrada o la puerta del garaje) como posición predeterminada tras 15 o 30 segundos de inactividad. Asimismo, aprovecha los ajustes de zonas de privacidad para dibujar bloques negros sobre la parcela del vecino o la calle pública, evitando alertas constantes y cumpliendo la normativa vigente sin perder cobertura útil dentro de tu finca o jardín.",
+        "De este modo reduces el desgaste innecesario de los motores paso a paso y ahorras batería valiosa durante los meses más cortos del invierno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu cámara solar motorizada 360° sin cuotas",
+    "paragraphs": [
+      "Si tienes cobertura Wi-Fi en el patio y quieres la máxima versatilidad óptica sin pagar suscripciones, la Eufy SoloCam S340 ofrece el mejor conjunto gracias a su doble lente 3K con zoom 8x y panel solar desmontable que puedes orientar libremente hacia el Sur. Si por el contrario prefieres tarjetas microSD extraíbles de gran capacidad, resolución 4K real de 8 megapíxeles y compatibilidad con Wi-Fi de 5 GHz, la Reolink Argus PT Ultra es la ganadora indiscutible.",
+      "Para usuarios exigentes que temen que una cámara de batería empiece a grabar tarde cuando alguien pasa rápido por la entrada, la Reolink Altas PT Ultra con sus 20.000 mAh y pre-grabación de 10 segundos soluciona ese problema de raíz y añade visión nocturna en color sin focos. Y en fincas rústicas, obras o parcelas aisladas sin internet fijo, la EZVIZ EB8 4G es la única que te dará control total desde el móvil mediante tarjeta SIM de datos y rastreo GPS integrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cámaras solares motorizadas 360° graban de forma continua 24/7?",
+      "answer": "La gran mayoría (como Eufy S340, Argus PT Ultra y EZVIZ EB8) solo graban clips por detección de movimiento para no agotar la batería. La única excepción destacada es la Reolink Altas PT Ultra, que permite grabación continua temporal gracias a su batería de 20.000 mAh."
+    },
+    {
+      "question": "¿Qué ocurre si alguien roba la cámara solar con la tarjeta microSD dentro?",
+      "answer": "Si la cámara guarda solo en su tarjeta microSD interna y la arrancan, perderás las grabaciones locales (salvo que tengas notificaciones con captura en el móvil). Para evitarlo, coloca la cámara a más de 3 metros de altura o usa una centralita interior como Reolink Home Hub o Eufy HomeBase 3."
+    },
+    {
+      "question": "¿Cuántas horas de sol necesita al día una cámara solar motorizada?",
+      "answer": "Con un panel solar de 5W a 6W bien orientado al Sur, bastan entre 2 y 3 horas de sol directo al día para mantener la batería cargada durante todo el año en uso doméstico normal."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

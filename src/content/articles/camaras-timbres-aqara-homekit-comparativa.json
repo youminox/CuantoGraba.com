@@ -1,0 +1,286 @@
+{
+  "id": 233,
+  "slug": "camaras-timbres-aqara-homekit-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "timbres-video-mirillas",
+  "title": "Cámaras y Timbres Aqara: Guía Apple HomeKit y Zigbee 3.0",
+  "metaDescription": "Comparativa completa de dispositivos de vídeo Aqara (Camera Hub G3, G2H Pro, E1 y Doorbell G4): cifrado HomeKit Secure Video, microSD y automatización.",
+  "primaryKeyword": "camaras y timbres aqara homekit comparativa",
+  "secondaryKeywords": [
+    "camaras y timbres aqara homekit comparativa amazon",
+    "camaras y timbres aqara homekit comparativa espana",
+    "aqara camera hub g3 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Camera Hub G3",
+    "Aqara Smart Video Doorbell G4",
+    "Aqara Camera E1",
+    "Aqara Camera Hub G2H Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p a 2K QHD · Apple HomeKit Secure Video",
+    "storageSpec": "microSD hasta 512 GB + iCloud+ + NAS SMB",
+    "connectivitySpec": "Wi-Fi + Hub Zigbee 3.0 integrado (G3 / G2H Pro)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "11 min de lectura",
+  "wordCount": 2072,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aqara es la marca de referencia para usuarios de Apple HomeKit porque combina soporte nativo para HomeKit Secure Video (HSV) cifrado de extremo a extremo con grabación local simultánea en microSD o NAS SMB sin cuotas propias. Modelos como el Camera Hub G3 y G2H Pro actúan además como puente Zigbee 3.0 para sensores domésticos, mientras el Doorbell G4 lleva esta integración a la puerta de entrada.",
+  "comparisonTable": {
+    "caption": "Comparativa de cámaras y videotimbres Aqara compatibles con Apple HomeKit",
+    "headers": [
+      "Modelo",
+      "Tipo y Resolución",
+      "Hub Zigbee 3.0",
+      "Almacenamiento Local",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Aqara Camera Hub G3",
+        "Interior PTZ 360° · 2K (app) / 1080p (HSV)",
+        "Sí (hasta 128 dispositivos)",
+        "microSD hasta 128 GB + NAS SMB",
+        "Salones con domótica Zigbee y gestos"
+      ],
+      [
+        "Aqara Smart Video Doorbell G4",
+        "Timbre exterior · 1080p 162°",
+        "No (incluye repetidor interior)",
+        "microSD hasta 512 GB en el chime",
+        "Entrada de casa con Apple HomeKit"
+      ],
+      [
+        "Aqara Camera E1",
+        "Interior PTZ 360° · 2K · Wi-Fi 6",
+        "No (solo cámara)",
+        "microSD hasta 512 GB + NAS SMB",
+        "Vigilancia interior económica con HomeKit"
+      ],
+      [
+        "Aqara Camera Hub G2H Pro",
+        "Interior fija 146° · 1080p",
+        "Sí (hasta 128 dispositivos)",
+        "microSD hasta 512 GB + NAS SMB",
+        "Pasillos y puerta con hub compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Camera Hub G3",
+      "badge": "🏆 Buque Insignia + Hub Zigbee",
+      "bestFor": "Usuarios de Apple HomeKit que quieren una cámara motorizada 2K y centralita Zigbee + Infrarrojos en un solo aparato",
+      "resolutionSpec": "2K (2304x1296) en app Aqara y microSD · 1080p en HomeKit Secure Video",
+      "storageSpec": "microSD hasta 128 GB + Respaldo en NAS (SMB) + iCloud HSV",
+      "connectivitySpec": "Wi-Fi doble banda (2.4/5 GHz) · USB-C · Hub Zigbee 3.0 + IR",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Rotación motorizada 340° con modo privacidad física (esconde la lente)",
+        "Reconocimiento local por IA de rostros, mascotas y gestos con la mano",
+        "Integra emisor infrarrojo (IR) para controlar aires acondicionados y TV",
+        "Funciona como hub Zigbee 3.0 para sensores de puerta, fugas o persianas"
+      ],
+      "pros": [
+        "Doble grabación simultánea: 2K en microSD/NAS y cifrada en Apple iCloud+",
+        "Modo privacidad físico muy simpático que oculta la cámara al llegar a casa",
+        "Wi-Fi de 5 GHz muy estable y conector moderno USB-C"
+      ],
+      "cons": [
+        "HomeKit Secure Video limita la resolución en iCloud a 1080p",
+        "Ranura microSD limitada oficialmente a 128 GB (menor que la E1)"
+      ],
+      "analysis": "La Aqara Camera Hub G3 es mucho más que una cámara interior: concentra en un pequeño cuerpo con orejas de silicona un hub Zigbee 3.0 para 128 sensores, un mando universal por infrarrojos para automatizar el aire acondicionado y una cámara motorizada 2K con seguimiento de personas y mascotas. Su gran ventaja para usuarios de iPhone es poder grabar de forma continua en tarjeta microSD (hasta 128 GB) o volcar los archivos automáticamente a un NAS por protocolo SMB en 2K, mientras envía de forma paralela los clips de eventos cifrados a Apple HomeKit Secure Video si ya tienes una suscripción iCloud+ (sin pagar cuotas extra a Aqara). Además, al activar el modo privacidad desde la app o mediante automatización, gira la lente hacia arriba escondiéndola físicamente.",
+      "queryES": "Aqara Camera Hub G3 HomeKit amazon",
+      "queryUS": "Aqara Camera Hub G3 HomeKit"
+    },
+    {
+      "name": "Aqara Smart Video Doorbell G4",
+      "badge": "🚪 Mejor Timbre Apple HomeKit",
+      "bestFor": "Puertas de entrada donde quieres ver quién llama en el Apple TV, iPad o iPhone con grabación local segura",
+      "resolutionSpec": "Full HD 1080p · Gran angular 162° · Visión nocturna IR",
+      "storageSpec": "microSD hasta 512 GB dentro del timbre repetidor interior + HSV",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · 6x Pilas AA o cableado 12-24V AC / 8-24V DC",
+      "priceRange": "105–130 € / $",
+      "keySpecs": [
+        "El módulo repetidor interior (chime) aloja la tarjeta microSD a salvo de robos",
+        "Reconocimiento facial local para anunciar en Siri quién está en la puerta",
+        "Alimentación dual: 6 pilas AA o cables de timbre tradicional",
+        "Incluye cuña angular de 20° en la caja"
+      ],
+      "pros": [
+        "Uno de los poquísimos timbres con HomeKit Secure Video y microSD de 512 GB",
+        "Si arrancan el timbre de la calle, las grabaciones quedan a salvo dentro de casa"
+      ],
+      "cons": [
+        "Formato horizontal 16:9 (no muestra paquetes justo debajo de la puerta)",
+        "Con 6 pilas AA y mucho paso, la autonomía ronda solo 2 a 4 meses"
+      ],
+      "analysis": "El Aqara Smart Video Doorbell G4 resuelve una carencia histórica del ecosistema Apple: un videotimbre compatible con HomeKit Secure Video que además ofrece grabación continua 24/7 (si se cablea) y almacenamiento local gratuito de hasta 512 GB. El diseño de Aqara es muy inteligente en seguridad física, ya que la ranura microSD no va en el pulsador exterior sino en el altavoz repetidor que enchufas dentro de casa por USB-C. De este modo, aunque vandalicen el módulo exterior, el vídeo permanece intacto en tu pasillo. Su principal límite es la autonomía si lo usas con sus seis pilas AA en zonas con mucha actividad; siempre que tengas cableado de timbre antiguo, merece la pena conectarlo para desbloquear la grabación continua.",
+      "queryES": "Aqara Smart Video Doorbell G4 amazon",
+      "queryUS": "Aqara Smart Video Doorbell G4 HomeKit"
+    },
+    {
+      "name": "Aqara Camera E1",
+      "badge": "💶 Mejor Cámara HomeKit Económica",
+      "bestFor": "Quienes ya tienen un hub Zigbee (o solo quieren cámara) y buscan 2K + Wi-Fi 6 al menor precio",
+      "resolutionSpec": "2K (2304x1296) · Pan/Tilt 360° · Wi-Fi 6",
+      "storageSpec": "microSD hasta 512 GB + NAS SMB + HomeKit Secure Video",
+      "connectivitySpec": "Wi-Fi 6 (2.4 GHz) + Bluetooth 5.2 (emparejamiento) · USB-C",
+      "priceRange": "50–65 € / $",
+      "keySpecs": [
+        "Cobertura motorizada 360° horizontal con seguimiento automático",
+        "Admite tarjetas microSD enormes de hasta 512 GB y respaldo NAS SMB",
+        "Bluetooth 5.2 integrado para configuración inicial en menos de un minuto",
+        "Compatible con Apple HomeKit, Alexa y Google Home"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la G3 manteniendo 2K, NAS SMB y HomeKit",
+        "Soporta tarjetas de 512 GB (el cuádruple que la G3) y Wi-Fi 6"
+      ],
+      "cons": [
+        "No incluye hub Zigbee 3.0 ni emisor infrarrojo",
+        "No tiene soporte Wi-Fi en banda de 5 GHz"
+      ],
+      "analysis": "La Aqara Camera E1 es la respuesta directa para quien busca ampliar su sistema con varias cámaras interiores compatibles con Apple HomeKit sin pagar el sobrecoste de otro hub Zigbee en cada habitación. Ofrece sensor 2K nítido, rotación de 360°, modo privacidad giratorio, Wi-Fi 6 y soporte para tarjetas microSD de hasta 512 GB —lo que equivale a más de tres semanas de grabación continua en 2K— además de copia de seguridad en NAS por SMB. Si ya tienes una G3, una G2H Pro o un Apple TV/HomePod haciendo de centralita, la E1 es la cámara secundaria más rentable del catálogo.",
+      "queryES": "Aqara Camera E1 HomeKit amazon",
+      "queryUS": "Aqara Camera E1 2K HomeKit"
+    },
+    {
+      "name": "Aqara Camera Hub G2H Pro",
+      "badge": "🧩 Hub Compacto Gran Angular",
+      "bestFor": "Recibidores o pasillos fijos donde no necesitas motor pero sí hub Zigbee y 146° de visión",
+      "resolutionSpec": "1080p Full HD · Gran angular fijo 146°",
+      "storageSpec": "microSD hasta 512 GB + NAS SMB + HomeKit Secure Video",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Hub Zigbee 3.0 (128 sensores) · Base magnética",
+      "priceRange": "65–80 € / $",
+      "keySpecs": [
+        "Lente fija ultra amplia de 146° sin partes móviles que puedan averiarse",
+        "Base magnética articulada para pegar en estanterías o techos metálicos",
+        "Integra hub Zigbee 3.0 completo compatible con HomeKit y Matter",
+        "Sirena integrada y zonas de privacidad personalizables"
+      ],
+      "pros": [
+        "Muy compacta y discreta con montaje magnético versátil",
+        "Soporta 512 GB en microSD y NAS SMB además de actuar como puente Zigbee"
+      ],
+      "cons": [
+        "Resolución limitada a 1080p frente al 2K de la G3 y la E1",
+        "Usa conector antiguo Micro-USB en lugar de USB-C"
+      ],
+      "analysis": "La Aqara Camera Hub G2H Pro es un clásico fiable para quienes prefieren una cámara fija pequeña sin motores que hagan ruido al girar. Su lente de 146° cubre prácticamente toda una habitación desde una esquina, y su soporte magnético permite orientarla en cualquier ángulo incluso boca abajo en el techo. Aunque se queda en 1080p, compensa ofreciendo un hub Zigbee 3.0 completo (compatible con Matter vía actualización), ranura microSD de hasta 512 GB y soporte completo para Apple HomeKit Secure Video.",
+      "queryES": "Aqara Camera Hub G2H Pro amazon",
+      "queryUS": "Aqara Camera Hub G2H Pro HomeKit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-homekit-secure-video-aqara",
+      "heading": "Cómo funciona Apple HomeKit Secure Video (HSV) junto a la microSD",
+      "level": 2,
+      "paragraphs": [
+        "El principal motivo para elegir Aqara frente a marcas generalistas es su integración nativa con Apple HomeKit Secure Video. En lugar de enviar tus grabaciones a servidores propietarios de terceros, el análisis de personas, mascotas, vehículos y paquetes se realiza localmente dentro de tu casa utilizando tu Apple TV o HomePod como central de accesorios, y los clips resultantes se suben cifrados de extremo a extremo a tu cuenta de iCloud+ (1 cámara con el plan de 50 GB, 5 con el de 200 GB e ilimitadas con 2 TB o superior).",
+        "Lo mejor de Aqara es que no te obliga a elegir entre la nube de Apple o el almacenamiento local: puedes tener HomeKit Secure Video activo para recibir notificaciones en el iPhone o Apple Watch y, al mismo tiempo, grabar de forma continua 24/7 en una tarjeta microSD o volcar copias en un NAS doméstico por SMB. Si quieres comparar este sistema con timbres de otras marcas compatibles con Alexa o sin nube, visita nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> o revisa nuestro análisis del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE/Wi-Fi</a>."
+      ],
+      "bullets": [
+        "<strong>Privacidad real:</strong> ni Apple ni Aqara pueden descifrar los vídeos guardados en iCloud HSV.",
+        "<strong>Resolución dual:</strong> en la G3 y E1, la microSD graba en 2K QHD mientras HomeKit HSV recibe flujo 1080p por requisito de Apple.",
+        "<strong>Requisito previo:</strong> para usar HSV fuera de casa necesitas un HomePod, HomePod mini o Apple TV 4K haciendo de central en tu Wi-Fi."
+      ]
+    },
+    {
+      "id": "hub-zigbee-3-automatizaciones-hogar",
+      "heading": "El valor añadido del Hub Zigbee 3.0 en la G3 y G2H Pro",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges la Camera Hub G3 o la G2H Pro, te ahorras comprar una centralita domótica aparte. Ambas incorporan radio Zigbee 3.0 capaz de enlazar hasta 128 sensores económicos de Aqara (contactos de puerta/ventana, detectores de inundación, botones inalámbricos o sensores de presencia) con respuesta instantánea sin depender de internet.",
+        "Esto abre automatizaciones muy prácticas en videovigilancia: por ejemplo, puedes hacer que la Camera Hub G3 gire automáticamente hacia la ventana del salón si se abre un sensor magnético cuando estás fuera, o encender las luces del pasillo al detectar movimiento nocturno. Además, la compatibilidad con Matter permite exponer esos sensores Zigbee a Google Home o Alexa de forma limpia."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si compras el timbre Aqara Doorbell G4 para una comunidad de vecinos, recuerda revisar la orientación de su cuña angular y cumplir la normativa de privacidad en comunidades de vecinos para no enfocar la puerta de enfrente."
+      }
+    },
+    {
+      "id": "capacidad-microsd-nas-dias-grabacion",
+      "heading": "Almacenamiento en microSD y NAS SMB: cuántos días graba cada modelo",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad de retención varía notablemente dentro del propio catálogo de Aqara. Mientras que la G3 acepta tarjetas de hasta 128 GB, modelos más recientes como la E1, la G2H Pro y el timbre G4 admiten hasta 512 GB. En grabación continua 24/7 con el perfil 2K de Aqara (~2,5 Mbps en H.264/H.265 según modo), una tarjeta High Endurance de 128 GB almacena unos 4,5 a 5 días continuos, mientras que 512 GB alcanzan cerca de tres semanas completas.",
+        "Para quienes no quieren depender de tarjetas pequeñas, las cámaras interiores G3, E1 y G2H Pro permiten configurar en la app de Aqara un volcado automático hacia cualquier disco compartido en red o NAS Synology/QNAP mediante protocolo SMB. Puedes calcular los gigabytes exactos según tus cámaras en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Y si vas a instalar el timbre G4 aprovechando cables previos, consulta <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo con cables antiguos</a> y la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirillas y timbres</a>."
+      ],
+      "table": {
+        "caption": "Días aproximados de grabación continua 24/7 en cámaras Aqara según capacidad microSD",
+        "headers": [
+          "Tarjeta microSD",
+          "En 1080p (G2H Pro / G4 cableado)",
+          "En 2K QHD (G3 / E1)",
+          "Compatibilidad"
+        ],
+        "rows": [
+          [
+            "64 GB High Endurance",
+            "~3,5 días",
+            "~2,2 días",
+            "Todos los modelos Aqara"
+          ],
+          [
+            "128 GB High Endurance",
+            "~7 días",
+            "~4,5 días",
+            "Todos los modelos (máximo en G3)"
+          ],
+          [
+            "256 GB High Endurance",
+            "~14 días",
+            "~9 días",
+            "E1, G2H Pro y Doorbell G4"
+          ],
+          [
+            "512 GB High Endurance",
+            "~28 días",
+            "~18 días",
+            "E1, G2H Pro y Doorbell G4"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dispositivo Aqara elegir según tu ecosistema Apple y presupuesto",
+    "paragraphs": [
+      "Si estás empezando desde cero en Apple HomeKit y quieres sumar sensores de puertas o temperatura en el futuro, la Aqara Camera Hub G3 es la pieza central más completa: resuelve cámara motorizada, hub Zigbee 3.0 y control infrarrojo en un solo enchufe. Si prefieres gastar menos o buscas un perfil discreto sin motores, la G2H Pro cumple como puente Zigbee por unos 30 euros menos.",
+      "Para segundas habitaciones donde ya tienes cobertura Zigbee, compra directamente la Aqara Camera E1 por su precio ajustado, Wi-Fi 6 y soporte de 512 GB. Y para la puerta principal de casa, el Doorbell G4 es prácticamente la única opción equilibrada con HomeKit Secure Video que mantiene tus grabaciones seguras dentro del repetidor interior sin exigir cuotas propias de la marca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito pagar la suscripción de Aqara Cloud para guardar vídeos?",
+      "answer": "No. Todas las cámaras y timbres Aqara graban gratis en tarjeta microSD y, en el caso de las cámaras interiores (G3, E1, G2H Pro), también en un NAS local por SMB. Si además usas Apple iCloud+ (desde 50 GB), tienes HomeKit Secure Video incluido sin cuotas extra a Aqara."
+    },
+    {
+      "question": "¿Funcionan las cámaras Aqara si uso Android en lugar de iPhone?",
+      "answer": "Sí. La aplicación Aqara Home está disponible tanto en iOS como en Android con todas las funciones de grabación en microSD, alertas de movimiento y automatizaciones Zigbee. Lo único exclusivo de Apple es la integración con HomeKit Secure Video."
+    },
+    {
+      "question": "¿El timbre Aqara G4 soporta lluvia directa en la calle?",
+      "answer": "Cuenta con protección IPX3 pensada para porches cubiertos o salpicaduras suaves, no para lluvia intensa directa ni chorros de agua. Si queda muy expuesto a la intemperie, conviene instalarle una pequeña visera protectora superior."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

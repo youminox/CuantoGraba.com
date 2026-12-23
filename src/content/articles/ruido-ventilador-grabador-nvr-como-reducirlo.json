@@ -1,0 +1,143 @@
+{
+  "id": 242,
+  "slug": "ruido-ventilador-grabador-nvr-como-reducirlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Por Qué Hace Ruido un Grabador NVR y Cómo Silenciarlo",
+  "metaDescription": "Fuentes reales de ruido (ventilador de 40 mm vs disco duro 7200 RPM), patas antivibración y cuándo optar por un NVR pasivo o centralita.",
+  "primaryKeyword": "reducir ruido ventilador grabador nvr casa",
+  "secondaryKeywords": [
+    "reducir ruido ventilador grabador nvr casa guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Reducción acústica: 45 dBA a < 22 dBA",
+    "storageSpec": "HDD 5400 RPM vs 7200 RPM",
+    "connectivitySpec": "Ventiladores Noctua 40mm · NVR pasivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ruido agudo de un grabador NVR proviene casi siempre de su ventilador interno de 40 mm girando a altas revoluciones (especialmente en modelos con switch PoE integrado), o de la vibración de un disco duro de 7200 RPM sobre un mueble rígido. Puedes silenciarlo sustituyendo el ventilador de fábrica por un Noctua NF-A4x10/A4x20 FLX silencioso, añadiendo patas de silicona antivibración o usando un NVR sin ventilador junto a un switch PoE pasivo separado.",
+  "sections": [
+    {
+      "id": "fuentes-reales-ruido-nvr",
+      "heading": "De dónde viene exactamente el ruido de tu grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios instalan uno de los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">kits de cámaras PoE con grabador NVR</a> en el despacho o el salón y descubren a los pocos días un zumbido agudo constante muy molesto de noche. Antes de abrir el equipo o cambiarlo de sitio, conviene identificar cuál de los tres componentes está generando el ruido:",
+        "En el 80% de los casos el culpable es el pequeño ventilador de 40x40 mm encargado de refrigerar la fuente PoE interna. Al tener aspas diminutas, estos ventiladores económicos giran entre 5.000 y 7.000 RPM sin control de velocidad PWM, generando un silbido agudo de 40 a 48 dBA. El segundo foco es la resonancia mecánica del disco duro transmitida al chasis metálico y al mueble de madera."
+      ],
+      "table": {
+        "caption": "Diagnóstico de ruido en grabadores NVR y solución recomendada",
+        "headers": [
+          "Tipo de sonido",
+          "Componente culpable",
+          "Nivel típico",
+          "Solución efectiva"
+        ],
+        "rows": [
+          [
+            "Silbido agudo continuo",
+            "Ventilador interno 40 mm (chasis o fuente PoE)",
+            "40 – 48 dBA",
+            "Cambiar por ventilador Noctua 40 mm silencioso"
+          ],
+          [
+            "Zumbido grave rítmico",
+            "Vibración del HDD contra mueble rígido",
+            "30 – 38 dBA",
+            "Patas de goma/silicona y tornillos con arandelas"
+          ],
+          [
+            "Chasquido o 'clics' frecuentes",
+            "Disco duro 7200 RPM o cabezales buscando",
+            "28 – 35 dBA",
+            "Usar discos 5400 RPM (WD Purple / SkyHawk)"
+          ],
+          [
+            "Chirrido metálico al arrancar",
+            "Rodamiento seco del ventilador antiguo",
+            "45 – 55 dBA",
+            "Reemplazo inmediato del ventilador"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cambiar-ventilador-noctua-40mm",
+      "heading": "Cómo cambiar el ventilador de 40 mm por un modelo ultrasilencioso",
+      "level": 2,
+      "paragraphs": [
+        "Si tu grabador está fuera de garantía o no te importa abrir la tapa superior (normalmente 4 tornillos traseros), sustituir el ventilador de serie de 40 mm por un modelo de gama alta como el Noctua NF-A4x10 FLX o NF-A4x20 FLX transforma por completo la acústica del equipo, bajando el ruido por debajo de los 15-18 dBA (prácticamente inaudible a un metro).",
+        "Antes de comprarlo, abre el NVR y comprueba dos datos en la etiqueta del ventilador original: el voltaje (casi siempre 12V DC, aunque algunas fuentes llevan 5V o 24V) y el grosor disponible (10 mm o 20 mm). Fíjate también en si el conector de la placa tiene 2 pines o 3 pines; los kits silenciosos suelen incluir adaptadores OmniJoin para empalmar cables de 2 pines respetando la polaridad rojo (+) y negro (-)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca desconectes el ventilador de un NVR PoE sin poner otro en su lugar. La fuente de alimentación interna de 48V que alimenta las cámaras PoE alcanza temperaturas peligrosas sin flujo de aire y puede quemarse en pocos días."
+      }
+    },
+    {
+      "id": "silenciar-disco-duro-patas-antivibracion",
+      "heading": "Cómo eliminar la vibración del disco duro sin abrir el NVR",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en grabadores sin ventilador, un disco duro mecánico de 3,5 pulgadas gira las 24 horas del día. Si apoyas el NVR directamente sobre una balda de madera hueca o una mesa de cristal, el mueble actúa como una caja de resonancia que amplifica el zumbido de las 5400 o 7200 RPM.",
+        "Coloca cuatro tacos de silicona blanda o espuma acústica de alta densidad (como topes de goma de 1 cm) bajo las patas originales del grabador. Si montas un disco nuevo, elige siempre modelos específicos de videovigilancia a 5400 RPM (WD Purple, Seagate SkyHawk o Toshiba S300 estándar) en lugar de discos empresariales de 7200 RPM, que vibran y suenan mucho más."
+      ],
+      "bullets": [
+        "<strong>Arandelas de goma en el HDD:</strong> al atornillar el disco a la bandeja interna del NVR, intercala pequeñas arandelas de goma entre el chasis y los 4 tornillos inferiores.",
+        "<strong>Evita encajonarlo sin aire:</strong> si lo metes en un armario para no oírlo, deja ventilación trasera para que el disco duro no supere los 45 °C."
+      ]
+    },
+    {
+      "id": "nvr-pasivo-vs-nvr-con-poe-integrado",
+      "heading": "Cuándo conviene elegir un NVR pasivo (sin ventilador) o una centralita",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que los grabadores NVR de 8 y 16 canales llevan ventilador es que integran los puertos PoE en la misma caja, lo que obliga a meter una fuente de 120W-200W dentro del chasis. Si buscas silencio absoluto en un piso o despacho, la arquitectura más inteligente es separar ambos equipos: compra un NVR sin puertos PoE (que funciona con una fuente externa de 12V y no lleva ventilador alguno) y un switch PoE silencioso sin ventilador oculto en el cuadro de comunicaciones de la entrada.",
+        "De ese modo, el grabador NVR puede quedarse junto al televisor o en el estudio generando cero ruido de ventilación, mientras que el switch PoE alimenta todas las cámaras desde un armario técnico o falso techo. Otra alternativa muy limpia para sistemas domésticos de 2 a 6 cámaras son las <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">centralitas locales compactas</a> (como Reolink Home Hub o Eufy HomeBase), o bien mover tu grabador actual a un armario ventilado lejos de dormitorios. Puedes revisar las ventajas de la arquitectura IP frente a sistemas antiguos en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-polvo-temperatura-nvr",
+      "heading": "Limpieza periódica del polvo para evitar que el ventilador se acelere",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los meses, el flujo de aire continuo aspira pelusas y polvo ambiental que obstruyen las rejillas laterales del grabador y recubren las aspas del ventilador de 40 mm. Ese aislamiento térmico hace que la temperatura interior suba entre 8 °C y 12 °C y el ventilador gire más forzado y ruidoso.",
+        "Cada seis meses, apaga el NVR y aplica aire comprimido seco por las ranuras laterales para limpiar el polvo sin necesidad de desmontar el disco duro. Si el ventilador sigue zumbando por desgaste del rodamiento, sustituirlo a tiempo protege tanto la fuente PoE como la vida útil del disco duro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo desconectar el ventilador de mi NVR si solo tengo 2 cámaras conectadas?",
+      "answer": "No es recomendable en un NVR con puertos PoE integrados. Aunque solo uses 2 cámaras, la fuente interna sigue disipando calor constante en un espacio muy cerrado; es mucho más seguro cambiarlo por un ventilador silencioso de 40 mm."
+    },
+    {
+      "question": "¿Qué hace más ruido, un grabador NVR o un DVR antiguo?",
+      "answer": "Por lo general hace más ruido un NVR con switch PoE integrado (40-48 dBA) que un DVR coaxial (25-32 dBA), ya que el DVR no alimenta las cámaras a través de su propia fuente interna."
+    },
+    {
+      "question": "¿Un disco duro SSD en el NVR elimina todo el ruido?",
+      "answer": "Elimina el zumbido y la vibración mecánica del disco, pero no silencia el ventilador del chasis. Además, los SSD domésticos se degradan rápido con escritura 24/7; es preferible un disco CMR de 5400 RPM con patas antivibración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

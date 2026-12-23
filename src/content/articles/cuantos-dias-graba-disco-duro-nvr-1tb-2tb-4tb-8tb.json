@@ -1,0 +1,184 @@
+{
+  "id": 53,
+  "slug": "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cuántos Días Graba un Disco Duro de 1 TB, 2 TB, 4 TB u 8 TB en CCTV",
+  "metaDescription": "Tablas completas para 2, 4, 8 y 16 cámaras en 1080p, 2K y 4K con H.264 y H.265, aplicando la capacidad útil real tras formateo.",
+  "primaryKeyword": "cuantos dias graba disco duro 1tb 2tb 4tb 8tb camaras",
+  "secondaryKeywords": [
+    "cuantos dias graba disco duro 1tb 2tb 4tb 8tb camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p · 2K · 4K UHD",
+    "storageSpec": "1 TB a 8 TB · Capacidad útil",
+    "connectivitySpec": "2, 4, 8 y 16 cámaras 24/7"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un disco duro de 2 TB con 4 cámaras 2K en H.265 (2 Mbps por cámara) graba unos 21 días continuos 24/7 tras descontar la pérdida de formateo. Con 4 TB alcanzas unos 42 días y con 8 TB superas los 85 días. Si subes a 4K o añades 8 cámaras, necesitarás al menos 4 TB o 6 TB para conservar un mes completo.",
+  "sections": [
+    {
+      "id": "capacidad-util-real-formateo",
+      "heading": "Por qué un disco de 4 TB no tiene 4 TB reales al instalarlo en el NVR",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular los días de retención de un grabador NVR o DVR, el primer ajuste obligatorio es pasar de terabytes decimales a capacidad binaria real. Los fabricantes de discos venden en base 10 (1 TB = 1,000 GB), mientras que el sistema de archivos del grabador mide en base 2 (TiB) y además reserva un pequeño porcentaje para índices de búsqueda y metadatos de vídeo.",
+        "En la práctica, un disco etiquetado como 1 TB deja disponibles unos 930 GB útiles; uno de 2 TB ronda los 1,860 GB; uno de 4 TB ofrece cerca de 3,720 GB, y uno de 8 TB se queda en unos 7,450 GB. Ignorar ese 7% de margen provoca que muchos sistemas sobrescriban las grabaciones dos o tres días antes de lo previsto."
+      ],
+      "bullets": [
+        "<strong>1 TB nominal:</strong> ~930 GB útiles para vídeo.",
+        "<strong>2 TB nominales:</strong> ~1,860 GB útiles para vídeo.",
+        "<strong>4 TB nominales:</strong> ~3,720 GB útiles para vídeo.",
+        "<strong>8 TB nominales:</strong> ~7,450 GB útiles para vídeo."
+      ]
+    },
+    {
+      "id": "tabla-dias-1tb-2tb-4tb-8tb",
+      "heading": "Tabla completa de días de grabación (2, 4, 8 y 16 cámaras 24/7)",
+      "level": 2,
+      "paragraphs": [
+        "Los valores siguientes asumen grabación continua las 24 horas con un bitrate realista estándar: 1.5 Mbps para 1080p en H.264, 2 Mbps para 2K (4 MP) en H.265 y 4 Mbps para 4K (8 MP) en H.265. Si tu equipo usa compresión avanzada como <a href=\"/h265-plus-vs-h265-vs-h264-ahorro-almacenamiento/\">H.265+ frente a H.265 estándar</a>, la autonomía puede aumentar entre un 25% y un 40% adicional en escenas tranquilas.",
+        "Para ajustar el cálculo a tu número exacto de cámaras, fotogramas por segundo o bitrate personalizado, puedes simular tu instalación en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ],
+      "table": {
+        "caption": "Días reales de grabación continua 24/7 aplicando capacidad útil tras formateo",
+        "headers": [
+          "Configuración del sistema",
+          "Consumo diario",
+          "1 TB",
+          "2 TB",
+          "4 TB",
+          "8 TB"
+        ],
+        "rows": [
+          [
+            "2 cámaras · 1080p H.264 (1.5 Mbps)",
+            "32.4 GB/día",
+            "28 días",
+            "57 días",
+            "114 días",
+            "230 días"
+          ],
+          [
+            "4 cámaras · 1080p H.264 (1.5 Mbps)",
+            "64.8 GB/día",
+            "14 días",
+            "28 días",
+            "57 días",
+            "115 días"
+          ],
+          [
+            "4 cámaras · 2K H.265 (2 Mbps)",
+            "86.4 GB/día",
+            "10.7 días",
+            "21 días",
+            "43 días",
+            "86 días"
+          ],
+          [
+            "8 cámaras · 2K H.265 (2 Mbps)",
+            "172.8 GB/día",
+            "5.3 días",
+            "10.7 días",
+            "21 días",
+            "43 días"
+          ],
+          [
+            "4 cámaras · 4K H.265 (4 Mbps)",
+            "172.8 GB/día",
+            "5.3 días",
+            "10.7 días",
+            "21 días",
+            "43 días"
+          ],
+          [
+            "8 cámaras · 4K H.265 (4 Mbps)",
+            "345.6 GB/día",
+            "2.6 días",
+            "5.3 días",
+            "10.7 días",
+            "21 días"
+          ],
+          [
+            "16 cámaras · 2K H.265 (2 Mbps)",
+            "345.6 GB/día",
+            "2.6 días",
+            "5.3 días",
+            "10.7 días",
+            "21 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-cambian-el-calculo",
+      "heading": "Factores que alteran los días reales frente a la teoría",
+      "level": 2,
+      "paragraphs": [
+        "Incluso configurando el mismo bitrate en todas las cámaras, el consumo diario puede variar hasta un 20% según el entorno. Una cámara que apunta a una calle con tráfico nocturno, árboles movidos por el viento o lluvia intensa genera archivos mucho más pesados que otra enfocada a un pasillo interior vacío.",
+        "También influye la grabación de audio y el segundo flujo (substream). La mayoría de NVR modernos graban simultáneamente el flujo principal en alta resolución y un flujo secundario ligero en 480p o 360p (unos 256–512 kbps) para agilizar la vista múltiple desde el móvil. Ese segundo canal añade entre 3 y 5 GB diarios por cada cámara."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En España y buena parte de Latinoamérica, los comercios y comunidades de vecinos sujetos a normativa suelen tener un límite máximo de conservación de 30 días. Comprar un disco de 8 TB para 4 cámaras 1080p excedería ese plazo legal salvo que configures el borrado automático a 30 días en el NVR."
+      }
+    },
+    {
+      "id": "eleccion-disco-cmr-videovigilancia",
+      "heading": "Qué disco duro instalar según tu volumen de cámaras",
+      "level": 2,
+      "paragraphs": [
+        "No basta con acertar en los terabytes: un grabador escribe datos de forma ininterrumpida las 24 horas del día, los 365 días del año. Instalar un disco duro de ordenador doméstico barato suele provocar sectores defectuosos, pérdida de fotogramas y reinicios del NVR en menos de un año.",
+        "Antes de comprar, asegúrate de elegir unidades específicas de videovigilancia con grabación magnética convencional (CMR). Puedes comprobar por qué es crítico evitar unidades SMR en nuestro análisis de <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros para NVR</a>, revisar nuestra selección de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a> o comparar las dos gamas líderes en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ]
+    },
+    {
+      "id": "como-estirar-dias-sin-perder-calidad",
+      "heading": "Cómo duplicar los días de grabación sin cambiar de disco duro",
+      "level": 2,
+      "paragraphs": [
+        "Si tu disco actual se queda corto y solo guarda 6 o 7 días, tienes tres ajustes seguros antes de gastar dinero en otro de mayor capacidad. El primero es bajar la tasa de fotogramas de 25–30 fps a 15 fps: en videovigilancia sigue siendo fluido para identificar personas y reduce el peso del archivo casi un 30%.",
+        "El segundo ajuste es activar la grabación por detección de movimiento o cruce de línea durante el horario nocturno en zonas sin tránsito, o bajar el bitrate máximo en cámaras secundarias de pasillos. Si usas cámaras de 4 MP y tu NVR soporta H.265, comprueba en la configuración de cada canal que no estén emitiendo por defecto en H.264."
+      ],
+      "bullets": [
+        "<strong>Baja de 25 fps a 15 fps:</strong> Ahorras ancho de banda y disco sin perder nitidez en fotogramas individuales.",
+        "<strong>Activa H.265 en todos los canales:</strong> Reduce hasta un 45% el espacio frente a H.264.",
+        "<strong>Graba por eventos en zonas cerradas:</strong> En trasteros o almacenes sin paso constante, multiplica por 6 la duración del disco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días graba un disco de 1 TB con 4 cámaras de seguridad?",
+      "answer": "Con 4 cámaras 1080p en H.264 (1.5 Mbps), un disco de 1 TB dura unos 14 días en grabación continua 24/7. Si las 4 cámaras son 2K en H.265 (2 Mbps), la autonomía ronda los 10 a 11 días antes de empezar a sobrescribir."
+    },
+    {
+      "question": "¿Qué capacidad de disco duro necesito para guardar 30 días con 4 cámaras 4K?",
+      "answer": "Cuatro cámaras 4K en H.265 a 4 Mbps consumen unos 173 GB diarios. Para conservar 30 días completos necesitas unos 5.2 TB útiles, por lo que deberías instalar un disco duro de 6 TB (5.58 TB útiles) o de 8 TB para ir con margen."
+    },
+    {
+      "question": "¿Qué ocurre cuando el disco duro del NVR o DVR se llena?",
+      "answer": "Por defecto, todos los grabadores NVR y DVR funcionan en modo sobrescritura cíclica (bucle). Cuando el disco alcanza el 100%, el sistema borra automáticamente el bloque de vídeo más antiguo para seguir grabando sin interrupciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "h265-plus-vs-h265-vs-h264-ahorro-almacenamiento"
+  ]
+}

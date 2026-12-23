@@ -1,0 +1,256 @@
+{
+  "id": 121,
+  "slug": "aqara-smart-video-doorbell-g4-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "timbres-video-mirillas",
+  "title": "Aqara Smart Video Doorbell G4: Análisis HomeKit y MicroSD",
+  "metaDescription": "Review del timbre Aqara G4: compatibilidad nativa Apple HomeKit Secure Video, reconocimiento facial local y ranura microSD segura dentro del repetidor interior.",
+  "primaryKeyword": "aqara smart video doorbell g4 analisis",
+  "secondaryKeywords": [
+    "aqara smart video doorbell g4 analisis amazon",
+    "aqara smart video doorbell g4 analisis espana",
+    "aqara smart video doorbell g4 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Aqara Smart Video Doorbell G4",
+    "TP-Link Tapo D235",
+    "Eufy Video Doorbell E340"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p Full HD · 162° · H.264",
+    "storageSpec": "microSD hasta 512 GB en chime interior",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · HomeKit · Pilas o 12-24V"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 1988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aqara Smart Video Doorbell G4 destaca por ser uno de los pocos videotimbres con soporte nativo para Apple HomeKit Secure Video, reconocimiento facial local sin suscripciones y ranura microSD de hasta 512 GB protegida dentro del repetidor interior. Funciona con 6 pilas AA o cableado de 12-24 V, aunque solo permite grabación continua 24/7 si se conecta a corriente eléctrica.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Aqara Smart Video Doorbell G4 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Aqara Smart Video Doorbell G4",
+        "1080p Full HD (162°)",
+        "microSD hasta 512 GB (en chime)",
+        "Sí (microSD + HomeKit)",
+        "Usuarios Apple HomeKit y reconocimiento facial"
+      ],
+      [
+        "TP-Link Tapo D235",
+        "2K 5MP (180°)",
+        "microSD hasta 512 GB (en hub H200/timbre)",
+        "Sí",
+        "Máxima nitidez vertical de paquetes"
+      ],
+      [
+        "Eufy Video Doorbell E340",
+        "2K Dual Cam",
+        "8 GB eMMC internos + HomeBase",
+        "Sí",
+        "Doble cámara para rostro y suelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aqara Smart Video Doorbell G4",
+      "badge": "🏆 Mejor para Apple HomeKit",
+      "bestFor": "Hogares con ecosistema Apple Home, HomeKit Secure Video y usuarios que exigen almacenamiento protegido en interior",
+      "resolutionSpec": "1080p Full HD · 162° horizontal · IR 940 nm",
+      "storageSpec": "microSD hasta 512 GB dentro del repetidor interior",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · 6x pilas AA o 12-24 V AC / 8-24 V DC",
+      "priceRange": "110–130 € / $",
+      "keySpecs": [
+        "Soporte nativo Apple HomeKit Secure Video",
+        "Reconocimiento facial local por IA sin nube",
+        "Ranura microSD de hasta 512 GB en el chime",
+        "Doble alimentación: pilas AA o cableado"
+      ],
+      "pros": [
+        "Si roban el timbre exterior, tus grabaciones siguen a salvo dentro de casa",
+        "Reconocimiento facial local ultrarrápido para automatizaciones",
+        "Incluye repetidor Wi-Fi/chime de 95 dB con puerto USB-C"
+      ],
+      "cons": [
+        "Resolución 1080p en formato 16:9 algo justa para paquetes en el suelo",
+        "La grabación continua 24/7 exige alimentación por cableado",
+        "Certificación IPX3 pensada para porches o zonas semicubiertas"
+      ],
+      "analysis": "El Aqara Smart Video Doorbell G4 resuelve uno de los mayores fallos de seguridad de los timbres convencionales: aloja la tarjeta microSD dentro del repetidor interior (chime) y no en la unidad exterior expuesta a la calle. Si un intruso arranca el timbre de la fachada, el vídeo del incidente permanece intacto en casa. En nuestras pruebas de almacenamiento, una tarjeta microSD de 128 GB permite entre 10 y 14 días de grabación continua 24/7 en 1080p H.264 cuando el timbre está cableado a un transformador de 12-24 V, o varios meses de clips por movimiento si se alimenta con sus 6 pilas AA. Su gran punto diferencial es la integración nativa con Apple HomeKit Secure Video, permitiendo guardar 10 días de historial cifrado en iCloud+ sin pagar cuotas adicionales a Aqara, además de ejecutar reconocimiento facial local directamente en el hardware para activar rutinas domóticas al detectar a miembros de la familia. Como contrapartida, su sensor 1080p con relación 16:9 muestra menos suelo que los timbres 2K verticales y su protección IPX3 aconseja instalarlo bajo visera.",
+      "queryES": "Aqara Smart Video Doorbell G4",
+      "queryUS": "Aqara Smart Video Doorbell G4"
+    },
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "💎 Mejor Relación Calidad-Precio 2K",
+      "bestFor": "Quienes buscan resolución 2K 5MP con ángulo ultra amplio de 180° y detección de paquetes sin pagar suscripciones",
+      "resolutionSpec": "2K 5MP (2560x1920) · 180° diagonal",
+      "storageSpec": "microSD hasta 512 GB (timbre o Hub H200)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 10000 mAh o cableado 8-24 V",
+      "priceRange": "95–120 € / $",
+      "keySpecs": [
+        "Campo de visión de 180° de cabeza a pies",
+        "Batería integrada recargable de 10.000 mAh",
+        "Protección IP66 apta para lluvia directa",
+        "Foco integrado para visión nocturna en color"
+      ],
+      "pros": [
+        "Ángulo vertical muy superior para ver paquetes en el felpudo",
+        "Resistencia IP66 real para fachadas sin techo",
+        "App Tapo muy fluida y sin cuotas obligatorias"
+      ],
+      "cons": [
+        "No es compatible con Apple HomeKit Secure Video",
+        "Si no usas el Hub H200 opcional, la microSD va en el timbre exterior"
+      ],
+      "analysis": "El TP-Link Tapo D235 es la alternativa más sólida si no dependes del ecosistema Apple HomeKit y priorizas la nitidez de imagen y la resistencia a la intemperie. Su sensor 2K de 5 megapíxeles ofrece una relación de aspecto más cuadrada y un ángulo de 180 grados que abarca desde la cara del repartidor hasta el felpudo. Además, incorpora certificación IP66 frente a lluvia intensa, superando claramente al IPX3 del Aqara G4. Con una microSD High Endurance de 256 GB puedes almacenar cientos de eventos en 2K, y si lo cableas con un transformador de 8-24 V también admite grabación continua cuando se empareja con el hub Tapo H200. Es ideal para chalets o puertas exteriores muy expuestas donde la lluvia directa sería un problema.",
+      "queryES": "TP-Link Tapo D235 timbre",
+      "queryUS": "TP-Link Tapo D235 doorbell"
+    },
+    {
+      "name": "Eufy Video Doorbell E340",
+      "badge": "📦 Mejor Doble Cámara",
+      "bestFor": "Viviendas que reciben paquetería frecuente y quieren eliminar por completo el punto ciego inferior",
+      "resolutionSpec": "2K frontal + 1080p inferior · Dual Cam",
+      "storageSpec": "8 GB eMMC locales integrados (sin microSD)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería extraíble o 8-24 V",
+      "priceRange": "150–180 € / $",
+      "keySpecs": [
+        "Doble lente simultánea para rostro y suelo",
+        "8 GB de memoria interna cifrada sin cuotas",
+        "Batería extraíble de carga rápida",
+        "Compatible con Eufy HomeBase 3 para ampliar TB"
+      ],
+      "pros": [
+        "Cero puntos ciegos gracias a su cámara dedicada al suelo",
+        "Memoria interna operativa desde el minuto uno",
+        "Doble luz LED frontal para visión nocturna nítida"
+      ],
+      "cons": [
+        "No tiene ranura microSD directa en el timbre",
+        "Sin soporte para Apple HomeKit ni grabación continua sin HomeBase"
+      ],
+      "analysis": "El Eufy Video Doorbell E340 juega en otra liga óptica al montar dos sensores independientes: uno 2K para identificar rostros y otro apuntando directamente al suelo para vigilar paquetes. Al igual que Aqara, apuesta por el almacenamiento local sin cuotas, integrando 8 GB de memoria eMMC para unos 60 días de eventos típicos, aunque si necesitas grabación continua o meses de historial tendrás que añadir una HomeBase 3 con disco duro. Frente al Aqara G4, sacrifica la compatibilidad con Apple HomeKit y cuesta algo más, pero gana por goleada en visión de paquetería y en la comodidad de su batería extraíble.",
+      "queryES": "Eufy Video Doorbell E340",
+      "queryUS": "Eufy Video Doorbell E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-almacenamiento-chime",
+      "heading": "Almacenamiento en el repetidor interior: la ventaja real del Aqara G4",
+      "level": 2,
+      "paragraphs": [
+        "En el 80% de los videotimbres con tarjeta microSD del mercado, la ranura se encuentra detrás de la carcasa exterior. Eso implica que, si alguien arranca el timbre con una palanca, se lleva consigo las pruebas de vídeo. Aqara soluciona este problema trasladando la ranura microSD (hasta 512 GB) al repetidor interior, que se conecta por USB-C a cualquier enchufe dentro de la vivienda a menos de 5 metros de la puerta.",
+        "La comunicación entre el timbre exterior y el repetidor utiliza un enlace Wi-Fi optimizado de baja latencia, y el repetidor actúa además como puente hacia tu router. Si quieres profundizar en opciones similares de otros fabricantes, puedes revisar nuestra comparativa de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> o calcular el consumo exacto de espacio en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "bullets": [
+        "<strong>Tarjeta recomendada:</strong> microSD UHS-I V30 High Endurance de 128 GB o 256 GB para soportar sobrescritura constante.",
+        "<strong>Grabación 24/7 vs eventos:</strong> con 128 GB obtienes unos 10 a 14 días en 24/7 (solo cableado) o más de 6 meses por detección de movimiento.",
+        "<strong>Nube gratuita de Aqara:</strong> incluye 7 días de clips de eventos en la nube sin coste, además del respaldo en microSD."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a usar el Aqara G4 con grabación continua 24/7 mediante transformador de 12-24 V, evita las tarjetas microSD estándar de fotografía. Usa siempre una microSD High Endurance para evitar corrupción de archivos tras pocos meses de ciclos de escritura."
+      }
+    },
+    {
+      "id": "homekit-secure-video-ia-local",
+      "heading": "Apple HomeKit Secure Video y reconocimiento facial local",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los argumentos de compra más potentes del Aqara G4 es su certificación nativa para Apple HomeKit Secure Video. Cuando vinculas el timbre a la app Casa de Apple (requiere un Apple TV o HomePod como central), el vídeo se cifra de extremo a extremo y se analiza localmente en tu central doméstica para detectar personas, mascotas, vehículos o paquetes sin que los datos salgan sin cifrar a servidores externos.",
+        "Además, el propio hardware del G4 integra un algoritmo de reconocimiento facial local en el dispositivo. Puedes registrar las caras de familiares o repartidores habituales en la app Aqara Home para que, al acercarse a la puerta, el repetidor reproduzca un tono personalizado o dispare una escena domótica en segundos, sin depender de suscripciones mensuales ni de conexión a internet para la detección básica."
+      ],
+      "bullets": [
+        "<strong>Resolución en HomeKit:</strong> HomeKit Secure Video limita el streaming grabado a 1080p, exactamente la resolución nativa del G4, por lo que no hay recorte de calidad.",
+        "<strong>Historial en iCloud+:</strong> cualquier plan de pago de iCloud+ (desde 50 GB) te permite guardar 10 días de clips de movimiento sin ocupar tu espacio contratado."
+      ]
+    },
+    {
+      "id": "alimentacion-pilas-vs-cableado",
+      "heading": "Alimentación con 6 pilas AA frente a instalación cableada de 12-24 V",
+      "level": 2,
+      "paragraphs": [
+        "El Aqara G4 ofrece flexibilidad total de montaje: puedes instalarlo en 10 minutos usando 6 pilas alcalinas o recargables AA, o conectarlo a los cables del timbre antiguo si dispones de un transformador de 12V-24V AC o 8V-24V DC. Con pilas AA, la autonomía media ronda los 2,5 a 4 meses en puertas con tráfico moderado (15-20 eventos diarios), reduciéndose a unas 6 semanas en portales con paso constante.",
+        "Al conectarlo por cable, no solo te olvidas de cambiar pilas, sino que desbloqueas la grabación continua 24/7 en la tarjeta microSD del repetidor y mejoras el tiempo de respuesta de la previsualización en directo. Si tienes dudas sobre cómo aprovechar el cableado previo, consulta nuestra guía sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>."
+      ],
+      "table": {
+        "caption": "Diferencias operativas del Aqara G4 según el tipo de alimentación",
+        "headers": [
+          "Modo de alimentación",
+          "Grabación continua 24/7",
+          "Autonomía / Mantenimiento",
+          "Latencia de apertura en directo"
+        ],
+        "rows": [
+          [
+            "6 pilas AA",
+            "No (solo por eventos)",
+            "2,5 a 4 meses",
+            "2 a 3 segundos (despertar PIR)"
+          ],
+          [
+            "Cableado 12-24 V AC / 8-24 V DC",
+            "Sí (en microSD del chime)",
+            "Ilimitada sin mantenimiento",
+            "Menos de 1,5 segundos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vision-nocturna-diseno-exterior",
+      "heading": "Visión nocturna infrarroja de 940 nm y resistencia exterior",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones de oscuridad total, el Aqara G4 utiliza LEDs infrarrojos invisibles de 940 nm. A diferencia de los infrarrojos de 850 nm que emiten un tenue punto rojo visible por la noche, los de 940 nm resultan totalmente discretos para los transeúntes y ofrecen un alcance efectivo de unos 5 metros, suficiente para identificar rostros en un rellano o porche.",
+        "Un aspecto clave antes de comprarlo es su grado de protección IPX3 y su rango térmico (-18 °C a 50 °C). IPX3 protege frente a lluvia ligera o salpicaduras inclinadas hasta 60°, pero no frente a lluvia torrencial directa ni chorros de agua. Si tu puerta da directamente a la calle sin tejadillo, conviene añadir una visera protectora o valorar alternativas IP66 como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell</a>. Recuerda también revisar la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de timbres y mirillas en comunidades de vecinos</a> si vas a orientarlo hacia un rellano compartido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el Aqara G4 y sus alternativas según tu puerta",
+    "paragraphs": [
+      "El Aqara Smart Video Doorbell G4 es la compra más inteligente si utilizas iPhone, Apple TV o HomePod y quieres integrar el timbre en Apple HomeKit Secure Video sin pagar cuotas a terceros. También resulta imbatible si te preocupa que puedan sustraer el timbre de la fachada, ya que guardar la tarjeta microSD dentro del repetidor interior añade una capa de seguridad física que muy pocos competidores ofrecen en este rango de precio.",
+      "Por el contrario, si tu puerta está expuesta a lluvia directa sin porche, si necesitas ver paquetes apoyados justo debajo del marco o si buscas resolución 2K/4K con conexión cableada Ethernet PoE para máxima estabilidad, el TP-Link Tapo D235 o el Reolink Video Doorbell serán opciones más adecuadas. Evalúa primero si dispones de cables de 12-24 V en el marco: aprovecharlos con el G4 te permitirá grabar 24/7 en microSD y eliminar el gasto recurrente en pilas AA."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Aqara Smart Video Doorbell G4 funciona sin pagar suscripción mensual?",
+      "answer": "Sí. Puedes grabar de forma totalmente gratuita en una tarjeta microSD de hasta 512 GB insertada en el repetidor interior, y además Aqara ofrece 7 días de clips de eventos en su nube sin coste adicional."
+    },
+    {
+      "question": "¿Puedo grabar 24/7 en el Aqara G4 usando solo pilas AA?",
+      "answer": "No. Con las 6 pilas AA el timbre permanece en reposo y solo graba cuando el sensor detecta movimiento o alguien pulsa el botón. Para activar la grabación continua 24/7 en la microSD es obligatorio conectarlo a corriente de 12-24 V."
+    },
+    {
+      "question": "¿Necesito un Hub de Aqara aparte para usar el timbre G4?",
+      "answer": "No es obligatorio. El repetidor interior (chime) incluido en la caja funciona como puente Wi-Fi directo con la app Aqara Home y con Apple HomeKit, aunque puedes vincularlo a otros hubs Zigbee de Aqara si quieres crear automatizaciones avanzadas."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

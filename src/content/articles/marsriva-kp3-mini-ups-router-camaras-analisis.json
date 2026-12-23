@@ -1,0 +1,227 @@
+{
+  "id": 95,
+  "slug": "marsriva-kp3-mini-ups-router-camaras-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "energia-poe-accesorios",
+  "title": "Marsriva KP3 Mini UPS 12V: Análisis Autonomía Router y Cámaras",
+  "metaDescription": "Análisis práctico del Mini UPS DC Marsriva KP3: cuántas horas reales mantiene encendidos tu router de fibra y 2 cámaras Wi-Fi durante un corte eléctrico.",
+  "primaryKeyword": "marsriva kp3 mini ups router camaras analisis",
+  "secondaryKeywords": [
+    "marsriva kp3 mini ups router camaras analisis amazon",
+    "marsriva kp3 mini ups router camaras analisis espana",
+    "marsriva kp3 mini ups opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Marsriva KP3 Mini UPS",
+    "Shanqiu Mini UPS 20000mAh",
+    "APC Back-UPS BX750MI"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "10,000 mAh / 37 Wh · 18W máx.",
+    "storageSpec": "Salidas 5V / 9V / 12V DC + USB",
+    "connectivitySpec": "Conmutación 0 ms · Silencioso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1647,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Marsriva KP3 Mini UPS (37 Wh) mantiene encendido un router de fibra estándar de 12V junto a una o dos cámaras Wi-Fi de bajo consumo entre 2.5 y 4 horas reales durante un corte eléctrico, sin pitidos ni pérdidas de conexión (0 ms). Si superas los 18W totales o quieres alimentar un NVR y un switch PoE, necesitarás un modelo de 20,000 mAh o un SAI AC tradicional.",
+  "comparisonTable": {
+    "caption": "Marsriva KP3 frente a alternativas de respaldo eléctrico para router y cámaras",
+    "headers": [
+      "Modelo",
+      "Capacidad / Potencia",
+      "Salidas y autonomía",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Marsriva KP3 Mini UPS",
+        "10,000 mAh (37 Wh) · 18W máx.",
+        "5V/9V/12V DC + USB · ~3–4h en router",
+        "Sí (respaldo local silencioso)",
+        "Router de fibra + ONT + 1 cámara Wi-Fi"
+      ],
+      [
+        "Shanqiu Mini UPS 20000mAh",
+        "20,000 mAh (74 Wh) · 36W máx.",
+        "5V/9V/12V DC + PoE 24V · ~6–8h",
+        "Sí (respaldo local silencioso)",
+        "Router + 2 o 3 cámaras Wi-Fi o mayor autonomía"
+      ],
+      [
+        "APC Back-UPS BX750MI",
+        "750 VA / 410W · Batería plomo",
+        "Tomas 230V AC · ~45–90 min en NVR+PoE",
+        "Sí (respaldo local AC)",
+        "Grabador NVR 3.5\", switch PoE y monitor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Marsriva KP3 Mini UPS",
+      "badge": "🏆 Mejor Mini UPS Compacto",
+      "bestFor": "Mantener el router de fibra, la ONT y una cámara Wi-Fi activos durante cortes de luz de 2 a 4 horas",
+      "resolutionSpec": "Batería LiFePO4 / Litio 10,000 mAh (37 Wh) · 18W",
+      "storageSpec": "Salidas: 12V/1.5A, 9V/2A, 5V/2A + USB 5V",
+      "connectivitySpec": "Conmutación instantánea 0 ms · Cero ruido",
+      "priceRange": "32–44 € / $",
+      "keySpecs": [
+        "Alimenta en corriente continua (DC) sin pérdidas por inversor AC",
+        "Múltiples salidas simultáneas (cable divisor en Y incluido)",
+        "Carcasa ignífuga compacta con orificios para colgar en pared",
+        "Protección frente a sobrecargas, cortocircuitos y subtensión"
+      ],
+      "pros": [
+        "Conmutación de 0 ms: el router ni siquiera se reinicia al irse la luz",
+        "Totalmente silencioso y sin zumbidos ni pitidos molestos de noche",
+        "Mucho más eficiente que un SAI grande de 230V para cargas pequeñas de 12V"
+      ],
+      "cons": [
+        "Límite máximo combinado de 18W (insuficiente para routers gaming potentes o NVR)",
+        "No incluye puerto PoE 48V ni salida de enchufe 230V"
+      ],
+      "analysis": "El Marsriva KP3 resuelve un problema frustrante en la videovigilancia doméstica: de nada sirve que tus cámaras sigan grabando si el router se apaga al saltar el diferencial y dejas de recibir alertas en el móvil. Al ser un Mini UPS de corriente continua (DC), evita la doble conversión de energía (batería DC -> inversor 230V AC -> fuente del router 12V DC) que desperdicia hasta el 35% de la batería en los SAI convencionales de ordenador. Con sus 37 Wh reales (32–33 Wh útiles tras eficiencia), un router de fibra moderno que consuma unos 8 a 10 W aguanta entre 3 y 4 horas ininterrumpidas. Si le conectas además una cámara interior USB de 5V (3–4 W), la autonomía conjunta ronda las 2.5 horas. Su techo de 18W totales obliga a no sobrecargarlo: suma los amperios de tus dispositivos (12V × 1.5A = 18W) antes de enchufar más de dos equipos.",
+      "queryES": "Marsriva KP3 Mini UPS 12V router amazon",
+      "queryUS": "Marsriva KP3 Mini UPS 12V DC"
+    },
+    {
+      "name": "Shanqiu Mini UPS 20000mAh",
+      "badge": "🔋 Doble Autonomía y 36W",
+      "bestFor": "Quienes necesitan conectar router + ONT + 2 cámaras Wi-Fi o superar las 6 horas de respaldo",
+      "resolutionSpec": "20,000 mAh (74 Wh) · 36W máx. salida",
+      "storageSpec": "Salidas 5V / 9V / 12V DC (hasta 3A) + PoE pasivo",
+      "connectivitySpec": "Conmutación 0 ms · LED indicador porcentaje",
+      "priceRange": "50–68 € / $",
+      "keySpecs": [
+        "El doble de capacidad (74 Wh) y el doble de potencia (36W) que el KP3",
+        "Soporta routers exigentes de 12V 2.5A o 3A sin apagarse",
+        "Pantalla o LED de porcentaje exacto de carga restante",
+        "Múltiples cables adaptadores DC 5.5×2.1 mm incluidos"
+      ],
+      "pros": [
+        "Admite routers Wi-Fi 6 de alto consumo sin alcanzar el límite de vatios",
+        "Autonomía de 6 a 8 horas en un router de fibra estándar",
+        "Permite alimentar varias cámaras USB/12V a la vez"
+      ],
+      "cons": [
+        "Algo más voluminoso y pesado que el Marsriva KP3",
+        "El PoE integrado es pasivo (15V/24V), no compatible con cámaras 802.3af 48V"
+      ],
+      "analysis": "Si tu router de operadora consume 15W o quieres conectar router, ONT independiente y dos cámaras Wi-Fi al mismo tiempo, el Marsriva KP3 se quedará justo de potencia. El Shanqiu de 20,000 mAh duplica tanto la batería (74 Wh) como la potencia máxima de salida hasta 36W (3A a 12V), ofreciendo entre 5 y 7 horas reales con un conjunto router + cámara y evitando disparos de protección por pico de arranque.",
+      "queryES": "Shanqiu Mini UPS 20000mAh router amazon",
+      "queryUS": "Shanqiu Mini UPS 20000mAh 12V"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🏢 Mejor para NVR y PoE",
+      "bestFor": "Instalaciones con grabador NVR con disco duro 3.5\", switch PoE 48V y varias cámaras cableadas",
+      "resolutionSpec": "750 VA / 410 W · Onda sinusoidal aproximada",
+      "storageSpec": "Tomas Schuko / IEC 230V AC + Protección picos",
+      "connectivitySpec": "Autonomía típica 45–90 min en CCTV 40W",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Regulación automática de voltaje (AVR) contra subidas de tensión",
+        "Soporta fuentes de 48V de switches PoE y discos duros 3.5\"",
+        "Software PowerChute y puerto USB de gestión",
+        "Batería de plomo-ácido reemplazable por el usuario"
+      ],
+      "pros": [
+        "Única solución válida para alimentar un NVR + switch PoE estándar",
+        "Protege la electrónica frente a tormentas y picos de red",
+        "Potencia de sobra (410W) para todo el armario de comunicaciones"
+      ],
+      "cons": [
+        "Mucho más grande, pesado y con zumbido/pitido al irse la luz",
+        "Menor eficiencia energética para cargas muy pequeñas de 10W"
+      ],
+      "analysis": "Un Mini UPS de 12V no puede alimentar un switch PoE de 48V ni un grabador NVR convencional con disco duro de 3.5 pulgadas (que necesita 12V y 5V internos desde su fuente AC o 48V). Para ese escenario, un SAI tradicional como el APC Back-UPS BX750MI de 410W es imprescindible, manteniendo un sistema de 4 cámaras PoE + NVR + router (unos 35–40W totales) funcionando entre 45 y 75 minutos mientras vuelve la corriente.",
+      "queryES": "APC Back-UPS BX750MI SAI amazon",
+      "queryUS": "APC Back-UPS 750VA UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-real-autonomia-kp3",
+      "heading": "Cuántas horas reales dura el Marsriva KP3 según lo que conectes",
+      "level": 2,
+      "paragraphs": [
+        "La batería interna del Marsriva KP3 es de 10,000 mAh a 3.7 V, lo que equivale a 37 Wh (vatios-hora). Contando la eficiencia del circuito elevador a 12V (en torno al 85–88%), dispones de unos 32 Wh útiles reales. Para saber las horas exactas, solo tienes que dividir 32 entre los vatios reales que consumen tus aparatos (puedes comprobar la fórmula detallada en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular cuántas horas aguanta un SAI con tu router y NVR</a>).",
+        "En pruebas reales con un router de fibra óptico moderno (8–10 W medios en reposo), el KP3 aguanta entre 3 horas y 3 horas y media. Si conectas además una cámara interior Wi-Fi en la salida USB de 5V (3–4 W adicionales de noche con infrarrojos), el conjunto consume unos 13 W y la autonomía se sitúa alrededor de 2.4 horas."
+      ],
+      "bullets": [
+        "<strong>Solo Router fibra (9 W):</strong> ~3.5 horas reales.",
+        "<strong>Router + ONT separada (13 W):</strong> ~2.4 horas reales.",
+        "<strong>Router + 1 Cámara Wi-Fi 5V (13 W):</strong> ~2.4 horas reales.",
+        "<strong>Router + 2 Cámaras Wi-Fi (17 W):</strong> ~1.8 horas (muy cerca del límite de 18W)."
+      ]
+    },
+    {
+      "id": "limites-potencia-18w-y-conectores",
+      "heading": "El límite de 18W y qué comprobar antes de conectarlo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el Marsriva KP3, mira la pegatina del cargador original de tu router. Si el cargador indica 12V 1A (12W) o 12V 1.5A (18W), funcionará perfectamente. Sin embargo, algunos routers recientes de operadores con Wi-Fi 6 o muchas antenas traen cargadores de 12V 2.5A (30W) o 12V 3A (36W): aunque en reposo consuman 12W, durante el arranque o con mucho tráfico pueden superar los 18W del KP3 y hacer que el Mini UPS se apague por protección.",
+        "Comprueba también el tamaño de la clavija cilíndrica DC (el estándar casi universal es 5.5 × 2.1 mm o 5.5 × 2.5 mm; el KP3 incluye adaptadores) y si quieres proteger switches PoE o equipos más grandes, revisa nuestra guía de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y UPS para cámaras sin luz</a> y las <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara PoE consume menos de 12W y quieres alimentarla lejos del enchufe sin un switch grande, puedes combinar energía PoE revisando el presupuesto en vatios en nuestra guía de PoE 802.3af vs 802.3at y PoE Budget."
+      }
+    },
+    {
+      "id": "enlaces-poe-complementarios",
+      "heading": "Cuándo complementar un Mini UPS con alimentación PoE",
+      "level": 2,
+      "paragraphs": [
+        "El Marsriva KP3 brilla en instalaciones pequeñas basadas en cámaras Wi-Fi con tarjeta microSD o cámaras alimentadas por USB 5V. No intenta sustituir a un SAI de armario rack. Si en el futuro amplías tu vivienda a cámaras cableadas PoE conectadas a un grabador, recuerda revisar la capacidad energética en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y presupuesto PoE de un switch</a> para dimensionar correctamente tanto el switch como el SAI AC."
+      ]
+    },
+    {
+      "id": "instalacion-y-mantenimiento-bateria",
+      "heading": "Instalación en pared y vida útil de la batería interna",
+      "level": 2,
+      "paragraphs": [
+        "El Marsriva KP3 incluye dos ranuras traseras para colgarlo junto al router o a la caja óptica de entrada, manteniendo el cableado ordenado. Al usar celdas de litio con gestión electrónica de carga, su vida útil suele situarse entre 3 y 4 años de servicio continuo, superior a la de las baterías de plomo de los SAI económicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir el Marsriva KP3 Mini UPS",
+    "paragraphs": [
+      "El Marsriva KP3 es la opción más económica, compacta y silenciosa para evitar que un corte de luz breve o un salto del diferencial desconecten tu internet y tus cámaras Wi-Fi. Si tu router funciona a 12V con un consumo real inferior a 15W y quieres asegurar entre 2.5 y 4 horas de conexión continua sin ruidos en el salón, cumple con nota por unos 35–40 euros.",
+      "Elige en cambio el Shanqiu de 20,000 mAh si tu router tiene fuente de 12V 2.5A o 3A o quieres alimentar varias cámaras a la vez, y pasa directamente a un SAI de 230V como el APC BX750MI si tienes que respaldar un grabador NVR y un switch PoE."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Marsriva KP3 hace ruido o pita cuando se va la luz?",
+      "answer": "No. A diferencia de los SAI grandes con batería de plomo e inversor, el Marsriva KP3 es completamente silencioso, no tiene ventiladores ni emite pitidos de alarma durante un corte eléctrico."
+    },
+    {
+      "question": "¿Puedo dejar el Marsriva KP3 enchufado 24/7 todo el año?",
+      "answer": "Sí, está diseñado precisamente para permanecer conectado de forma permanente entre el enchufe de la pared y tu router, gestionando la carga de forma automática y pasando a batería en 0 milisegundos cuando falla la red."
+    },
+    {
+      "question": "¿Sirve para un router de 12V 2A o 2.5A?",
+      "answer": "Solo si el consumo real en marcha del router es inferior a 18W (12V × 1.5A). En routers potentes con fuentes de 2.5A o 3A existe riesgo de apagado por sobrecarga al arrancar; en ese caso es más seguro comprar un Mini UPS de 36W."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

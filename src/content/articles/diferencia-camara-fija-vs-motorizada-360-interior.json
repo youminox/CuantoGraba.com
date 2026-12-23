@@ -1,0 +1,143 @@
+{
+  "id": 220,
+  "slug": "diferencia-camara-fija-vs-motorizada-360-interior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cámara Fija vs Motorizada 360° en Interior: Cuál Graba Mejor",
+  "metaDescription": "Comparativa técnica de desgaste mecánico, velocidad de seguimiento, ruido del motor nocturno y cuándo conviene más una lente fija gran angular.",
+  "primaryKeyword": "diferencia camara fija vs motorizada 360 interior",
+  "secondaryKeywords": [
+    "diferencia camara fija vs motorizada 360 interior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Lente fija 110–130° vs PTZ 360°",
+    "storageSpec": "Mismo bitrate · Distinto encuadre",
+    "connectivitySpec": "Cero ruido vs Modo privacidad física"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara fija gran angular (110°–130°) colocada en una esquina graba mejor la escena global de una habitación porque no tiene puntos ciegos temporales mientras gira ni emite ruidos mecánicos nocturnos, además de tener cero desgaste de motores. En cambio, una cámara motorizada 360° es insustituible sobre un mueble central para seguir a mascotas o niños por toda la estancia y ocultar físicamente la lente cuando llegas a casa.",
+  "sections": [
+    {
+      "id": "diferencia-optica-y-puntos-ciegos",
+      "heading": "Gran angular fijo en esquina vs giro motorizado 360° en el centro",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al elegir una cámara de salón es pensar que «como gira 360°, una motorizada siempre ve más que una fija». En realidad, la geometría de la habitación manda. Una cámara fija compacta con lente de 120° a 130° instalada en una esquina superior abarca absolutamente todo el salón rectangular de pared a pared de forma simultánea y continua, las 24 horas del día.",
+        "Por el contrario, las cámaras motorizadas 360° suelen tener un ángulo de lente más estrecho (entre 85° y 105°). Si activas el seguimiento automático y la cámara empieza a seguir a tu perro hacia el sofá de la izquierda, deja de ver la puerta de entrada a la derecha durante ese intervalo. Puedes consultar cómo aprovechar cada ángulo en <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "bullets": [
+        "<strong>Cámara fija gran angular:</strong> Vigila el 100 % de la estancia a la vez sin esperas ni giros.",
+        "<strong>Cámara motorizada 360°:</strong> Permite mirar detrás, hacia los lados y hacia el techo manualmente desde el móvil cuando estás fuera.",
+        "<strong>Instalación en esquina vs mueble:</strong> La fija rinde mejor en esquina alta; la 360° brilla sobre una mesa o estantería abierta."
+      ]
+    },
+    {
+      "id": "ruido-nocturno-desgaste-y-seguimiento",
+      "heading": "Ruido del motor, velocidad de seguimiento y desgaste a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los motores paso a paso actuales son bastante silenciosos, en el silencio absoluto de un dormitorio por la noche o cuando grabas el audio del bebé, un movimiento automático de la cámara produce un zumbido mecánico perceptible tanto en la habitación como en el micrófono interno del propio vídeo. Una cámara fija no tiene ninguna pieza móvil: es 100 % silenciosa y no sufre desgaste de engranajes ni cables internos flexibles tras años de uso.",
+        "Además, si una persona entra rápido en una habitación y cruza de punta a punta, el motor de una cámara económica puede tardar uno o dos segundos en reaccionar, perdiendo el ritmo o enfocando hacia una pared vacía tras terminar el movimiento."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Cámara fija vs Motorizada 360° en interior",
+        "headers": [
+          "Aspecto",
+          "Cámara Fija (Gran angular)",
+          "Cámara Motorizada 360°"
+        ],
+        "rows": [
+          [
+            "Cobertura simultánea",
+            "110°–130° constantes (sin puntos ciegos)",
+            "85°–105° por instante (360° rotando)"
+          ],
+          [
+            "Ruido en la habitación",
+            "0 dB (silencio absoluto)",
+            "Leve zumbido al girar"
+          ],
+          [
+            "Modo privacidad física",
+            "No (salvo tapa manual o enchufe)",
+            "Sí (gira la lente ocultándola hacia abajo)"
+          ],
+          [
+            "Desgaste mecánico",
+            "Nulo",
+            "Posible en motores tras 3–5 años de tracking"
+          ],
+          [
+            "Uso detrás de cristal",
+            "Ideal (pegada al vidrio)",
+            "Mala (al girar choca reflejos con el cristal)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-punto-fuerte-del-360-privacidad-y-mascotas",
+      "heading": "Cuándo gana claramente la cámara motorizada 360°",
+      "level": 2,
+      "paragraphs": [
+        "Pese a las ventajas técnicas de la lente fija en seguridad pura, la cámara motorizada 360° sigue siendo la favorita en hogares por dos motivos muy prácticos. El primero es el modo de privacidad física: al llegar a casa, pulsas un botón (o automatizas por geolocalización) y el objetivo gira hacia abajo ocultándose dentro de la carcasa, dando tranquilidad visual a toda la familia de que nadie está mirando.",
+        "El segundo es la vigilancia interactiva de mascotas y niños en estancias en forma de «L» o salones grandes con comedor integrado: si tu gato se esconde debajo de la mesa o tu perro pasa al pasillo, puedes mover la cámara desde el móvil para buscarlo. Revisa modelos recomendados para este fin en <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si colocas una cámara motorizada 360° para seguridad del hogar, desactiva el seguimiento automático nocturno si tienes mascotas sueltas o activa siempre la función «Patrulla / Retorno a punto fijo» para que vuelva a apuntar a la puerta principal tras 15 segundos."
+      }
+    },
+    {
+      "id": "almacenamiento-y-uso-detras-de-cristal",
+      "heading": "Consumo en microSD y por qué evitar motorizadas tras una ventana",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto a consumo de tarjeta microSD, una cámara fija y una motorizada de la misma resolución (por ejemplo 2K en H.265) ocupan prácticamente lo mismo por hora, aunque una motorizada con seguimiento activo puede generar clips algo más pesados en VBR mientras toda la imagen se desplaza al girar. Puedes calcular exactamente cuántos días caben en tu microSD en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Un caso donde la cámara fija gana por goleada es si planeas vigilar la calle o el coche aparcado desde dentro de casa a través de una ventana. Una cámara fija compacta se pega plana contra el vidrio evitando brillos, mientras que una esfera motorizada se refleja continuamente en el cristal al girar. Consulta todos los trucos en <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara de seguridad detrás de un cristal y reflejos nocturnos</a>."
+      ]
+    },
+    {
+      "id": "como-decidir-en-30-segundos",
+      "heading": "Resumen rápido para elegir tu cámara interior hoy",
+      "level": 2,
+      "paragraphs": [
+        "Elige una cámara fija gran angular si vas a colocarla en la esquina de un recibidor, apuntando a la entrada, detrás de una ventana o en la habitación de un bebé donde el silencio absoluto es prioritario. Elige una cámara motorizada 360° si la apoyas sobre un mueble en el centro de un salón abierto para vigilar mascotas y valorar el giro físico hacia abajo cuando estás en casa. Compara los mejores modelos de ambos tipos en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi de interior</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Graba con más nitidez una cámara fija que una motorizada de los mismos megapíxeles?",
+      "answer": "Cuando está quieta, la nitidez depende del sensor y la lente. Sin embargo, cuando una cámara motorizada está girando para seguir a alguien, el movimiento del cabezal introduce un ligero desenfoque de movimiento (motion blur) que no ocurre en una cámara fija estable."
+    },
+    {
+      "question": "¿Puedo atornillar al techo una cámara motorizada 360°?",
+      "answer": "Sí, casi todas incluyen una base de giro rápido para fijarlas boca abajo al techo y una opción en su app para invertir la imagen 180°. Así obtienes una vista panorámica elevada de toda la habitación."
+    },
+    {
+      "question": "¿Cuánto dura el motor de una cámara 360° económica?",
+      "answer": "Con un uso normal (movimientos puntuales desde la app o seguimiento de personas en casa), los motores paso a paso duran fácilmente de 4 a 6 años. Solo se desgastan antes si están girando sin parar todo el día siguiendo mascotas o sombras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": 128,
+  "slug": "como-quitar-pin-configurar-apn-camara-4g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cómo Quitar el PIN de la SIM y Configurar el APN en Cámaras 4G",
+  "metaDescription": "Guía rápida para resolver el fallo más común al estrenar una cámara 4G: luz roja fija por PIN activo o APN manual no reconocido.",
+  "primaryKeyword": "quitar pin tarjeta sim configurar apn camara 4g",
+  "secondaryKeywords": [
+    "quitar pin tarjeta sim configurar apn camara 4g guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Cámaras 4G LTE · Nano-SIM sin PIN",
+    "storageSpec": "Datos móviles solo al ver en directo",
+    "connectivitySpec": "Movistar · Orange · Vodafone · Digi · Pepephone"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que una cámara de seguridad 4G se conecte a internet debes desactivar primero el código PIN de la tarjeta Nano-SIM introduciéndola en un teléfono móvil (Ajustes > Seguridad > Bloqueo de tarjeta SIM). Si tras quitar el PIN el LED sigue en rojo o parpadeando, introduce manualmente el APN de tu operadora (como telefonica.es en Movistar, internet en Vodafone o internet.digimobil.es en Digi) mediante archivo de configuración o código QR en la app.",
+  "sections": [
+    {
+      "id": "por-que-quitar-pin-sim-camara-4g",
+      "heading": "Por qué las cámaras 4G fallan si la tarjeta SIM tiene el PIN activado",
+      "level": 2,
+      "paragraphs": [
+        "El 90% de las devoluciones de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras de seguridad 4G con tarjeta SIM</a> se producen por el mismo motivo: el usuario saca la SIM nueva del sobre, la inserta directamente en la cámara y espera que se conecte sola. A diferencia de un smartphone, una cámara de vigilancia no tiene pantalla ni teclado numérico para pedirte el código PIN de 4 dígitos cada vez que arranca o se reinicia tras un corte de batería.",
+        "Cuando el módem LTE interno de la cámara detecta que la SIM está bloqueada por PIN, se queda bloqueado con la luz roja fija o parpadeando en rojo y azul sin poder registrarse en la antena de telefonía. Antes de tocar nada en la cámara, el paso obligatorio es quitar el PIN usando cualquier móvil libre."
+      ],
+      "bullets": [
+        "<strong>En iPhone (iOS):</strong> Ajustes > Datos móviles > PIN de la SIM > desactiva el interruptor 'PIN de la SIM' e introduce tu PIN actual para confirmar.",
+        "<strong>En Android:</strong> Ajustes > Seguridad y privacidad > Más ajustes de seguridad > Bloqueo de tarjeta SIM > desactiva 'Bloquear tarjeta SIM' e introduce tu PIN actual.",
+        "<strong>Comprueba los datos:</strong> mientras la SIM está en el móvil, desactiva el Wi-Fi y abre una web para verificar que la tarjeta tiene datos activos y no requiere activación previa con el operador."
+      ]
+    },
+    {
+      "id": "tabla-apn-operadoras-espana",
+      "heading": "Tabla de APN de las principales operadoras en España para cámaras 4G",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de cámaras modernas (como Reolink Go, Tapo o Imou), una vez quitado el PIN, el módem lee automáticamente el APN de las operadoras principales. Sin embargo, con operadoras virtuales (OMV) como Digi, Lowi, Pepephone, Simyo o Finetwork, es frecuente que la cámara no reconozca el punto de acceso por defecto y necesite configuración manual.",
+        "Ten a mano los parámetros exactos de tu compañía antes de configurar el archivo o el código QR en la app de tu cámara:"
+      ],
+      "table": {
+        "caption": "Parámetros APN oficiales en España (sin usuario ni contraseña salvo indicado)",
+        "headers": [
+          "Operadora",
+          "Nombre APN",
+          "Usuario",
+          "Contraseña"
+        ],
+        "rows": [
+          [
+            "Movistar / O2",
+            "telefonica.es (o movistar.es)",
+            "telefonica (o movistar)",
+            "telefonica (o movistar)"
+          ],
+          [
+            "Vodafone",
+            "airtelwap.es (o ac.vodafone.es)",
+            "wap@wap (o vacío)",
+            "wap125 (o vacío)"
+          ],
+          [
+            "Orange / Jazztel / Simyo",
+            "orangeworld (Simyo: orangeworld)",
+            "orange (o vacío)",
+            "orange (o vacío)"
+          ],
+          [
+            "Digi Spain",
+            "internet.digimobil.es",
+            "(vacío)",
+            "(vacío)"
+          ],
+          [
+            "Pepephone",
+            "internet",
+            "(vacío)",
+            "(vacío)"
+          ],
+          [
+            "MásMóvil / Yoigo",
+            "internetmas (Yoigo: internet)",
+            "(vacío)",
+            "(vacío)"
+          ],
+          [
+            "Lowi",
+            "lowi.private.omv.es",
+            "(vacío)",
+            "(vacío)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-cargar-apn-en-reolink-imou-eufy",
+      "heading": "Cómo introducir el APN manual en la cámara si aún no tiene conexión",
+      "level": 2,
+      "paragraphs": [
+        "Si la cámara 4G no tiene internet, no puedes entrar por la app a cambiar su APN. Los fabricantes resuelven este bucle de dos maneras según el modelo: mediante un código QR generado en la app que la lente de la cámara escanea, o mediante un archivo de texto guardado en la tarjeta microSD.",
+        "En cámaras 4G de Reolink (como la serie Go), por ejemplo, debes crear un archivo de texto llamado <code>my_custom_apn.txt</code> en la raíz de la tarjeta microSD con el formato <code>apn=internet.digimobil.es</code>, insertar la microSD en la cámara y reiniciar; la cámara leerá el archivo automáticamente al arrancar. En otras marcas como Eufy o cámaras Tuya/Smart Life, la propia app genera un código QR en la pantalla del móvil con los datos del APN para que lo pongas frente al objetivo a 20 cm."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a usar la SIM en una cámara de vigilancia en una finca o segunda residencia, evita tarifas que bloqueen el tráfico P2P o tengan CGNAT muy restrictivo si usas modelos antiguos. Digi, Simyo y Pepephone con su APN estándar suelen funcionar sin problemas con apps P2P modernas."
+      }
+    },
+    {
+      "id": "errores-frecuentes-sim-camara-4g",
+      "heading": "Otros fallos habituales al estrenar una cámara 4G solar",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has quitado el PIN, configurado el APN y la cámara sigue sin conectarse, revisa la orientación de la Nano-SIM en la ranura (algunas van con los contactos hacia arriba y la muesca hacia dentro) y asegúrate de que hace 'clic' al empujarla. Nunca insertes ni saques la SIM con la cámara encendida: apágala por completo desde su interruptor físico o desconecta la batería antes de manipular la tarjeta.",
+        "También verifica la cobertura 4G real en el punto exacto de montaje con tu propio móvil. Las <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">cámaras solares sin cables</a> consumen mucha más batería cuando tienen mala cobertura porque suben la potencia de la antena para mantener el enlace. Si quieres saber cuánto dura realmente la batería o cómo orientar el panel para no quedarte sin energía, consulta nuestras guías sobre <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara</a> y <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a>."
+      ]
+    },
+    {
+      "id": "cuantos-datos-consume-camara-4g",
+      "heading": "Cuántos GB de datos móviles gasta una cámara 4G al mes",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente al contratar la tarifa de la tarjeta SIM es cuántos gigabytes hacen falta. Afortunadamente, las cámaras 4G graban los vídeos en su tarjeta microSD interna (no en la nube de forma continua), por lo que en reposo apenas consumen unos pocos megabytes al mes para mantener la señal de control.",
+        "El consumo real solo se produce cuando abres la app para ver el vídeo en directo o descargas clips. Ver la cámara en directo en 2K consume aproximadamente entre 15 MB y 25 MB por minuto. Con una tarifa económica de 5 GB a 10 GB al mes tienes margen de sobra para recibir alertas diarias y conectarte en directo varias veces al día. Si quieres calcular el espacio necesario en la tarjeta microSD, visita nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta MultiSIM o duplicado de mi línea principal en una cámara 4G?",
+      "answer": "Sí, pero debes asegurarte de que la operadora permita desactivar el PIN en esa MultiSIM y recuerda que si apagas el PIN de una MultiSIM en algunas operadoras podría desactivarse también en tu móvil principal o viceversa según el sistema del operador."
+    },
+    {
+      "question": "¿Una cámara 4G funciona con tarjetas SIM de prepago?",
+      "answer": "Sí, funciona perfectamente con tarjetas de prepago de datos, siempre que quites el código PIN previamente en un teléfono y mantengas saldo o el bono de datos renovado para no perder la conexión remota."
+    },
+    {
+      "question": "¿La cámara 4G sigue grabando en la microSD si se queda sin cobertura o sin datos?",
+      "answer": "Sí. La grabación en la tarjeta microSD es totalmente independiente de la red 4G. Aunque la SIM se quede sin megas o falle la antena, la cámara seguirá grabando las detecciones de movimiento en local para que puedas verlas cuando recupere la señal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": 74,
+  "slug": "que-pasa-con-camaras-seguridad-si-cortan-la-luz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Qué Pasa con tus Cámaras de Seguridad si Cortan la Luz (y Cómo Evitarlo)",
+  "metaDescription": "Cómo proteger el punto débil más atacado (cuadro eléctrico) combinando cámaras con batería/microSD, Mini UPS en el router y SAI en el NVR.",
+  "primaryKeyword": "que pasa camaras seguridad si cortan la luz",
+  "secondaryKeywords": [
+    "que pasa camaras seguridad si cortan la luz guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Protección ante apagón eléctrico",
+    "storageSpec": "SAI en NVR + Mini UPS en router",
+    "connectivitySpec": "Respaldo microSD y 4G"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si cortan la luz de tu vivienda, las cámaras Wi-Fi enchufadas y los grabadores NVR sin respaldo se apagan al instante y dejan de grabar. Además, aunque las cámaras tengan batería, si el router se queda sin corriente pierdes el acceso remoto y las alertas en la nube. La solución definitiva es proteger el router con un Mini UPS de 12V, el NVR/switch PoE con un SAI y mantener tarjetas microSD locales.",
+  "sections": [
+    {
+      "id": "punto-debil-cuadro-electrico",
+      "heading": "El fallo crítico: por qué el cuadro eléctrico es el primer objetivo",
+      "level": 2,
+      "paragraphs": [
+        "En muchas viviendas unifamiliares, chalets y locales comerciales, la caja del contador eléctrico o el interruptor general se encuentra en la fachada exterior o en un cuarto accesible. Bajar el diferencial general de la casa lleva apenas dos segundos y deja a oscuras tanto la iluminación como las cámaras de vigilancia conectadas a enchufes convencionales.",
+        "Incluso cuando se trata de un apagón fortuito por tormenta o sobrecarga de la red, el resultado es idéntico: las cámaras Wi-Fi de interior o exterior alimentadas por transformador dejan de emitir vídeo inmediatamente, y el grabador NVR se apaga de golpe, con el riesgo añadido de corromper los últimos segundos de escritura en el disco duro."
+      ],
+      "bullets": [
+        "<strong>Cámaras Wi-Fi enchufadas:</strong> Se apagan por completo y dejan un vacío total durante el corte eléctrico.",
+        "<strong>Cámaras de batería con microSD:</strong> Siguen grabando clips en su tarjeta local, pero no pueden enviar alertas al móvil si el router está apagado.",
+        "<strong>Cámaras PoE con NVR:</strong> Se apagan si el NVR no tiene SAI, aunque un solo SAI central protege todas las cámaras a la vez."
+      ]
+    },
+    {
+      "id": "que-pasa-con-router-y-nube",
+      "heading": "Qué ocurre con la fibra óptica, el Wi-Fi y la nube durante un apagón",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente es pensar que las cámaras con batería o los timbres inalámbricos siguen avisando al teléfono durante un corte de luz. Aunque la cámara conserve el 90% de su batería, necesita que el router doméstico y la ONT de fibra óptica tengan electricidad para subir la alerta por Internet.",
+        "La buena noticia es que las centrales de fibra óptica de los operadores suelen contar con grupos electrógenos propios, por lo que tu línea de Internet sigue funcionando aunque se vaya la luz en tu calle. Si alimentas el router con un pequeño Mini UPS de corriente continua de 12V (similar a una batería externa de gran capacidad), tus cámaras de batería seguirán enviando notificaciones instantáneas al móvil durante 4 a 8 horas."
+      ]
+    },
+    {
+      "id": "como-proteger-sistema-poe-nvr",
+      "heading": "La ventaja oculta del PoE: un único SAI alimenta toda tu seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Frente a diez cámaras Wi-Fi repartidas por enchufes de toda la fachada —donde sería inviable poner diez baterías de respaldo—, un sistema cableado PoE centraliza toda la energía en un único punto dentro de casa: el grabador NVR o el switch PoE.",
+        "Conectando el NVR y el switch a un SAI (Sistema de Alimentación Ininterrumpida) de escritorio de 600 VA a 1000 VA, todas las cámaras exteriores siguen recibiendo energía por el cable Ethernet y grabando 24/7 en el disco duro como si nada hubiera pasado. Puedes ver modelos silenciosos y fiables en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y UPS para cámaras sin luz</a> y comparar switches eficientes en <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a>."
+      ],
+      "table": {
+        "caption": "Comportamiento de cada tipo de sistema ante un corte eléctrico y solución recomendada",
+        "headers": [
+          "Tipo de sistema",
+          "¿Sigue grabando sin luz?",
+          "¿Envía alertas al móvil?",
+          "Solución de respaldo ideal"
+        ],
+        "rows": [
+          [
+            "Cámara Wi-Fi enchufada + Nube",
+            "No (se apaga al segundo)",
+            "No",
+            "Mini UPS 12V en cámara + Mini UPS en router"
+          ],
+          [
+            "Cámara batería / solar + microSD",
+            "Sí (en microSD local)",
+            "No (si cae el router)",
+            "Mini UPS 12V dedicado al router de fibra"
+          ],
+          [
+            "Cámara 4G solar + tarjeta SIM",
+            "Sí (en microSD local)",
+            "Sí (red móvil 4G autónoma)",
+            "No requiere SAI (ya es autónoma 100%)"
+          ],
+          [
+            "Kit PoE + Grabador NVR",
+            "No sin SAI / Sí con SAI",
+            "Sí (si router va al SAI)",
+            "SAI 800–1200 VA para NVR + Switch + Router"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calcular-autonomia-sai-y-almacenamiento",
+      "heading": "Cuántas horas aguanta un SAI alimentando router, switch PoE y NVR",
+      "level": 2,
+      "paragraphs": [
+        "El consumo combinado de un router doméstico (10 W), un grabador NVR con un disco duro (14 W) y cuatro cámaras PoE exteriores (24 W) ronda los 48 a 55 vatios totales. Con un SAI estándar de 800 VA (que suele montar una batería de plomo de 12V 9Ah, equivalente a ~108 Wh útiles con pérdidas de inversor), el sistema completo aguantará encendido entre 1 hora y 1 hora y media.",
+        "Si necesitas cubrir apagones largos de 4 a 8 horas en una segunda residencia, existen dos caminos: saltar a un SAI de 1500–2000 VA con doble batería interna, o separar el router en un Mini UPS de litio de 12V (sin pérdidas de conversión a 230V) y reducir la carga del SAI principal. Te enseñamos la fórmula exacta paso a paso en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI/UPS para router, cámaras y NVR</a>, y puedes revisar el consumo de los equipos en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si enchufas tu NVR y el router al mismo SAI, no conectes nunca el monitor de escritorio o el televisor a las tomas con batería del SAI: una pantalla encendida consumirá la mitad de la autonomía de emergencia en pocos minutos. Déjala en una toma protegida solo contra sobretensiones."
+      }
+    },
+    {
+      "id": "respaldo-microsd-y-almacenamiento",
+      "heading": "La regla de la doble copia: microSD en cámara además del NVR",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando cuentas con un SAI protegiendo el grabador central, añadir tarjetas microSD High Endurance dentro de las cámaras exteriores clave aporta una capa extra de tranquilidad. Si un fallo eléctrico quema el switch PoE o un corte prolongado agota la batería del SAI, en cuanto vuelva la luz las cámaras retomarán la grabación local al instante aunque el grabador tarde más en arrancar.",
+        "Recuerda que un corte eléctrico brusco mientras un disco duro escribe puede dañar la tabla de particiones si no hay SAI. Además, tras dimensionar tu respaldo eléctrico, asegúrate de que la capacidad en terabytes cubre los días de ausencia usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borran las grabaciones del disco duro del NVR si se va la luz?",
+      "answer": "No se borran los archivos ya cerrados de horas o días anteriores; todo lo que ya estaba escrito en el disco duro permanece intacto. Únicamente puede perderse o quedar corrupto el bloque de vídeo de los últimos minutos que se estaba escribiendo justo en el segundo del apagón brusco si no utilizas un SAI."
+    },
+    {
+      "question": "¿Un Mini UPS de 12V sirve también para alimentar el router de fibra óptica?",
+      "answer": "Sí, es su uso más eficiente. Casi todos los routers y ONT domésticos funcionan con transformadores de 12V DC (1,5A a 2,5A). Al conectar un Mini UPS de litio directamente en 12V sin convertir a 230V alterna, evitas pérdidas de energía y consigues entre 4 y 8 horas de Wi-Fi e Internet durante un apagón."
+    },
+    {
+      "question": "¿Vuelven a grabar solas las cámaras cuando regresa la electricidad?",
+      "answer": "Sí. Tanto los grabadores NVR como las cámaras IP Wi-Fi y PoE están configurados para arrancar automáticamente al recuperar la corriente, reconectarse al router o switch en unos 40 a 90 segundos y reanudar la grabación continua o por detección sin intervención manual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

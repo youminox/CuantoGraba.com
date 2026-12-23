@@ -1,0 +1,143 @@
+{
+  "id": 190,
+  "slug": "mejorar-senal-wifi-camara-exterior-jardin-fachada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cómo Llevar Señal Wi-Fi Estable hasta tus Cámaras Exteriores",
+  "metaDescription": "Por qué las cámaras exteriores pierden conexión tras muros de ladrillo y cómo resolverlo con nodos Mesh cableados, puntos de acceso exteriores o PoE.",
+  "primaryKeyword": "mejorar senal wifi camara seguridad exterior",
+  "secondaryKeywords": [
+    "mejorar senal wifi camara seguridad exterior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Cobertura 2,4 GHz en fachada, jardín y garaje",
+    "storageSpec": "Evita cortes de transmisión y falsas alertas offline",
+    "connectivitySpec": "Mesh cableado, AP exterior IP65 o PoE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1051,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para llevar señal Wi-Fi estable a una cámara exterior tras muros gruesos o en un jardín, evita los repetidores de enchufe económicos que solo rebotan señal débil. La solución fiable es colocar un nodo Mesh conectado por cable Ethernet cerca de la ventana o fachada que da al jardín, instalar un punto de acceso exterior PoE (IP65) si cubres más de 25 metros, o sustituir la cámara por un modelo cableado PoE.",
+  "sections": [
+    {
+      "id": "por-que-muere-wifi-en-fachadas",
+      "heading": "Por qué la señal Wi-Fi se desploma al atravesar la fachada",
+      "level": 2,
+      "paragraphs": [
+        "Una cámara exterior puede estar a solo 8 metros en línea recta de tu router y aun así desconectarse constantemente. El problema no es la distancia al aire libre, sino los materiales de construcción entre ambos: un muro de carga de ladrillo macizo, el aislamiento térmico de aluminio reflexivo, los cristales dobles bajo emisivos (Climalit) y las persianas metálicas bajadas atenúan la señal entre 15 y 25 dB de golpe.",
+        "Además, las cámaras de vigilancia tienen antenas pequeñas y necesitan velocidad de <strong>subida</strong> constante para enviarte vídeo en directo 2K al móvil. Si tu móvil marca dos rayas en el jardín pero la cámara sigue fallando, es porque tu teléfono tiene mejor radio que la cámara. Puedes ver qué modelos gestionan mejor señales justas en <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>."
+      ],
+      "bullets": [
+        "<strong>Regla de oro RSSI:</strong> busca que la cámara reciba al menos -65 dBm; por debajo de -75 dBm sufrirá retrasos de 10 segundos al abrir el directo o caídas continuas.",
+        "<strong>Banda 2,4 GHz vs. 5 GHz:</strong> para exteriores tras paredes usa siempre 2,4 GHz, ya que penetra mucho mejor los muros que 5 GHz."
+      ]
+    },
+    {
+      "id": "repetidor-enchufe-vs-mesh-cableado",
+      "heading": "Por qué fallan los repetidores de enchufe y por qué funciona el Mesh cableado",
+      "level": 2,
+      "paragraphs": [
+        "El error clásico es comprar un repetidor Wi-Fi barato de 20 euros y enchufarlo en el garaje donde ya llega mala señal. Un repetidor inalámbrico puro solo repite una señal ya degradada y divide el ancho de banda a la mitad al usar la misma radio para hablar con el router y con la cámara.",
+        "La alternativa más eficaz dentro de casa es colocar un nodo Mesh (o un segundo router en modo Punto de Acceso) en la habitación que da directamente al jardín, unido al router principal mediante un cable Ethernet (o PLC moderno en la misma fase eléctrica si no puedes pasar cable). Al tener señal limpia al 100 % junto a la fachada, solo tendrá que atravesar una única pared hacia la cámara."
+      ],
+      "table": {
+        "caption": "Comparativa de soluciones para llevar Wi-Fi a cámaras exteriores",
+        "headers": [
+          "Solución de red",
+          "Distancia efectiva exterior",
+          "Estabilidad vídeo 2K",
+          "Cuándo elegirla"
+        ],
+        "rows": [
+          [
+            "Repetidor Wi-Fi de enchufe",
+            "5–12 metros",
+            "Baja / Media",
+            "Solo si hay línea visual sin muros gruesos"
+          ],
+          [
+            "Nodo Mesh cableado junto a fachada",
+            "15–25 metros",
+            "Alta",
+            "Chalets con cámaras en porche o fachada"
+          ],
+          [
+            "Punto de Acceso Exterior IP65 (AP PoE)",
+            "40–100 metros",
+            "Muy alta",
+            "Parcelas grandes, piscinas y jardines amplios"
+          ],
+          [
+            "Cámara PoE cableada (sin Wi-Fi)",
+            "Hasta 100 m por cable",
+            "Máxima (100 %)",
+            "Siempre que puedas pasar cable Ethernet"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "punto-de-acceso-exterior-ip65",
+      "heading": "Puntos de acceso exteriores IP65 para parcelas y jardines grandes",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas cubrir un jardín de 30 a 80 metros, una caseta separada o cámaras solares Wi-Fi repartidas por la parcela, la solución profesional es montar un punto de acceso exterior estanco (como TP-Link EAP225-Outdoor o Ubiquiti UniFi U6 Mesh) en la fachada de la casa, alimentado por un único cable PoE desde tu switch interior.",
+        "Al estar montado en el exterior sin paredes delante, su antena omnidireccional baña toda la finca con cobertura limpia. Y si las cámaras están expuestas a lluvia intensa o polvo, recuerda verificar también su sellado en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas cámaras exteriores con focos LED y sirena disuasoria, una señal Wi-Fi inestable puede hacer que recibas el aviso en el móvil 20 segundos tarde. Comprueba la latencia abriendo el directo en 2K desde datos móviles 4G antes de dar la instalación por terminada."
+      }
+    },
+    {
+      "id": "impacto-en-bateria-y-vision-nocturna",
+      "heading": "Cómo la mala señal Wi-Fi agota baterías y corta alertas nocturnas",
+      "level": 2,
+      "paragraphs": [
+        "En cámaras exteriores a batería o solares Wi-Fi, una cobertura pobre tiene un efecto secundario oculto: cada vez que la cámara despierta por movimiento, su chip Wi-Fi tarda varios segundos extra reintentando enviar la notificación y subiendo la miniatura a máxima potencia de transmisión, lo que reduce la duración de la batería a la mitad.",
+        "Por el contrario, cuando la cámara tiene señal fuerte, transmite la alerta en menos de un segundo y vuelve a dormir. Si estás montando cámaras con focos o visión nocturna avanzada, revisa también <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a> y <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR y Starlight</a>."
+      ]
+    },
+    {
+      "id": "alternativa-poe-sin-interferencias",
+      "heading": "Cuándo rendirse con el Wi-Fi y pasar un cable PoE",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a enchufar la cámara exterior a un transformador de corriente, ya estás pasando un cable por la fachada. En ese caso, suele ser mucho más inteligente pasar un cable Ethernet Cat6 hacia un switch PoE o NVR interior: con un solo cable llevas electricidad y datos Gigabit inmunes a inhibidores Wi-Fi, vecinos saturando el canal y persianas bajadas. Además, no tendrás que preocuparte por cambios de contraseña del router ni caídas de enlace tras actualizaciones automáticas.",
+        "Además, las cámaras cableadas graban 24/7 sin depender de eventos y puedes dimensionar exactamente cuántos días conservarás en tu NVR o microSD usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los amplificadores PLC por la red eléctrica sirven para cámaras exteriores?",
+      "answer": "Pueden funcionar bien si el enchufe donde pones el emisor y el enchufe del garaje/porche están en la misma fase eléctrica y no hay regletas con filtro de por medio, siempre usando un PLC con Wi-Fi integrado o puerto Ethernet."
+    },
+    {
+      "question": "¿A qué distancia máxima llega el Wi-Fi de una cámara exterior?",
+      "answer": "En campo abierto sin obstáculos puede alcanzar 30–50 metros, pero atravesando una fachada de ladrillo y cristal aislante la señal suele caer drásticamente a partir de los 10–15 metros."
+    },
+    {
+      "question": "¿Por qué mi cámara exterior graba en la microSD aunque se pierda el Wi-Fi?",
+      "answer": "Porque la grabación en tarjeta microSD se realiza localmente dentro de la cámara sin necesitar internet ni router, siempre que la cámara siga recibiendo corriente eléctrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": 50,
+  "slug": "como-instalar-timbre-video-cables-timbre-antiguo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Conectar un Timbre con Vídeo al Cableado del Timbre Antiguo",
+  "metaDescription": "Cómo comprobar el voltaje del transformador (8–24 V CA), usar el puente de carillón (jumper) y evitar que el timbre se reinicie al pulsar.",
+  "primaryKeyword": "instalar timbre video cables timbre antiguo transformador",
+  "secondaryKeywords": [
+    "instalar timbre video cables timbre antiguo transformador guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "8–24 V CA / 12–24 V CC",
+    "storageSpec": "Alimentación continua 24/7",
+    "connectivitySpec": "2 hilos + Puente carillón (Jumper)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1192,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un timbre con vídeo al cableado antiguo, primero corta el diferencial y comprueba con un multímetro que el transformador existente entregue entre 8 V y 24 V de corriente alterna (idealmente 12–24 V CA con al menos 10–15 VA). En la mayoría de timbres actuales con chime inalámbrico propio (como el Reolink Video Doorbell), deberás instalar el cable puente (jumper) sobre los bornes del carillón mecánico interior para cerrar el circuito y evitar que el timbre pierda energía al pulsar.",
+  "sections": [
+    {
+      "id": "comprobar-voltaje-y-potencia-transformador",
+      "heading": "Paso 1: Comprobar si tu timbre antiguo va a 220 V o a bajo voltaje (8–24 V)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo cable, es fundamental saber qué tensión circula por el pulsador de tu puerta. En viviendas antiguas de España y Latinoamérica existen dos configuraciones muy distintas: timbres directos a 230 V CA (peligrosos e incompatibles con cualquier timbre inteligente) y timbres con transformador de baja tensión en el cuadro eléctrico o dentro de la propia caja del carillón (habitualmente 8 V, 12 V o 24 V en corriente alterna).",
+        "Desmonta el pulsador antiguo de la entrada y mide entre los dos hilos con un multímetro en modo voltaje alterno (V~). Si la lectura marca 230 V, detén la instalación: nunca conectes un timbre inteligente directamente a la red doméstica o lo quemarás al instante. Si marca entre 8 V y 24 V CA, puedes reutilizar esos dos cables sin polaridad definida. Ten en cuenta que muchos transformadores antiguos de 8 V y apenas 5 VA se quedan cortos de amperaje; si el timbre parpadea o se reinicia por la noche al encender los infrarrojos, tendrás que sustituir el transformador en el carril DIN del cuadro por uno de 12 V o 24 V CA y al menos 15–20 VA."
+      ],
+      "table": {
+        "caption": "Compatibilidad eléctrica habitual de timbres con vídeo cableados",
+        "headers": [
+          "Voltaje medido en puerta",
+          "Compatibilidad directa",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "220–230 V CA (red directa)",
+            "No compatible (peligro)",
+            "Instalar transformador DIN 12–24 V CA o usar modelo a batería"
+          ],
+          [
+            "8 V CA (transformador antiguo <10 VA)",
+            "Inestable / se reinicia",
+            "Cambiar transformador a 12–24 V CA (15–30 VA)"
+          ],
+          [
+            "12 V – 24 V CA (≥12 VA)",
+            "Óptima (estándar)",
+            "Conexión directa a bornes traseros del timbre"
+          ],
+          [
+            "12 V – 24 V CC (fuente continua)",
+            "Compatible en la mayoría",
+            "Respetar polaridad o usar chime inalámbrico incluido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funcion-del-puente-jumper-en-carillon",
+      "heading": "Paso 2: Por qué debes puentear el carillón mecánico (Jumper)",
+      "level": 2,
+      "paragraphs": [
+        "En un timbre convencional, el circuito eléctrico está abierto y solo se cierra un segundo cuando alguien pulsa el botón para que suene la campana interior. Un timbre con vídeo necesita recibir corriente las 24 horas para alimentar su cámara, el procesador y el chip Wi-Fi. Si lo conectas en serie con un carillón mecánico sin hacer nada más, ocurrirán dos problemas: el carillón puede quedarse zumbando todo el día o, al pulsar el timbre, el cortocircuito momentáneo hacia la campana dejará sin voltaje a la cámara y la reiniciará.",
+        "Modelos modernos como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell Wi-Fi</a> incluyen en la caja un pequeño cable puente llamado jumper y un timbre inalámbrico (chime) de enchufe. Al abrir la caja del timbre antiguo dentro de casa y colocar ese puente entre los bornes «TRANS» y «FRONT» (o los dos hilos del carillón), anulas la campana mecánica antigua y envías los 12–24 V de forma limpia y continua hasta la puerta exterior. A partir de ese momento, el sonido dentro de casa lo emitirá el chime inalámbrico incluido y las notificaciones en tu móvil."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si quieres conservar tu carillón mecánico tradicional funcionando (como ocurre con Ring Wired o Nest Doorbell), no pongas un puente directo; deberás instalar el «Power Kit» o resistencia en paralelo que trae el fabricante para estabilizar la corriente sin que vibre el martillo."
+      }
+    },
+    {
+      "id": "instalacion-paso-a-paso-en-la-puerta",
+      "heading": "Paso 3: Conexión física, cuña angular y sellado exterior",
+      "level": 2,
+      "paragraphs": [
+        "Una vez verificado el voltaje y puenteado el carillón si corresponde, desconecta el interruptor magnetotérmico correspondiente en el cuadro eléctrico. Retira el pulsador antiguo y comprueba que las puntas de cobre de los dos hilos no estén oxidadas ni quebradizas; si hace falta, pélalas unos 8 milímetros.",
+        "Fija primero la placa trasera o la cuña angular de 15° (muy útil si el timbre queda en una pared lateral al pasillo) usando los tacos y tornillos incluidos. Conecta los dos hilos en los tornillos traseros del timbre inteligente —en corriente alterna no importa el orden de los cables— y asegúrate de que no queden filamentos sueltos tocándose entre sí. Si el hueco de la pared es irregular, aplica un cordón fino de silicona neutra en la parte superior y laterales de la placa (dejando libre el drenaje inferior) para evitar filtraciones de lluvia."
+      ],
+      "bullets": [
+        "<strong>Verifica la cobertura Wi-Fi antes de atornillar:</strong> Haz una prueba con el móvil pegado a la puerta; si la señal baja de -70 dBm, conviene añadir un repetidor cerca de la entrada.",
+        "<strong>Tarjeta microSD High Endurance:</strong> Inserta la microSD antes de encajar el timbre en su soporte antirrobo.",
+        "<strong>Comprueba la legalidad:</strong> Si vives en un piso, revisa nuestra guía sobre <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirillas digitales y timbres en comunidades de vecinos</a>."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-timbre-se-reinicia",
+      "heading": "Solución si el timbre se reinicia al pulsar o por la noche",
+      "level": 2,
+      "paragraphs": [
+        "Si tras terminar la instalación el timbre enciende perfectamente de día, pero se desconecta en cuanto cae la noche o justo cuando alguien pulsa el botón, el culpable casi siempre es una caída de tensión por falta de potencia del transformador antiguo. Al activarse los LEDs infrarrojos o el foco blanco, el consumo instantáneo se duplica y el transformador de 8 V cae por debajo del umbral mínimo.",
+        "La solución definitiva es reemplazar el transformador antiguo por uno de carril DIN de 24 V CA y 20–30 VA (cuestan unos 15–20 euros), o bien utilizar un adaptador de enchufe de 24 V CA / 12 V CC pasando un cable fino discreto por el rodapié interior. Si prefieres no tocar el cuadro eléctrico y tu puerta tiene buena luz, también puedes valorar opciones de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> con batería extraíble o PoE, cuyas diferencias de grabación explicamos en <a href=\"/timbre-video-bateria-vs-cableado-poe-diferencias/\">timbre con vídeo a batería vs cableado vs PoE</a>."
+      ]
+    },
+    {
+      "id": "por-que-merece-la-pena-cablear",
+      "heading": "Ventajas reales de usar el cableado frente a la batería",
+      "level": 2,
+      "paragraphs": [
+        "Aprovechar los dos cables del timbre antiguo transforma por completo la utilidad del dispositivo. Al disponer de energía ininterrumpida, el timbre mantiene su módulo Wi-Fi despierto en todo momento y puede activar la pre-grabación en búfer (guardando los 4 a 6 segundos previos a que el visitante entre en el plano) o incluso grabar de forma continua las 24 horas en una tarjeta microSD o NVR.",
+        "Además, te olvidas para siempre de desmontar el aparato cada dos meses para recargar la batería por USB, un mantenimiento que suele acabar dejando el timbre apagado justo la semana que más lo necesitas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tienen polaridad positivo y negativo los dos cables del timbre antiguo?",
+      "answer": "Si tu transformador entrega corriente alterna (CA / AC, que es lo habitual en timbres clásicos de 8 V, 12 V o 24 V), no existe polaridad y puedes conectar cualquiera de los dos cables en cualquiera de los dos bornes traseros del timbre. Solo importa la polaridad (+ y -) si usas una fuente de corriente continua (CC / DC)."
+    },
+    {
+      "question": "¿Qué pasa con el cableado de un telefonillo de comunidad de vecinos?",
+      "answer": "No conectes nunca un timbre inteligente Wi-Fi a los cables de un telefonillo o videoportero comunitario de un edificio. Esos sistemas comparten bus digital o alimentación centralizada de la finca y podrías provocar una avería en el portero automático de todo el bloque."
+    },
+    {
+      "question": "¿Cuánto consume en la factura eléctrica un timbre con vídeo conectado 24/7?",
+      "answer": "El consumo medio de un timbre inteligente cableado ronda entre 3 W y 5 W (menos de 0,12 kWh al día). A precios medios de electricidad en España, mantenerlo encendido las 24 horas todo el año supone un gasto aproximado de entre 5 y 8 euros anuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "timbre-video-bateria-vs-cableado-poe-diferencias"
+  ]
+}

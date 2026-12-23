@@ -1,0 +1,139 @@
+{
+  "id": 244,
+  "slug": "solucionar-zumbido-timbre-mecanico-tras-instalar-video",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Quitar el Zumbido del Timbre Mecánico al Instalar un Videoportero",
+  "metaDescription": "Por qué vibra la bobina del carillón clásico al pasar corriente continua de carga y cómo instalar correctamente el kit de resistencia o bypass.",
+  "primaryKeyword": "solucionar zumbido timbre mecanico tras instalar timbre video",
+  "secondaryKeywords": [
+    "solucionar zumbido timbre mecanico tras instalar timbre video guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Transformador 12-24V AC · Chime Kit",
+    "storageSpec": "Evita sobrecalentamiento de bobina",
+    "connectivitySpec": "Ring · Eufy · Tapo · Nest · Reolink"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El zumbido continuo en el timbre mecánico interior tras instalar un videotimbre ocurre porque el nuevo videoportero toma energía constantemente a través de la bobina del carillón, haciéndola vibrar sin llegar a golpear la campana. Para eliminarlo, instala el módulo adaptador (Chime Kit / Power Kit) en paralelo entre los bornes TRANS y FRONT dentro de la caja del timbre interior, o sustituye el transformador antiguo por uno de 16-24 V AC con al menos 15-30 VA.",
+  "sections": [
+    {
+      "id": "por-que-zumba-carillon-mecanico",
+      "heading": "Por qué vibra y se calienta el timbre antiguo tras poner un videoportero",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación de timbre convencional, el pulsador de la calle es un simple interruptor abierto: la corriente de 8V, 12V o 24V AC solo circula durante el segundo en que alguien aprieta el botón, haciendo que el electroimán del carillón interior golpee las placas metálicas.",
+        "Cuando sustituyes ese pulsador por uno de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a>, la electrónica y el Wi-Fi de la cámara necesitan alimentación eléctrica las 24 horas. Como el circuito pasa en serie por la bobina del timbre mecánico interior, esa pequeña corriente continua de reposo genera un campo magnético débil que hace vibrar el émbolo metálico constantemente, produciendo un zumbido eléctrico molesto (y un riesgo real de quemar la bobina si se recalienta)."
+      ],
+      "bullets": [
+        "<strong>Síntoma clásico:</strong> el timbre suena bien al pulsar, pero emite un 'bzzzz' constante todo el día o las placas vibran suavemente.",
+        "<strong>Riesgo de caída Wi-Fi:</strong> si el transformador antiguo es de solo 8V / 5VA, la caída de tensión provoca que el videotimbre se reinicie cada vez que alguien pulsa."
+      ]
+    },
+    {
+      "id": "como-instalar-chime-kit-paso-a-paso",
+      "heading": "Cómo instalar el Chime Kit (puente o resistencia) dentro del timbre interior",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de fabricantes (como Eufy, Google Nest, Arlo o Reolink) incluyen en la caja una pequeña pieza blanca con dos cables o un módulo puente (llamado Chime Kit, Power Kit o Jumper Cable). Este módulo deriva la corriente de alimentación continua alrededor de la bobina cuando nadie está pulsando, dejando al carillón en silencio absoluto hasta que se acciona el botón.",
+        "Antes de manipular cualquier cable dentro de la caja del timbre interior, baja el interruptor automático del cuadro eléctrico general (magnetotérmico de alumbrado o timbre) para trabajar sin tensión:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de zumbido y solución según el tipo de carillón y transformador",
+        "headers": [
+          "Causa del zumbido",
+          "Comprobación rápida",
+          "Solución definitiva"
+        ],
+        "rows": [
+          [
+            "Corriente de carga atraviesa la bobina",
+            "El émbolo vibra o se mueve unos milímetros en reposo",
+            "Instalar el Chime Kit / Power Kit en bornes TRANS y FRONT"
+          ],
+          [
+            "Timbre digital electrónico con melodías",
+            "Tiene altavoz y circuito PCB en lugar de campanas",
+            "Activar modo 'Timbre digital' en la app o añadir diodo/resistencia"
+          ],
+          [
+            "Transformador antiguo infradimensionado",
+            "Etiqueta marca 8V AC o menos de 10 VA",
+            "Cambiar a transformador DIN 16V-24V AC (15-30 VA)"
+          ],
+          [
+            "Uso de timbre de batería conectado por cables",
+            "No quieres usar el carillón antiguo mecánico",
+            "Desconectar el carillón y puentear directo (bypass) usando Chime Wi-Fi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-bypass-y-alternativa-chime-wifi",
+      "heading": "Opción alternativa: hacer bypass al carillón antiguo y usar un Chime Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Si tu timbre mecánico de la pared es muy antiguo, está oxidado o sigue zumbando incluso con el adaptador, la solución más limpia y moderna es anular el carillón físico. Para ello, desconecta los dos cables que llegan a los bornes del carillón interior y únelos directamente mediante una regleta de conexión (o con el cable puente incluido en kits como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell</a>).",
+        "Al hacer este puente directo (bypass), los 12-24 V del transformador llegan limpios y sin resistencia hasta el videotimbre exterior, eliminando cualquier zumbido en casa. Para escuchar cuándo llaman a la puerta, solo tienes que enchufar el timbre interior inalámbrico (Chime Wi-Fi) que incluyen marcas como Reolink, Aqara o Tapo en cualquier enchufe del pasillo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si haces un bypass directo uniendo los cables del timbre antiguo, asegúrate de que en el circuito existe un transformador de 12-24 V y NUNCA conectes directamente un timbre de cámara a los 230 V de la red eléctrica doméstica sin transformador reductor."
+      }
+    },
+    {
+      "id": "transformador-adecuado-y-normativa",
+      "heading": "Qué transformador necesitas para evitar reinicios y zumbidos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pisos antiguos en España montan pequeños transformadores de carril DIN en el cuadro eléctrico de apenas 8 V AC y 4 a 8 VA, pensados únicamente para hacer sonar un zumbador sencillo. Ese voltaje insuficiente provoca que el videoportero intente absorber más amperios de la cuenta, forzando el transformador y haciendo vibrar tanto el cuadro eléctrico como el carillón.",
+        "Cambiar ese transformador antiguo por uno estándar de carril DIN de 16 V AC o 24 V AC con 15 a 30 VA (cuesta unos 15-20 euros en Amazon o tiendas de electricidad) resuelve de raíz el zumbido y garantiza grabación estable 24/7 sin reinicios nocturnos cuando se encienden los infrarrojos. Además, con un transformador de 24 V AC aseguras margen de potencia suficiente si el cableado desde la puerta hasta el cuadro supera los 15 metros de longitud, evitando caídas de tensión por resistencia del cobre fino.",
+        "Puedes consultar el paso a paso completo de cableado en nuestra guía de <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo con cables antiguos</a>, y si vives en un bloque de pisos revisa antes la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de timbres en comunidades de vecinos</a>."
+      ]
+    },
+    {
+      "id": "verificar-consumo-microsd-y-grabacion-estable",
+      "heading": "Comprobación final: voltaje en reposo y estabilidad de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Una vez instalado el Chime Kit o el transformador de 16-24 V AC, entra en la app de tu videoportero (por ejemplo en el apartado de información del dispositivo o estado de energía) para confirmar que recibe el voltaje correcto. Si el zumbido ha desaparecido y la tensión se mantiene estable por encima de 16 V incluso al pulsar el timbre, tu cámara grabará en la tarjeta microSD sin cortes ni corrupción de archivos.",
+        "Recuerda que los reinicios bruscos por falta de amperaje son una de las causas principales de fallo prematuro en tarjetas microSD."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso dejar el timbre mecánico zumbando todo el día?",
+      "answer": "Sí, a medio plazo puede serlo. El paso continuo de corriente hace que la bobina del carillón se caliente de forma constante, pudiendo derretir el aislamiento plástico o quemar el transformador del cuadro eléctrico."
+    },
+    {
+      "question": "¿Por qué zumba mi timbre digital con melodía si no tiene bobina mecánica?",
+      "answer": "Los timbres electrónicos digitales llevan un pequeño circuito integrado que interpreta la corriente de carga continua como una pulsación incompleta, provocando chasquidos o zumbidos por el altavoz. Requieren activar la opción de timbre digital en la app o instalar el kit adaptador."
+    },
+    {
+      "question": "¿Puedo usar una resistencia cerámica en lugar del Chime Kit oficial?",
+      "answer": "En timbres que no incluyen Chime Kit (como algunos modelos antiguos de Ring), se suele instalar una resistencia de 25 ohmios y 50 W en paralelo, aunque siempre es más seguro usar el módulo oficial del fabricante o hacer bypass hacia un Chime Wi-Fi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

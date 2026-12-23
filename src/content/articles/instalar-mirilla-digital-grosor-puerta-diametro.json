@@ -1,0 +1,143 @@
+{
+  "id": 116,
+  "slug": "instalar-mirilla-digital-grosor-puerta-diametro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Medir el Grosor de tu Puerta y Orificio Antes de Comprar Mirilla",
+  "metaDescription": "Diámetros estándar (14 a 50 mm), puertas blindadas o acorazadas gruesas (hasta 110 mm) y qué adaptadores revisar antes de comprar.",
+  "primaryKeyword": "medidas grosor puerta diametro mirilla digital",
+  "secondaryKeywords": [
+    "medidas grosor puerta diametro mirilla digital guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Diámetro orificio: 14 mm a 50 mm",
+    "storageSpec": "Grosor puerta: 35 mm a 110 mm",
+    "connectivitySpec": "Mirillas Wi-Fi / Pantalla LCD interior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar una mirilla digital Wi-Fi o con pantalla, mide dos cotas con la puerta abierta: el grosor total de la hoja (habitualmente 35–45 mm en puertas de madera y 65–110 mm en puertas acorazadas) y el diámetro del orificio tras desenroscar la mirilla óptica actual (estándar entre 14 mm y 28 mm). Si tu puerta supera los 70 mm, verifica que la mirilla incluya tubo y tornillos largos.",
+  "sections": [
+    {
+      "id": "por-que-fallan-la-mayoria-de-instalaciones",
+      "heading": "Por qué fallan muchas compras de mirillas digitales por un centímetro",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido al comprar una mirilla digital (como los modelos de EZVIZ, Yale o Eques) es asumir que todas las puertas de entrada tienen las mismas dimensiones. Mientras que las puertas interiores o de pisos antiguos en España y Latinoamérica suelen medir entre 35 y 45 mm de grosor, las puertas blindadas y acorazadas modernas alcanzan fácilmente los 75, 90 o incluso 110 mm debido a las chapas de acero y los paneles decorativos.",
+        "Si compras una mirilla diseñada para un rango máximo de 70 mm e intentas montarla en una puerta acorazada de 85 mm, el cilindro metálico por donde pasa el cable plano (FPC) no llegará hasta el soporte interior y los tornillos de sujeción no roscarán. De igual modo, si tu puerta ya tiene un agujero grande de 32 mm y compras una mirilla cuyo barril exterior mide 22 mm sin arandela adaptadora, el conjunto bailará o quedará hueco."
+      ],
+      "bullets": [
+        "<strong>No fuerces el cable plano (FPC):</strong> es la cinta flexible dorada/naranja que une la cámara exterior con la pantalla interior; si se dobla en ángulo recto o queda tirante por falta de longitud, la imagen fallará.",
+        "<strong>Revisa la normativa vecinal:</strong> antes de taladrar o sustituir una mirilla en un bloque de pisos, ten en cuenta los criterios sobre <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirilla digital y timbre en comunidad de vecinos</a>."
+      ]
+    },
+    {
+      "id": "como-medir-grosor-puerta-paso-a-paso",
+      "heading": "Cómo medir el grosor exacto de tu puerta (incluyendo molduras)",
+      "level": 2,
+      "paragraphs": [
+        "Para medir el grosor real con precisión, abre la puerta y utiliza un metro rígido o un pie de rey apoyado en el canto vertical. No midas únicamente la chapa metálica central si tu puerta lleva tableros decorativos de madera o PVC pegados por delante y por detrás: la mirilla tiene que atravesar el espesor completo de cara a cara.",
+        "Presta especial atención si la cara exterior de tu puerta tiene molduras en relieve o cuarterones justo en la zona donde está situada la mirilla. Si la lente exterior apoya a caballo entre un listón y el panel hundido, quedará inclinada y entrará humedad o suciedad por el hueco. En ese caso conviene medir la altura del escalón o prever una pequeña junta de goma niveladora."
+      ],
+      "table": {
+        "caption": "Medidas habituales de puertas de entrada y compatibilidad con mirillas digitales",
+        "headers": [
+          "Tipo de puerta de entrada",
+          "Grosor habitual",
+          "Diámetro orificio típico",
+          "Requisitos al comprar mirilla"
+        ],
+        "rows": [
+          [
+            "Puerta estándar de madera",
+            "35 – 45 mm",
+            "14 – 16 mm",
+            "Compatible con el 99 % de mirillas (tornillos cortos)"
+          ],
+          [
+            "Puerta semiblindada",
+            "45 – 65 mm",
+            "14 – 22 mm",
+            "Compatible con tornillos medianos de serie"
+          ],
+          [
+            "Puerta blindada con doble tablero",
+            "65 – 85 mm",
+            "16 – 28 mm",
+            "Verificar rango máximo en ficha (mínimo 85–100 mm)"
+          ],
+          [
+            "Puerta acorazada de alta seguridad",
+            "85 – 110 mm",
+            "18 – 35 mm",
+            "Exigir kit de tornillos largos (M4×90/105) y barril largo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-diametro-orificio-sin-danar-puerta",
+      "heading": "Cómo desmontar la mirilla antigua y medir el diámetro del orificio",
+      "level": 2,
+      "paragraphs": [
+        "Nunca midas el diámetro exterior del embellecedor metálico de tu mirilla actual, porque la arandela exterior siempre es mucho más ancha que el agujero real practicado en la puerta. Para conocer el diámetro exacto del taladro, desenrosca la mirilla óptica tradicional.",
+        "Coloca una moneda plana o un destornillador ancho en las dos muescas de la parte interior de la mirilla antigua y gira en sentido antihorario mientras sujetas la parte exterior con la otra mano. En menos de diez segundos saldrá en dos piezas roscadas. Con el agujero libre, mide el diámetro interior de lado a lado. Si mide 14 mm (el estándar más común en Europa), casi todas las mirillas digitales encajarán sin taladrar, ya que sus barriles suelen medir entre 12 y 14 mm."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu agujero actual es de 14 mm y la mirilla digital que quieres comprar indica un mínimo de 16 mm, es muy fácil agrandar 2 mm en madera con una broca de pala o lima redonda. En cambio, en puertas acorazadas con doble chapa de acero manganeso, agrandar el orificio requiere brocas de cobalto y paciencia: elige mejor una mirilla compatible con 14 mm."
+      }
+    },
+    {
+      "id": "adaptadores-tubos-y-alternativas-timbre-video",
+      "heading": "Qué adaptadores revisar en la caja y cuándo optar por un timbre vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el botón de compra, revisa en las imágenes del producto el despiece de accesorios incluidos. Un kit bien pensado incluye al menos tres juegos de tornillos de distinta longitud (cortos, medianos y largos) y un cilindro roscado con suficiente recorrido, además de una placa trasera metálica que permite apretar el conjunto sin aplastar la pantalla.",
+        "Si tu puerta es extremadamente gruesa (más de 110 mm), tiene cristal justo en el centro o directamente no tiene mirilla previa y no quieres taladrar una puerta acorazada cara, valora instalar un videotimbre en el marco lateral de la pared. Puedes comparar ambos formatos en nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a>, revisar el análisis del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE y Wi-Fi</a> o aprender <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo aprovechando los cables del timbre antiguo</a>."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-autonomia-en-mirillas-digitales",
+      "heading": "Cómo influyen la tarjeta microSD y la batería tras el montaje",
+      "level": 2,
+      "paragraphs": [
+        "Una vez comprobadas las medidas mecánicas, recuerda que las mirillas digitales funcionan con batería recargable interna (normalmente entre 4.600 mAh y 8.000 mAh) y graban exclusivamente por detección de movimiento o al pulsar el botón de llamada, no de forma continua 24/7.",
+        "Por ese motivo, una tarjeta microSD de 64 GB o 128 GB suele ser más que suficiente para conservar meses de clips de visitas frente a tu puerta sin pagar suscripciones en la nube. Si quieres estimar cuánta capacidad necesitas según los eventos diarios de tu rellano, puedes probar nuestra <a href=\"/calculadora/\">calculadora de días de grabación</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si el agujero de mi puerta es más grande que el tubo de la mirilla digital?",
+      "answer": "Si el orificio mide por ejemplo 28 o 35 mm y la mirilla digital tiene un barril de 14 mm, comprueba que el embellecedor exterior cubra al menos 40 mm para tapar el hueco estéticamente y añade un casquillo reductor (o junta de goma firme) dentro del orificio para centrar el tubo y evitar que se mueva."
+    },
+    {
+      "question": "¿Puedo cortar los tornillos si sobran o comprar unos más largos en la ferretería?",
+      "answer": "Sí. La inmensa mayoría de mirillas digitales utilizan tornillos estándar de métrica M4. Si tu puerta acorazada es muy gruesa y los tornillos de serie no llegan, puedes comprar tornillos M4 de 90 mm o 100 mm en cualquier ferretería por menos de un euro, siempre que el tubo guía del cable también llegue."
+    },
+    {
+      "question": "¿Se puede instalar una mirilla digital en una puerta con cristal central?",
+      "answer": "Solo si existe una franja opaca de madera o metal de al menos 6–8 cm de ancho donde apoyar la pantalla interior y el módulo de cámara exterior sin invadir el vidrio. De lo contrario, es mejor instalar un timbre vídeo en el marco de la pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

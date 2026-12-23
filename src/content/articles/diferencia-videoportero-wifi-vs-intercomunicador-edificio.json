@@ -1,0 +1,142 @@
+{
+  "id": 228,
+  "slug": "diferencia-videoportero-wifi-vs-intercomunicador-edificio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Videoportero Wi-Fi Propio vs Convertir el Telefonillo del Edificio",
+  "metaDescription": "Cuándo instalar una mirilla digital en tu puerta particular y cuándo necesitas un módulo para el telefonillo comunitario del portal.",
+  "primaryKeyword": "videoportero wifi vs intercomunicador piso edificio",
+  "secondaryKeywords": [
+    "videoportero wifi vs intercomunicador piso edificio guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Mirilla/Timbre propio vs Módulo Abrepuertas",
+    "storageSpec": "Graba en puerta propia vs Solo abre portal",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Comunidad de vecinos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1064,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un videotimbre o mirilla Wi-Fi propia vigila y graba quién llama directamente a la puerta de tu piso, mientras que un adaptador Wi-Fi para el telefonillo comunitario (como Nuki Opener o Ring Intercom) permite contestar y abrir el portal de la calle desde el móvil sin grabar vídeo de la calle. En edificios comunitarios, la solución ideal suele ser combinar ambos según si quieres seguridad en tu rellano o comodidad para repartidores.",
+  "sections": [
+    {
+      "id": "diferencia-funcional-portal-vs-puerta-piso",
+      "heading": "Dos puertas distintas: qué resuelve el telefonillo y qué resuelve tu timbre propio",
+      "level": 2,
+      "paragraphs": [
+        "En un piso dentro de un edificio de vecinos existen dos accesos independientes: el portal común abajo en la calle (controlado por el telefonillo comunitario Fermax, Tegui, Golmar o Auta de tu cocina) y la puerta blindada de tu propia vivienda en el rellano.",
+        "Muchos compradores buscan un «videoportero Wi-Fi» pensando que sustituirán el telefonillo de su pasillo para ver el portal y grabar a quien pasa por la acera, pero eso es técnicamente imposible de forma individual: la cámara y la placa de pulsadores del portal pertenecen a la comunidad y usan buses propietarios o cableado analógico compartido. Para abrir el portal desde el móvil necesitas un módulo de intercomunicador; para vigilar y grabar en vídeo quién llama a tu piso, necesitas una mirilla digital o un timbre con cámara en tu puerta."
+      ],
+      "bullets": [
+        "<strong>Módulo de telefonillo comunitario:</strong> contesta llamadas del portal y abre la cerradura eléctrica de la calle desde el móvil (sin grabación de vídeo propia).",
+        "<strong>Mirilla digital / Videotimbre Wi-Fi en puerta:</strong> graba clips en tarjeta microSD cuando alguien se acerca o llama al rellano de tu piso."
+      ]
+    },
+    {
+      "id": "convertir-telefonillo-edificio-en-inteligente",
+      "heading": "Cómo convertir el telefonillo del edificio en inteligente sin permiso de la junta",
+      "level": 2,
+      "paragraphs": [
+        "Dispositivos como Ring Intercom o Nuki Opener se conectan en paralelo a los bornes internos del telefonillo que tienes colgado dentro de tu propia casa. Como no modificas la placa de la calle ni tocas zonas comunes, no necesitas pedir permiso a la comunidad de propietarios ni alterar la estética del portal.",
+        "Cuando alguien pulsa tu piso abajo en la calle, recibes una llamada en tu smartphone, puedes hablar con el repartidor mediante audio bidireccional y pulsar un botón para accionar el abrepuertas del portal. Eso sí: estos módulos no añaden cámara ni graban vídeo, porque simplemente aprovechan el audio y el pulso de apertura del sistema comunitario existente."
+      ],
+      "callout": {
+        "label": "Limitación clave del telefonillo",
+        "text": "Si tu edificio ya tiene videoportero comunitario con pantallita en color, la mayoría de módulos Wi-Fi domésticos solo reenvían el audio y la apertura al móvil, no la señal de vídeo del portal por compatibilidad de protocolo."
+      }
+    },
+    {
+      "id": "videotimbre-o-mirilla-en-tu-puerta",
+      "heading": "Videotimbre exterior o mirilla digital en tu puerta: grabación y normativa",
+      "level": 2,
+      "paragraphs": [
+        "Si tu prioridad es saber quién merodea por tu rellano o tener pruebas en vídeo de paquetes dejados frente a tu puerta, debes instalar un equipo propio en la puerta de tu piso. Aquí tienes dos opciones: los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> (que van atornillados o pegados en el marco exterior) o una mirilla electrónica que aprovecha el agujero existente de la mirilla óptica sin alterar el aspecto exterior de la puerta.",
+        "En comunidades de vecinos españolas, la mirilla digital discreta evita casi siempre conflictos vecinales porque solo sustituye la mirilla tradicional y no graba el rellano de forma continua 24/7, sino únicamente cuando detecta a alguien justo delante o pulsan el timbre. Aun así, conviene revisar siempre la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirilla digital y timbre en comunidades de vecinos</a> para evitar enfocar la puerta del vecino de enfrente."
+      ],
+      "table": {
+        "caption": "Comparativa rápida: Módulo para telefonillo vs Mirilla/Videotimbre propio",
+        "headers": [
+          "Característica",
+          "Módulo Telefonillo (Ring Intercom / Nuki)",
+          "Mirilla Digital / Videotimbre Wi-Fi"
+        ],
+        "rows": [
+          [
+            "Dónde se instala",
+            "Dentro de tu casa, sobre el telefonillo",
+            "En la puerta de tu piso (o marco)"
+          ],
+          [
+            "¿Permite abrir el portal de la calle?",
+            "Sí, desde cualquier lugar con internet",
+            "No (solo vigila la puerta de tu piso)"
+          ],
+          [
+            "¿Graba vídeo en microSD/nube?",
+            "No",
+            "Sí (clips por movimiento o pulsación)"
+          ],
+          [
+            "¿Requiere permiso de comunidad?",
+            "No (instalación interior privada)",
+            "Recomendable revisar estatutos si es timbre exterior"
+          ],
+          [
+            "Alimentación habitual",
+            "Batería recargable / pilas",
+            "Batería 4.600–5.200 mAh o cables 8–24V"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "almacenamiento-y-cableado-en-vivienda",
+      "heading": "Almacenamiento local sin cuotas y alimentación si tienes timbre antiguo",
+      "level": 2,
+      "paragraphs": [
+        "Si finalmente optas por un videotimbre o mirilla en tu puerta, elige modelos con ranura microSD local (en el propio timbre o en el chime interior) para no depender de suscripciones mensuales. Una tarjeta microSD de 64 GB o 128 GB suele almacenar entre 2 y 6 meses de clips de eventos de rellano; puedes calcular el dato exacto en la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a>.",
+        "En caso de que tu vivienda sea un chalet o un adosado con acceso directo a la calle y cables de timbre tradicional de dos hilos, no necesitas módulo de telefonillo: puedes montar directamente un equipo cableado siguiendo nuestra guía de <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre de vídeo con los cables del timbre antiguo</a> o valorar el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE/Wi-Fi</a>."
+      ]
+    },
+    {
+      "id": "cuando-combinar-ambos-sistemas",
+      "heading": "La combinación ideal en pisos para recibir paquetes sin estar en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para quienes reciben paquetes con frecuencia y quieren control total desde el trabajo, la combinación más práctica en un piso es instalar un módulo Wi-Fi en el telefonillo interior para abrir el portal al repartidor cuando llame desde la calle, y una mirilla digital Wi-Fi con tarjeta microSD en la puerta del piso para comprobar en vídeo que el paquete ha quedado depositado en el felpudo o hablar con el mensajero en el rellano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un timbre Reolink o Tapo a los cables del telefonillo comunitario del piso?",
+      "answer": "No. Los telefonillos de comunidad funcionan con señales de audio, datos y apertura a voltajes y protocolos propios del edificio. Conectar un videotimbre Wi-Fi residencial a esos cables puede averiar el telefonillo de todo el bloque."
+    },
+    {
+      "question": "¿Ring Intercom graba vídeo de quién llama al portal?",
+      "answer": "No. Ring Intercom solo gestiona el audio bidireccional, las notificaciones de llamada y el botón de apertura de la puerta del portal; no tiene acceso a ninguna cámara ni graba imágenes."
+    },
+    {
+      "question": "¿Cuánto dura la batería de una mirilla digital Wi-Fi en un piso?",
+      "answer": "Con baterías internas de 4.600 a 5.200 mAh y una actividad normal de rellano (10–20 detecciones al día), suelen ofrecer entre 2 y 3 meses de autonomía antes de recargarlas por USB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": 308,
+  "slug": "comprobar-salud-smart-disco-duro-nvr-bad-sectors",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cómo Revisar el Estado S.M.A.R.T. y Sectores Reasignados en tu NVR",
+  "metaDescription": "Parámetros críticos (05, C5, C6 y temperatura) que avisan semanas antes de que el disco de vigilancia falle definitivamente.",
+  "primaryKeyword": "comprobar estado smart sectores defectuosos disco nvr",
+  "secondaryKeywords": [
+    "comprobar estado smart sectores defectuosos disco nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Atributos S.M.A.R.T. 05 / C5 / C6",
+    "storageSpec": "Prevención de pérdida de vídeo",
+    "connectivitySpec": "Menú Mantenimiento NVR / DVR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1043,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los discos duros rara vez mueren de un día para otro sin avisar; el sistema S.M.A.R.T. del NVR suele alertar semanas antes. Entra en el menú Mantenimiento o Almacenamiento de tu grabador y vigila cuatro valores clave en crudo (Raw Value): ID 05 (Sectores reasignados), ID C5 (Sectores pendientes), ID C6 (Sectores incorregibles) e ID C2 (Temperatura). Si cualquiera de los tres primeros supera 0 y sigue subiendo cada semana, sustituye el disco de inmediato.",
+  "sections": [
+    {
+      "id": "donde-mirar-el-estado-smart-en-tu-grabador",
+      "heading": "Dónde encontrar el informe S.M.A.R.T. en grabadores Hikvision, Dahua y Reolink",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas sacar el disco duro del grabador ni conectarlo a un ordenador para comprobar su salud mecánica. Todos los NVR y DVR modernos consultan los registros internos S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology) del disco SATA de forma continua.",
+        "Para verlos, entra en la interfaz web o conecta un ratón al monitor del grabador: en Hikvision y marcas OEM ve a Mantenimiento > Información HDD > S.M.A.R.T.; en Dahua ve a Almacenamiento > Gestión de HDD > Detectar / S.M.A.R.T.; y en Reolink revisa Almacenamiento > Información del disco. Conviene hacer esta revisión de dos minutos cada tres o seis meses, o nada más sufrir un apagón eléctrico brusco si no tienes SAI."
+      ],
+      "bullets": [
+        "<strong>No te fíes solo de «Estado: Normal»:</strong> Muchos grabadores siguen marcando OK aunque el disco ya tenga decenas de sectores reasignados.",
+        "<strong>Fíjate en el «Valor Bruto» (Raw Value):</strong> Es el contador real de errores acumulados, mucho más útil que el valor normalizado.",
+        "<strong>Comprueba la tendencia:</strong> Un par de sectores reasignados estables durante dos años no es urgente, pero si sube cada semana el fallo es inminente."
+      ]
+    },
+    {
+      "id": "los-4-parametros-criticos-smart",
+      "heading": "Los 4 atributos S.M.A.R.T. críticos que predicen un fallo inminente",
+      "level": 2,
+      "paragraphs": [
+        "Un informe S.M.A.R.T. completo muestra más de veinte códigos hexadecimales técnicos que pueden abrumar. En videovigilancia 24/7, céntrate únicamente en los cuatro parámetros que reflejan desgaste físico de los platos magnéticos, estrés térmico o cortes eléctricos."
+      ],
+      "table": {
+        "caption": "Guía de interpretación de atributos S.M.A.R.T. en discos de NVR/DVR",
+        "headers": [
+          "ID S.M.A.R.T.",
+          "Nombre del atributo",
+          "Valor sano",
+          "Qué indica si sube (>0)"
+        ],
+        "rows": [
+          [
+            "05 (0x05)",
+            "Reallocated Sectors Count",
+            "0",
+            "Sectores dañados movidos a zona de repuesto (cambiar si crece)"
+          ],
+          [
+            "C5 (0xC5)",
+            "Current Pending Sector Count",
+            "0",
+            "Sectores inestables esperando lectura/escritura (alerta roja)"
+          ],
+          [
+            "C6 (0xC6)",
+            "Offline Uncorrectable",
+            "0",
+            "Sectores irrecuperables en disco; pérdida de vídeo segura"
+          ],
+          [
+            "C2 (0xC2)",
+            "Temperature Celsius",
+            "35 – 48 °C",
+            ">55 °C indica mala ventilación y acorta vida útil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-sectores-y-errores-de-cable",
+      "heading": "Cuidado con el ID C7 (UltraDMA CRC Error): no siempre es culpa del disco",
+      "level": 2,
+      "paragraphs": [
+        "Otro código que a veces aparece distinto de cero es el ID C7 (UltraDMA CRC Error Count). Si ves este número alto pero los códigos 05, C5 y C6 están a cero, no tires el disco duro todavía: el atributo C7 indica errores de comunicación eléctrica entre la placa del grabador y el disco duro.",
+        "En un NVR o DVR doméstico, esto casi siempre se soluciona abriendo la tapa y sustituyendo el cable SATA de datos por uno nuevo bien encajado (las vibraciones o el calor pueden aflojar los conectores baratos)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Activa en los ajustes de «Excepciones / Alertas» de tu NVR el aviso por correo electrónico o notificación push ante «Error de disco duro» o «Disco lleno/anormal». Así te enterarás el mismo día si el disco se detiene en lugar de descubrirlo semanas después de un robo."
+      }
+    },
+    {
+      "id": "por-que-fallan-antes-los-discos-incorrectos",
+      "heading": "Por qué aparecen sectores defectuosos antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un disco de vigilancia empieza a mostrar sectores pendientes (C5) tras solo un año de uso, suele deberse a una de estas tres causas: temperatura sostenida por encima de 52 °C en muebles cerrados, microcortes eléctricos repetidos durante la escritura sin respaldo SAI, o haber instalado un disco de PC convencional o SMR en lugar de un disco CMR específico para videovigilancia.",
+        "Si necesitas reemplazar el disco averiado, asegúrate de elegir un modelo CMR certificado para 24/7 en nuestra guía de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>, revisa nuestra comparativa <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a> y entiende por qué evitar discos de escritorio en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR</a>."
+      ]
+    },
+    {
+      "id": "aprovechar-el-cambio-para-ampliar",
+      "heading": "Cómo calcular si te conviene ampliar capacidad al sustituir el disco",
+      "level": 2,
+      "paragraphs": [
+        "Si tu informe S.M.A.R.T. confirma que toca jubilar un disco viejo de 1 TB o 2 TB, es el momento perfecto para recalcular cuántos días reales de historial necesitas antes de comprar el recambio. Consulta <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a> o usa nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> para dar el salto a 4 TB u 8 TB.",
+        "Recuerda también exportar antes a un pendrive USB cualquier grabación reciente que quieras conservar (por ejemplo, de las últimas dos semanas) antes de apagar el grabador y extraer el disco dañado, ya que al inicializar la nueva unidad partirás de cero. Una vez instalado el disco nuevo, realiza un formateo completo desde el propio menú del NVR, verifica que la sobrescritura automática esté activada y anota la temperatura inicial tras 24 horas de rodaje continuo para tener una referencia limpia.",
+        "Por último, si tu NVR sufrió varios cortes eléctricos en los meses previos a la aparición de sectores defectuosos, considera proteger la toma de corriente del grabador con un pequeño SAI doméstico: estabilizar la alimentación evita que las cabezas magnéticas golpeen el plato o dejen bloques corruptos durante un apagón repentino."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reparar los sectores defectuosos de un disco NVR pasando un programa de PC?",
+      "answer": "No de forma fiable para videovigilancia. Aunque un formateo a bajo nivel puede ocultar temporalmente sectores pendientes (C5), una vez que un disco mecánico empieza a degradar su superficie magnética bajo escritura 24/7, el problema volverá a agravarse en semanas."
+    },
+    {
+      "question": "¿Qué es SkyHawk Health Management o WDDA en algunos NVR?",
+      "answer": "Son sistemas de diagnóstico avanzado integrados por Seagate y Western Digital en grabadores compatibles (como Hikvision o Synology) que leen cientos de parámetros internos adicionales al S.M.A.R.T. estándar para predecir fallos con mayor antelación."
+    },
+    {
+      "question": "¿Cuántas horas de encendido (ID 09 Power-On Hours) suele durar un disco 24/7?",
+      "answer": "Un año continuo son 8.760 horas. Un disco CMR de videovigilancia bien refrigerado suele funcionar sin problemas entre 35.000 y 55.000 horas (4 a 6 años continuos)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

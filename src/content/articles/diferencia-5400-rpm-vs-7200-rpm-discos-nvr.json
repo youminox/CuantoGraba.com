@@ -1,0 +1,137 @@
+{
+  "id": 296,
+  "slug": "diferencia-5400-rpm-vs-7200-rpm-discos-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "5400 RPM vs 7200 RPM en Discos NVR: Calor, Ruido y Velocidad",
+  "metaDescription": "Por qué 5400 RPM suele ser mejor opción en grabadores domésticos de hasta 8 cámaras y cuándo sí conviene dar el salto a 7200 RPM.",
+  "primaryKeyword": "5400 rpm vs 7200 rpm discos videovigilancia nvr",
+  "secondaryKeywords": [
+    "5400 rpm vs 7200 rpm discos videovigilancia nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "5400 RPM vs 7200 RPM",
+    "storageSpec": "Temperatura, dB y Ancho de banda",
+    "connectivitySpec": "NVR domésticos vs Racks"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabadores domésticos y de pequeñas empresas de hasta 8 o 16 cámaras, un disco CMR de 5400 RPM es mejor opción que uno de 7200 RPM: ofrece más de 110 MB/s sostenidos (sobrado para 8 cámaras 4K que apenas piden 5 MB/s), genera menos calor dentro del NVR y hace mucho menos ruido. Solo compensa 7200 RPM en NVR de 16+ cámaras o exportación masiva.",
+  "sections": [
+    {
+      "id": "cuanta-velocidad-pide-un-nvr",
+      "heading": "El mito de la velocidad: cuántos MB/s necesita realmente un NVR",
+      "level": 2,
+      "paragraphs": [
+        "Quien viene de montar ordenadores suele pensar que un disco duro de 7200 RPM es siempre superior a uno de 5400 RPM. En un PC donde abres programas y cargas juegos pesados, las revoluciones extra ayudan; en un grabador de videovigilancia, el escenario de trabajo es completamente distinto.",
+        "Haz las cuentas reales: ocho cámaras 4K UHD en H.265 a 4 Mbps cada una suman un flujo total de 32 Mbps, lo que equivale a apenas 4 MB/s de escritura continua en el disco duro. Incluso un disco de vigilancia de 5400 RPM (como un WD Purple o Seagate SkyHawk de 2 TB o 4 TB) mantiene velocidades sostenidas de entre 110 y 150 MB/s, es decir, está trabajando a menos del 4% de su capacidad máxima."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-5400-vs-7200",
+      "heading": "Comparativa directa: 5400 RPM frente a 7200 RPM en uso 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Al no necesitar velocidad bruta adicional, las diferencias prácticas que sí notarás en casa o en la oficina están en la temperatura dentro de la caja cerrada del NVR, el zumbido mecánico y el consumo eléctrico."
+      ],
+      "table": {
+        "caption": "Comportamiento real de discos 5400 RPM vs 7200 RPM en grabadores CCTV",
+        "headers": [
+          "Parámetro",
+          "5400 RPM (ej. WD Purple 4TB)",
+          "7200 RPM (ej. Purple Pro / SkyHawk 8TB+)"
+        ],
+        "rows": [
+          [
+            "Velocidad escritura secuencial",
+            "110 – 150 MB/s",
+            "180 – 250 MB/s"
+          ],
+          [
+            "Temperatura en NVR sin ventilador",
+            "35 °C – 43 °C (fresco)",
+            "45 °C – 55 °C (caliente)"
+          ],
+          [
+            "Nivel sonoro (acústica)",
+            "Muy silencioso (20–23 dBA)",
+            "Audible en reposo y búsqueda (28–32 dBA)"
+          ],
+          [
+            "Consumo eléctrico 24/7",
+            "3.5 W – 4.8 W",
+            "6.5 W – 9.0 W"
+          ],
+          [
+            "Ideal para",
+            "1 a 16 cámaras en hogar/pyme",
+            "+16 cámaras 4K, IA o multibahía rack"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calor-y-ruido-en-nvr-domesticos",
+      "heading": "Por qué el calor y el ruido importan más en grabadores pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Muchos NVR y DVR de 4 u 8 canales domésticos vienen en carcasas compactas de plástico o chapa sin ventilador de extracción, o con un ventilador diminuto. Si metes dentro un disco de 7200 RPM que disipa casi el doble de vatios en calor, la temperatura interna del disco superará fácilmente los 50 °C en verano, reduciendo su esperanza de vida mecánica.",
+        "Además, en pisos donde el grabador está en un armario del pasillo o debajo del televisor del salón, los clics del cabezal y el giro constante a 7200 RPM resultan mucho más molestos que el suave murmullo de un modelo a 5400 RPM. Recuerda que mucho más importante que las RPM es que el disco sea <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">CMR y nunca SMR</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Ten cuidado con las etiquetas '5400 RPM class' en discos de 8 TB o 10 TB de algunas marcas: varios modelos de gran capacidad giran en realidad a 7200 RPM aunque el marketing los agrupe en gamas silenciosas. Revisa siempre la hoja de especificaciones PDF del fabricante."
+      }
+    },
+    {
+      "id": "cuando-si-necesitas-7200-rpm",
+      "heading": "Cuándo sí compensa elegir un disco duro de 7200 RPM",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres casos en los que dar el salto a 7200 RPM tiene todo el sentido técnico. Primero, cuando instalas capacidades de 8 TB, 10 TB, 12 TB o 16 TB (donde prácticamente todos los modelos modernos de WD Purple Pro o Seagate SkyHawk giran a 7200 RPM para mover tal densidad de datos). Segundo, cuando tu NVR gestiona 16 o más cámaras 4K con análisis de inteligencia artificial o búsqueda múltiple simultánea. Tercero, cuando trabajas en un entorno con RAID 5 o RAID 6 en un NAS/NVR multibahía y quieres reconstrucciones rápidas si falla un disco.",
+        "Puedes comparar las dos gamas líderes del mercado en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>, ver nuestra selección en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a> y calcular tus días en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco de 1 TB a 8 TB</a> o en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "fuente-alimentacion-nvr-y-pico-arranque",
+      "heading": "Consumo eléctrico en el arranque y compatibilidad con la fuente del NVR",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle olvidado en grabadores antiguos de 1 bahía que traen un adaptador externo de 12V 2A (24W) es el pico de corriente al encender el motor del disco. Un disco de 7200 RPM de alta capacidad puede pedir hasta 1.8A – 2.0A en el segundo del arranque, dejando justo al adaptador si además alimenta algo más; los discos de 5400 RPM arrancan de forma mucho más suave, evitando reinicios en bucle tras cortes eléctricos o microcortes en la vivienda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un disco de 5400 RPM pierde fotogramas si conecto 8 cámaras 4K?",
+      "answer": "No. Ocho cámaras 4K en H.265 consumen alrededor de 4 a 6 MB/s en total, mientras que un disco CMR de videovigilancia a 5400 RPM supera los 110 MB/s de escritura continua. Tienes margen de sobra."
+    },
+    {
+      "question": "¿Se nota la diferencia de ruido entre 5400 RPM y 7200 RPM en un salón?",
+      "answer": "Sí. En silencio nocturno, un disco de 7200 RPM genera un zumbido grave y chasquidos de lectura/escritura claramente perceptibles en la carcasa del NVR, mientras uno de 5400 RPM pasa mucho más desapercibido."
+    },
+    {
+      "question": "¿Dura más años un disco de 5400 RPM que uno de 7200 RPM?",
+      "answer": "A igualdad de calidad de fabricación, girar un 25% más despacio genera menos calor y menor estrés mecánico en los rodamientos, lo que suele favorecer la longevidad en grabadores domésticos con ventilación pasiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

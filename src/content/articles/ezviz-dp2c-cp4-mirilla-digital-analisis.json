@@ -1,0 +1,247 @@
+{
+  "id": 153,
+  "slug": "ezviz-dp2c-cp4-mirilla-digital-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "timbres-video-mirillas",
+  "title": "EZVIZ DP2C y CP4: Análisis Mirilla Digital Wi-Fi 4.3\"",
+  "metaDescription": "Probamos las mirillas electrónicas EZVIZ DP2C y CP4 para pisos: pantalla interior a color, detección PIR humana, autonomía de 4.600 mAh y grabación microSD.",
+  "primaryKeyword": "ezviz dp2c cp4 mirilla digital analisis",
+  "secondaryKeywords": [
+    "ezviz dp2c cp4 mirilla digital analisis amazon",
+    "ezviz dp2c cp4 mirilla digital analisis espana",
+    "ezviz dp2c opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ DP2C",
+    "EZVIZ CP4",
+    "EZVIZ HP4"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p Full HD · Gran angular 155°–166°",
+    "storageSpec": "microSD hasta 512 GB (en pantalla interior)",
+    "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1751,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las EZVIZ DP2C y CP4 son las mirillas digitales Wi-Fi más prácticas para pisos en comunidades de vecinos donde no puedes poner un timbre exterior en la pared. Sustituyen la mirilla óptica tradicional sin taladros extra, integran pantalla interior a color de 4,3 pulgadas y guardan los vídeos dentro de casa en tarjeta microSD de hasta 512 GB. La CP4 mejora con pantalla táctil y cuerpo más fino.",
+  "comparisonTable": {
+    "caption": "Comparativa de mirillas digitales EZVIZ: DP2C vs CP4 vs HP4",
+    "headers": [
+      "Modelo",
+      "Resolución / Pantalla",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ DP2C",
+        "1080p 155° · Pantalla 4,3\" botones",
+        "microSD hasta 512 GB (en pantalla)",
+        "Sí (alerta y vídeo gratis)",
+        "Pisos con mejor relación calidad-precio"
+      ],
+      [
+        "EZVIZ CP4",
+        "1080p 166° · Pantalla 4,3\" táctil",
+        "microSD hasta 512 GB (en pantalla)",
+        "Sí (detección humana gratis)",
+        "Quienes buscan control táctil y mayor ángulo"
+      ],
+      [
+        "EZVIZ HP4",
+        "1080p 155° · Pantalla 4,3\" (sin PIR)",
+        "microSD hasta 512 GB",
+        "Sí (grabación manual/timbre)",
+        "Presupuesto mínimo si no quieres detección PIR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ DP2C",
+      "badge": "🏆 Mejor Mirilla Calidad-Precio",
+      "bestFor": "Pisos y apartamentos que buscan detección humana automática, Wi-Fi y pantalla interior sin gastar de más",
+      "resolutionSpec": "1080p Full HD · Lente 155° diagonal",
+      "storageSpec": "microSD hasta 512 GB (ranura en unidad interior)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh recargable",
+      "priceRange": "115–140 € / $",
+      "keySpecs": [
+        "Sustituye mirillas estándar de 16,5 a 50 mm de diámetro en puertas de 35 a 105 mm",
+        "Sensor PIR integrado con detección de presencia humana ante la puerta",
+        "Pantalla LCD interior de 4,3 pulgadas con botón físico grande (ideal para mayores)",
+        "Ranura microSD en la pantalla interior: si arrancan el ojo exterior, el vídeo queda dentro"
+      ],
+      "pros": [
+        "Instalación en 10 minutos sin taladrar la puerta (reutiliza el agujero de la mirilla)",
+        "Almacenamiento seguro dentro de la vivienda en microSD de hasta 512 GB",
+        "Autonomía real de 60 a 90 días por carga según el tráfico del rellano"
+      ],
+      "cons": [
+        "Solo compatible con Wi-Fi de 2.4 GHz",
+        "Sin pantalla táctil (se maneja con el botón inferior o desde la app del móvil)"
+      ],
+      "analysis": "La EZVIZ DP2C es la solución perfecta para propietarios e inquilinos de pisos que quieren saber quién llama al rellano desde el móvil sin entrar en conflictos estéticos con la comunidad de vecinos. Al aprovechar el orificio de la mirilla óptica tradicional, no hace falta taladrar madera ni puertas acorazadas. Un punto técnico brillante frente a muchos timbres exteriores es que la tarjeta microSD (hasta 512 GB) se inserta en el lateral de la pantalla interior de 4,3 pulgadas: incluso si alguien vandalizara el botón exterior en el rellano, las grabaciones permanecen a salvo dentro de casa. Su sensor PIR detecta a quien se detiene frente a la puerta y envía aviso al smartphone, mientras que el botón físico de la pantalla permite a personas mayores o niños encender la vista al instante sin usar el teléfono.",
+      "queryES": "EZVIZ DP2C mirilla digital wifi amazon",
+      "queryUS": "EZVIZ DP2C smart peephole camera"
+    },
+    {
+      "name": "EZVIZ CP4",
+      "badge": "✨ Mejor Pantalla Táctil y 166°",
+      "bestFor": "Quienes prefieren interfaz táctil directa en la puerta y un ángulo ultraancho de 166°",
+      "resolutionSpec": "1080p Full HD · Lente ultraancha 166°",
+      "storageSpec": "microSD hasta 512 GB (en pantalla interior)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh USB-C",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Pantalla táctil a color de 4,3 pulgadas para navegar menús y vídeos en la puerta",
+        "Lente mejorada de 166° para ver paquetes en el felpudo y esquinas del rellano",
+        "Puerto de carga USB-C moderno (frente al Micro-USB de versiones antiguas)",
+        "Cambiador de voz integrado para privacidad al responder desde la app"
+      ],
+      "pros": [
+        "El ángulo de 166° cubre mejor el suelo junto a la puerta que los 155° de la DP2C",
+        "Pantalla táctil mucho más cómoda para revisar clips sin sacar el móvil",
+        "Incluye cambiador de voz para mayor seguridad si contestas estando solo en casa"
+      ],
+      "cons": [
+        "Cuesta entre 20 y 30 € más que la EZVIZ DP2C",
+        "En rellanos muy estrechos los 166° generan algo de curvatura ojo de pez en los bordes"
+      ],
+      "analysis": "La EZVIZ CP4 refina la fórmula de la DP2C en tres apartados muy prácticos: amplía el campo de visión hasta unos generosos 166 grados (permitiendo ver si un repartidor ha dejado un paquete pegado al felpudo), convierte la pantalla de 4,3 pulgadas en táctil para revisar grabaciones directamente desde la puerta y actualiza el puerto de carga a USB-C. Mantiene la batería de 4.600 mAh, la detección PIR humana y la ranura microSD de hasta 512 GB dentro del hogar. Si la diferencia de precio en oferta respecto a la DP2C es pequeña, la CP4 ofrece una experiencia más moderna.",
+      "queryES": "EZVIZ CP4 mirilla digital wifi amazon",
+      "queryUS": "EZVIZ CP4 smart peephole doorbell"
+    },
+    {
+      "name": "EZVIZ HP4",
+      "badge": "💶 Opción Básica Sin PIR",
+      "bestFor": "Rellanos con muchísimo tránsito de vecinos donde no quieres alertas continuas por movimiento",
+      "resolutionSpec": "1080p Full HD · Lente 155°",
+      "storageSpec": "microSD hasta 512 GB (en pantalla)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh",
+      "priceRange": "85–105 € / $",
+      "keySpecs": [
+        "Misma pantalla interior de 4,3\" y batería de 4.600 mAh",
+        "Solo graba y avisa cuando alguien pulsa el botón del timbre (sin sensor PIR)",
+        "Autonomía extendida de hasta 150 días al no despertar por cada vecino que pasa",
+        "Compatible con microSD hasta 512 GB"
+      ],
+      "pros": [
+        "Batería dura muchísimo más si vives frente a un ascensor con paso constante",
+        "Precio notablemente inferior a la DP2C y CP4",
+        "Evita problemas de privacidad por grabación de vecinos pasando por el pasillo"
+      ],
+      "cons": [
+        "No graba si alguien merodea frente a la puerta sin tocar el timbre",
+        "No tiene audio bidireccional en vivo desde el móvil en algunas versiones"
+      ],
+      "analysis": "La EZVIZ HP4 es la variante simplificada pensada para un caso muy concreto: rellanos comunitarios junto al ascensor o las escaleras donde pasan decenas de vecinos al día. Como prescinde del sensor de movimiento PIR, la mirilla solo se activa cuando alguien pulsa físicamente el botón del timbre exterior o cuando tú enciendes la pantalla desde dentro. Eso estira la autonomía de la batería de 4.600 mAh hasta cerca de cinco meses y evita tener el móvil lleno de notificaciones de tus vecinos saliendo a trabajar.",
+      "queryES": "EZVIZ HP4 mirilla digital amazon",
+      "queryUS": "EZVIZ HP4 smart peephole"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-puerta-y-montaje-sin-taladros",
+      "heading": "Compatibilidad con puertas blindadas y montaje en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mayores dudas antes de comprar la EZVIZ DP2C o CP4 es si encajará en una puerta blindada o acorazada gruesa. Ambas están diseñadas para un rango amplísimo de espesores de puerta (entre 35 mm y 105 mm) y diámetros de orificio estándar (de 16,5 mm a 50 mm). En la caja vienen varios juegos de tornillos de distintas longitudes para adaptarse a puertas de madera maciza o metálicas.",
+        "El proceso no requiere cableado eléctrico: desenroscas tu vieja mirilla óptica, pasas el cable plano de datos del botón exterior por el agujero, atornillas la placa metálica interior y encajas la pantalla de 4,3 pulgadas. Si prefieres ver otras alternativas de videoporteros para viviendas unifamiliares, consulta nuestra comparativa de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> o el análisis del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE y Wi-Fi</a>."
+      ],
+      "bullets": [
+        "<strong>¿Qué pasa si la mirilla antigua era muy estrecha (12–14 mm)?</strong> En puertas de madera es fácil ampliar 2 mm con una broca; en puertas acorazadas con chapa de acero conviene medir el agujero con un calibre antes de comprar.",
+        "<strong>Cableado plano protegido:</strong> El cable flex que une la cámara exterior con la pantalla queda oculto dentro del tubo metálico roscado."
+      ]
+    },
+    {
+      "id": "autonomia-real-bateria-4600-mah",
+      "heading": "Autonomía real de la batería de 4.600 mAh y cómo recargarla",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la EZVIZ DP2C como la CP4 montan una batería interna recargable de 4.600 mAh dentro de la unidad de pantalla interior. En un piso tranquilo con unas 5 a 10 detecciones diarias, la carga aguanta entre 60 y 90 días reales. En rellanos muy concurridos junto al ascensor, si dejas la sensibilidad PIR al máximo, puede bajar a unos 25–35 días.",
+        "Recargarla es muy cómodo porque la pantalla se desliza hacia arriba desde su soporte magnético/ranurado en un segundo: la llevas al cargador del móvil mediante cable USB y la vuelves a colgar en su sitio cuando esté al 100%."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu puerta da a un pasillo comunitario con mucho paso, configura la sensibilidad del sensor PIR en nivel 'Bajo' o 'Medio' (distancia de 1,5–2 metros) y activa la detección solo de silueta humana para triplicar la duración de la batería."
+      }
+    },
+    {
+      "id": "almacenamiento-microsd-seguro-y-normativa",
+      "heading": "Almacenamiento en microSD hasta 512 GB y normativa en comunidades",
+      "level": 2,
+      "paragraphs": [
+        "Al grabar únicamente clips de eventos cuando alguien se acerca o pulsa el timbre, el consumo de espacio en la microSD es mínimo: una tarjeta de 64 GB o 128 GB High Endurance almacena varios meses de visitas sin pagar cuotas en EZVIZ CloudPlay. Puedes calcular con precisión los días según tu flujo de visitas en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>.",
+        "Un aspecto fundamental en pisos es el marco legal: al estar en un rellano compartido, debes configurar los avisos para que solo graben a quien se detiene justo frente a tu puerta y evitar captar el interior de la vivienda del vecino de enfrente al abrirse su puerta. Revisa todos los requisitos legales en <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa sobre mirilla digital y timbre con cámara en comunidad de vecinos</a>."
+      ],
+      "table": {
+        "caption": "Retención estimada en EZVIZ DP2C / CP4 (clips 1080p de 15 segundos)",
+        "headers": [
+          "Capacidad microSD",
+          "10 eventos / día",
+          "30 eventos / día",
+          "Tarjeta recomendada"
+        ],
+        "rows": [
+          [
+            "32 GB",
+            "~18 meses",
+            "~6 meses",
+            "SanDisk High Endurance 32 GB"
+          ],
+          [
+            "64 GB",
+            "~3 años",
+            "~1 año",
+            "Samsung PRO Endurance 64 GB"
+          ],
+          [
+            "128 GB",
+            "Más de 5 años",
+            "~2 años",
+            "SanDisk Max Endurance 128 GB"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre EZVIZ DP2C, CP4 o un timbre exterior convencional",
+    "paragraphs": [
+      "Si vives en un edificio de pisos y quieres evitar discusiones con la junta de vecinos por atornillar dispositivos en la fachada del rellano o tirar cables por el marco (como explicamos en <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo con los cables del timbre antiguo</a>), una mirilla digital EZVIZ es la vía más limpia y discreta. Estéticamente parece una mirilla moderna con timbre integrado y no altera la puerta.",
+      "Entre los dos modelos principales, elige la EZVIZ DP2C si buscas el mejor precio y te basta con el botón físico interior para ver quién llama; y da el salto a la EZVIZ CP4 si valoras tener pantalla táctil, puerto USB-C y esos 11 grados extra de apertura (166°) para ver el suelo junto a la puerta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la EZVIZ DP2C o CP4 para una puerta acorazada gruesa?",
+      "answer": "Sí, ambas admiten grosores de puerta de hasta 105 mm (10,5 cm), cubriendo prácticamente cualquier puerta blindada o acorazada doméstica. Solo debes asegurarte de que el diámetro del agujero de la mirilla actual mida entre 16,5 mm y 50 mm."
+    },
+    {
+      "question": "¿Se ve bien de noche en un rellano comunitario completamente a oscuras?",
+      "answer": "Sí. Tanto la DP2C como la CP4 incorporan visión nocturna infrarroja automática (alcance hasta 5 metros) que se activa al oscurecer el rellano para distinguir con claridad el rostro de quien llama."
+    },
+    {
+      "question": "¿Puedo usar la EZVIZ DP2C sin tarjeta microSD ni suscripción?",
+      "answer": "Puedes ver la imagen en directo y responder cuando llamen al timbre sin tarjeta ni suscripción, pero para guardar grabaciones de los visitantes y revisar qué pasó mientras no estabas necesitas insertar una tarjeta microSD en la pantalla interior."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

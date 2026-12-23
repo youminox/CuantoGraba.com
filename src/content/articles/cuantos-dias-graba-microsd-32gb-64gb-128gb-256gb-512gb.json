@@ -1,0 +1,173 @@
+{
+  "id": 57,
+  "slug": "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cuántos Días Graba una MicroSD (32, 64, 128, 256 y 512 GB) en Cámaras",
+  "metaDescription": "Tabla maestra por resolución (1080p, 2K, 3K, 4K) y códec H.264/H.265 en grabación continua 24/7 frente a grabación por detección de movimiento.",
+  "primaryKeyword": "cuantos dias graba microsd 64gb 128gb 256gb camara",
+  "secondaryKeywords": [
+    "cuantos dias graba microsd 64gb 128gb 256gb camara guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p · 2K · 3K · 4K UHD",
+    "storageSpec": "32 GB a 512 GB · H.264 / H.265",
+    "connectivitySpec": "24/7 Continuo vs Eventos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1067,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En grabación continua 24/7, una microSD de 64 GB graba unos 4 a 5 días en 1080p (H.264) o 3 días en 2K (H.265); una de 128 GB duplica esa cifra hasta 9 a 12 días, y una de 256 GB alcanza entre 18 y 25 días. Si configuras la cámara solo por detección de movimiento (2 a 3 horas activas al día), la autonomía se multiplica por ocho.",
+  "sections": [
+    {
+      "id": "tabla-maestra-dias-microsd",
+      "heading": "Tabla maestra: días de grabación continua 24/7 por capacidad y resolución",
+      "level": 2,
+      "paragraphs": [
+        "La duración exacta de una tarjeta microSD no depende de la marca de la cámara ni de los megapíxeles escritos en la caja, sino de tres parámetros técnicos: el bitrate real (medido en Mbps), el códec de compresión (H.264 o H.265) y si la grabación es continua las 24 horas o solo por eventos. Además, recuerda que el sistema operativo de la cámara aprovecha aproximadamente el 93% de la capacidad nominal anunciada por el fabricante.",
+        "La tabla inferior recoge promedios reales en cámaras domésticas Wi-Fi y PoE configuradas a 15–25 fotogramas por segundo. Si quieres simular un bitrate personalizado o sumar varias cámaras, usa nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>."
+      ],
+      "table": {
+        "caption": "Días reales de grabación continua 24/7 según capacidad útil y resolución",
+        "headers": [
+          "Resolución y Códec",
+          "Bitrate medio",
+          "32 GB",
+          "64 GB",
+          "128 GB",
+          "256 GB",
+          "512 GB"
+        ],
+        "rows": [
+          [
+            "1080p (H.264 · 15 fps)",
+            "1.1 Mbps",
+            "2.5 días",
+            "5 días",
+            "10 días",
+            "20 días",
+            "41 días"
+          ],
+          [
+            "1080p (H.265 · 20 fps)",
+            "0.8 Mbps",
+            "3.5 días",
+            "7 días",
+            "14 días",
+            "28 días",
+            "56 días"
+          ],
+          [
+            "2K 3-4MP (H.264 · 20 fps)",
+            "2.6 Mbps",
+            "1 día",
+            "2.1 días",
+            "4.2 días",
+            "8.5 días",
+            "17 días"
+          ],
+          [
+            "2K 3-4MP (H.265 · 20 fps)",
+            "1.6 Mbps",
+            "1.7 días",
+            "3.4 días",
+            "6.8 días",
+            "13.8 días",
+            "27.5 días"
+          ],
+          [
+            "3K 5MP (H.265 · 20 fps)",
+            "2.2 Mbps",
+            "1.2 días",
+            "2.5 días",
+            "5 días",
+            "10 días",
+            "20 días"
+          ],
+          [
+            "4K 8MP (H.265 · 25 fps)",
+            "3.8 Mbps",
+            "17 horas",
+            "1.4 días",
+            "2.8 días",
+            "5.8 días",
+            "11.5 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-calcular-almacenamiento",
+      "heading": "Cómo calcular el espacio exacto según el bitrate de tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "Si conoces el bitrate que emite tu cámara, puedes obtener los gigabytes diarios con una multiplicación sencilla. Cada megabit por segundo (Mbps) equivale a 0.125 megabytes por segundo, lo que supone unos 450 MB por hora o 10.8 GB al día en grabación continua. Conviene tener en cuenta que la mayoría de cámaras usan bitrate variable (VBR): de noche o cuando la escena está quieta el consumo baja, mientras que en escenas con lluvia, viento en árboles o mucha gente pasando el archivo pesa más.",
+        "Al elegir tarjeta física para soportar este ritmo de escritura sin corromperse, consulta nuestra selección de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> o, si usas modelos populares de TP-Link, revisa las <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD recomendadas para cámaras TP-Link Tapo</a>."
+      ],
+      "bullets": [
+        "<strong>Fórmula rápida:</strong> Bitrate (Mbps) × 10.8 = GB consumidos cada 24 horas.",
+        "<strong>Ejemplo 2K H.265 a 1.6 Mbps:</strong> 1.6 × 10.8 = 17.28 GB al día (una tarjeta de 128 GB con ~119 GB útiles dura casi 7 días)."
+      ]
+    },
+    {
+      "id": "grabacion-continua-vs-movimiento",
+      "heading": "Grabación continua 24/7 frente a grabación por detección de movimiento",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia práctica entre grabar 24/7 y grabar solo eventos es enorme. En una vivienda habitual donde hay actividad unas 2 o 3 horas acumuladas al día, la grabación por movimiento multiplica la duración de la tarjeta entre 8 y 10 veces. Una modesta microSD de 64 GB en una cámara 2K pasaría de durar apenas 3 días continuos a conservar casi un mes entero de clips.",
+        "Sin embargo, la grabación por detección tiene un punto débil: si el algoritmo tarda un segundo en despertar o no detecta a alguien lejos en la penumbra, podrías perder el inicio del incidente. Por eso en entradas principales o comercios se recomienda grabar 24/7 en tarjetas de 128 GB o 256 GB, mientras que en habitaciones secundarias o segundas residencias basta con grabar eventos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara graba en bucle continuo y de repente deja de guardar clips nuevos o muestra la tarjeta llena, no compres otra sin comprobar antes el sistema de archivos: revisa por qué la cámara da error de tarjeta SD y cómo solucionarlo."
+      }
+    },
+    {
+      "id": "formato-y-errores-capacidad",
+      "heading": "Límites de formato FAT32 vs exFAT y qué capacidad comprar hoy",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una tarjeta de 256 GB o 512 GB, verifica en la ficha técnica de tu cámara cuál es el máximo soportado. Muchas cámaras económicas antiguas solo admiten hasta 128 GB porque están limitadas a particiones FAT32, mientras que los modelos modernos aceptan exFAT hasta 512 GB. Si insertas una tarjeta grande y el equipo no la reconoce, sigue nuestra guía sobre <a href=\"/como-formatear-microsd-128gb-256gb-fat32-exfat/\">cómo formatear tarjetas microSD de 128 GB y 256 GB en FAT32 o exFAT</a>.",
+        "También es frecuente encontrar fallos de lectura tras varios meses de sobrescritura en tarjetas no diseñadas para vídeo continuo. Si tu equipo ya está fallando, consulta <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>."
+      ],
+      "bullets": [
+        "<strong>32 GB:</strong> Solo recomendable para grabación por eventos en cámaras 1080p.",
+        "<strong>64 GB:</strong> El mínimo práctico para 1080p continuo (5 días) o 2K por eventos.",
+        "<strong>128 GB:</strong> El punto dulce calidad-precio en 2026 para casi cualquier cámara 1080p o 2K.",
+        "<strong>256 GB y 512 GB:</strong> Imprescindibles si grabas 24/7 en 3K o 4K y quieres conservar más de una semana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa cuando se llena la tarjeta microSD de la cámara?",
+      "answer": "Todas las cámaras de vigilancia actuales funcionan con grabación en bucle (loop recording). Cuando la tarjeta llega al 100% de su capacidad, el sistema borra automáticamente los archivos más antiguos para seguir grabando los nuevos sin que tengas que intervenir."
+    },
+    {
+      "question": "¿Cuántos días dura una tarjeta de 128 GB en una cámara 2K?",
+      "answer": "En grabación continua 24/7 con códec H.265, una tarjeta de 128 GB suele durar entre 6 y 8 días completos. Si usas códec H.264 bajará a unos 4 días, y si grabas solo por detección de movimiento puede superar los 45 o 60 días."
+    },
+    {
+      "question": "¿Puedo usar una microSD normal de móvil en mi cámara de seguridad?",
+      "answer": "Funcionará las primeras semanas, pero no es recomendable para grabación 24/7. Las tarjetas estándar están diseñadas para lecturas esporádicas y se desgastan rápido con escritura continua; las High Endurance soportan miles de horas de vídeo sin perder sectores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "por-que-camara-dice-error-tarjeta-sd-solucion",
+    "como-formatear-microsd-128gb-256gb-fat32-exfat"
+  ]
+}

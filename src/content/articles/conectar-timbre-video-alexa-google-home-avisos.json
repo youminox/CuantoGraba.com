@@ -1,0 +1,154 @@
+{
+  "id": 148,
+  "slug": "conectar-timbre-video-alexa-google-home-avisos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Hacer que Alexa o Google Nest Muestren el Vídeo al Pulsar el Timbre",
+  "metaDescription": "Configuración de anuncios automáticos en altavoces Echo, pantalla en vivo automática en Echo Show y rutinas de encendido de luz de entrada.",
+  "primaryKeyword": "conectar timbre video alexa echo show google nest",
+  "secondaryKeywords": [
+    "conectar timbre video alexa echo show google nest guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Echo Show (Alexa) y Google Nest Hub",
+    "storageSpec": "No afecta a la grabación local/cloud",
+    "connectivitySpec": "Skill / Integración Wi-Fi + Rutinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un Amazon Echo Show o un Google Nest Hub muestren automáticamente el vídeo cuando alguien pulsa el timbre, debes vincular la Skill oficial del fabricante en la app Alexa (o el servicio en Google Home) y activar la opción 'Anuncios de timbre' en los ajustes del dispositivo. En Echo Show el vídeo suele abrirse en directo al instante; en Google Nest Hub requiere timbres compatibles con notificaciones de visitante.",
+  "sections": [
+    {
+      "id": "requisitos-previos-compatibilidad",
+      "heading": "Qué necesitas para que la pantalla muestre el vídeo automáticamente",
+      "level": 2,
+      "paragraphs": [
+        "No todos los videotimbres que funcionan por voz con Alexa o Google Assistant son capaces de abrir la imagen de forma automática sin que digas nada. Muchos modelos económicos solo permiten pedir manualmente «Alexa, muestra la puerta», pero no disparan el evento de pulsación (Doorbell Press Event) necesario para despertar la pantalla del salón.",
+        "Para disfrutar de apertura automática en pantalla y avisos sonoros en toda la casa, el fabricante del timbre debe implementar la API de timbre inteligente (Smart Home Doorbell API). Marcas como Ring, Blink, Reolink, TP-Link Tapo, Eufy y Google Nest lo soportan en sus modelos actuales. Si todavía estás eligiendo equipo, puedes consultar nuestra comparativa de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> o el análisis del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE/Wi-Fi</a>."
+      ],
+      "bullets": [
+        "<strong>Amazon Alexa:</strong> Echo Show 5, 8, 10 o 15 para vídeo automático; cualquier Echo Dot/Pop para avisos por voz.",
+        "<strong>Google Home:</strong> Google Nest Hub (1.ª/2.ª gen) o Nest Hub Max para pantalla; Nest Mini para avisos.",
+        "<strong>Red Wi-Fi estable:</strong> tanto el timbre como la pantalla inteligente deben tener buena señal para evitar retrasos de 5–8 segundos."
+      ]
+    },
+    {
+      "id": "configurar-alexa-y-echo-show",
+      "heading": "Paso a paso en Alexa y Echo Show: anuncios y vídeo en directo",
+      "level": 2,
+      "paragraphs": [
+        "El ecosistema de Amazon es el que ofrece una apertura automática más rápida y consistente entre marcas de terceros (Ring, Tapo, Reolink, Eufy, EZVIZ). El proceso consta de dos pasos dentro de la app oficial de Alexa en tu móvil:",
+        "Primero, ve a Más > Skills y juegos, busca la Skill exacta de tu timbre (por ejemplo, Reolink, Tapo, EufySecurity o Ring) e inicia sesión con tu cuenta para vincular los dispositivos. Segundo, entra en Dispositivos > Cámaras, selecciona tu timbre, pulsa el icono de engranaje arriba a la derecha y activa 'Anuncios de pulsación del timbre' (Doorbell Press Announcements). Justo debajo podrás marcar qué altavoces Echo sonarán y en qué Echo Show se abrirá el vídeo en directo automáticamente."
+      ],
+      "callout": {
+        "label": "Truco de latencia en Echo Show",
+        "text": "Si tu Echo Show tarda más de 4 segundos en mostrar la imagen al pulsar el timbre, verifica que el timbre no esté conectado a un repetidor Wi-Fi lento y desactiva la vista en 'Ultra HD' si la Skill permite elegir flujo secundario."
+      }
+    },
+    {
+      "id": "configurar-google-nest-hub",
+      "heading": "Configuración en Google Home y Google Nest Hub",
+      "level": 2,
+      "paragraphs": [
+        "En el ecosistema de Google, la integración nativa más fluida corresponde a los timbres Google Nest Doorbell, que muestran la imagen en pantalla completa en el Nest Hub apenas un segundo después de pulsar el botón y ofrecen respuestas rápidas pregrabadas en pantalla.",
+        "Con marcas de terceros (como Tapo, Reolink o Eufy), vincula el servicio en Google Home > Dispositivos > Añadir > Funciona con Google Home. Después, entra en los ajustes del timbre o del Nest Hub y activa 'Notificaciones de visitante' (Visitor Announcements). Ten en cuenta que, en algunos timbres de terceros, Google Nest Hub reproduce el aviso por voz pero exige tocar un botón en pantalla o decir «Ok Google, muestra la entrada» si el fabricante no soporta streaming automático en Nest."
+      ],
+      "table": {
+        "caption": "Comportamiento real de las marcas principales en Echo Show y Nest Hub",
+        "headers": [
+          "Marca de Timbre",
+          "Aviso sonoro en Echo/Nest",
+          "Vídeo automático en Echo Show",
+          "Vídeo automático en Nest Hub"
+        ],
+        "rows": [
+          [
+            "Ring / Blink",
+            "Sí (Alexa nativo)",
+            "Sí (1–2 seg)",
+            "No compatible de forma nativa"
+          ],
+          [
+            "Google Nest Doorbell",
+            "Sí (Google nativo)",
+            "Solo bajo petición manual",
+            "Sí (1–2 seg)"
+          ],
+          [
+            "Reolink Video Doorbell",
+            "Sí (ambos)",
+            "Sí (mediante Skill Reolink)",
+            "Sí en modelos actuales / o petición"
+          ],
+          [
+            "TP-Link Tapo D230S1 / D210",
+            "Sí (ambos)",
+            "Sí (mediante Skill Tapo)",
+            "Aviso de voz + comando manual"
+          ],
+          [
+            "Eufy Video Doorbell",
+            "Sí (ambos)",
+            "Sí (mediante Skill Eufy)",
+            "Aviso de voz + vista bajo demanda"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rutinas-encender-luz-y-chime",
+      "heading": "Rutinas útiles: encender la luz del porche al detectar o pulsar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que Alexa reconoce el evento de pulsación o de detección de persona del timbre, puedes crear una rutina automática muy práctica para mejorar la calidad de grabación nocturna. Ve a la pestaña Más > Rutinas en Alexa, pulsa '+' y elige en 'Cuándo': Hogar digital > Tu timbre > Cuando se pulse el timbre (o Cuando detecte una persona).",
+        "En la acción, selecciona tu bombilla o interruptor inteligente del recibidor o del porche exterior para que se encienda durante 3 minutos entre la puesta y la salida del sol. Al iluminar la entrada en el momento exacto en que alguien se acerca, la cámara del timbre pasará de infrarrojos en blanco y negro a color nítido, mejorando la identificación sin gastar electricidad toda la noche. Si estás pensando en cablear tu timbre en casa, revisa también <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con los cables del timbre antiguo</a> y la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa en comunidades de vecinos</a>."
+      ],
+      "bullets": [
+        "<strong>Horario inteligente:</strong> limita la rutina de luz al tramo 'De atardecer a amanecer' para no encenderla de día.",
+        "<strong>Aviso silencioso nocturno:</strong> crea una rutina 'No molestar' de 23:00 a 08:00 para que solo vibre el móvil y no suenen los altavoces Echo de los dormitorios."
+      ]
+    },
+    {
+      "id": "impacto-en-grabacion-local-y-bateria",
+      "heading": "Cómo afecta la pantalla inteligente a la batería y al almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Mostrar el vídeo en un Echo Show o Nest Hub no altera el funcionamiento de la tarjeta microSD ni del grabador local del timbre: las grabaciones se siguen guardando en la memoria del timbre o en su base interior sin coste adicional. Sin embargo, en timbres a batería (como modelos Tapo, Eufy o Ring sin cableado), cada vez que un altavoz abre la retransmisión en directo consume energía de la batería.",
+        "Para evitar descargas rápidas en modelos sin cable, configura la rutina para que el vídeo en pantalla se cierre automáticamente tras 30 o 60 segundos, o mantén el timbre alimentado por el transformador de 8–24V AC del timbre antiguo. Si quieres calcular cuánto espacio ocupan los clips diarios de tu timbre en tarjeta microSD, puedes comprobarlo en la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un altavoz Echo Show con pantalla o sirve un Echo Dot normal?",
+      "answer": "Un Echo Dot normal (sin pantalla) funciona perfectamente para anunciar en voz alta «Alguien está en la puerta» o reproducir un sonido de timbre en las habitaciones donde no llega el timbre físico. Para ver el vídeo automáticamente sí necesitas un modelo con pantalla como Echo Show 5, 8, 10 o 15."
+    },
+    {
+      "question": "¿Por qué Alexa anuncia el timbre pero no abre la imagen en mi Echo Show?",
+      "answer": "Comprueba dos ajustes: primero, que en la app Alexa dentro del dispositivo timbre esté activada la casilla 'Anuncios de timbre'; segundo, que el Echo Show esté seleccionado dentro de la lista de dispositivos de anuncio y que no tenga activado el modo 'No molestar'."
+    },
+    {
+      "question": "¿Puedo hablar con el repartidor directamente desde el Echo Show?",
+      "answer": "Sí. Cuando aparece la imagen del timbre en la pantalla del Echo Show, verás un icono de micrófono o el mensaje para activar el audio bidireccional y hablar directamente con quien está en la puerta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

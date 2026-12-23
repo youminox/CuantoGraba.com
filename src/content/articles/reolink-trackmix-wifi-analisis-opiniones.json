@@ -1,0 +1,256 @@
+{
+  "id": 147,
+  "slug": "reolink-trackmix-wifi-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Reolink TrackMix WiFi: Análisis 4K Doble Lente y Zoom 6x",
+  "metaDescription": "Analizamos la Reolink TrackMix WiFi: doble vista simultánea gran angular + teleobjetivo con auto-tracking 4K, almacenamiento en microSD/NVR y consumo GB/día.",
+  "primaryKeyword": "reolink trackmix wifi analisis opiniones",
+  "secondaryKeywords": [
+    "reolink trackmix wifi analisis opiniones amazon",
+    "reolink trackmix wifi analisis opiniones espana",
+    "reolink trackmix wifi opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink TrackMix WiFi",
+    "EZVIZ H9c Dual 3K",
+    "Reolink E1 Outdoor Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K 8MP Gran Angular + 1080p Teleobjetivo",
+    "storageSpec": "microSD hasta 256 GB + NVR/FTP · H.265",
+    "connectivitySpec": "Wi-Fi Dual 2.4/5 GHz + Puerto RJ45 · IP66"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1813,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Reolink TrackMix WiFi es una de las cámaras PTZ de exterior más completas para vigilar parcelas grandes, entradas de vehículos y jardines sin cuotas mensuales. Combina una lente gran angular 4K (8 MP) y un teleobjetivo con zoom híbrido 6x que siguen automáticamente a personas o vehículos en dos pantallas simultáneas, grabando ambos flujos en microSD de hasta 256 GB, NAS o NVR Reolink.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Reolink TrackMix WiFi frente a rivales exteriores motorizados",
+    "headers": [
+      "Modelo",
+      "Óptica / Resolución",
+      "Zoom",
+      "Conectividad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink TrackMix WiFi",
+        "Doble lente (4K + 1080p)",
+        "6x híbrido",
+        "Wi-Fi 2.4/5 GHz + RJ45",
+        "Parcelas y entradas largas con seguimiento dual"
+      ],
+      [
+        "EZVIZ H9c Dual 3K",
+        "Doble lente (3K fija + 3K PTZ)",
+        "Digital 8x",
+        "Wi-Fi 2.4 GHz + RJ45",
+        "Vigilancia fija de esquina + seguimiento PTZ independiente"
+      ],
+      [
+        "Reolink E1 Outdoor Pro",
+        "Lente única 4K 8MP",
+        "3x óptico",
+        "Wi-Fi 6 + RJ45",
+        "Terrazas o porches compactos con zoom óptico puro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink TrackMix WiFi",
+      "badge": "🏆 Mejor Seguimiento Dual 4K",
+      "bestFor": "Chalets, naves, entradas de garaje y jardines amplios donde necesitas plano general y primer plano a la vez",
+      "resolutionSpec": "Gran angular 4K (8 MP) + Teleobjetivo 2 MP · H.265/H.264",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / FTP / NAS",
+      "connectivitySpec": "Wi-Fi Dual 2.4/5 GHz + RJ45 · Alimentación 12V DC",
+      "priceRange": "159–199 € / $",
+      "keySpecs": [
+        "Doble sensor sincronizado: vista panorámica y plano detalle simultáneos",
+        "Zoom híbrido 6x con auto-tracking de personas, vehículos y mascotas",
+        "Giro horizontal 355° e inclinación vertical 90°",
+        "Visión nocturna dual: infrarrojos hasta 30 m y focos LED a color"
+      ],
+      "pros": [
+        "Permite ver el contexto completo en 4K mientras la segunda lente hace zoom sobre el intruso",
+        "Wi-Fi de doble banda (2,4 y 5 GHz) más puerto Ethernet RJ45 por si prefieres cable de datos",
+        "Sin suscripciones: detección inteligente gratis y compatible con NVR Reolink o FTP"
+      ],
+      "cons": [
+        "Grabar dos pistas de vídeo simultáneas consume más espacio en microSD (tope 256 GB)",
+        "Cuerpo voluminoso y requiere toma de corriente de 12V cercana (no es batería)"
+      ],
+      "analysis": "La Reolink TrackMix WiFi resuelve el punto débil clásico de las cámaras motorizadas con zoom: cuando una cámara PTZ convencional hace zoom para leer una matrícula o ver una cara, pierdes por completo la visión del resto del jardín. Al integrar dos lentes en el mismo cabezal móvil, la TrackMix graba y muestra en pantalla dividida tanto la vista gran angular 4K (104° horizontales) como el recorte ampliado del teleobjetivo con zoom híbrido 6x. Su motor de seguimiento inteligente detecta personas, vehículos y animales de forma local sin pagar nube, girando 355° con suavidad. En términos de almacenamiento, debes tener en cuenta que guarda dos flujos de vídeo paralelos: en grabación continua 24/7 (unos 6–8 Mbps combinados) una microSD de 256 GB retendrá entre 3 y 4 días completos, mientras que grabando por detección inteligente de eventos suele superar los 25 a 40 días. Si buscas historial largo 24/7, su compatibilidad nativa con grabadores NVR Reolink o servidores FTP la convierte en una opción sobresaliente.",
+      "queryES": "Reolink TrackMix WiFi 4K",
+      "queryUS": "Reolink TrackMix WiFi 4K"
+    },
+    {
+      "name": "EZVIZ H9c Dual 3K",
+      "badge": "💡 Alternativa Doble Lente Independiente",
+      "bestFor": "Esquinas de fachadas donde quieres una lente fija vigilando siempre la puerta y otra rotando",
+      "resolutionSpec": "Doble lente 3K (5 MP + 5 MP) · H.265",
+      "storageSpec": "microSD hasta 512 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45",
+      "priceRange": "119–149 € / $",
+      "keySpecs": [
+        "Lente superior fija gran angular y cúpula inferior motorizada 360°",
+        "Vinculación inteligente: si la lente fija detecta algo, la inferior gira a seguirlo",
+        "Admite tarjetas microSD de hasta 512 GB",
+        "Focos duales integrados y sirena disuasoria"
+      ],
+      "pros": [
+        "Admite tarjetas microSD de hasta 512 GB (el doble que la TrackMix)",
+        "Cobertura simultánea de dos direcciones distintas (ej. puerta y jardín)",
+        "Precio más contenido que la Reolink"
+      ],
+      "cons": [
+        "No tiene zoom híbrido 6x de largo alcance como la TrackMix",
+        "Solo trabaja en Wi-Fi 2,4 GHz (sin banda de 5 GHz)"
+      ],
+      "analysis": "La EZVIZ H9c Dual 3K propone un enfoque distinto de doble lente frente a la TrackMix. En lugar de montar dos objetivos mirando al mismo sitio para hacer zoom, coloca una lente superior fija que vigila permanentemente un área amplia y una lente inferior motorizada que puede apuntar hacia otra dirección o acudir a seguir a quien entre en escena. Su gran ventaja en almacenamiento es el soporte oficial para tarjetas microSD de hasta 512 GB, lo que compensa el consumo de grabar dos canales 3K en H.265. Es mejor elección si necesitas vigilar dos ángulos opuestos desde un único punto de pared; en cambio, si priorizas alcanzar detalles a 15–25 metros de distancia, el teleobjetivo 6x de la Reolink TrackMix es claramente superior.",
+      "queryES": "EZVIZ H9c Dual 3K",
+      "queryUS": "EZVIZ H9c Dual 3K"
+    },
+    {
+      "name": "Reolink E1 Outdoor Pro",
+      "badge": "📏 Alternativa Compacta Wi-Fi 6",
+      "bestFor": "Porches, garajes o terrazas medianas donde buscas tamaño discreto y zoom óptico 3x",
+      "resolutionSpec": "4K UHD (8 MP) · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / FTP",
+      "connectivitySpec": "Wi-Fi 6 Dual Band + Puerto RJ45",
+      "priceRange": "109–139 € / $",
+      "keySpecs": [
+        "Sensor único 4K con zoom óptico real 3x",
+        "Conectividad Wi-Fi 6 (802.11ax) de baja latencia",
+        "Seguimiento automático 355° horizontal / 50° vertical",
+        "Tamaño mucho más compacto y discreto que la TrackMix"
+      ],
+      "pros": [
+        "Estética mucho más discreta para fachadas residenciales pequeñas",
+        "Wi-Fi 6 muy estable para streaming 4K fluido",
+        "Precio notablemente más bajo manteniendo 4K y NVR"
+      ],
+      "cons": [
+        "Solo graba un flujo de vídeo (si hace zoom óptico pierdes el gran angular)",
+        "Protección climática IP64/IP65 más justa frente a lluvia extrema que la TrackMix IP66"
+      ],
+      "analysis": "La Reolink E1 Outdoor Pro es la alternativa lógica dentro de la misma marca cuando la TrackMix resulta demasiado grande o cara para una terraza o patio de tamaño medio. Mantiene el sensor 4K 8MP, la detección inteligente gratuita de personas, vehículos y mascotas, y la compatibilidad total con grabadores NVR Reolink. Su zoom óptico 3x ofrece buena nitidez a media distancia, aunque al tener un único objetivo, cuando sigue a un objetivo con zoom no conserva la vista panorámica simultánea.",
+      "queryES": "Reolink E1 Outdoor Pro 4K",
+      "queryUS": "Reolink E1 Outdoor Pro 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-doble-lente-y-zoom",
+      "heading": "Cómo funciona la doble lente sincronizada y el seguimiento 4K",
+      "level": 2,
+      "paragraphs": [
+        "La Reolink TrackMix WiFi monta dos cámaras independientes dentro de un mismo cabezal motorizado: una óptica gran angular de 2,8 mm con sensor 4K (8 MP) y una óptica teleobjetivo de 8 mm con sensor 1080p. Cuando detecta una persona o un vehículo, el motor gira para mantener al objetivo centrado mientras el teleobjetivo aplica zoom híbrido hasta 6x para rellenar el segundo cuadro de la pantalla.",
+        "De este modo, en la app de Reolink o en tu ordenador ves al mismo tiempo el plano general de tu entrada y el recorte ampliado del sujeto en movimiento. Incluso puedes configurar si quieres que el seguimiento dé prioridad al plano general o si prefieres que siga activamente por toda la zona de detección."
+      ],
+      "bullets": [
+        "<strong>Lente gran angular:</strong> 3840x2160 (4K) con 104° de ángulo horizontal.",
+        "<strong>Teleobjetivo:</strong> 1920x1080 con 38° de ángulo y zoom híbrido hasta 6x.",
+        "<strong>Velocidad de giro:</strong> rápida y silenciosa, con regreso automático a la posición de reposo (Guard Point)."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-consumo-gb-dia",
+      "heading": "Almacenamiento en microSD, FTP o NVR: consumo real en GB al día",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto técnico que muchos análisis pasan por alto es que la TrackMix genera dos flujos de grabación independientes (canal gran angular + canal teleobjetivo). Aunque utiliza compresión H.265 en el flujo 4K para optimizar el tamaño, grabar ambos canales de forma continua 24/7 consume entre 60 GB y 95 GB diarios según el bitrate configurado.",
+        "Por eso, si decides usar únicamente tarjeta microSD (hasta 256 GB), la configuración más inteligente es activar la grabación por detección de personas, vehículos y animales: así conservarás semanas de clips relevantes sin saturar la tarjeta. Si necesitas grabación continua 24/7 durante varios semanas, conviene enlazarla por Wi-Fi o cable a un NVR Reolink o a un servidor NAS/FTP local. Puedes calcular exactamente tus necesidades en la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a>."
+      ],
+      "table": {
+        "caption": "Consumo y retención estimada de la Reolink TrackMix WiFi (doble flujo)",
+        "headers": [
+          "Modo de grabación",
+          "Consumo diario aprox.",
+          "microSD 128 GB",
+          "microSD 256 GB"
+        ],
+        "rows": [
+          [
+            "Continuo 24/7 (flujo dual)",
+            "65 – 90 GB/día",
+            "1,4 – 1,8 días",
+            "2,8 – 3,6 días"
+          ],
+          [
+            "Solo eventos IA (30 clips/día)",
+            "4 – 7 GB/día",
+            "18 – 28 días",
+            "35 – 60 días"
+          ],
+          [
+            "NVR Reolink con disco 4 TB (24/7)",
+            "65 – 90 GB/día",
+            "N/A",
+            "42 – 58 días en NVR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vision-nocturna-y-resistencia-ip66",
+      "heading": "Visión nocturna infrarroja vs focos LED y resistencia IP66",
+      "level": 2,
+      "paragraphs": [
+        "Por la noche, la TrackMix WiFi ofrece dos modos de trabajo: visión infrarroja en blanco y negro mediante LEDs de 850 nm con alcance de hasta 30 metros, o visión en color activando sus dos focos LED integrados cuando detecta movimiento. El foco tiene un efecto disuasorio evidente en entradas oscuras y mejora la reproducción de colores de ropa o coches.",
+        "Su carcasa cuenta con certificación IP66, preparada para soportar lluvia intensa, polvo y temperaturas de -10 °C a +55 °C. Para elegir bien el modo nocturno según tu fachada o entender las diferencias entre sellados climáticos, te recomendamos consultar nuestras guías de <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a> y <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66 e IP67</a>."
+      ],
+      "callout": {
+        "label": "Consejo de instalación Wi-Fi",
+        "text": "Aunque funciona por Wi-Fi 2,4/5 GHz, la cámara incluye un puerto RJ45 en el latiguillo. Si la instalas en el límite de cobertura de tu router, pasa un cable de red o usa la versión TrackMix PoE si vas a cablear igualmente."
+      }
+    },
+    {
+      "id": "cuando-elegir-trackmix-en-exterior",
+      "heading": "Cuándo merece la pena frente a otras cámaras Wi-Fi de exterior",
+      "level": 2,
+      "paragraphs": [
+        "La Reolink TrackMix WiFi brilla en espacios abiertos de 10 a 35 metros de profundidad: accesos a fincas, jardines amplios, patios traseros o fachadas de naves industriales. En un balcón pequeño de 3 metros, su doble lente y su gran tamaño quedan desaprovechados frente a modelos más compactos de nuestra selección de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi para exterior</a> o <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras exteriores con foco LED y sirena</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Reolink TrackMix WiFi, EZVIZ H9c y E1 Outdoor Pro",
+    "paragraphs": [
+      "Decídete por la Reolink TrackMix WiFi si vigilas una parcela o entrada larga y quieres ver al mismo tiempo el plano general en 4K y el acercamiento con zoom 6x sobre quien entra, además de aprovechar Wi-Fi de 5 GHz y compatibilidad directa con grabadores NVR y FTP sin cuotas. Recuerda que exige un punto de corriente cercano de 12V y una tarjeta microSD rápida V30 de hasta 256 GB si grabas en local.",
+      "Elige la EZVIZ H9c Dual 3K si prefieres que la lente superior quede fija mirando siempre un punto crítico (como la puerta del garaje) mientras la lente inferior gira de forma independiente, o si necesitas tarjetas microSD de 512 GB. Opta por la Reolink E1 Outdoor Pro si buscas una cámara más discreta y económica para un patio mediano manteniendo el sensor 4K y el ecosistema sin suscripciones de Reolink."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Reolink TrackMix WiFi tiene suscripción mensual obligatoria?",
+      "answer": "No. Todas sus funciones principales —incluyendo la detección inteligente de personas, vehículos y mascotas, el seguimiento automático con doble lente y la grabación en tarjeta microSD, NVR o servidor FTP— son 100 % gratuitas sin cuotas."
+    },
+    {
+      "question": "¿Se puede alimentar por PoE esta versión Wi-Fi?",
+      "answer": "No directamente sin un splitter activo, porque la versión Wi-Fi se alimenta mediante adaptador de corriente de 12V incluido. Si quieres alimentación y datos por un solo cable Ethernet, debes comprar la variante específica Reolink TrackMix PoE."
+    },
+    {
+      "question": "¿Graba los dos vídeos (gran angular y zoom) a la vez en la microSD?",
+      "answer": "Sí, guarda ambos flujos sincronizados para que puedas reproducir tanto la vista amplia 4K como el primer plano en la línea de tiempo de la app Reolink."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

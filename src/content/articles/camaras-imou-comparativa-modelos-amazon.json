@@ -1,0 +1,278 @@
+{
+  "id": 285,
+  "slug": "camaras-imou-comparativa-modelos-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cámaras Imou (Dahua): Catálogo Actual y Qué Modelo Comprar",
+  "metaDescription": "Análisis de toda la gama Imou en Amazon: Ranger 2, Bullet 2C, Cruiser 2 y Cell PT solar, ventajas de la IA IMOU SENSE y compatibilidad ONVIF/NVR.",
+  "primaryKeyword": "camaras imou comparativa modelos amazon",
+  "secondaryKeywords": [
+    "camaras imou comparativa modelos amazon espana",
+    "camaras imou comparativa modelos amazon mexico",
+    "imou ranger 2 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Imou Ranger 2",
+    "Imou Cruiser 2",
+    "Imou Bullet 2C",
+    "Imou Cell PT 4G"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p a 3K (5MP) · IA IMOU SENSE · H.265",
+    "storageSpec": "microSD hasta 256/512 GB + ONVIF/NVR",
+    "connectivitySpec": "Wi-Fi, Ethernet RJ45 y versiones 4G"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Imou (la marca doméstica de Dahua Technology) destaca por ofrecer cámaras con compresión H.265, puerto Ethernet RJ45 en casi toda su gama y compatibilidad ONVIF para grabar en NVR sin cuotas. En exteriores la Imou Cruiser 2 (3K/5MP IP66 con seguimiento automático) es la más completa, la Imou Bullet 2C es la opción fija más económica, la Ranger 2 lidera en interiores y la Cell PT 4G cubre fincas sin internet.",
+  "comparisonTable": {
+    "caption": "Comparativa de los modelos Imou más populares en Amazon",
+    "headers": [
+      "Modelo Imou",
+      "Tipo y Uso",
+      "Resolución",
+      "Almacenamiento",
+      "Conectividad"
+    ],
+    "rows": [
+      [
+        "Imou Cruiser 2 (3K / 5MP)",
+        "Exterior PTZ 360° IP66",
+        "3K (5MP) / 2K (3MP)",
+        "microSD hasta 256 GB + ONVIF",
+        "Wi-Fi 6 + Ethernet RJ45"
+      ],
+      [
+        "Imou Bullet 2C",
+        "Exterior Fija IP67",
+        "1080p / 4MP (2K)",
+        "microSD hasta 256 GB + ONVIF",
+        "Wi-Fi + Ethernet RJ45"
+      ],
+      [
+        "Imou Ranger 2",
+        "Interior Motorizada 360°",
+        "1080p / 2K (4MP)",
+        "microSD hasta 256 GB + ONVIF",
+        "Wi-Fi + Ethernet RJ45"
+      ],
+      [
+        "Imou Cell PT (Wi-Fi / 4G)",
+        "Exterior Batería 15.000 mAh",
+        "2K (3MP)",
+        "microSD hasta 256 GB",
+        "4G LTE o Wi-Fi + Solar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Imou Cruiser 2 (5MP 3K)",
+      "badge": "🏆 Mejor Exterior Motorizada",
+      "bestFor": "Jardines, fachadas y entradas con giro 360° y Wi-Fi 6 o cable Ethernet",
+      "resolutionSpec": "3K 5MP (2880x1620) · Pan 340° / Tilt 90° · IP66",
+      "storageSpec": "microSD hasta 256 GB + NVR vía ONVIF/RTSP (H.265)",
+      "connectivitySpec": "Wi-Fi 6 (2.4 GHz) + Puerto RJ45 Ethernet",
+      "priceRange": "58–75 € / $",
+      "keySpecs": [
+        "Algoritmo IMOU SENSE para detectar personas y vehículos con muy pocas falsas alarmas",
+        "4 modos de visión nocturna (Smart, Color con focos, IR o apagado)",
+        "Sirena de 110 dB integrada con focos disuasorios",
+        "Compatible con grabadores NVR Dahua y ONVIF"
+      ],
+      "pros": [
+        "Incluye puerto Ethernet RJ45 además de Wi-Fi 6 para máxima estabilidad",
+        "Códec H.265 que ahorra hasta un 50 % de espacio en microSD",
+        "Seguimiento automático fluido y sirena potente de 110 dB"
+      ],
+      "cons": [
+        "La ranura microSD de 256 GB queda en la cabeza exterior (colocar a buena altura)",
+        "La fuente de alimentación de 12V no es PoE nativo (requiere splitter si usas PoE)"
+      ],
+      "analysis": "La Imou Cruiser 2 (especialmente en su versión 5MP/3K) hereda la robustez de los sensores de Dahua en un formato doméstico muy asequible. Su mayor ventaja frente a otras cámaras Wi-Fi motorizadas de Amazon es la combinación de Wi-Fi 6, puerto Ethernet RJ45 físico y compatibilidad abierta ONVIF/RTSP. Esto te permite empezar grabando en una tarjeta microSD de 128 GB o 256 GB (unos 12 a 25 días continuos en 3K H.265) y, si en el futuro montas un grabador NVR, integrarla en la red local sin cambiar de cámara. Sus focos LED y sirena de 110 dB disuaden de forma efectiva al detectar personas con la IA IMOU SENSE.",
+      "queryES": "Imou Cruiser 2 5MP amazon",
+      "queryUS": "Imou Cruiser 2 5MP outdoor camera"
+    },
+    {
+      "name": "Imou Bullet 2C (4MP / 1080p)",
+      "badge": "🛡️ Fija Económica IP67",
+      "bestFor": "Fachadas y pasillos exteriores fijos expuestos a lluvia intensa",
+      "resolutionSpec": "4MP (2560x1440) o 1080p · Lente fija 2.8/3.6 mm · IP67",
+      "storageSpec": "microSD hasta 256 GB + ONVIF/NVR (H.265)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz (doble antena) + Puerto RJ45 Ethernet",
+      "priceRange": "35–48 € / $",
+      "keySpecs": [
+        "Certificación IP67 superior frente a lluvia torrencial y polvo",
+        "Sin piezas móviles ni motores que puedan desgastarse en años",
+        "Soporte ONVIF para NVR Dahua, Reolink o Synology",
+        "Micrófono integrado para grabar audio ambiental"
+      ],
+      "pros": [
+        "Sellado IP67 muy resistente para exteriores sin tejavana",
+        "Precio muy bajo manteniendo Ethernet y H.265",
+        "Discreta y sin mantenimientos mecánicos"
+      ],
+      "cons": [
+        "Sin altavoz para audio bidireccional ni foco LED blanco (solo IR blanco y negro)",
+        "Ángulo fijo que requiere orientar bien el soporte al instalar"
+      ],
+      "analysis": "La Imou Bullet 2C es la cámara fija de batalla para cubrir puertas traseras, garajes o perímetros donde no necesitas mover la lente desde el móvil. Al carecer de motores PTZ, su estanqueidad IP67 es superior a la de las cámaras giratorias y resiste perfectamente la intemperie directa. Por menos de 45 euros ofrece H.265, puerto Ethernet y compatibilidad ONVIF.",
+      "queryES": "Imou Bullet 2C 4MP amazon",
+      "queryUS": "Imou Bullet 2C 4MP IP67"
+    },
+    {
+      "name": "Imou Ranger 2 (4MP / 1080p)",
+      "badge": "🏠 Mejor Interior Con Privacidad",
+      "bestFor": "Vigilancia interior económica con modo privacidad físico y puerto Ethernet",
+      "resolutionSpec": "2K 4MP o 1080p · Giro 355° / 80°",
+      "storageSpec": "microSD hasta 256 GB + ONVIF/NVR",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto RJ45 Ethernet en base",
+      "priceRange": "26–36 € / $",
+      "keySpecs": [
+        "Modo privacidad con un toque: gira la lente hacia abajo ocultándola en la carcasa",
+        "Puerto Ethernet oculto en la base además de Wi-Fi",
+        "Detección de sonido anormal (llanto de bebé o rotura de cristal)",
+        "Sirena integrada y seguimiento inteligente"
+      ],
+      "pros": [
+        "De las pocas cámaras interiores económicas con puerto Ethernet RJ45",
+        "Modo privacidad físico muy cómodo cuando estás en casa",
+        "Precio imbatible en Amazon"
+      ],
+      "cons": [
+        "Infrarrojos de 850 nm visibles en rojo tenue a oscuras",
+        "Solo Wi-Fi de 2,4 GHz"
+      ],
+      "analysis": "La Imou Ranger 2 compite directamente contra la Tapo C200/C210 y la Xiaomi C300/C400, ganando en un detalle técnico clave: tiene puerto de red Ethernet en la parte trasera y soporta ONVIF/RTSP. Si quieres una cámara interior que pueda grabar en un NVR Dahua o Synology y ocultar su lente físicamente cuando llegas a casa, es la opción más barata del mercado.",
+      "queryES": "Imou Ranger 2 4MP amazon",
+      "queryUS": "Imou Ranger 2 4MP indoor"
+    },
+    {
+      "name": "Imou Cell PT (4G / Wi-Fi)",
+      "badge": "🔋 Batería Gigante 15.000 mAh",
+      "bestFor": "Fincas, naves o jardines sin enchufes con opción de panel solar",
+      "resolutionSpec": "2K 3MP (2304x1296) · Giro 355° / 90° · IP66",
+      "storageSpec": "microSD hasta 256 GB",
+      "connectivitySpec": "4G LTE (versión 4G) o Wi-Fi + USB-C Solar",
+      "priceRange": "95–135 € / $",
+      "keySpecs": [
+        "Batería masiva de 15.000 mAh (hasta 280 días teóricos en reposo)",
+        "Disponible en kit con panel solar de 3W/5W",
+        "Sirena de 110 dB y foco integrado",
+        "Detección PIR + algoritmo de personas"
+      ],
+      "pros": [
+        "Una de las baterías de mayor capacidad en su rango de precio (15.000 mAh)",
+        "Fácil montaje sin cables",
+        "Buena relación calidad-precio frente a Reolink y EZVIZ en 4G"
+      ],
+      "cons": [
+        "Al ser de batería, no graba 24/7 ni soporta ONVIF",
+        "La versión 4G requiere quitar el PIN de la SIM previamente"
+      ],
+      "analysis": "Con la Cell PT, Imou cubre el segmento sin cables con una batería de 15.000 mAh que supera a la mayoría de rivales de 5.000–10.000 mAh. Tanto en su variante Wi-Fi solar como en la versión 4G LTE con tarjeta SIM, es una solución muy sólida para parcelas o segundas residencias donde buscas autonomía prolongada.",
+      "queryES": "Imou Cell PT 4G amazon",
+      "queryUS": "Imou Cell PT 2K battery camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-imou-frente-tapo-ezviz",
+      "heading": "Por qué elegir Imou (Dahua) frente a Tapo o EZVIZ",
+      "level": 2,
+      "paragraphs": [
+        "Imou pertenece a Dahua Technology, uno de los dos mayores fabricantes mundiales de videovigilancia profesional. Eso se nota en tres detalles técnicos que no siempre ofrecen sus competidores directos: casi todas las cámaras Imou enchufadas incorporan <strong>puerto Ethernet RJ45</strong> además de Wi-Fi, utilizan compresión <strong>H.265</strong> de serie para ahorrar almacenamiento y mantienen compatibilidad <strong>ONVIF/RTSP</strong>.",
+        "Si buscas modelos exteriores con focos y sirena para disuadir intrusos, la Cruiser 2 y su hermana con foco encajan perfectamente en nuestra comparativa de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a> y <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>."
+      ],
+      "bullets": [
+        "<strong>IMOU SENSE:</strong> procesamiento de IA mejorado para filtrar sombras, lluvia y mascotas pequeñas.",
+        "<strong>Compatibilidad NVR:</strong> puedes mezclar cámaras Imou en un grabador NVR Dahua o Synology sin pagar licencias extra."
+      ]
+    },
+    {
+      "id": "almacenamiento-h265-imou-dias",
+      "heading": "Días reales de grabación en cámaras Imou con H.265",
+      "level": 2,
+      "paragraphs": [
+        "Gracias al códec H.265, una Imou Bullet 2C o Ranger 2 en 2K (4MP) consume en torno a 6–9 GB al día en grabación continua 24/7, mientras que la Cruiser 2 en 3K (5MP) ronda los 10–13 GB diarios. Con una microSD High Endurance de 128 GB tendrás entre dos y tres semanas continuas.",
+        "Calcula tu caso específico en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Y si vas a instalar cámaras exteriores en zonas de lluvia o granizo, recuerda revisar las diferencias entre IP66 e IP67 en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "table": {
+        "caption": "Días de grabación continua 24/7 en cámaras Imou (H.265)",
+        "headers": [
+          "Capacidad microSD",
+          "Ranger 2 / Bullet 2C (1080p–4MP)",
+          "Cruiser 2 (3K 5MP)"
+        ],
+        "rows": [
+          [
+            "64 GB (~58 GB útiles)",
+            "~6 – 9 días",
+            "~4,5 – 5,5 días"
+          ],
+          [
+            "128 GB (~117 GB útiles)",
+            "~13 – 19 días",
+            "~9 – 11 días"
+          ],
+          [
+            "256 GB (~235 GB útiles)",
+            "~26 – 38 días",
+            "~18 – 23 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vision-nocturna-modos-imou",
+      "heading": "Modos de visión nocturna en Imou y prevención de falsas alarmas",
+      "level": 2,
+      "paragraphs": [
+        "En la serie Cruiser, Imou ofrece cuatro modos nocturnos configurables desde la app: modo infrarrojo clásico (blanco y negro discreto), modo color permanente con focos encendidos, modo inteligente (infrarrojo en reposo que enciende los focos blancos solo al detectar una persona) y modo apagado si hay farolas cerca.",
+        "El modo inteligente es el más recomendable en viviendas porque ahorra electricidad, no molesta a los vecinos con luz continua y captura a color al intruso cuando entra en la parcela. Tienes más detalles técnicos en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm y Starlight</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a conectar una Imou Cruiser 2 o Bullet 2C a un NVR por red local, utiliza su puerto Ethernet RJ45 siempre que puedas; evitarás microcortes en flujos 3K H.265."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cámara Imou comprar según dónde la vayas a instalar",
+    "paragraphs": [
+      "Si buscas una cámara exterior motorizada todo en uno para un jardín, porche o entrada de garaje, la Imou Cruiser 2 (3K/5MP) es la estrella del catálogo: ofrece excelente nitidez, Wi-Fi 6, puerto Ethernet y foco disuasorio. Si la ubicación recibe lluvia directa constante y no necesitas mover la lente, la Imou Bullet 2C con sellado IP67 y sin motores móviles te dará más años de servicio sin averías mecánicas.",
+      "Para interiores, la Imou Ranger 2 (4MP) ofrece modo privacidad físico, puerto Ethernet y soporte ONVIF por menos de 35 euros; y para parcelas sin luz ni internet, la Imou Cell PT con batería de 15.000 mAh y panel solar cubre meses de vigilancia autónoma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cámaras Imou obligan a pagar Imou Protect para grabar?",
+      "answer": "No. Todas admiten tarjeta microSD (hasta 256 GB en la mayoría de modelos) para grabar localmente sin cuotas mensuales, y los modelos enchufados también pueden grabar en un NVR vía ONVIF/RTSP."
+    },
+    {
+      "question": "¿Se pueden ver las cámaras Imou desde un ordenador PC?",
+      "answer": "Sí. Imou dispone de aplicación de escritorio gratuita para Windows y macOS, además de acceso por RTSP en reproductores como VLC o grabadores NVR."
+    },
+    {
+      "question": "¿Son compatibles las cámaras Imou con grabadores NVR de Dahua?",
+      "answer": "Sí, al pertenecer al mismo grupo fabricante (Dahua Technology), las cámaras Imou enchufadas con puerto Ethernet o Wi-Fi se integran con gran facilidad en NVR Dahua."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

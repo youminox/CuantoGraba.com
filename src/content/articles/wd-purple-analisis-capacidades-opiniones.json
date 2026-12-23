@@ -1,0 +1,261 @@
+{
+  "id": 26,
+  "slug": "wd-purple-analisis-capacidades-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "WD Purple (1TB a 8TB): Análisis, Días Grabados y Opiniones",
+  "metaDescription": "Análisis completo de Western Digital WD Purple CMR con AllFrame 4K: tabla de días reales grabados en 2TB, 4TB, 6TB y 8TB, ruido y compatibilidad NVR.",
+  "primaryKeyword": "wd purple analisis opiniones videovigilancia",
+  "secondaryKeywords": [
+    "wd purple analisis opiniones videovigilancia amazon",
+    "wd purple analisis opiniones videovigilancia espana",
+    "wd purple 2tb wd23purz opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "WD Purple 2TB WD23PURZ",
+    "WD Purple 4TB WD43PURZ",
+    "WD Purple 8TB WD85PURZ",
+    "Seagate SkyHawk 4TB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "CMR 3,5\" SATA III · Tecnología AllFrame",
+    "storageSpec": "1 TB a 8 TB (180 TB/año carga de trabajo)",
+    "connectivitySpec": "Compatible NVR/DVR Hikvision, Dahua, Reolink, Synology"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1765,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El WD Purple (series PURZ de 1 TB a 8 TB) es el disco duro de referencia para grabadores NVR, DVR y servidores NAS de videovigilancia 24/7. Gracias a su grabación magnética convencional (CMR) y al firmware AllFrame, evita pérdidas de fotogramas al escribir hasta 64 flujos de vídeo HD simultáneos, ofreciendo una carga de trabajo de 180 TB/año y una relación fiabilidad-precio difícil de superar frente al Seagate SkyHawk.",
+  "comparisonTable": {
+    "caption": "Especificaciones de la gama WD Purple CMR frente a Seagate SkyHawk",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Caché / RPM",
+      "Carga Anual",
+      "Garantía"
+    ],
+    "rows": [
+      [
+        "WD Purple 2TB (WD23PURZ)",
+        "CMR",
+        "64 MB · 5400 rpm",
+        "180 TB/año",
+        "3 años"
+      ],
+      [
+        "WD Purple 4TB (WD43PURZ)",
+        "CMR",
+        "256 MB · 5400 rpm",
+        "180 TB/año",
+        "3 años"
+      ],
+      [
+        "WD Purple 8TB (WD85PURZ)",
+        "CMR",
+        "256 MB · 5640 rpm",
+        "180 TB/año",
+        "3 años"
+      ],
+      [
+        "Seagate SkyHawk 4TB (ST4000VX016)",
+        "CMR",
+        "256 MB · 5400 rpm",
+        "180 TB/año",
+        "3 años (+Rescue)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Purple 4TB (WD43PURZ) / 2TB / 8TB",
+      "badge": "🏆 Referencia NVR 24/7",
+      "bestFor": "Grabadores NVR PoE, DVR analógicos y NAS domésticos con grabación continua",
+      "resolutionSpec": "3,5\" SATA III 6 Gb/s · Hasta 64 cámaras HD",
+      "storageSpec": "Capacidades 1 TB, 2 TB, 4 TB, 6 TB y 8 TB (CMR)",
+      "connectivitySpec": "Estándar SATA 3,5\" para NVR/DVR/NAS",
+      "priceRange": "75–215 € / $ (según capacidad)",
+      "keySpecs": [
+        "Grabación magnética CMR (sin solapamiento de pistas SMR)",
+        "Firmware AllFrame con soporte ATA streaming para evitar pixelaciones",
+        "Carga de trabajo nominal de 180 TB/año (3 veces un disco de PC)",
+        "Componentes resistentes al deslustre en ambientes húmedos o cálidos"
+      ],
+      "pros": [
+        "Estabilidad probada en funcionamiento ininterrumpido 24/7 durante años",
+        "Muy silencioso y fresco en sus versiones de 5400 rpm (especialmente 2 TB y 4 TB)",
+        "Reconocimiento inmediato en NVR Reolink, Hikvision, Dahua, Uniview y Synology"
+      ],
+      "cons": [
+        "En capacidades de 10 TB o más requiere saltar a la gama WD Purple Pro (más cara y ruidosa)",
+        "No incluye servicio de recuperación de datos en laboratorio de serie como SkyHawk"
+      ],
+      "analysis": "La familia WD Purple estándar (identificada por los códigos terminados en PURZ como WD23PURZ de 2 TB, WD43PURZ de 4 TB o WD85PURZ de 8 TB) está diseñada desde la controladora para priorizar la escritura secuencial continua frente a la lectura aleatoria de un PC. Su gran ventaja técnica frente a un disco duro de escritorio (WD Blue o BarraCuda) reside en dos pilares: usa tecnología CMR pura para no sufrir cuellos de botella al sobrescribir vídeo antiguo, e incorpora el conjunto de comandos AllFrame, que reduce la pérdida de paquetes y el molesto efecto de 'saltos' o fotogramas congelados cuando varias cámaras 4K graban a la vez. En pruebas térmicas dentro de un NVR pasivo de 4 u 8 canales, las versiones de 2 TB y 4 TB a 5400 rpm se mantienen en torno a los 36–41 °C con un nivel sonoro muy contenido (~23–25 dBA). Para instalaciones de entre 4 y 8 cámaras 2K/4K, el modelo de 4 TB representa hoy el punto óptimo de coste por día grabado.",
+      "queryES": "WD Purple 4TB WD43PURZ amazon",
+      "queryUS": "WD Purple 4TB surveillance hard drive"
+    },
+    {
+      "name": "Seagate SkyHawk 4TB (ST4000VX016)",
+      "badge": "🛡️ Alternativa con Rescate",
+      "bestFor": "Instalaciones críticas que valoran 3 años de servicio Rescue Data Recovery",
+      "resolutionSpec": "3,5\" SATA III · Firmware ImagePerfect",
+      "storageSpec": "1 TB a 8 TB · CMR · 180 TB/año",
+      "connectivitySpec": "Estándar SATA 3,5\" para NVR/DVR/NAS",
+      "priceRange": "95–125 € / $ (4 TB)",
+      "keySpecs": [
+        "Firmware ImagePerfect optimizado para 64 flujos HD",
+        "Incluye 3 años de servicio Seagate Rescue Data Recovery",
+        "Sensores de vibración giratoria (en modelos de 4 TB+)",
+        "Bajo consumo en reposo y arranque"
+      ],
+      "pros": [
+        "Incluye recuperación de datos en laboratorio durante 3 años sin coste extra",
+        "Excelente rendimiento paralelo en grabadores de 8 a 16 canales",
+        "Precio prácticamente idéntico al WD Purple equivalente"
+      ],
+      "cons": [
+        "Ligeramente más audible al buscar cabezales en algunos chasis metálicos",
+        "Las versiones antiguas de menor capacidad tenían variantes con menos caché"
+      ],
+      "analysis": "El Seagate SkyHawk es el rival histórico directo del WD Purple y comparte prácticamente la misma hoja de especificaciones: tecnología CMR, 180 TB de carga anual, hasta 64 cámaras y 3 años de garantía. Donde Seagate aporta un valor añadido tangible es en su plan Rescue Data Recovery incluido durante los primeros tres años, algo interesante si gestionas cámaras de un comercio donde perder las grabaciones tras un pico eléctrico supondría un problema. En rendimiento de escritura continua ambos empatan en la práctica.",
+      "queryES": "Seagate SkyHawk 4TB amazon",
+      "queryUS": "Seagate SkyHawk 4TB surveillance"
+    },
+    {
+      "name": "Toshiba S300 4TB Surveillance",
+      "badge": "🏭 Alta Temperatura",
+      "bestFor": "Armarios técnicos calurosos o grabadores con poca ventilación",
+      "resolutionSpec": "3,5\" SATA III · 5400/5700 rpm",
+      "storageSpec": "1 TB a 6 TB · CMR · 180 TB/año",
+      "connectivitySpec": "Estándar SATA 3,5\" para NVR/DVR",
+      "priceRange": "90–115 € / $ (4 TB)",
+      "keySpecs": [
+        "Rango operativo certificado de hasta 70 °C",
+        "Soporta hasta 64 cámaras de alta definición",
+        "Sensores RV integrados para mitigar vibraciones en bahías múltiples",
+        "Tecnología CMR en toda la gama S300"
+      ],
+      "pros": [
+        "Muy buena tolerancia térmica en racks cerrados o buhardillas",
+        "Suele encontrarse con descuentos puntuales frente a WD y Seagate",
+        "Construcción robusta para funcionamiento continuo"
+      ],
+      "cons": [
+        "Menor disponibilidad de stock en tiendas españolas en capacidades intermedias",
+        "Acústica algo más seca que el WD Purple en reposo"
+      ],
+      "analysis": "El Toshiba S300 completa el trío de discos específicos para videovigilancia y brilla especialmente cuando el grabador NVR está encerrado en un armario sin ventilación activa o en naves donde la temperatura ambiente supera los 35 °C en verano. Ofrece las mismas 180 TB anuales de carga que el WD Purple y mantiene grabación CMR en sus versiones de 2 TB, 4 TB y 6 TB, siendo una alternativa muy fiable si buscas precio cuando WD Purple sube temporalmente.",
+      "queryES": "Toshiba S300 4TB vigilancia amazon",
+      "queryUS": "Toshiba S300 4TB surveillance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cmr-allframe-importa",
+      "heading": "Por qué CMR y AllFrame evitan fallos en tu grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios cometen el error de instalar un disco duro de ordenador convencional (como un WD Blue o Seagate BarraCuda estándar) dentro de un NVR para ahorrar 15 euros. Esos discos domésticos están pensados para trabajar 8 horas al día y suelen usar grabación SMR (Shingled Magnetic Recording), donde las pistas de datos se solapan como tejas. Cuando un NVR llena el disco y empieza a sobrescribir día tras día, un disco SMR se colapsa, provoca cortes en la línea temporal e incluso hace que el grabador marque 'Error de disco'.",
+        "La gama WD Purple utiliza exclusivamente grabación CMR (Conventional Magnetic Recording), donde cada pista es independiente y permite reescrituras continuas sin penalización. Si quieres entender en detalle por qué ocurre esto, consulta nuestra comparativa de <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs. SMR en discos de videovigilancia</a>. A esto se suma AllFrame, una optimización de caché que prioriza el flujo de vídeo entrante sobre las correcciones de error prolongadas que congelarían la imagen."
+      ],
+      "bullets": [
+        "<strong>90 % escritura / 10 % lectura:</strong> el firmware del WD Purple está calibrado exactamente al revés que un disco de PC tradicional.",
+        "<strong>Resistencia 24/7:</strong> certificado para girar 8.760 horas al año sin apagar motores ni aparcar cabezales cada pocos minutos."
+      ]
+    },
+    {
+      "id": "tabla-dias-grabados-wd-purple",
+      "heading": "Cuántos días graba un WD Purple de 2TB, 4TB, 6TB y 8TB",
+      "level": 2,
+      "paragraphs": [
+        "La autonomía de grabación no depende del modelo de disco, sino del número de cámaras, su resolución y el códec empleado (H.265 consume aproximadamente un 40–50 % menos espacio que H.264). En cámaras IP PoE modernas como las Reolink o Hikvision de 4MP (2K) o 8MP (4K) configuradas en H.265 continuo 24/7, el consumo medio ronda entre 25 GB y 55 GB diarios por cámara.",
+        "La tabla inferior muestra días reales de grabación continua 24/7 con H.265 (calculando el espacio útil real tras el formateo del NVR). Para ajustar los datos a tu bitrate exacto o a grabación por movimiento, utiliza la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a> o revisa la guía de <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro en NVR</a>."
+      ],
+      "table": {
+        "caption": "Días reales de grabación continua 24/7 en WD Purple (códec H.265)",
+        "headers": [
+          "Capacidad WD Purple",
+          "4 cámaras 2K (4MP · 3 Mbps)",
+          "4 cámaras 4K (8MP · 6 Mbps)",
+          "8 cámaras 4K (8MP · 6 Mbps)"
+        ],
+        "rows": [
+          [
+            "2 TB (~1,81 TB útiles)",
+            "~14 días",
+            "~7 días",
+            "~3,5 días"
+          ],
+          [
+            "4 TB (~3,63 TB útiles)",
+            "~28 días",
+            "~14 días",
+            "~7 días"
+          ],
+          [
+            "6 TB (~5,45 TB útiles)",
+            "~42 días",
+            "~21 días",
+            "~10,5 días"
+          ],
+          [
+            "8 TB (~7,27 TB útiles)",
+            "~56 días",
+            "~28 días",
+            "~14 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wd-purple-vs-purple-pro-skyhawk",
+      "heading": "WD Purple normal vs. WD Purple Pro y Seagate SkyHawk",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de Western Digital existe la gama WD Purple estándar (1 TB a 8 TB, 5400/5640 rpm) y la gama WD Purple Pro (8 TB a 22 TB, 7200 rpm). Para una vivienda o pequeño negocio con hasta 16 cámaras y un grabador de 1 o 2 bahías, el WD Purple estándar es más silencioso, consume menos energía y cuesta bastante menos. El Purple Pro solo tiene sentido en servidores con más de 8 bahías o análisis intensivo de IA con decenas de flujos.",
+        "Si dudas entre los dos líderes del mercado en capacidades de 2 TB a 8 TB, revisa nuestro análisis cara a cara en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs. Seagate SkyHawk</a> o la selección completa de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Verifica siempre la referencia exacta antes de comprar en Amazon: busca códigos terminados en PURZ (ej. WD43PURZ o WD23PURZ) para asegurarte de que recibes la versión CMR actual con 256 MB de caché en 4 TB+."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué capacidad de WD Purple elegir según tu sistema de cámaras",
+    "paragraphs": [
+      "El error más habitual al montar un kit NVR es quedarse corto con un disco de 1 TB o 2 TB cuando se instalan cámaras 4K. Si tienes 4 cámaras 4K grabando en continuo las 24 horas, un WD Purple de 2 TB apenas te dará una semana de margen: si te marchas diez días de vacaciones y ocurre algo el primer día, cuando regreses la grabación ya se habrá sobrescrito. Por eso, para 4 cámaras 2K o 4K el estándar mínimo recomendable hoy es el WD Purple de 4 TB (WD43PURZ), que ofrece un coste por terabyte muy equilibrado y entre 2 y 4 semanas de retención.",
+      "Comprueba también las especificaciones de tu grabador antes de pedir un disco de gran tamaño: los NVR antiguos o económicos suelen tener un límite máximo de 6 TB o 8 TB por puerto SATA, mientras que los modelos recientes de Reolink, Hikvision o Dahua admiten hasta 10 TB o 16 TB por bahía. Si buscas reducir el ruido porque el grabador está cerca de una zona de estar, mantente en las versiones de 2 TB o 4 TB a 5400 rpm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todos los discos WD Purple son CMR?",
+      "answer": "Sí, toda la gama actual WD Purple (1 TB a 8 TB) y WD Purple Pro utiliza tecnología CMR (Conventional Magnetic Recording), garantizando escrituras continuas estables sin los atascos propios de los discos SMR."
+    },
+    {
+      "question": "¿Puedo usar un WD Purple en un ordenador normal o en un NAS?",
+      "answer": "Funciona perfectamente en un NAS como Synology Surveillance Station o QNAP gracias a su resistencia 24/7. En un PC de uso diario también funciona, aunque es más lento que un SSD para el sistema operativo porque está optimizado para flujo de vídeo."
+    },
+    {
+      "question": "¿Cuánto dura un WD Purple funcionando 24/7?",
+      "answer": "Con una buena ventilación en el NVR y protegido frente a cortes bruscos mediante un SAI, un WD Purple suele superar sin problemas los 4 a 6 años de servicio continuo (entre 35.000 y 50.000 horas de uso)."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": 231,
+  "slug": "camaras-poe-antivandalicas-ik10-garajes-comercios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Mejores Cámaras PoE Domo Antivandálicas (IK10) para Garajes",
+  "metaDescription": "Cámaras resistentes a impactos IK10 y agua IP67 ideales para portales, garajes comunitarios, locales comerciales y entradas a baja altura.",
+  "primaryKeyword": "camaras poe antivandalicas ik10 garajes comercios",
+  "secondaryKeywords": [
+    "camaras poe antivandalicas ik10 garajes comercios amazon",
+    "camaras poe antivandalicas ik10 garajes comercios espana",
+    "reolink rlc-840a opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink RLC-840A",
+    "Reolink RLC-843A",
+    "Hikvision HiWatch Domo IK10",
+    "ANNKE Domo PoE 4K"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K 8MP · Cúpula policarbonato IK10",
+    "storageSpec": "microSD hasta 256/512 GB + NVR PoE 24/7",
+    "connectivitySpec": "PoE IEEE 802.3af · Protección IP67 · Sin cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "10 min de lectura",
+  "wordCount": 1960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras PoE domo antivandálicas con certificación IK10 soportan impactos directos de hasta 20 julios (equivalentes a un golpe con barra o martillo de 5 kg) sin fracturar la cúpula ni desviar la lente. Para garajes comunitarios, portales y comercios a baja altura, modelos como la Reolink RLC-840A o la Hikvision HiWatch IK10 ofrecen grabación 4K continua por un solo cable PoE sin suscripciones.",
+  "comparisonTable": {
+    "caption": "Comparativa de cámaras PoE antivandálicas IK10 recomendadas para garajes y comercios",
+    "headers": [
+      "Modelo",
+      "Resolución y Óptica",
+      "Resistencia Física",
+      "Almacenamiento",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink RLC-840A",
+        "4K 8MP · Gran angular 125°",
+        "IK10 + IP67 metálica",
+        "microSD 256 GB + NVR Reolink",
+        "Garajes, portales y techos bajos"
+      ],
+      [
+        "Reolink RLC-843A",
+        "4K 8MP · Zoom óptico 5x",
+        "IK10 + IP67 metálica",
+        "microSD 256 GB + NVR Reolink",
+        "Lectura de matrículas en rampas de garaje"
+      ],
+      [
+        "Hikvision HiWatch Domo IK10",
+        "4K 8MP / 4MP · 2.8 mm",
+        "IK10 + IP67 aluminio",
+        "microSD 512 GB + ONVIF/NVR",
+        "Locales comerciales y flotas mixtas"
+      ],
+      [
+        "ANNKE Domo PoE 4K (C800)",
+        "4K 8MP · Sensor Sony",
+        "IK10 + IP67 + WDR 120dB",
+        "microSD 512 GB + NVR ONVIF",
+        "Entradas con fuerte contraluz solar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink RLC-840A",
+      "badge": "🏆 Mejor Calidad-Precio Garajes",
+      "bestFor": "Techos bajos de garajes, soportales y entradas de edificios donde alguien puede alcanzar la cámara con la mano",
+      "resolutionSpec": "4K UHD (3840x2160) a 25 fps · Gran angular 125° diagonal",
+      "storageSpec": "Ranura microSD interna hasta 256 GB + Grabación 24/7 en NVR / FTP",
+      "connectivitySpec": "PoE (IEEE 802.3af) + Conector estanco RJ45",
+      "priceRange": "100–120 € / $",
+      "keySpecs": [
+        "Cúpula de policarbonato endurecido certificada IK10 frente a golpes directos",
+        "Base de aleación metálica IP67 sellada contra humedad y polvo de garaje",
+        "Detección inteligente local de personas, vehículos y mascotas sin cuotas",
+        "Foco LED cálido de disuasión y visión nocturna infrarroja hasta 30 metros"
+      ],
+      "pros": [
+        "Carcasa compacta sin puntos de palanca donde agarrar o arrancar la cámara",
+        "Gran angular de 125° muy útil en techos bajos de 2,2 metros",
+        "Configuración inmediata en grabadores Reolink y compatible RTSP/ONVIF"
+      ],
+      "cons": [
+        "Como todo domo con burbuja, exige limpieza periódica de polvo en garajes",
+        "El ajuste del ángulo de la lente requiere abrir la cúpula con llave Torx"
+      ],
+      "analysis": "La Reolink RLC-840A sustituye a los formatos bala tradicionales en cualquier instalación situada por debajo de los tres metros de altura. Al presentar una semiesfera lisa fijada con tornillos de seguridad Torx directamente al techo o pared, resulta imposible agarrarla para girarla o arrancarla de un tirón. Su sensor 4K de 8 megapíxeles cubre un ángulo amplio de 125° capaz de abarcar varias plazas de aparcamiento o todo el ancho de un portal comunitario sin dejar esquinas muertas. En almacenamiento local, la ranura microSD queda protegida dentro de la propia carcasa blindada —nadie puede robar la tarjeta sin desmontar el domo con herramienta— y soporta hasta 256 GB para varios días de bucle continuo en H.265, además de integrarse por cable PoE en un NVR para retenciones de semanas.",
+      "queryES": "Reolink RLC-840A IK10 amazon",
+      "queryUS": "Reolink RLC-840A IK10 PoE dome camera"
+    },
+    {
+      "name": "Reolink RLC-843A",
+      "badge": "🎯 Mejor para Rampas y Matrículas",
+      "bestFor": "Rampas de acceso de vehículos o pasillos largos donde necesitas acercar el encuadre sin mover la cámara",
+      "resolutionSpec": "4K 8MP · Zoom óptico motorizado 5x (2.7–13.5 mm)",
+      "storageSpec": "microSD interna hasta 256 GB + NVR Reolink / FTP / NAS",
+      "connectivitySpec": "PoE (IEEE 802.3af) · H.265",
+      "priceRange": "135–160 € / $",
+      "keySpecs": [
+        "Zoom óptico real 5x ajustable desde la app móvil tras la instalación",
+        "Certificación antivandálica IK10 y estanqueidad IP67",
+        "Audio bidireccional integrado (micrófono y altavoz tras rejilla blindada)",
+        "Foco de 700 lúmenes y visión IR de largo alcance"
+      ],
+      "pros": [
+        "Ajustas el encuadre exacto a la barrera o matrícula sin subirte a la escalera",
+        "Mantiene la nitidez 4K completa al cerrar el ángulo con el zoom óptico"
+      ],
+      "cons": [
+        "Cúpula ligeramente más grande y pesada que la RLC-840A",
+        "Precio superior si solo necesitas plano general cercano"
+      ],
+      "analysis": "La Reolink RLC-843A añade una lente varifocal motorizada con zoom óptico 5x dentro del mismo chasis blindado IK10. Esta característica resulta decisiva en rampas de garaje comunitario o almacenes con pasillos profundos: puedes instalar la cámara en una zona protegida del techo a diez metros de la puerta basculante y cerrar el ángulo ópticamente hasta encuadrar únicamente el paso de los vehículos y sus matrículas. Al mantener la tarjeta microSD protegida en el interior de la cúpula y conectarse por un único cable PoE al grabador NVR, combina resistencia física frente a vandalismo con capacidad de identificación precisa.",
+      "queryES": "Reolink RLC-843A IK10 amazon",
+      "queryUS": "Reolink RLC-843A 5x optical zoom IK10"
+    },
+    {
+      "name": "Hikvision HiWatch Domo IK10",
+      "badge": "🏢 Estándar Profesional Comercios",
+      "bestFor": "Tiendas, oficinas y comunidades que ya tienen grabador ONVIF o buscan compatibilidad universal",
+      "resolutionSpec": "4K 8MP (o 4MP según variante) · WDR real 120 dB · H.265+",
+      "storageSpec": "microSD hasta 512 GB + NVR Hikvision o terceros vía ONVIF",
+      "connectivitySpec": "PoE 802.3af · Carcasa metálica IK10 / IP67",
+      "priceRange": "110–150 € / $",
+      "keySpecs": [
+        "True WDR de 120 dB excelente para puertas acristaladas con sol de frente",
+        "Compresión H.265+ que reduce drásticamente el espacio necesario en disco",
+        "Compatibilidad sólida con grabadores NVR multimarca por ONVIF",
+        "Cúpula de policarbonato de alta transparencia óptica"
+      ],
+      "pros": [
+        "Rango dinámico real muy superior cuando se abre la puerta del garaje al sol",
+        "Admite tarjetas de hasta 512 GB y funciona con casi cualquier NVR profesional"
+      ],
+      "cons": [
+        "Interfaz de configuración inicial menos intuitiva para usuarios domésticos",
+        "Algunas variantes de gama básica no incluyen micrófono integrado"
+      ],
+      "analysis": "La gama HiWatch de Hikvision con certificación IK10 es un clásico en locales comerciales y portales por una prestación técnica concreta: su True WDR (rango dinámico amplio real) de 120 dB. En garajes y tiendas con puerta acristalada, el contraste entre la oscuridad interior y la luz solar de la calle deja negras las caras de quien entra en cámaras baratas; el sensor de Hikvision equilibra ambas exposiciones en cada fotograma. Además, su códec H.265+ comprime escenas estáticas con enorme eficiencia, multiplicando los días de grabación en microSD de hasta 512 GB o en el disco duro del NVR.",
+      "queryES": "Hikvision HiWatch Domo IK10 PoE amazon",
+      "queryUS": "Hikvision IK10 PoE dome 4K camera"
+    },
+    {
+      "name": "ANNKE Domo PoE 4K (C800)",
+      "badge": "💶 Mejor Opción Económica IK10",
+      "bestFor": "Proyectos con varias cámaras donde el presupuesto por unidad es ajustado pero no quieres renunciar a IK10",
+      "resolutionSpec": "4K 8MP · Sensor Sony Exmor · WDR 120 dB",
+      "storageSpec": "microSD hasta 512 GB + NVR ONVIF / Synology",
+      "connectivitySpec": "PoE 802.3af · IP67 + IK10",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Sensor Sony de buena sensibilidad nocturna con infrarrojos EXIR 2.0",
+        "Carcasa compacta de aluminio resistente a impactos IK10",
+        "Compatible con ONVIF, RTSP y grabadores Synology o Blue Iris",
+        "Bajo consumo PoE por debajo de 6W"
+      ],
+      "pros": [
+        "Precio muy contenido para ofrecer sensor Sony, WDR real e IK10",
+        "Integración sencilla en grabadores de terceros y NAS"
+      ],
+      "cons": [
+        "La app móvil de ANNKE es más básica que la de Reolink",
+        "Detección inteligente menos refinada si se usa sin NVR con IA"
+      ],
+      "analysis": "La ANNKE C800 en formato domo IK10 democratiza la protección antivandálica real por debajo de los cien euros. Basada en arquitectura de hardware profesional con sensor Sony y tecnología infrarroja EXIR 2.0 (que reparte la luz nocturna de forma uniforme sin sobreexponer el centro), rinde muy bien en sótanos y patios interiores. Al soportar tarjetas microSD de hasta 512 GB y protocolo ONVIF abierto, encaja perfectamente si ya tienes un NVR de otra marca o un servidor NAS y necesitas añadir dos o tres puntos blindados a baja altura sin disparar el presupuesto.",
+      "queryES": "ANNKE C800 Domo PoE 4K IK10 amazon",
+      "queryUS": "ANNKE C800 4K PoE dome camera IK10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-ik10-y-cuando-es-obligatorio",
+      "heading": "Qué garantiza la certificación IK10 y cuándo debes exigirla",
+      "level": 2,
+      "paragraphs": [
+        "El estándar internacional IEC 62262 clasifica la resistencia de las envolventes eléctricas frente a impactos mecánicos externos desde IK00 hasta IK10. Una cámara certificada IK10 ha superado pruebas de impacto de 20 julios, lo que equivale a dejar caer una masa de acero de 5 kilogramos desde 40 centímetros de altura directamente sobre la cúpula sin que se rompa ni deje expuesta la electrónica interna.",
+        "En una fachada a cuatro metros de altura basta con protección climática estándar, pero en un garaje comunitario con techos de 2,2 metros, en un trastero, en un portal o en la entrada de un comercio a pie de calle, una cámara convencional puede ser inutilizada de un escobazo o golpeada con una mochila. Si quieres revisar cómo se combinan estas siglas con la resistencia al agua, consulta nuestra guía de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "bullets": [
+        "<strong>Cúpula protectora:</strong> el policarbonato de grado óptico absorbe golpes sin astillarse como el cristal.",
+        "<strong>Tornillería Torx de seguridad:</strong> impide abrir la tapa con un destornillador plano o de estrella convencional.",
+        "<strong>Cableado oculto por la base:</strong> el cable Ethernet entra directamente al techo o a una caja de conexiones metálica sin quedar a la vista."
+      ]
+    },
+    {
+      "id": "domo-ik10-vs-torreta-garajes",
+      "heading": "Domo IK10 vs cámara torreta: el problema de los reflejos infrarrojos",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir un domo antivandálico con burbuja transparente debes tener en cuenta un detalle óptico importante: la propia cúpula de policarbonato puede generar reflejos internos si los LEDs infrarrojos rebotan contra suciedad, arañazos o gotas de condensación en el plástico. En garajes con mucho polvo en suspensión o humo de tubos de escape, conviene pasar una bayeta de microfibra seca cada tres o cuatro meses para mantener la nitidez nocturna impecable.",
+        "Otro punto clave durante el montaje es ajustar correctamente la junta de gomaespuma negra que rodea la lente interior para que toque firmemente la cara interna de la cúpula, aislando el objetivo de la luz infrarroja lateral. Para conocer cómo viaja la alimentación y los datos hasta estos techos bajos, revisa <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas un domo IK10 en el exterior bajo lluvia directa, monta siempre una caja de conexiones estanca trasera o sella la base contra la pared con silicona neutra dejando libre el pequeño orificio de drenaje inferior; evitarás que el agua empañe la cúpula por dentro."
+      }
+    },
+    {
+      "id": "almacenamiento-poe-dias-grabacion-garajes",
+      "heading": "Almacenamiento seguro en NVR y días reales de grabación en garajes",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una carcasa IK10 indestructible, la regla de oro en videovigilancia comercial o de garajes es no depender únicamente de la tarjeta microSD dentro de la cámara. Aunque la tarjeta quede oculta bajo la cúpula, si alguien inutiliza la cámara con pintura en aerosol o logra arrancarla usando palanca pesada, perderías el acceso a los últimos minutos grabados.",
+        "Por eso, la arquitectura ideal es conectar los domos IK10 mediante cable Ethernet a un grabador NVR escondido en un armario técnico o cuarto de contadores. Puedes comparar qué grabadores ofrecen mejor relación capacidad-precio en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>, entender por qué superan a los antiguos sistemas coaxiales en <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a> y calcular tu disco duro exacto con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Días de grabación continua 24/7 en NVR con 4 cámaras domo IK10 4K (H.265 a 5 Mbps c/u)",
+        "headers": [
+          "Capacidad del disco NVR",
+          "Espacio útil aprox.",
+          "Días continuos (4 cámaras 4K)",
+          "Cumplimiento típico comercios"
+        ],
+        "rows": [
+          [
+            "2 TB (ej. serie en kits)",
+            "~1,81 TB",
+            "~8,6 días",
+            "Suficiente para garaje doméstico"
+          ],
+          [
+            "4 TB CMR (WD Purple / SkyHawk)",
+            "~3,63 TB",
+            "~17,2 días",
+            "Óptimo para portales y tiendas"
+          ],
+          [
+            "6 TB CMR",
+            "~5,45 TB",
+            "~25,8 días",
+            "Cerca del máximo legal de 30 días"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el domo PoE IK10 adecuado para tu garaje o local",
+    "paragraphs": [
+      "Empieza midiendo la iluminación y el contraste del punto exacto de montaje. Si la cámara va en el interior del garaje mirando directamente hacia la puerta basculante que da a la calle, prioriza modelos con True WDR de 120 dB (como Hikvision HiWatch o ANNKE C800) para evitar que los coches que entran con luz solar de espaldas aparezcan como siluetas negras imposibles de identificar.",
+      "Si el entorno es un sótano con iluminación artificial estable o un porche cubierto donde valoras una app móvil rápida, detección inteligente de personas/vehículos sin falsas alarmas y configuración Plug & Play con tu NVR, la Reolink RLC-840A (gran angular) o la RLC-843A (si necesitas leer matrículas a más de ocho metros) ofrecen la experiencia más redonda para uso doméstico y pequeñas comunidades."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La cúpula de policarbonato IK10 pierde calidad de imagen frente a una cámara sin burbuja?",
+      "answer": "En condiciones limpias la diferencia es imperceptible de día. Sin embargo, de noche hay que vigilar que los arañazos o el polvo acumulado sobre la burbuja no dispersen la luz de los LEDs infrarrojos; limpiarla periódicamente mantiene la nitidez."
+    },
+    {
+      "question": "¿Puedo instalar una cámara domo IK10 en pared vertical en lugar de techo?",
+      "answer": "Sí. La mayoría de domos IK10 permiten girar internamente la bola de la lente en 3 ejes (pan, tilt y rotación) para enderezar la imagen perfectamente aunque la base vaya atornillada a una pared vertical."
+    },
+    {
+      "question": "¿Qué cable necesito para conectar cámaras PoE antivandálicas en un garaje?",
+      "answer": "Utiliza cable Ethernet Cat5e o Cat6 de cobre puro (evita cables baratos CCA de aluminio bañado en cobre). Si el cable discurre por un tramo accesible a baja altura, protégelo dentro de tubo corrugado metálico o PVC rígido."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

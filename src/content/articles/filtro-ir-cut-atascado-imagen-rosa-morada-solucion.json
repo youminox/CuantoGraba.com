@@ -1,0 +1,138 @@
+{
+  "id": 302,
+  "slug": "filtro-ir-cut-atascado-imagen-rosa-morada-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Por Qué tu Cámara Se Ve Rosa o Morada: Filtro IR-Cut Atascado",
+  "metaDescription": "Qué provoca el tinte magenta de día, cómo forzar el ciclo día/noche para desbloquear el filtro mecánico y cuándo aplicar garantía.",
+  "primaryKeyword": "camara seguridad imagen rosa morada filtro ir-cut",
+  "secondaryKeywords": [
+    "camara seguridad imagen rosa morada filtro ir-cut guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Filtro mecánico IR-Cut",
+    "storageSpec": "Tinte magenta diurno",
+    "connectivitySpec": "Diagnóstico y solución paso a paso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cámara de seguridad muestra la hierba rosa y los colores morados durante el día, el problema casi siempre es un atasco mecánico del filtro IR-Cut (filtro de corte infrarrojo). Este pequeño cristal móvil debe colocarse delante del sensor de día para bloquear la luz infrarroja del sol y retirarse de noche; si se queda atascado abierto, el sensor capta todo el espectro infrarrojo solar tiñendo la imagen de magenta.",
+  "sections": [
+    {
+      "id": "que-es-el-filtro-ir-cut-y-por-que-se-ve-rosa",
+      "heading": "Qué es el filtro IR-Cut y por qué tiñe de rosa la imagen diurna",
+      "level": 2,
+      "paragraphs": [
+        "Los sensores CMOS de las cámaras de videovigilancia son naturalmente sensibles tanto a la luz visible como a la radiación infrarroja (IR). Por la noche eso es una ventaja enorme porque permite iluminar la escena con LEDs de 850 nm o 940 nm sin que los humanos vean nada. Sin embargo, durante el día el sol emite muchísima luz infrarroja que, reflejada en el césped, los árboles y la ropa oscura, arruinaría los colores reales convirtiéndolos en tonos morados y rosáceos.",
+        "Para resolverlo, casi todas las cámaras tradicionales de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">videovigilancia exterior Wi-Fi</a> (salvo los modelos ColorX/ColorPro sin IR) integran un diminuto electroimán que desliza un filtro físico IR-Cut delante del sensor al amanecer y lo retira al anochecer (es ese pequeño «clic» mecánico que escuchas al caer la tarde). Si quieres profundizar en cómo gestionan la luz los distintos sensores, visita <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850 nm, 940 nm, Starlight y ColorX</a>."
+      ],
+      "bullets": [
+        "<strong>Síntoma clásico:</strong> De noche en blanco y negro se ve perfecta, pero de día el verde del jardín sale violeta o rosa pálido.",
+        "<strong>Causa mecánica:</strong> Polvo, dilatación térmica por sol directo o un golpe han bloqueado el riel del electroimán.",
+        "<strong>Causa eléctrica:</strong> Falta de voltaje en el cable de alimentación que impide que el solenoide tenga fuerza para mover el filtro."
+      ]
+    },
+    {
+      "id": "pasos-para-desbloquear-el-filtro-ir-cut",
+      "heading": "Cómo desbloquear un filtro IR-Cut atascado paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar la cámara de la fachada o tramitar la garantía, realiza estas cuatro comprobaciones ordenadas. En más de la mitad de los casos, el electroimán simplemente ha quedado pegado en un extremo por humedad o baja tensión y se libera al forzar el cambio de estado.",
+        "Primero, entra en la aplicación móvil de la cámara, busca el ajuste «Modo Día/Noche» (o Visión Nocturna) y altérnalo manualmente entre «Modo Día (Color)» y «Modo Noche (Blanco y Negro)» cinco o seis veces seguidas esperando 3 segundos entre cada cambio para escuchar el clic interno. Si no responde, desconecta la cámara de la corriente durante 60 segundos y vuelve a enchufarla para que realice su autodiagnóstico de arranque."
+      ],
+      "table": {
+        "caption": "Diagnóstico y soluciones para imagen rosa o morada en cámaras IP",
+        "headers": [
+          "Prueba realizada",
+          "Resultado observado",
+          "Causa probable y solución"
+        ],
+        "rows": [
+          [
+            "Alternar Día / Noche en la app",
+            "Se oye un clic y vuelve el color natural",
+            "Atasco puntual resuelto (revisar firmeza del alimentador)"
+          ],
+          [
+            "Alternar Día / Noche + golpes suaves",
+            "No se oye clic y sigue rosa",
+            "Solenoide quemado o riel obstruido (aplicar garantía)"
+          ],
+          [
+            "Acercar imán de neodimio suave al lateral",
+            "El filtro se mueve y recupera color",
+            "Electroimán debilitado (solución temporal, tramitar RMA)"
+          ],
+          [
+            "Cambiar cable / fuente de alimentación",
+            "Desaparece el tinte morado",
+            "Caída de tensión por cable largo o adaptador dañado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-golpe-suave-y-el-iman",
+      "heading": "El truco de los toques suaves y la comprobación de voltaje",
+      "level": 2,
+      "paragraphs": [
+        "Si el cambio por software no basta, sube a la cámara y, mientras alguien desde abajo fuerza el paso de Modo Noche a Modo Día en la app, da dos o tres toques suaves con los nudillos o el mango de goma de un destornillador en el lateral de la carcasa (nunca golpes fuertes sobre la lente). A veces basta esa vibración para soltar la pequeña lámina de cristal del riel.",
+        "Comprueba también la alimentación: en cámaras exteriores alimentadas por cables de 12 V alargados con empalmes finos, la caída de tensión hace que la cámara siga grabando vídeo a 9 V pero el electroimán del IR-Cut no reciba suficiente pico de corriente para deslizar el filtro. Prueba a conectarla con un cable corto directo a un transformador sano."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara está en garantía y el filtro IR-Cut vuelve a atascarse a los pocos días de haberlo soltado, no te conformes con dejarla fija: graba un clip diurno de 10 segundos donde se vea el tinte rosa/morado y solicita sustitución en Amazon o al fabricante, ya que el mecanismo acabará fallando del todo."
+      }
+    },
+    {
+      "id": "cuando-no-es-ir-cut-balance-de-blancos",
+      "heading": "Cómo distinguir un fallo del IR-Cut de un error de balance de blancos o humedad",
+      "level": 2,
+      "paragraphs": [
+        "Para estar 100 % seguro de que es el filtro IR-Cut y no un fallo de software en el balance de blancos (AWB), fíjate en la vegetación y en la ropa negra bajo la luz del sol: con el filtro atascado, las hojas verdes de los árboles se ven de color rosa pálido, lila o blanco lavado, y las camisetas negras de algodón adquieren un tono marrón-violáceo.",
+        "Asimismo, verifica que no haya entrado condensación dentro de la cúpula si la cámara ha sufrido lluvia intensa por encima de su certificación, como explicamos en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10 en cámaras</a>. Y si prefieres modelos con disuasión luminosa sin depender tanto del IR, revisa las <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>."
+      ]
+    },
+    {
+      "id": "afecta-a-la-grabacion-o-almacenamiento",
+      "heading": "¿Afecta este fallo al espacio de grabación en microSD o NVR?",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista del almacenamiento, la cámara sigue grabando exactamente igual en tu tarjeta microSD o NVR (puedes comprobar tu retención habitual en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>). El problema es estrictamente probatorio: el tinte magenta altera por completo los colores reales de la ropa o del coche de un posible intruso durante el día, reduciendo la utilidad de la grabación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cámara se ve rosa solo al amanecer o al atardecer durante unos minutos?",
+      "answer": "Eso es normal si ocurre solo 1 o 2 minutos durante la transición lumínica antes de que el sensor decida activar el filtro IR-Cut. Solo es una avería si se queda rosa o morada a plena luz del mediodía."
+    },
+    {
+      "question": "¿Se puede reparar cambiando el módulo IR-Cut si la cámara ya no tiene garantía?",
+      "answer": "En cámaras profesionales desmontables sí se venden repuestos del módulo IR-Cut por unos 5–10 euros, pero en cámaras domésticas selladas IP66 de consumo (como Tapo o EZVIZ) abrir el cuerpo rompe el sellado estanco y suele salir más rentable sustituir la cámara."
+    },
+    {
+      "question": "¿Tienen este problema las cámaras nocturnas a color F1.0 como Tapo C325WB o Reolink CX810?",
+      "answer": "No. Las cámaras ColorPro / ColorX F1.0 puras no utilizan LEDs infrarrojos ni tienen filtro mecánico móvil IR-Cut, por lo que es físicamente imposible que sufran un atasco de este tipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

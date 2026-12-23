@@ -1,0 +1,141 @@
+{
+  "id": 234,
+  "slug": "como-fijar-camara-fachada-aislamiento-sate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Fijar Cámaras de Seguridad en Fachadas con Aislamiento SATE",
+  "metaDescription": "Tacos espirales específicos para poliestireno/lana mineral que evitan puentes térmicos, grietas en el mortero y desprendimientos.",
+  "primaryKeyword": "instalar camara seguridad fachada aislamiento sate",
+  "secondaryKeywords": [
+    "instalar camara seguridad fachada aislamiento sate guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Tacos espirales EPS / XPS (ej. Fischer FID / TherMax)",
+    "storageSpec": "Evita puentes térmicos y filtraciones de agua",
+    "connectivitySpec": "Soportes para cámaras Wi-Fi, solares y PoE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1116,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fijar una cámara de seguridad en una fachada con aislamiento SATE sin agrietar el mortero ni crear puentes térmicos, utiliza tacos espirales específicos para poliestireno (como Fischer FID 50/90) si la cámara pesa menos de 1,5 kg, o anclajes térmicos profundos hasta el ladrillo (tipo TherMax) para cámaras PTZ pesadas. Sella siempre el perímetro con masilla MS o silicona neutra.",
+  "sections": [
+    {
+      "id": "por-que-fallan-tacos-normales-sate",
+      "heading": "Por qué nunca debes usar tacos de plástico normales en fachadas SATE",
+      "level": 2,
+      "paragraphs": [
+        "El Sistema de Aislamiento Térmico por el Exterior (SATE), presente en casi todas las viviendas de obra nueva y rehabilitaciones energéticas recientes, consiste en planchas de poliestireno expandido (EPS) o lana mineral de 6 a 14 cm de espesor cubiertas por una fina capa de mortero acrílico armado con malla de apenas 4 a 6 milímetros.",
+        "Si taladras con percusión e introduces un taco estándar de nylon de 6 mm, el taco no tiene ladrillo donde expandirse: gira loco dentro del corcho aislante, rompe la fina costra de mortero exterior y deja entrar agua de lluvia detrás del aislamiento, provocando manchas, desprendimientos de la cámara con el primer vendaval y pérdida de eficiencia térmica."
+      ],
+      "bullets": [
+        "<strong>Prohibido el percutor:</strong> taladra siempre en modo rotación suave o atornilla directamente según el tipo de taco.",
+        "<strong>Cuidado con la carga:</strong> una cámara solar compacta pesa ~400 gramos, pero una PTZ motorizada con caja estanca supera los 1,5 kg y ejerce efecto palanca."
+      ]
+    },
+    {
+      "id": "tipos-anclajes-sate-segun-peso",
+      "heading": "Qué taco elegir según el peso de la cámara y el grosor del aislante",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cámaras requieren atravesar todo el aislante hasta el ladrillo interior. Para cámaras domésticas ligeras (Wi-Fi fijas, paneles solares USB-C o cámaras a batería por debajo de 1 kg), los tacos espirales de nylon de rosca ancha se enroscan directamente en el poliestireno ofreciendo una sujeción sorprendente sin generar puentes térmicos.",
+        "En cambio, si vas a instalar una cámara PoE pesada con brazo largo, una caja de conexiones metálica o si tu fachada tiene lana mineral blanda (menos rígida que el EPS), necesitarás varillas con cono de rotura térmica que atraviesan el SATE y anclan en el muro portante. Si estás planificando una instalación cableada completa, revisa también las necesidades de alimentación en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE Budget</a>."
+      ],
+      "table": {
+        "caption": "Anclajes recomendados para fachadas SATE según peso de la cámara",
+        "headers": [
+          "Tipo de anclaje",
+          "Peso máximo por punto",
+          "Material SATE compatible",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Taco espiral corto (ej. Fischer FID 50)",
+            "~5 kg (en EPS)",
+            "Poliestireno EPS / XPS",
+            "Paneles solares, cámaras Wi-Fi/batería ligeras"
+          ],
+          [
+            "Taco espiral largo (ej. Fischer FID 90)",
+            "~10–15 kg (en EPS)",
+            "Poliestireno EPS / XPS",
+            "Cámaras bala PoE estándar y focos ligeros"
+          ],
+          [
+            "Sistema con rotura térmica (ej. TherMax)",
+            ">30 kg",
+            "EPS, XPS y Lana Mineral",
+            "Cámaras PTZ pesadas, domos con brazo o cajas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-montaje-sellado-estanco",
+      "heading": "Pasos para instalar la cámara sin grietas ni filtraciones de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de perforar la fachada, localiza el punto exacto evitando juntas entre placas y zonas próximas a vierteaguas metálicos. Para tacos espirales tipo FID 50 o 90, basta con perforar solo la capa dura de mortero exterior con una broca de 6 mm (sin percutor) y enroscar el taco con un atornillador a baja velocidad hasta que la cabeza quede a ras de la pared.",
+        "Una vez enroscado el taco, aplica un cordón generoso de polímero MS o silicona neutra exterior alrededor del cuello del taco antes de colocar el soporte de la cámara. Así evitas que el agua capilar penetre hacia el aislante. Si además necesitas pasar un cable Ethernet PoE desde el interior de la casa atravesando el SATE, realiza un taladro con ligera inclinación ascendente hacia el interior (efecto goterón) y sella ambos extremos con espuma de poliuretano de baja expansión y masilla."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca aprietes el tornillo final dentro de un taco espiral hasta aplastar el mortero del SATE. Si notas que el taco gira sobre sí mismo al apretar, detente; para recuperarlo, aplica polímero MS en el hueco y deja curar 24 horas antes de colgar la cámara."
+      }
+    },
+    {
+      "id": "alternativas-sin-perforar-aislamiento",
+      "heading": "Alternativas sin taladrar el SATE: bajantes, aleros y marcos",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una comunidad de propietarios donde no te autorizan a perforar la envolvente térmica del edificio (ya que algunas garantías de rehabilitación SATE prohíben taladrar la fachada durante los primeros años), existen soluciones limpias que evitan tocar el aislante.",
+        "Puedes fijar las cámaras mediante abrazaderas de acero inoxidable a los bajantes pluviales metálicos, atornillarlas debajo del alero de madera o PVC del tejado, o sujetarlas en los marcos de aluminio de ventanas y barandillas de terraza. Recuerda calcular también el respaldo energético si tiras cableado PoE desde tu switch interior consultando <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a>, <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">autonomía de SAI/UPS</a> y <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">SAI recomendados para cámaras</a>."
+      ],
+      "bullets": [
+        "<strong>Abrazaderas en bajantes:</strong> sujetan cámaras ligeras o paneles solares sin hacer un solo agujero en la pared.",
+        "<strong>Bajo alero o voladizo:</strong> protege además la cámara de la lluvia directa y evita el sol vertical en la lente.",
+        "<strong>Soportes de esquina o barandilla:</strong> si la cámara vigila una terraza o balcón, fijarla a la barandilla metálica con bridas de acero inoxidable evita por completo perforar el revestimiento exterior."
+      ]
+    },
+    {
+      "id": "mantenimiento-inspeccion-anual-sate",
+      "heading": "Revisión anual del sellado para evitar humedades en el aislante",
+      "level": 2,
+      "paragraphs": [
+        "Una vez instalada la cámara sobre fachada SATE, dedica un minuto una vez al año a comprobar visualmente que el cordón de polímero MS o silicona neutra alrededor del soporte no se ha agrietado por el sol. Si ves una pequeña fisura en la junta, repásala con masilla exterior para impedir que el agua de lluvia penetre hacia la plancha aislante y garantices una sujeción firme durante décadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pegar una cámara directamente con silicona o cinta 3M sobre fachada SATE?",
+      "answer": "No es recomendable para cámaras exteriores. La capa exterior del SATE suele tener textura granulada (mortero acrílico) donde la cinta no adhiere bien, y el peso de la cámara acabará arrancando la pintura o el revestimiento con el calor del verano."
+    },
+    {
+      "question": "¿Cómo sé si mi SATE es de poliestireno (EPS) o de lana mineral?",
+      "answer": "Al hacer un pequeño taladro de prueba de 6 mm sin percutor, si sale viruta blanca o gris en bolitas es poliestireno (EPS/XPS), donde los tacos espirales funcionan genial. Si salen fibras amarillas o verdosas, es lana mineral y necesitarás anclaje profundo hasta el ladrillo."
+    },
+    {
+      "question": "¿Qué tornillo se usa dentro de un taco espiral Fischer FID 50 o 90?",
+      "answer": "El FID 50 admite tornillos para madera o rosca chapa de 4 a 4,5 mm de diámetro, mientras que el FID 90 trabaja con tornillos de 4,5 a 6 mm. Asegúrate de que el tornillo sea de acero inoxidable A2 para no oxidar la fachada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

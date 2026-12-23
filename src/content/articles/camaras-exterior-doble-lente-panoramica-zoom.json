@@ -1,0 +1,254 @@
+{
+  "id": 227,
+  "slug": "camaras-exterior-doble-lente-panoramica-zoom",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Mejores Cámaras Exterior de Doble Lente Sin Puntos Ciegos",
+  "metaDescription": "Comparamos las cámaras de seguridad exteriores de doble lente (180° panorámica o fija + PTZ zoom) para cubrir fachadas enteras con un solo punto de luz.",
+  "primaryKeyword": "camaras exterior doble lente panoramica zoom",
+  "secondaryKeywords": [
+    "camaras exterior doble lente panoramica zoom amazon",
+    "camaras exterior doble lente panoramica zoom espana",
+    "ezviz h9c dual 3k opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ H9c Dual 3K",
+    "Reolink TrackMix WiFi",
+    "Reolink Duo 2 WiFi",
+    "Eufy Floodlight Cam E340"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Doble sensor: 180° fija o Fija + PTZ Zoom",
+    "storageSpec": "microSD 256–512 GB + NVR · H.265",
+    "connectivitySpec": "Wi-Fi Dual / RJ45 · IP65–IP66"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1843,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cámaras exteriores de doble lente eliminan los puntos ciegos usando un único punto de luz y una sola toma de red. Si quieres vigilar dos zonas distintas a la vez (por ejemplo, puerta fija + patio giratorio), la EZVIZ H9c Dual 3K es la más versátil y admite microSD de 512 GB. Si prefieres una vista continua de 180° sin motor, destaca la Reolink Duo 2 WiFi; y si necesitas acercar detalles a distancia con zoom automático, lidera la Reolink TrackMix WiFi.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores cámaras exteriores de doble lente sin puntos ciegos",
+    "headers": [
+      "Modelo",
+      "Arquitectura de lentes",
+      "Resolución",
+      "MicroSD máx.",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ H9c Dual 3K",
+        "Lente fija superior + PTZ 360° inferior",
+        "3K + 3K (5MP+5MP)",
+        "512 GB",
+        "Esquinas de fachada con dos ángulos de vigilancia"
+      ],
+      [
+        "Reolink TrackMix WiFi",
+        "Gran angular + Teleobjetivo en cabezal PTZ",
+        "4K + 1080p (Zoom 6x)",
+        "256 GB (+NVR)",
+        "Entradas largas donde hace falta zoom automático"
+      ],
+      [
+        "Reolink Duo 2 WiFi",
+        "Doble lente cosida panorámica 180° fija",
+        "4K UHD (8 MP)",
+        "256 GB (+NVR)",
+        "Fachadas anchas o jardines sin piezas móviles"
+      ],
+      [
+        "Eufy Floodlight Cam E340",
+        "Gran angular 3K + Teleobjetivo 2K PTZ",
+        "3K + 2K (Zoom 8x)",
+        "128 GB (+HomeBase 3)",
+        "Sustituir aplique de luz con focos 2.000 lúmenes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ H9c Dual 3K",
+      "badge": "🏆 Mejor Fija + PTZ Económica",
+      "bestFor": "Esquinas de chalets, entradas de garaje y comercios que necesitan vigilar dos direcciones a la vez",
+      "resolutionSpec": "Doble lente 3K (2880x1620 + 2880x1620) · H.265",
+      "storageSpec": "microSD hasta 512 GB · ~12–30 días según modo",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "119–149 € / $",
+      "keySpecs": [
+        "Lente superior gran angular de ajuste manual (130°) siempre fija en un punto clave",
+        "Cúpula inferior motorizada 350° horizontal / 80° vertical con auto-tracking",
+        "Detección inteligente vinculada: la lente fija avisa a la PTZ para que gire a seguir",
+        "Ranura microSD de hasta 512 GB y focos LED disuasorios integrados"
+      ],
+      "pros": [
+        "Vigila permanentemente la puerta principal mientras la lente inferior patrulla o sigue intrusos",
+        "Admite tarjetas microSD de hasta 512 GB, clave para compensar el doble flujo 3K",
+        "Excelente relación prestaciones-precio frente a comprar dos cámaras separadas"
+      ],
+      "cons": [
+        "Solo funciona en Wi-Fi de 2,4 GHz (aunque incluye puerto Ethernet RJ45)",
+        "No tiene teleobjetivo óptico dedicado como la TrackMix"
+      ],
+      "analysis": "La EZVIZ H9c Dual 3K resuelve el dilema clásico de las cámaras motorizadas: cuando una PTZ gira para seguir a un coche en el jardín, deja la puerta principal desprotegida. Aquí la lente superior queda fija apuntando siempre a tu acceso crítico, mientras la semiesfera inferior motorizada cubre 350° alrededor. Lo más inteligente es la vinculación entre ambas: si la lente superior detecta una silueta humana entrando por el lateral, ordena automáticamente a la cámara inferior girar hacia ese punto y seguirla. Además, al soportar tarjetas microSD de hasta 512 GB y compresión H.265, resuelve con soltura el mayor consumo de almacenamiento que supone grabar dos pistas de vídeo 3K simultáneamente sin pagar nube mensual.",
+      "queryES": "EZVIZ H9c Dual 3K",
+      "queryUS": "EZVIZ H9c Dual 3K"
+    },
+    {
+      "name": "Reolink TrackMix WiFi",
+      "badge": "🔍 Mejor Doble Lente con Zoom 6x",
+      "bestFor": "Parcelas grandes y caminos de entrada donde necesitas ver el plano general y el detalle lejano",
+      "resolutionSpec": "4K 8MP Gran Angular + 1080p Teleobjetivo · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / FTP",
+      "connectivitySpec": "Wi-Fi Dual 2.4/5 GHz + Puerto RJ45 · IP66",
+      "priceRange": "159–199 € / $",
+      "keySpecs": [
+        "Dos lentes sincronizadas en el mismo cabezal PTZ (vista amplia + primer plano)",
+        "Zoom híbrido 6x automático al detectar personas, vehículos o mascotas",
+        "Wi-Fi de doble banda (2,4 y 5 GHz) más puerto Ethernet RJ45",
+        "Compatible de serie con grabadores NVR Reolink y servidores FTP sin cuotas"
+      ],
+      "pros": [
+        "En pantalla dividida ves toda la escena en 4K y el rostro ampliado con el teleobjetivo",
+        "Detección local gratuita de personas, vehículos y animales muy precisa",
+        "Conectividad más rápida gracias al Wi-Fi 5 GHz"
+      ],
+      "cons": [
+        "Tope de 256 GB en microSD (para grabación continua 24/7 conviene enlazarla a un NVR)",
+        "Ambas lentes apuntan siempre en la misma dirección (no vigila dos lados opuestos a la vez)"
+      ],
+      "analysis": "La Reolink TrackMix WiFi aplica el concepto de doble lente con un objetivo distinto a la EZVIZ H9c: en lugar de mirar a dos sitios diferentes, sus dos ópticas trabajan juntas sobre el mismo objetivo. La lente gran angular mantiene encuadrado todo el jardín en 4K mientras el teleobjetivo aplica zoom híbrido 6x durante el seguimiento automático. Es la herramienta superior cuando la cámara está instalada a 15 o 25 metros de la verja de entrada y necesitas distinguir detalles reales sin perder el contexto general de la escena.",
+      "queryES": "Reolink TrackMix WiFi 4K",
+      "queryUS": "Reolink TrackMix WiFi 4K"
+    },
+    {
+      "name": "Reolink Duo 2 WiFi",
+      "badge": "📐 Mejor Panorámica 180° Sin Motores",
+      "bestFor": "Fachadas anchas, patios rectangulares y naves donde quieres 180° continuos sin partes móviles",
+      "resolutionSpec": "4K UHD (4608x1728) cosido 180° · H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / FTP",
+      "connectivitySpec": "Wi-Fi Dual 2.4/5 GHz + Puerto RJ45 · IP66",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Dos sensores unidos por hardware formando una imagen panorámica continua de 180°",
+        "Cero piezas móviles: sin motores que se desgasten ni ruido de engranajes",
+        "Focos LED integrados + infrarrojos hasta 30 metros",
+        "Detección inteligente gratuita de personas, coches y mascotas"
+      ],
+      "pros": [
+        "Cubre de pared a pared en una sola imagen continua sin tener que girar la cámara",
+        "Fiabilidad mecánica total a largo plazo al no tener motor PTZ",
+        "Solo graba un flujo panorámico unificado (más sencillo de revisar en la línea de tiempo)"
+      ],
+      "cons": [
+        "Relación de aspecto muy alargada (panorámica) en pantallas de móvil verticales",
+        "Sin zoom óptico para objetivos muy lejanos"
+      ],
+      "analysis": "La Reolink Duo 2 WiFi es la elección más inteligente si tienes una fachada ancha de 15 metros o un patio trasero pegado a la casa donde una cámara fija normal de 90° deja las esquinas en punto ciego, pero tampoco quieres una cámara motorizada que solo mira hacia un lado cada vez. Sus dos lentes se cosen en tiempo real en una única imagen 4K de 180° horizontales sin distorsión ojo de pez extrema. Al carecer de motores, nunca sufre desgaste mecánico ni se queda atascada en invierno, y su compatibilidad con NVR Reolink y FTP permite conservar semanas de grabación continua sin cuotas.",
+      "queryES": "Reolink Duo 2 WiFi 4K 180",
+      "queryUS": "Reolink Duo 2 WiFi 4K 180"
+    },
+    {
+      "name": "Eufy Floodlight Cam E340",
+      "badge": "💡 Mejor con Foco 2.000 Lúmenes",
+      "bestFor": "Sustituir un aplique de luz exterior en entradas de garaje con iluminación potente y HomeBase 3",
+      "resolutionSpec": "Gran angular 3K + Teleobjetivo 2K (Zoom 8x)",
+      "storageSpec": "microSD hasta 128 GB + HomeBase 3 (hasta 16 TB)",
+      "connectivitySpec": "Wi-Fi Dual Band · Cableado AC 100-240V",
+      "priceRange": "199–239 € / $",
+      "keySpecs": [
+        "Dos paneles LED orientables de 2.000 lúmenes totales con temperatura regulable",
+        "Cabezal PTZ 360° con doble lente (3K gran angular + 2K teleobjetivo 8x)",
+        "Grabación continua 24/7 en microSD o HomeBase 3 (sin cuotas)",
+        "Wi-Fi de doble banda 2,4 y 5 GHz"
+      ],
+      "pros": [
+        "Iluminación real de patio o garaje (2.000 lm) que disuade y permite grabar a color nítido",
+        "Compatible con HomeBase 3 para respaldo centralizado dentro de casa hasta 16 TB",
+        "Giro completo de 360° con seguimiento automático de personas"
+      ],
+      "cons": [
+        "Requiere conexión eléctrica directa en caja de aplique (no lleva enchufe estándar)",
+        "Tope de 128 GB en microSD si se usa sin HomeBase 3"
+      ],
+      "analysis": "La Eufy Floodlight Cam E340 combina un proyector LED real de 2.000 lúmenes con un sistema de doble lente 3K + 2K motorizado 360°. Si ya tienes un punto de luz antiguo sobre la puerta del garaje, sustituyes el aplique por esta cámara y consigues iluminación automática de alta potencia más seguimiento con zoom híbrido 8x. Su mayor ventaja frente a otras cámaras con foco es la integración con la centralita HomeBase 3 dentro de casa, poniendo a salvo las grabaciones continuas 24/7 frente a robos.",
+      "queryES": "Eufy Floodlight Cam E340",
+      "queryUS": "Eufy Floodlight Cam E340"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-doble-lente-exterior",
+      "heading": "Los tres tipos de cámaras de doble lente y qué problema resuelve cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas comparten el nombre comercial de 'doble lente', no hacen lo mismo. El primer grupo (como la Reolink Duo 2) une dos objetivos en paralelo para crear una vista panorámica fija de 180°, ideal cuando quieres ver todo el jardín a la vez sin motores.",
+        "El segundo grupo (como la EZVIZ H9c) combina una lente fija superior y una PTZ inferior independiente para vigilar dos ángulos distintos de una esquina. El tercer grupo (Reolink TrackMix o Eufy E340) alinea un gran angular y un teleobjetivo en el mismo cabezal móvil para hacer zoom automático sin perder el plano general."
+      ],
+      "bullets": [
+        "<strong>180° Panorámica fija:</strong> máxima fiabilidad sin motores; cubre fachadas anchas de un vistazo.",
+        "<strong>Fija + PTZ independiente:</strong> ideal en esquinas de edificios para cubrir dos calles o accesos.",
+        "<strong>Gran angular + Teleobjetivo:</strong> la mejor para entradas largas donde hace falta acercar rostros o matrículas."
+      ]
+    },
+    {
+      "id": "impacto-doble-flujo-en-almacenamiento",
+      "heading": "Consumo de almacenamiento: cuánto ocupan dos lentes frente a una",
+      "level": 2,
+      "paragraphs": [
+        "Al tener dos sensores grabando simultáneamente en 3K o 4K, el consumo diario de gigabytes se multiplica entre 1,5x y 2x respecto a una cámara estándar de lente única. En grabación continua 24/7, una cámara de doble lente suele consumir entre 55 GB y 95 GB diarios en códec H.265.",
+        "Por ese motivo conviene elegir tarjetas microSD V30 de 256 GB o 512 GB, o bien conectar la cámara a un grabador NVR o centralita local si necesitas retener varias semanas de historial continuo. Puedes calcular tu retención exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si compras una cámara de doble lente con tope de 128 GB o 256 GB en microSD, configura la grabación por detección inteligente de personas y vehículos para lograr entre 25 y 45 días de historial sin sobrescrituras rápidas."
+      }
+    },
+    {
+      "id": "resistencia-climatica-y-vision-nocturna",
+      "heading": "Protección climática exterior y visión nocturna en modelos duales",
+      "level": 2,
+      "paragraphs": [
+        "Al montar más sensores, motores o focos LED en el exterior, la estanqueidad es crítica. Asegúrate de que el modelo elegido cuente como mínimo con certificación IP65 o IP66 frente a lluvia intensa y polvo, como detallamos en la guía de <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>.",
+        "Para elegir el comportamiento nocturno adecuado según si tu calle tiene farolas o está a oscuras, revisa <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a> y compara también nuestras selecciones de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">cámaras Wi-Fi exteriores</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras con foco LED y sirena</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la cámara exterior de doble lente adecuada para tu fachada",
+    "paragraphs": [
+      "Define primero la geometría de tu zona a vigilar. Si vas a instalar la cámara en el centro de una pared recta de 12 a 20 metros mirando hacia un patio o jardín cercano, la Reolink Duo 2 WiFi de 180° es la más cómoda porque muestra toda la escena sin depender de motores ni seguimientos.",
+      "Si la colocas en una esquina de la casa donde confluyen dos zonas (entrada peatonal y lateral del garaje), elige la EZVIZ H9c Dual 3K para dejar una lente fija en la puerta y la otra patrullando o siguiendo intrusos, aprovechando además sus 512 GB de microSD. Por último, si la distancia hasta la verja o la carretera supera los 15 metros y necesitas detalle fino, apuesta por el zoom híbrido de la Reolink TrackMix WiFi o la Eufy Floodlight Cam E340 si además quieres sustituir un foco exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una cámara de doble lente necesita dos enchufes o dos cables de red?",
+      "answer": "No. Esa es precisamente su gran ventaja: ambas lentes comparten una única fuente de alimentación y una sola conexión Wi-Fi o cable Ethernet, reduciendo a la mitad el trabajo de instalación."
+    },
+    {
+      "question": "¿La señal Wi-Fi sufre más con una cámara de doble lente?",
+      "answer": "Al enviar dos flujos de vídeo en directo (o un flujo panorámico 4K ancho), consume más ancho de banda Wi-Fi que una cámara 1080p sencilla. Conviene tener buena cobertura de 2,4 GHz / 5 GHz o usar el puerto Ethernet RJ45 que incluyen modelos como TrackMix, Duo 2 y EZVIZ H9c."
+    },
+    {
+      "question": "¿Puedo ver las dos lentes a la vez desde el móvil?",
+      "answer": "Sí. Todas las aplicaciones de estas marcas muestran las dos vistas simultáneamente en pantalla dividida (o una panorámica unificada de 180° en el caso de la Reolink Duo 2)."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

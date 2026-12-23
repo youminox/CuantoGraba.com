@@ -1,0 +1,219 @@
+{
+  "id": 115,
+  "slug": "ezviz-h8c-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "EZVIZ H8c (1080p y Pro 2K): Análisis Domo 360° y Opiniones",
+  "metaDescription": "Análisis detallado de la EZVIZ H8c exterior motorizada: patrulla por puntos predefinidos, seguimiento de personas, foco LED y microSD hasta 512 GB.",
+  "primaryKeyword": "ezviz h8c analisis opiniones",
+  "secondaryKeywords": [
+    "ezviz h8c analisis opiniones amazon",
+    "ezviz h8c analisis opiniones espana",
+    "ezviz h8c pro 2k opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ H8c Pro 2K",
+    "TP-Link Tapo C520WS",
+    "Imou Cruiser 2"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p / Pro 2K+ (4MP) · H.265",
+    "storageSpec": "microSD hasta 512 GB + NVR EZVIZ",
+    "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "9 min de lectura",
+  "wordCount": 1754,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La EZVIZ H8c (especialmente en su versión Pro 2K+ / 3K) es una de las cámaras domo Wi-Fi de exterior más equilibradas para vigilar jardines y fachadas sin pagar cuotas. Ofrece rotación 360°, seguimiento automático de personas, foco LED disuasorio, puerto Ethernet RJ45 por si el Wi-Fi no llega al muro y ranura microSD de hasta 512 GB que supera los 20 días de grabación continua en H.265.",
+  "comparisonTable": {
+    "caption": "EZVIZ H8c Pro 2K frente a sus rivales directos de exterior motorizados",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ H8c Pro 2K (y 1080p)",
+        "2K+ 4MP (o 1080p base) · H.265",
+        "microSD hasta 512 GB + RTSP/NVR",
+        "Sí (local en microSD)",
+        "Fachadas y patios con puntos predefinidos"
+      ],
+      [
+        "TP-Link Tapo C520WS",
+        "2K QHD 4MP (2560×1440) · H.265",
+        "microSD hasta 512 GB + ONVIF/RTSP",
+        "Sí (local + ONVIF)",
+        "Mejor visión nocturna Starlight a color"
+      ],
+      [
+        "Imou Cruiser 2",
+        "3K 5MP (o 2K 3MP) · H.265",
+        "microSD hasta 256 GB + ONVIF",
+        "Sí (local + ONVIF)",
+        "Wi-Fi 6 y detección de vehículos + personas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ H8c Pro 2K (y versión 1080p)",
+      "badge": "🏆 Mejor Calidad-Precio",
+      "bestFor": "Vigilancia exterior 360° con retorno automático a punto fijo",
+      "resolutionSpec": "2K+ 4MP / 1080p · H.265",
+      "storageSpec": "microSD hasta 512 GB + NVR/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45 Ethernet · 12V DC",
+      "priceRange": "45–69 € / $",
+      "keySpecs": [
+        "Rotación motorizada 350° horizontal y 80° vertical",
+        "Hasta 12 puntos de patrulla predefinidos en 1 clic",
+        "Defensa activa con sirena integrada y doble foco LED",
+        "Carcasa resistente a la intemperie para lluvia y polvo"
+      ],
+      "pros": [
+        "Incluye puerto de red RJ45 además de Wi-Fi para máxima estabilidad",
+        "Admite tarjetas microSD de hasta 512 GB con compresión H.265",
+        "Regresa automáticamente a su ángulo principal tras seguir a una persona"
+      ],
+      "cons": [
+        "La versión base 1080p se queda corta si quieres leer matrículas a más de 6 metros",
+        "El cable de alimentación de serie mide unos 1,5 metros (suele requerir alargador)",
+        "En lluvia intensa sin alero pueden aparecer gotas en la semiesfera si mira hacia arriba"
+      ],
+      "analysis": "La familia EZVIZ H8c sustituyó a la veterana C8C compactando el diseño y añadiendo funciones muy prácticas para el día a día. Es importante distinguir entre la H8c estándar (1080p, más barata) y la H8c Pro 2K+ (o 3K según mercado): por una diferencia de precio pequeña, la versión Pro ofrece mucha más nitidez para identificar caras en un patio o entrada de garaje. Su comportamiento en movimiento es muy pulido: cuando detecta una silueta humana mediante su algoritmo integrado, gira suavemente para seguirla por el jardín y, al perderla de vista, vuelve al punto de vigilancia principal que hayas marcado. Además, puedes guardar hasta 12 ángulos predefinidos para revisar distintas esquinas de tu parcela con un solo toque en el móvil. En almacenamiento local, su ranura sellada acepta tarjetas microSD de hasta 512 GB. Gracias al códec H.265, la versión Pro 2K consume alrededor de 2 a 2,5 Mbps en escena exterior, logrando entre 10 y 12 días de grabación continua 24/7 en una tarjeta de 256 GB, o más de 22 días con 512 GB.",
+      "queryES": "EZVIZ H8c Pro 2K amazon",
+      "queryUS": "EZVIZ H8c Pro 2K outdoor camera"
+    },
+    {
+      "name": "TP-Link Tapo C520WS",
+      "badge": "🌙 Mejor Visión Nocturna Starlight",
+      "bestFor": "Patios oscuros donde se busca color real con poca luz",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · H.265",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45 · IP66",
+      "priceRange": "55–72 € / $",
+      "keySpecs": [
+        "Sensor Starlight de gran apertura f/1.6 para color nocturno",
+        "Certificación IP66 oficial frente a lluvia fuerte",
+        "Detección gratuita de personas, mascotas y vehículos",
+        "Compatible con ONVIF/RTSP para grabadores NVR"
+      ],
+      "pros": [
+        "El sensor Starlight capta color nocturno sin encender los focos si hay algo de luz",
+        "Distingue vehículos y mascotas gratis sin suscripción",
+        "Certificación IP66 contrastada y antenas duales externas"
+      ],
+      "cons": [
+        "La carcasa es ligeramente más voluminosa que la de la EZVIZ H8c",
+        "No incluye cable de red ni alargador eléctrico largo"
+      ],
+      "analysis": "La TP-Link Tapo C520WS es el rival directo más duro de la EZVIZ H8c Pro. Sobre el papel comparten resolución 2K, rotación 360°, puerto Ethernet RJ45 y soporte para microSD de hasta 512 GB. Donde la Tapo C520WS toma ventaja es en el rendimiento nocturno pasivo: su sensor Starlight con lente f/1.6 logra imágenes en color sorprendentemente limpias bajo la luz residual de una farola lejana, sin necesidad de encender sus focos LED blancos (que siempre llaman la atención y consumen más). Además, la app Tapo incluye clasificación gratuita de vehículos y mascotas junto a la detección de personas, y su soporte ONVIF facilita conectarla a cualquier NVR doméstico.",
+      "queryES": "TP-Link Tapo C520WS amazon",
+      "queryUS": "TP-Link Tapo C520WS outdoor camera"
+    },
+    {
+      "name": "Imou Cruiser 2",
+      "badge": "📶 Wi-Fi 6 y 3K (5MP)",
+      "bestFor": "Jardines amplios con router Wi-Fi 6 cercano",
+      "resolutionSpec": "3K 5MP (2880×1620) · H.265",
+      "storageSpec": "microSD hasta 256 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 6 (2.4 GHz) + RJ45 · IP66",
+      "priceRange": "59–79 € / $",
+      "keySpecs": [
+        "Sensor 5 MP (3K) con zoom digital más definido",
+        "Conectividad Wi-Fi 6 en 2.4 GHz y puerto Ethernet",
+        "Algoritmo Imou Sense para personas y vehículos",
+        "Foco disuasorio y sirena de 110 dB integrada"
+      ],
+      "pros": [
+        "Resolución 3K superior para zonas abiertas y entradas anchas",
+        "Sirena integrada más potente que la media de su categoría",
+        "Certificación IP66 real para exposición directa al clima"
+      ],
+      "cons": [
+        "Límite oficial de microSD en 256 GB frente a 512 GB de EZVIZ y Tapo",
+        "La interfaz de la app Imou muestra más avisos promocionales de su nube"
+      ],
+      "analysis": "La Imou Cruiser 2 (fabricada por la división de consumo de Dahua) sube la apuesta hasta los 5 megapíxeles (3K) e incorpora radio Wi-Fi 6 en la banda de 2.4 GHz, mejorando la latencia cuando hay varios dispositivos conectados al router. Su detección Imou Sense procesa personas y coches con rapidez y su sirena alcanza mayor presión sonora que la H8c si buscas disuasión activa. Su único compromiso frente a la EZVIZ H8c Pro es que la ranura microSD admite oficialmente hasta 256 GB (alrededor de 8–10 días continuos en 3K H.265), por lo que si necesitas tres semanas de historial sin NVR, EZVIZ o Tapo ofrecen mayor margen.",
+      "queryES": "Imou Cruiser 2 amazon",
+      "queryUS": "Imou Cruiser 2 3K security camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-ezviz-h8c-1080p-y-pro-2k",
+      "heading": "EZVIZ H8c 1080p vs H8c Pro 2K+: qué versión merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar la EZVIZ H8c en tiendas online es fácil confundirse entre las distintas variantes de la misma carcasa. El modelo original monta un sensor Full HD (1920×1080) que cumple en entradas pequeñas de 3 a 5 metros, pero muestra limitaciones en cuanto quieres ampliar un rostro o una matrícula en un jardín mediano.",
+        "La variante <strong>H8c Pro 2K+</strong> (4 megapíxeles) y su hermana mayor 3K duplican prácticamente la densidad de píxeles sin penalizar apenas el almacenamiento gracias al perfil H.265. Además, la Pro mejora la sensibilidad del sensor en penumbra y añade un seguimiento automático más fluido, siendo hoy la opción claramente más recomendable dentro de la gama."
+      ],
+      "bullets": [
+        "<strong>Distancia de visión nocturna:</strong> hasta 30 metros en blanco y negro por infrarrojos, y hasta 20 metros a color cuando activa sus dos focos LED integrados.",
+        "<strong>Audio bidireccional:</strong> micrófono con cancelación de ruido y altavoz integrado para hablar con repartidores desde el móvil."
+      ]
+    },
+    {
+      "id": "vision-nocturna-foco-led-y-resistencia-intemperie",
+      "heading": "Modos de visión nocturna y resistencia real a la intemperie",
+      "level": 2,
+      "paragraphs": [
+        "La EZVIZ H8c permite elegir entre tres modos nocturnos desde la app: infrarrojos tradicionales en blanco y negro (discreto, sin molestar a vecinos), color constante toda la noche (manteniendo los focos LED encendidos) o el modo inteligente, que graba en blanco y negro por IR y enciende los focos LED al instante en cuanto detecta una persona, pasando a color real y actuando como elemento disuasorio.",
+        "Para entender mejor cómo rinden estos sistemas frente a ópticas sin focos, puedes consultar nuestra guía sobre <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850 nm, 940 nm, Starlight y ColorX</a>. En cuanto a durabilidad exterior, su diseño sellado soporta lluvia y polvo propios de fachadas y aleros; si la vas a instalar en una zona muy expuesta a tormentas horizontales, revisa nuestro análisis de <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ]
+    },
+    {
+      "id": "almacenamiento-sin-cuotas-y-puerto-rj45",
+      "heading": "Almacenamiento en microSD de hasta 512 GB y ventaja del puerto RJ45",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la app EZVIZ promociona su servicio CloudPlay, no necesitas suscribirte a nada para grabar 24/7. La ranura inferior protegida con junta de goma admite tarjetas microSD de hasta 512 GB. En grabación continua 24/7 con H.265, una tarjeta de 128 GB retiene alrededor de 5 a 6 días en la versión Pro 2K (y unos 8–10 días en la 1080p), mientras que con 256 GB o 512 GB superas holgadamente las dos o tres semanas. Puedes afinar el cálculo exacto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Un detalle técnico que separa a la H8c de cámaras Wi-Fi más básicas es la presencia de un conector Ethernet RJ45 en la manguera de cables. Si descubres que la pared de ladrillo o el aislamiento térmico atenúan demasiado el Wi-Fi de tu router, puedes tirar un cable de red hasta la cámara manteniendo la estabilidad al 100 %."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Aunque la EZVIZ H8c tiene puerto Ethernet RJ45, NO es compatible con alimentación PoE de serie: necesita seguir enchufada a su adaptador de corriente de 12 V DC (o usar un splitter PoE activo de 48 V a 12 V en el extremo de la cámara)."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre la EZVIZ H8c y otras cámaras Wi-Fi de exterior",
+    "paragraphs": [
+      "La EZVIZ H8c Pro 2K es una apuesta segura si quieres cubrir un patio amplio, una esquina de fachada o la entrada de un garaje con una sola cámara motorizada, aprovechando su retorno automático al punto principal y la tranquilidad de poder conectarla por cable de red si el Wi-Fi flaquea. Forma parte de los modelos más populares dentro de las <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi de exterior</a>.",
+      "Si tu prioridad absoluta es disuadir intrusos con focos de mayor potencia o comparar alternativas con sirenas integradas, echa un vistazo a nuestra comparativa de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a>. Y si en tu patio hay muy poca luz y prefieres evitar encender focos blancos que molesten a los vecinos, la TP-Link Tapo C520WS con sensor Starlight te dará mejor color pasivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La EZVIZ H8c funciona sin pagar suscripción a la nube?",
+      "answer": "Sí, funciona al 100 % sin cuotas mensuales. Solo tienes que insertar una tarjeta microSD (hasta 512 GB) en la ranura inferior de la cámara para grabar de forma continua 24/7 o por detección de movimiento y ver todo desde la app EZVIZ."
+    },
+    {
+      "question": "¿Se puede alimentar la EZVIZ H8c mediante cable PoE?",
+      "answer": "No directamente, ya que su puerto RJ45 es solo para datos y no negocia PoE 802.3af. No obstante, si ya tienes un switch PoE y no quieres tirar cable eléctrico de 12 V, puedes colocar un splitter PoE activo (48 V a 12 V DC) dentro de una caja estanca junto a la cámara."
+    },
+    {
+      "question": "¿Cuánto mide el cable de alimentación que trae la EZVIZ H8c?",
+      "answer": "El adaptador de corriente incluido tiene un cable relativamente corto de aproximadamente 1,5 metros. Si el enchufe más cercano está en el interior de la vivienda, suele ser necesario adquirir un cable alargador de corriente continua de 12 V (conector 5.5 × 2.1 mm) de 5 o 10 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

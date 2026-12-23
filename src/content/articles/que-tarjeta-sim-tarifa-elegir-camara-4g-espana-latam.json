@@ -1,0 +1,137 @@
+{
+  "id": 112,
+  "slug": "que-tarjeta-sim-tarifa-elegir-camara-4g-espana-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Qué Tarjeta SIM y Tarifa de Datos Elegir para una Cámara 4G",
+  "metaDescription": "Requisitos técnicos críticos: quitar el código PIN antes de insertarla, cobertura 4G en zona rural, prepago vs contrato MultiSIM y tarjetas IoT.",
+  "primaryKeyword": "que tarjeta sim elegir camara vigilancia 4g",
+  "secondaryKeywords": [
+    "que tarjeta sim elegir camara vigilancia 4g guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Nano-SIM 4G LTE · Sin código PIN obligatorio",
+    "storageSpec": "Consumo 2 a 15 GB/mes · Vídeo guardado en microSD",
+    "connectivitySpec": "España y Latinoamérica · Prepago, MultiSIM o IoT"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1092,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una cámara de vigilancia 4G necesitas una tarjeta Nano-SIM con tarifa de datos móvil (entre 5 GB y 15 GB al mes suele bastar) a la que debes desactivar el código PIN previamente en un teléfono móvil. Comprueba antes qué operador tiene mejor cobertura 4G real en tu finca o parcela; una SIM prepago económica o una MultiSIM de tu línea principal funciona mucho mejor que las tarjetas IoT limitadas por velocidad.",
+  "sections": [
+    {
+      "id": "requisito-critico-quitar-pin-sim",
+      "heading": "El paso obligatorio antes de empezar: desactivar el PIN de la tarjeta SIM",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno por el que una cámara 4G recién comprada parpadea en rojo y no se conecta jamás a la aplicación es insertar la tarjeta Nano-SIM directamente desde el blíster del operador. Casi todas las tarjetas SIM nuevas vienen protegidas con un código PIN de 4 dígitos, y las cámaras de seguridad no tienen teclado para introducirlo al encenderse.",
+        "Antes de subir a la escalera o montar la cámara en la finca, introduce la SIM en cualquier teléfono móvil libre, entra en Ajustes > Seguridad > Bloqueo de tarjeta SIM y desactiva la petición de PIN. De paso, abre una página web en el móvil con el Wi-Fi apagado para confirmar que la tarjeta está activada y navega en 4G sin restricciones. Si aún estás eligiendo equipo, consulta nuestra comparativa de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>."
+      ],
+      "bullets": [
+        "<strong>Formato habitual:</strong> el 95 % de cámaras actuales (Reolink Go, Tapo, EZVIZ EB8) usan tamaño Nano-SIM.",
+        "<strong>Configuración APN:</strong> las marcas modernas detectan el APN automáticamente, pero en operadoras virtuales rurales (OMV) a veces hay que introducirlo en la app antes de instalarla."
+      ]
+    },
+    {
+      "id": "cuantos-gigas-consume-camara-4g",
+      "heading": "Cuántos gigabytes al mes consume realmente una cámara 4G",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que una cámara de vigilancia 4G necesita datos ilimitados. En la práctica, las cámaras 4G a batería o solares graban los clips en su tarjeta microSD interna y solo consumen datos móviles cuando te envían notificaciones push o cuando tú abres la aplicación para ver el directo o descargar un vídeo grabado.",
+        "En un uso normal —revisar el directo 2 o 3 minutos al día en calidad fluida/estándar y recibir 10 alertas diarias—, el consumo mensual oscila entre 1,5 GB y 4 GB. Solo si entras mucho en directo en resolución 2K/4K o si utilizas copia de seguridad en la nube el gasto sube a 10–20 GB al mes. Puedes estimar el peso de tus grabaciones locales con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Consumo mensual estimado de datos en cámara 4G",
+        "headers": [
+          "Perfil de uso",
+          "Visualización en directo",
+          "Consumo mensual aprox.",
+          "Tarifa recomendada"
+        ],
+        "rows": [
+          [
+            "Finca / Segunda residencia (alertas)",
+            "1–2 min/día en SD (Sub-stream)",
+            "1,5 – 3 GB/mes",
+            "Bono 5 GB o Prepago básica"
+          ],
+          [
+            "Vigilancia activa / Obra",
+            "5–10 min/día en 2K/HD",
+            "6 – 12 GB/mes",
+            "Tarifa 15–20 GB o MultiSIM"
+          ],
+          [
+            "Uso intensivo + descarga clips",
+            "> 15 min/día en 2K/4K",
+            "20 – 40 GB/mes",
+            "Tarifa 50 GB o Ilimitada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prepago-vs-contrato-multisim-iot",
+      "heading": "Prepago, MultiSIM de contrato o tarjeta IoT: qué conviene en España y Latam",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica tienes tres vías principales. La <strong>MultiSIM</strong> (duplicado de tu tarifa móvil principal con Movistar, Orange, Vodafone, Telcel o Claro) es comodísima porque comparte tu bolsa de gigas sin gestionar otra factura ni recargas, aunque ojo: algunas operadoras cobran un extra mensual de 3 a 5 euros y no permiten desactivar el PIN en ciertas MultiSIM antiguas (verifícalo antes).",
+        "La <strong>SIM de prepago o contrato low-cost</strong> (Digi, Simyo, O2, Lowi en España; Bait, Telcel Amigo, Claro o Movistar prepago en Latam) suele costar entre 5 y 7 euros/dólares al mes con 10–25 GB y sin permanencia. En cuanto a las <strong>tarjetas IoT incluidas</strong> que regalan algunas cámaras chinas baratas, suelen tener bonos pequeños caros al renovar o velocidades capadas para vídeo 2K; casi siempre compensa usar una SIM local de tu país."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas una tarjeta prepago que apenas recargas porque solo consumes 2 GB al mes, anota en tu calendario la fecha de caducidad de la línea: la mayoría de operadores dan de baja la SIM si pasas 4 a 6 meses sin recargar saldo."
+      }
+    },
+    {
+      "id": "cobertura-rural-consumo-bateria",
+      "heading": "Cobertura 4G en zonas rurales y su impacto en la batería solar",
+      "level": 2,
+      "paragraphs": [
+        "El nivel de cobertura móvil en el punto exacto donde atornillas la cámara afecta directamente tanto a la fluidez del vídeo como a la autonomía. Cuando una cámara 4G tiene solo una raya de cobertura (por debajo de -110 dBm), el módem interno sube su potencia de transmisión al máximo para no perder conexión, multiplicando el consumo eléctrico.",
+        "Por eso conviene probar con el móvil qué operador (Movistar, Orange o Vodafone en España; Telcel/AT&T/Movistar en Latam) tiene mejor señal real en la parcela antes de contratar. Si la cobertura es justa, te ayudará optimizar la carga solar siguiendo nuestra guía de <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a> y conocer <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a>."
+      ]
+    },
+    {
+      "id": "alternativas-camaras-solares-sin-cables",
+      "heading": "Cuándo usar cámara 4G y cuándo basta una cámara solar Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que mantener una tarjeta SIM supone un pequeño coste recurrente anual aunque no pagues nube por las grabaciones. Si el punto a vigilar está a menos de 20–30 metros de tu router doméstico y puedes extender la señal Wi-Fi con un repetidor exterior, una cámara solar Wi-Fi de nuestra comparativa de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> te ahorrará la tarifa de datos para siempre.",
+        "Reserva la cámara 4G con tarjeta SIM exclusivamente para fincas rústicas, casetas de aperos, obras en curso, naves sin internet o embarcaderos donde no llega ningún router."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una tarjeta SIM solo de datos (de tablet o router 4G)?",
+      "answer": "Sí, funcionan perfectamente siempre que la cámara no requiera SMS de activación inicial (casi ninguna lo requiere) y le hayas quitado el código PIN previamente en un teléfono o tablet."
+    },
+    {
+      "question": "¿La cámara 4G consume datos si no abro la aplicación?",
+      "answer": "El consumo en reposo es mínimo (apenas unos megabytes al mes para mantener el registro en red y enviar notificaciones de texto). Solo gasta datos relevantes cuando ves el directo o descargas clips."
+    },
+    {
+      "question": "¿Qué hago si mi cámara 4G no coge señal con una operadora virtual (Digi, Simyo, Lowi)?",
+      "answer": "Comprueba primero si la cobertura de su red anfitriona (Movistar u Orange) es buena en la zona. Si hay señal pero no conecta a internet, activa la itinerancia de datos (Roaming) o introduce manualmente el APN del operador desde la app de la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

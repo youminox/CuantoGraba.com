@@ -1,0 +1,205 @@
+{
+  "id": 307,
+  "slug": "tapo-c210-vs-xiaomi-c300-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-interior",
+  "title": "Tapo C210 vs Xiaomi Smart Camera C300: Duelo 2K Económico",
+  "metaDescription": "Enfrentamos dos superventas de Amazon: Tapo C210 frente a Xiaomi C300. Comparamos app, compresión H.265, capacidad microSD, RTSP y calidad nocturna.",
+  "primaryKeyword": "tapo c210 vs xiaomi c300 comparativa",
+  "secondaryKeywords": [
+    "tapo c210 vs xiaomi c300 comparativa amazon",
+    "tapo c210 vs xiaomi c300 comparativa espana",
+    "tp-link tapo c210 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C210",
+    "Xiaomi Smart Camera C300"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K 3 MP (2304 × 1296) · 360°",
+    "storageSpec": "microSD 512 GB vs 256 GB + NAS",
+    "connectivitySpec": "RTSP/ONVIF vs Mi Home F1.4"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1384,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la TP-Link Tapo C210 como la Xiaomi Smart Camera C300 son cámaras motorizadas 360° de 2K (3 MP) con grabación local sin cuotas, pero ganan en apartados distintos: elige la Tapo C210 si buscas el precio más bajo, soporte de microSD hasta 512 GB, cargador incluido y compatibilidad RTSP/ONVIF para NVR o Home Assistant. Elige la Xiaomi C300 si priorizas la lente luminosa F1.4, infrarrojos invisibles de 940 nm para dormitorios y copia automática en NAS SMB.",
+  "comparisonTable": {
+    "caption": "Cara a cara: TP-Link Tapo C210 vs Xiaomi Smart Camera C300",
+    "headers": [
+      "Característica",
+      "TP-Link Tapo C210",
+      "Xiaomi Smart Camera C300",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Resolución y Óptica",
+        "2K 3 MP (2304×1296) · F2.0",
+        "2K 3 MP (2304×1296) · F1.4",
+        "Xiaomi C300 (lente F1.4)"
+      ],
+      [
+        "Códec de vídeo",
+        "H.264",
+        "H.265 (ocupa ~45 % menos)",
+        "Xiaomi C300"
+      ],
+      [
+        "Capacidad máx. microSD",
+        "Hasta 512 GB",
+        "Hasta 256 GB",
+        "TP-Link Tapo C210"
+      ],
+      [
+        "Infrarrojos nocturnos",
+        "850 nm (ligero brillo rojo)",
+        "940 nm (100 % invisibles)",
+        "Xiaomi C300"
+      ],
+      [
+        "Protocolos RTSP / ONVIF",
+        "Sí (compatible NVR / Frigate)",
+        "No (solo Mi Home + NAS SMB)",
+        "TP-Link Tapo C210"
+      ],
+      [
+        "Cargador en la caja",
+        "Sí (adaptador 9 V incluido)",
+        "No en lotes recientes (solo cable)",
+        "TP-Link Tapo C210"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C210",
+      "badge": "🔌 Mejor Compatibilidad y Precio",
+      "bestFor": "Usuarios de Home Assistant, NVR y quienes buscan la app más rápida",
+      "resolutionSpec": "2K 3 MP (2304 × 1296) · F2.0 · H.264",
+      "storageSpec": "microSD hasta 512 GB (sin cuotas)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · RTSP / ONVIF · Enchufe incluido",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Soporte oficial de tarjetas microSD High Endurance de hasta 512 GB",
+        "Protocolos abiertos RTSP y ONVIF para grabar en NVR, NAS o Frigate",
+        "Detección local gratuita de personas y llanto de bebé",
+        "Incluye adaptador de pared de 9 V y soporte de techo en la caja"
+      ],
+      "pros": [
+        "Suele costar entre 6 y 10 € menos que la Xiaomi e incluye cargador",
+        "App Tapo muy rápida al abrir el vídeo en directo y revisar la línea temporal",
+        "Compatible con grabadores NVR externos y domótica local"
+      ],
+      "cons": [
+        "El códec H.264 consume casi el doble de gigabytes por día que el H.265 de Xiaomi",
+        "Los LEDs IR de 850 nm emiten un suave resplandor rojo en la oscuridad"
+      ],
+      "analysis": "La TP-Link Tapo C210 es la reina indiscutible del presupuesto ajustado en interiores. Por menos de treinta euros en oferta ofrece una imagen 2K nítida de día, un motor 360° ágil y una aplicación móvil notablemente más veloz que la de Xiaomi al desplazarse por la línea temporal de grabaciones. Su gran baza técnica frente a la C300 es la apertura a estándares: puedes habilitar una cuenta local en la app para verla y grabarla en un NVR, Synology o Home Assistant mediante RTSP y ONVIF. Además, admite tarjetas microSD de hasta 512 GB (unos 24–28 días de grabación continua 24/7 en H.264).",
+      "queryES": "TP-Link Tapo C210 amazon",
+      "queryUS": "TP-Link Tapo C210 2K"
+    },
+    {
+      "name": "Xiaomi Smart Camera C300",
+      "badge": "🌙 Mejor Lente F1.4 y H.265",
+      "bestFor": "Dormitorios de bebés (IR invisibles) y hogares con NAS SMB / Mi Home",
+      "resolutionSpec": "2K 3 MP (2304 × 1296) · Apertura F1.4 · H.265",
+      "storageSpec": "microSD hasta 256 GB + Copia automática NAS",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Micro-USB 5V/2A",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Lente luminosa F1.4 que mantiene el color natural en penumbra",
+        "Infrarrojos invisibles de 940 nm (cero puntos rojos brillantes de noche)",
+        "Compresión H.265 de alta eficiencia (~14–16 días continuos en 128 GB)",
+        "Copia de seguridad automática de la microSD hacia NAS por protocolo SMB"
+      ],
+      "pros": [
+        "Visión nocturna en color con luz residual muy superior al F2.0 de Tapo",
+        "Infrarrojos de 940 nm perfectos para habitaciones infantiles o vigilancia discreta",
+        "Vuelca automáticamente sus clips a un NAS doméstico sin pagar suscripciones"
+      ],
+      "cons": [
+        "Sin soporte RTSP ni ONVIF para integrarse en grabadores NVR genéricos",
+        "Muchos lotes europeos ya no incluyen el cabezal cargador USB en la caja"
+      ],
+      "analysis": "La Xiaomi Smart Camera C300 brilla especialmente en dos aspectos donde la Tapo C210 se queda un paso atrás: la óptica nocturna y la eficiencia de compresión. Su lente F1.4 deja pasar casi el doble de luz, retrasando el salto a blanco y negro cuando cae la tarde, y sus infrarrojos de 940 nm son completamente invisibles en dormitorios a oscuras. Al grabar en códec H.265, una tarjeta de 128 GB rinde casi lo mismo que una de 256 GB en la Tapo C210 (alrededor de dos semanas completas 24/7). Además, su función nativa de respaldo a carpeta compartida SMB/NAS protege tus vídeos dentro de casa.",
+      "queryES": "Xiaomi Smart Camera C300 amazon",
+      "queryUS": "Xiaomi Smart Camera C300 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "almacenamiento-h264-vs-h265-en-microsd",
+      "heading": "Días reales de grabación en microSD: H.264 (Tapo) vs H.265 (Xiaomi)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas cámaras comparten exactamente la misma resolución de 2304 × 1296 píxeles (3 megapíxeles), la forma en que comprimen el vídeo cambia por completo la autonomía de tu tarjeta microSD. La Tapo C210 utiliza H.264 (~15–18 GB diarios grabando 24/7), mientras que la Xiaomi C300 usa H.265 (~8–11 GB diarios).",
+        "En la práctica, con una tarjeta de 128 GB obtendrás unos 7 días continuos en la Tapo C210 frente a unos 13–15 días en la Xiaomi C300. Sin embargo, TP-Link compensa esa diferencia admitiendo tarjetas de hasta 512 GB (frente al límite de 256 GB de Xiaomi). Puedes simular ambos escenarios en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "bullets": [
+        "<strong>MicroSD 128 GB (24/7):</strong> ~7 días en Tapo C210 vs ~14 días en Xiaomi C300.",
+        "<strong>MicroSD 256 GB (24/7):</strong> ~14 días en Tapo C210 vs ~28 días en Xiaomi C300.",
+        "<strong>Solo por eventos:</strong> Ambas superan varios meses de historial con una tarjeta de 64 GB o 128 GB."
+      ]
+    },
+    {
+      "id": "app-rapidez-y-vigilancia-de-mascotas-bebes",
+      "heading": "Experiencia en la app, vigilancia de bebés/mascotas y reflejos en cristal",
+      "level": 2,
+      "paragraphs": [
+        "En el uso diario desde el móvil, la aplicación TP-Link Tapo resulta más ágil y limpia que Xiaomi Home (que a veces tarda uno o dos segundos extra en cargar el plugin de la cámara al mezclarse con aspiradores y enchufes). Si buscas una cámara específicamente para vigilar a tu perro o a un bebé, consulta nuestra guía de <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>.",
+        "Recuerda también dónde las vas a ubicar: colócalas evitando ángulos muertos según <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a> y nunca las dejes mirando por una ventana de noche sin leer <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara de seguridad detrás de un cristal y reflejos nocturnos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si compras la Xiaomi C300 para un dormitorio infantil, recuerda que sus infrarrojos de 940 nm no emiten luz roja visible que pueda molestar al bebé, y puedes apagar el LED azul de estado desde los ajustes de Mi Home para oscuridad total."
+      }
+    },
+    {
+      "id": "posicionamiento-en-camaras-interiores",
+      "heading": "¿Merece la pena mirar modelos superiores?",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la C210 como la C300 cumplen sobradamente en pisos estándar. Si buscas mayor resolución (2.5K/4 MP), Wi-Fi de 5 GHz o seguimiento automático avanzado de mascotas, revisa nuestra comparativa general de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi de interior</a>.",
+        "Por otro lado, sea cual sea tu elección, recuerda acompañar la cámara de una tarjeta microSD High Endurance de 128 GB o 256 GB si vas a activar la grabación continua 24/7. Una tarjeta estándar de fotografía acabará bloqueándose en modo de solo lectura en menos de seis meses por el desgaste continuo de la escritura circular, mientras que una tarjeta específica de alta resistencia te garantizará años de historial fiable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre TP-Link Tapo C210 y Xiaomi Smart Camera C300",
+    "paragraphs": [
+      "Elige la TP-Link Tapo C210 si buscas el menor coste total (suele estar más barata e incluye adaptador de corriente), valoras una aplicación móvil rápida y directa, o quieres conectar la cámara en el futuro a un grabador NVR, Synology o Home Assistant mediante RTSP y ONVIF.",
+      "Elige la Xiaomi Smart Camera C300 si ya utilizas Xiaomi Home, vas a poner la cámara en un dormitorio donde los infrarrojos invisibles de 940 nm y la lente luminosa F1.4 marcan la diferencia, o si tienes un NAS doméstico y quieres aprovechar la copia automática gratuita por SMB sin pagar suscripciones. Ten en cuenta que para la C300 necesitarás tener a mano un adaptador USB de 5 V / 2 A si el lote europeo no lo incluye en la caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de las dos graba más días en una tarjeta microSD de 128 GB?",
+      "answer": "La Xiaomi Smart Camera C300 graba casi el doble de días continuos en la misma tarjeta de 128 GB (unos 13–15 días frente a 7 días) gracias a su compresión H.265."
+    },
+    {
+      "question": "¿Tienen detección de personas gratuita sin pagar suscripción?",
+      "answer": "Sí, tanto TP-Link Tapo C210 como Xiaomi C300 ofrecen detección de personas y notificaciones push gratuitas sin contratar planes en la nube."
+    },
+    {
+      "question": "¿Cuál se integra mejor con Alexa y Google Home?",
+      "answer": "Ambas son compatibles con Alexa y Google Assistant, aunque la Tapo C210 suele mostrar el vídeo en directo en pantallas Echo Show con algo menos de retardo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

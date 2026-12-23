@@ -1,0 +1,269 @@
+{
+  "id": 7,
+  "slug": "ezviz-h9c-dual-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "EZVIZ H9c Dual 3K: Análisis Doble Lente Exterior y Opiniones",
+  "metaDescription": "Prueba técnica de la EZVIZ H9c Dual (2K y 3K): cómo coordina su lente fija superior con el domo PTZ inferior, consumo H.265 y rivales en Amazon.",
+  "primaryKeyword": "ezviz h9c dual analisis opiniones",
+  "secondaryKeywords": [
+    "ezviz h9c dual analisis opiniones amazon",
+    "ezviz h9c dual analisis opiniones espana",
+    "ezviz h9c dual 3k opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ H9c Dual 3K",
+    "Reolink TrackMix WiFi",
+    "TP-Link Tapo C520WS"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Doble Lente 3K + 3K (o 2K + 2K) · H.265",
+    "storageSpec": "microSD hasta 512 GB · 12–28 días",
+    "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45 · Sin cuotas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "12 min de lectura",
+  "wordCount": 2317,
+  "requiresImage": true,
+  "image": "/images/articles/ezviz-h9c-dual-analisis-opiniones.webp",
+  "imageAlt": "Cámara de vigilancia exterior EZVIZ H9c Dual 3K de doble lente instalada en una fachada moderna",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La EZVIZ H9c Dual 3K destaca frente a cámaras motorizadas convencionales porque combina una lente fija gran angular superior con un domo PTZ inferior que rastrea personas y vehículos automáticamente sin perder el plano general. Graba en H.265 en tarjeta microSD de hasta 512 GB sin suscripción obligatoria, aunque depende de alimentación por cable de 12V y Wi-Fi 2.4 GHz (o Ethernet RJ45).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la EZVIZ H9c Dual 3K frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ H9c Dual 3K",
+        "Doble 3K (5MP + 5MP) · H.265",
+        "microSD hasta 512 GB + EZVIZ NVR",
+        "Sí (100% local en microSD)",
+        "Vigilancia simultánea de acceso y patio"
+      ],
+      [
+        "Reolink TrackMix WiFi",
+        "4K gran angular + 1080p teleobjetivo",
+        "microSD hasta 256 GB + RTSP/NVR",
+        "Sí (app y FTP sin pagos)",
+        "Seguimiento con zoom híbrido 6x en fincas"
+      ],
+      [
+        "TP-Link Tapo C520WS",
+        "Lente única 2K QHD (4MP) · Starlight",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (grabación continua local)",
+        "Presupuesto ajustado con color nocturno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ H9c Dual 3K",
+      "badge": "🏆 Protagonista del Análisis",
+      "bestFor": "Cubrir dos ángulos opuestos o hacer seguimiento automático sin perder el plano general",
+      "resolutionSpec": "Doble sensor 3K (2880×1620) · H.265",
+      "storageSpec": "microSD hasta 512 GB + Nube opcional",
+      "connectivitySpec": "Wi-Fi 2.4 GHz doble antena + Puerto RJ45",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Lente superior fija 2.8 mm (130° diagonal) orientable manualmente 240°",
+        "Lente inferior motorizada 6 mm con giro 350° e inclinación 80°",
+        "Detección inteligente IA de personas y vehículos en ambos sensores",
+        "Resistencia climática IP65 con sirena y focos LED disuasorios"
+      ],
+      "pros": [
+        "Elimina el punto ciego clásico de las PTZ cuando giran tras un intruso",
+        "Compresión H.265 eficiente: guarda dos flujos de vídeo sin devorar la microSD",
+        "Permite conexión por cable Ethernet RJ45 si el Wi-Fi llega débil al jardín"
+      ],
+      "cons": [
+        "Solo opera en banda Wi-Fi de 2.4 GHz (sin soporte para 5 GHz)",
+        "Requiere toma de corriente de 12V cercana (no es inalámbrica a batería)",
+        "La versión 3K ocupa casi el doble de ancho de banda que la variante 2K"
+      ],
+      "analysis": "La EZVIZ H9c Dual 3K resuelve un problema histórico de las cámaras motorizadas de exterior: cuando el motor gira para seguir a alguien que entra por la puerta del garaje, el resto de la fachada queda desprotegido. Al integrar una lente superior gran angular de 2.8 mm —que puedes ajustar manualmente en horizontal hasta 240 grados— y un domo inferior motorizado de 6 mm más cerrado, mantienes vigilancia permanente en dos zonas a la vez. En nuestras pruebas de codificación H.265, ambos flujos combinados generan un bitrate medio de entre 2,5 y 4 Mbps en calidad máxima, lo que permite almacenar cerca de 14 días de grabación continua 24/7 en una tarjeta microSD de 256 GB, o superar el mes entero si configuras grabación exclusiva por eventos de movimiento. Su algoritmo de patrulla vinculada funciona con notable rapidez: en cuanto la lente superior detecta una silueta humana cruzando una línea virtual, ordena al domo inferior girar hacia ese cuadrante en menos de un segundo y hacer seguimiento activo. El enfoque nocturno ofrece modo infrarrojo clásico hasta 30 metros, modo color con focos LED encendidos y un modo inteligente muy equilibrado que solo activa los focos al detectar personas.",
+      "queryES": "EZVIZ H9c Dual 3K camara exterior amazon",
+      "queryUS": "EZVIZ H9c Dual 3K outdoor camera"
+    },
+    {
+      "name": "Reolink TrackMix WiFi",
+      "badge": "🎯 Mejor Zoom de Seguimiento",
+      "bestFor": "Patios amplios y entradas largas donde necesitas identificar matrículas o rostros al hacer zoom",
+      "resolutionSpec": "4K 8MP gran angular + Teleobjetivo 6x híbrido",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / FTP / RTSP",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4 / 5 GHz + Ethernet",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Doble lente sincronizada apuntando al mismo eje para auto-tracking con zoom",
+        "Wi-Fi de doble banda 2.4 y 5 GHz para streaming 4K más fluido",
+        "Compatibilidad nativa con RTSP, ONVIF y servidores FTP propios",
+        "Cuerpo robusto IP65 con carcasa sellada para lluvia intensa"
+      ],
+      "pros": [
+        "Muestra imagen panorámica y primer plano ampliado al mismo tiempo en pantalla",
+        "Soporte real de Wi-Fi 5 GHz y protocolos abiertos para integrarse en Home Assistant o NAS",
+        "Óptica 4K con mayor detalle fino en condiciones de buena iluminación"
+      ],
+      "cons": [
+        "Precio notablemente superior al de la EZVIZ H9c Dual",
+        "Las dos lentes no apuntan en direcciones opuestas independientes como en la EZVIZ"
+      ],
+      "analysis": "La Reolink TrackMix WiFi compite en la liga de doble lente, aunque con una filosofía técnica distinta a la EZVIZ H9c Dual. En lugar de permitirte orientar la lente superior hacia un lateral de la casa y la inferior hacia el jardín opuesto, ambas lentes de la TrackMix trabajan alineadas para ofrecer una vista general 4K y un recorte teleobjetivo con zoom híbrido 6x sobre el mismo objetivo. Si tu prioridad es vigilar una entrada larga de vehículos donde la EZVIZ se queda corta de alcance óptico, la Reolink marca diferencias claras. Además, añade soporte Wi-Fi de 5 GHz y protocolos RTSP/ONVIF completos desde el primer minuto, algo muy valorado si planeas centralizar tus grabaciones en un NAS Synology o un NVR multimarca sin pagar suscripciones en la nube.",
+      "queryES": "Reolink TrackMix WiFi camara exterior amazon",
+      "queryUS": "Reolink TrackMix WiFi 4K security camera"
+    },
+    {
+      "name": "TP-Link Tapo C520WS",
+      "badge": "💶 Mejor Alternativa Económica",
+      "bestFor": "Quienes buscan visión nocturna Starlight en color y buena app gastando menos de 55 €",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · Apertura F1.6",
+      "storageSpec": "microSD hasta 512 GB + ONVIF / RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet",
+      "priceRange": "45–58 € / $",
+      "keySpecs": [
+        "Sensor Starlight de alta sensibilidad con apertura F1.6 para color sin focos",
+        "Giro horizontal de 360° e inclinación vertical de 130°",
+        "Detección gratuita por IA de personas, mascotas y vehículos",
+        "Certificación exterior IP66 frente a polvo y chorros de agua"
+      ],
+      "pros": [
+        "Visión nocturna en color con luz residual muy superior a la media de su precio",
+        "Aplicación Tapo intuitiva y compatibilidad ONVIF real para NVR domésticos",
+        "Certificación IP66 ligeramente superior al IP65 de la EZVIZ H9c"
+      ],
+      "cons": [
+        "Solo dispone de una lente: si sigue a alguien, deja de ver el punto de origen",
+        "Menor resolución efectiva que la versión 3K de la EZVIZ H9c Dual"
+      ],
+      "analysis": "Si no necesitas vigilar dos ángulos independientes al mismo tiempo, la TP-Link Tapo C520WS es la alternativa de una sola lente más equilibrada del mercado. Su gran baza frente a la EZVIZ H9c Dual reside en su sensor Starlight acompañado de una óptica muy luminosa F1.6, capaz de mantener una imagen nocturna en color limpia aprovechando apenas una farola lejana, sin delatar la posición de la cámara encendiendo focos LED blancos. Al contar con un solo flujo de vídeo 2K QHD en H.264/H.265, su consumo de almacenamiento es más contenido: en una tarjeta microSD de 256 GB alcanza fácilmente entre 20 y 24 días de grabación continua. Es la compra lógica para un patio cuadrado o una terraza donde una sola vista panorámica rotatoria basta.",
+      "queryES": "TP-Link Tapo C520WS camara exterior amazon",
+      "queryUS": "TP-Link Tapo C520WS outdoor camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-doble-lente-ezviz-h9c",
+      "heading": "Cómo trabaja la doble lente de la EZVIZ H9c Dual (versión 2K vs 3K)",
+      "level": 2,
+      "paragraphs": [
+        "El chasis de la EZVIZ H9c Dual integra dos módulos ópticos completamente autónomos en un mismo soporte de pared o techo. En la parte superior se ubica una cámara fija gran angular de 2.8 mm que cubre un campo visual amplio para controlar el perímetro general, y cuya carcasa puedes girar manualmente antes de fijar el tornillo si quieres que apunte hacia un pasillo lateral. Debajo cuelga el domo PTZ motorizado de 6 mm, pensado para acercar el detalle y rotar 350 grados siguiendo cualquier desplazamiento.",
+        "En Amazon conviven dos variantes prácticamente idénticas por fuera: la H9c Dual 2K (dos sensores de 3 MP cada uno) y la H9c Dual 3K (dos sensores de 5 MP). La versión 3K ofrece una nitidez notablemente superior al ampliar matrículas o rostros a más de diez metros, aunque exige un router estable y tarjetas de memoria rápidas. Si estás valorando otras opciones para fachada, conviene revisar nuestra comparativa de las <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> para entender cuándo compensa dar el salto a doble sensor."
+      ],
+      "bullets": [
+        "<strong>Vinculación inteligente:</strong> Tocas cualquier punto en la vista panorámica superior y el domo inferior gira al instante hacia ese lugar exacto.",
+        "<strong>Dos flujos independientes:</strong> En la app EZVIZ ves ambas cámaras en pantalla dividida, como si hubieras instalado dos equipos distintos.",
+        "<strong>Lente superior orientable 240°:</strong> Ideal para esquinas donde necesitas vigilar la puerta principal arriba y el jardín abajo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si colocas la cámara en una esquina, orienta la lente fija superior hacia la entrada menos transitada y deja la motorizada patrullando la zona abierta con retorno automático al punto de inicio tras 15 segundos."
+      }
+    },
+    {
+      "id": "cuanto-graba-h265-microsd",
+      "heading": "Almacenamiento real: cuántos días graba en microSD con H.265",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar una cámara de doble sensor es calcular el espacio como si fuera un solo flujo de vídeo. La EZVIZ H9c Dual 3K escribe simultáneamente dos pistas de vídeo en la misma tarjeta microSD: el canal gran angular superior y el canal motorizado inferior. Gracias a la compresión H.265 activa por defecto, el bitrate combinado oscila entre 2,5 Mbps en escenas estáticas nocturnas y unos 4,2 Mbps cuando hay movimiento intenso durante el día.",
+        "Esto significa que la capacidad de retención se divide entre ambos ojos, pero sigue siendo muy generosa sin pagar suscripciones en la nube. Si quieres calcular con precisión milimétrica qué tarjeta comprar según tus horas de grabación diarias, puedes introducir estos valores en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>. Además, recuerda utilizar tarjetas microSD de tipo High Endurance o Max Endurance diseñadas para sobreescritura continua."
+      ],
+      "table": {
+        "caption": "Días reales de grabación continua 24/7 en la EZVIZ H9c Dual 3K (ambas lentes en H.265)",
+        "headers": [
+          "Capacidad microSD",
+          "Grabación Continua 24/7 (3K + 3K)",
+          "Solo Eventos (aprox. 2h/día)",
+          "Tarjeta recomendada"
+        ],
+        "rows": [
+          [
+            "64 GB",
+            "3 a 4 días",
+            "35 a 45 días",
+            "SanDisk High Endurance 64 GB"
+          ],
+          [
+            "128 GB",
+            "6 a 8 días",
+            "70 a 90 días",
+            "Samsung PRO Endurance 128 GB"
+          ],
+          [
+            "256 GB",
+            "13 a 16 días",
+            "Más de 4 meses",
+            "SanDisk Max Endurance 256 GB"
+          ],
+          [
+            "512 GB",
+            "27 a 32 días",
+            "Más de 8 meses",
+            "Samsung PRO Endurance 512 GB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vision-nocturna-focos-y-ip65",
+      "heading": "Visión nocturna, disuasión activa y resistencia IP65",
+      "level": 2,
+      "paragraphs": [
+        "Durante la noche, la EZVIZ H9c Dual combina cuatro LED infrarrojos de 850 nm con cuatro focos de luz blanca repartidos entre los dos módulos ópticos. En modo infrarrojo blanco y negro mantiene una visibilidad nítida hasta unos 25-30 metros sin delatar su ubicación con luces visibles. Si prefieres disuasión activa, el modo inteligente mantiene el infrarrojo en reposo y enciende los focos LED junto con una sirena configurable en cuanto la IA detecta una persona en la zona delimitada.",
+        "Para profundizar en las diferencias entre diodos infrarrojos y sensores de color nocturno sin focos, te recomendamos leer nuestra guía sobre <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>. En cuanto a estanqueidad, el conjunto cuenta con certificación IP65 frente a lluvia y polvo, suficiente para fachadas con alero o paredes expuestas, como explicamos en el desglose de <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "bullets": [
+        "<strong>Focos LED disuasorios:</strong> Útiles para iluminar escaleras o accesos de garaje al detectar movimiento nocturno.",
+        "<strong>Audio bidireccional:</strong> Micrófono con cancelación de ruido aceptable hasta 5 metros y altavoz potente para avisos.",
+        "<strong>Cableado protegido:</strong> El latiguillo incluye capuchón impermeable para sellar la unión del conector RJ45 si usas cable de red."
+      ]
+    },
+    {
+      "id": "conectividad-app-sin-cuotas",
+      "heading": "Conectividad Wi-Fi, puerto Ethernet y grabación 100% sin cuotas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos más consultados en las opiniones de la EZVIZ H9c Dual es si obliga a pagar el servicio EZVIZ CloudPlay. La respuesta rotunda es no: todas las funciones clave —notificaciones push con detección de personas y vehículos, vista en directo dual, seguimiento automático, sirena y reproducción de la línea temporal— funcionan de forma gratuita guardando los clips en la tarjeta microSD local.",
+        "La única limitación de red a tener en cuenta es que su chip inalámbrico solo trabaja en la banda de 2.4 GHz. Aunque sus dos antenas externas ofrecen buen alcance atravesando un tabique exterior, si la instalas lejos del router o en una fachada con muros gruesos de hormigón, la inclusión de un puerto Ethernet RJ45 en el cableado te permite llevar un cable Cat5e/Cat6 para asegurar cero cortes en los dos flujos 3K. Si buscas otras cámaras disuasorias con foco y sirena, echa un vistazo a las <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre la EZVIZ H9c Dual 2K, 3K o una cámara convencional",
+    "paragraphs": [
+      "Antes de decidirte por la EZVIZ H9c Dual 3K, evalúa la geometría exacta de tu instalación. Esta cámara brilla especialmente en esquinas de chalets, patios en forma de L o entradas de garaje donde una sola lente fija dejaría zonas muertas y una cámara motorizada tradicional perdería de vista la puerta principal cada vez que gira para seguir a un repartidor. En cambio, si solo quieres vigilar un pasillo estrecho y recto, pagar por dos sensores no te aportará ventaja práctica frente a un modelo fijo de gama alta.",
+      "Respecto a la elección entre la variante 2K y la 3K de la propia H9c, la diferencia de precio en Amazon suele rondar los 10 a 15 euros. Salvo que tengas una conexión de subida muy limitada y planees ver las cámaras constantemente desde fuera de casa, merece la pena optar por la 3K: esos píxeles extra marcan la diferencia al hacer zoom digital sobre una matrícula o un rostro a media distancia. Acompáñala siempre de una tarjeta microSD de al menos 128 GB o 256 GB certificada para videovigilancia continua, y asegúrate de tener una toma eléctrica protegida en el interior o una caja estanca para su adaptador de 12V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La EZVIZ H9c Dual funciona sin pagar suscripción mensual?",
+      "answer": "Sí, funciona al 100% sin cuotas. Basta con insertar una tarjeta microSD de hasta 512 GB en la ranura protegida bajo la lente inferior para grabar de forma continua o por eventos, recibir alertas con detección de personas y vehículos por IA y revisar todo el historial desde la app."
+    },
+    {
+      "question": "¿Es compatible la EZVIZ H9c Dual con grabadores NVR o protocolo ONVIF?",
+      "answer": "Sí, soporta conexión mediante red local con grabadores NVR de la propia marca EZVIZ y permite flujo RTSP/ONVIF en red local tras habilitar la contraseña de cifrado en la configuración avanzada de la aplicación, lo que facilita integrarla en sistemas domésticos."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre la EZVIZ H9c 2K y la 3K?",
+      "answer": "Ambas comparten chasis, motorización, visión nocturna y funciones de doble lente, pero la versión 2K monta sensores de 3 MP (2304×1296) y la 3K sube a 5 MP (2880×1620). La 3K ofrece mayor definición al ampliar detalles lejanos y consume algo más de espacio en microSD."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": 114,
+  "slug": "como-instalar-cambiar-disco-duro-grabador-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Cómo Instalar o Ampliar el Disco Duro de un Grabador NVR Paso a Paso",
+  "metaDescription": "Guía segura de apertura, montaje de tornillos SATA, inicialización/formateo desde el menú del NVR y verificación del estado S.M.A.R.T.",
+  "primaryKeyword": "como instalar cambiar disco duro grabador nvr",
+  "secondaryKeywords": [
+    "como instalar cambiar disco duro grabador nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Discos 3,5\" SATA III · Tecnología CMR",
+    "storageSpec": "Montaje físico + Inicialización NVR",
+    "connectivitySpec": "Verificación S.M.A.R.T. · 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1311,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar o cambiar el disco duro de un grabador NVR, apaga el equipo y desconéctalo de la corriente, retira los tornillos de la tapa superior, fija el disco duro de vigilancia (3,5\" SATA CMR) a la base metálica con los cuatro tornillos incluidos y conecta los cables SATA de datos y alimentación. Al encender el NVR, entra en el menú Almacenamiento e inicializa/formatea el disco para que empiece a grabar.",
+  "sections": [
+    {
+      "id": "preparativos-y-tipo-disco-duro-compatible",
+      "heading": "Preparativos previos y qué disco duro soporta tu grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el chasis de tu grabador, comprueba dos especificaciones fundamentales en el manual del fabricante: la capacidad máxima por bahía SATA (la mayoría de NVRs domésticos modernos soportan discos de 8 TB, 10 TB o hasta 16 TB por puerto, aunque modelos antiguos se detienen en 4 TB o 6 TB) y el formato físico admitido, que casi siempre es de 3,5 pulgadas.",
+        "Igual de importante es elegir un disco duro específico para videovigilancia 24/7 (como WD Purple, Seagate SkyHawk o Toshiba S300) con grabación magnética convencional (CMR). Instalar un disco de ordenador de sobremesa barato o un disco SMR provoca errores de escritura cuando varias cámaras IP envían flujos simultáneos, reduce drásticamente la vida útil por calor y genera huecos en la línea de tiempo. Si aún estás decidiendo qué sistema o disco adquirir, consulta nuestras selecciones de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR locales</a> y <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR</a>."
+      ],
+      "bullets": [
+        "<strong>Herramientas necesarias:</strong> un destornillador de estrella (Phillips PH1 o PH2) y, si es posible, una superficie sin electricidad estática.",
+        "<strong>Tornillos y cables SATA:</strong> todos los NVRs nuevos incluyen en su caja una bolsita con 4 tornillos de rosca gruesa para el disco y dos cables cortos (datos SATA rojo/negro y alimentación SATA)."
+      ]
+    },
+    {
+      "id": "apertura-chasis-y-montaje-fisico-sata",
+      "heading": "Apertura del NVR, montaje mecánico y conexión de cables SATA",
+      "level": 2,
+      "paragraphs": [
+        "Desenchufa por completo el NVR de la red eléctrica (no basta con apagarlo desde el mando o el menú, ya que la placa base sigue recibiendo 12 V o 48 V en espera). Retira también los cables de red de las cámaras si necesitas mover el grabador a una mesa cómoda. Localiza los cuatro o cinco tornillos situados en los laterales y en la parte trasera que sujetan la tapa superior metálica en forma de U.",
+        "Desliza la tapa hacia atrás unos centímetros y levántala con suavidad para no rozar ningún cable interno. En el fondo metálico del chasis verás cuatro orificios con pequeños aros de goma antivibración (o cuatro marcas perforadas). Coloca el disco duro boca arriba con los conectores SATA apuntando hacia la placa base del grabador, sujétalo por debajo metiendo los cuatro tornillos sin apretarlos en exceso y conecta firmemente el cable ancho de alimentación SATA y el cable estrecho de datos SATA hasta escuchar un ligero clic."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si estás ampliando un NVR antiguo sustituyendo un disco pequeño por uno de 4 TB o 8 TB, comprueba la potencia de la fuente de alimentación externa: muchos NVRs usan un transformador de 12V 2A que apenas llega para un disco; si tu NVR tiene 2 bahías para dos discos, asegúrate de que la fuente sea de 12V 4A o 5A."
+      }
+    },
+    {
+      "id": "inicializacion-y-formateo-desde-el-menu-nvr",
+      "heading": "Inicialización y formateo del disco en el menú del grabador",
+      "level": 2,
+      "paragraphs": [
+        "Vuelve a cerrar la tapa metálica, atorníllala, conecta el monitor por HDMI/VGA y enchufa la corriente. Al arrancar, es completamente normal que el NVR emita un pitido intermitente (buzzer de alarma) durante unos segundos: te está avisando de que hay un disco duro nuevo sin inicializar o sin formato de videovigilancia.",
+        "Inicia sesión con tu usuario administrador y accede al apartado de gestión de discos (en Reolink, Hikvision, Dahua o Uniview suele llamarse <em>Almacenamiento > Gestión de HDD</em> o <em>Storage > Disk</em>). Verás el disco listado con el estado «Sin inicializar» o «Uninitialized». Selecciónalo, pulsa el botón <strong>Formatear / Inicializar</strong> y espera entre 30 segundos y 2 minutos. El grabador creará su sistema de archivos privado optimizado para escritura secuencial de vídeo y los pitidos desaparecerán al instante."
+      ],
+      "table": {
+        "caption": "Estados habituales del disco duro en el menú del NVR y cómo actuar",
+        "headers": [
+          "Estado mostrado en el NVR",
+          "Significado técnico",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Uninitialized / Sin formato",
+            "Disco nuevo o formateado previamente en Windows/Mac",
+            "Seleccionar y pulsar Formatear / Inicializar desde el NVR"
+          ],
+          [
+            "Normal / R/W (Lectura-Escritura)",
+            "Disco operativo grabando según la programación",
+            "Ninguna; verificar que el indicador de capacidad libre baja"
+          ],
+          [
+            "Abnormal / Error",
+            "Sectores defectuosos, cable SATA suelto o falta de amperaje",
+            "Revisar cableado SATA, fuente 12V y ejecutar test S.M.A.R.T."
+          ],
+          [
+            "Read-Only (Solo lectura)",
+            "Modo protección activado manualmente o por fallo previo",
+            "Cambiar propiedad a R/W o sustituir el disco si S.M.A.R.T. falla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "comprobacion-smart-y-configuracion-bucle",
+      "heading": "Verificación S.M.A.R.T. y activación de la sobrescritura en bucle",
+      "level": 2,
+      "paragraphs": [
+        "Una vez formateado el disco, dedica un minuto a entrar en la pestaña de diagnóstico <strong>S.M.A.R.T.</strong> dentro del mismo menú de almacenamiento. Allí podrás comprobar tres parámetros vitales: la temperatura de trabajo (debe mantenerse entre 32 °C y 48 °C; por encima de 55 °C indica mala ventilación), las horas de encendido (si compraste un disco nuevo debería marcar 0 o 1 hora) y el contador de sectores reasignados (debe ser 0).",
+        "Acto seguido, asegúrate de que la opción <strong>Sobrescritura (Overwrite / Loop Recording)</strong> esté activada en modo automático. Si la dejas desactivada, el grabador detendrá la grabación en cuanto el disco alcance el 100 % de ocupación. Para saber exactamente cuántos días tardará en llenarse tu nuevo disco según el número de cámaras y su resolución, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ],
+      "bullets": [
+        "<strong>¿Qué pasa con el disco antiguo si haces un cambio?</strong> Si retiras un disco anterior para poner uno mayor, guarda el disco antiguo en una bolsa antiestática durante un par de semanas por si necesitaras recuperar alguna grabación pasada mediante un lector USB-SATA y el software del fabricante."
+      ]
+    },
+    {
+      "id": "diferencias-nvr-vs-dvr-y-arquitectura-poe",
+      "heading": "Particularidades según tu grabador: PoE integrado vs NVR en red",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento físico de montaje SATA es idéntico tanto en grabadores con switch PoE integrado como en grabadores DVR coaxiales o centralitas NVR conectadas al router. No obstante, si estás ampliando el sistema al mismo tiempo que añades nuevas cámaras IP, recuerda que el grabador solo gestiona el almacenamiento, mientras que el ancho de banda de entrada (Incoming Bandwidth) limita cuántas cámaras 4K puede escribir a la vez en el disco.",
+        "Si tienes dudas sobre cómo interactúan las cámaras con el grabador o estás valorando migrar desde un sistema analógico antiguo, puedes ampliar detalles en nuestras guías sobre <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a> y la comparativa técnica de <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo formatear el disco duro en Windows antes de meterlo en el NVR?",
+      "answer": "No sirve de nada hacerlo en Windows porque los grabadores NVR utilizan sistemas de archivos propietarios o particiones Linux optimizadas para vídeo secuencial. Aunque lo formatees en NTFS en tu PC, el NVR te pedirá igualmente inicializarlo y formatearlo desde su propio menú interno."
+    },
+    {
+      "question": "¿Se pierden las configuraciones de las cámaras al cambiar el disco duro del NVR?",
+      "answer": "No. Las contraseñas, direcciones IP, zonas de detección y nombres de las cámaras se guardan en la memoria flash interna de la placa base del NVR, no en el disco duro. Al cambiar el disco solo cambias el soporte donde se almacenan los vídeos."
+    },
+    {
+      "question": "¿Por qué mi NVR no reconoce un disco duro nuevo recién conectado?",
+      "answer": "Las tres causas más frecuentes son: el cable de alimentación SATA no está empujado hasta el fondo, el disco supera la capacidad máxima soportada por el firmware del NVR (por ejemplo, poner 12 TB en un NVR limitado a 6 TB) o la fuente de alimentación de 12 V del grabador no entrega suficiente amperaje para arrancar el motor del disco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

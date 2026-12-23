@@ -1,0 +1,136 @@
+{
+  "id": 176,
+  "slug": "panel-solar-integrado-vs-externo-con-cable-ventajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Panel Solar Integrado vs Panel Externo con Cable de 4 Metros",
+  "metaDescription": "Por qué un panel solar separado con cable de 4 metros suele rendir el doble cuando instalas tu cámara exterior bajo un tejadillo o porche a la sombra.",
+  "primaryKeyword": "panel solar integrado vs externo camara seguridad",
+  "secondaryKeywords": [
+    "panel solar integrado vs externo camara seguridad guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Panel 2W Integrado vs 5W–6W Externo",
+    "storageSpec": "Autonomía continua por eventos",
+    "connectivitySpec": "Cable USB-C 4 m · Sin enchufes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un panel solar externo con cable de 4 metros rinde normalmente entre el doble y el triple que un panel integrado en la cámara porque te permite instalar la cámara protegida bajo un alero, porche o fachada norte mientras colocas la placa solar en el tejado o muro orientado al sur recibiendo sol directo. El panel integrado solo compensa si el punto exacto donde vigilas recibe al menos 3–4 horas de sol pleno al día.",
+  "sections": [
+    {
+      "id": "conflicto-ubicacion-sombra-vs-sol-directo",
+      "heading": "El conflicto de ubicación: la mejor sombra para la cámara es el peor sitio para el sol",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas dónde atornillar una cámara de seguridad sin cables, el instinto te lleva a buscar un punto resguardado: debajo de la cornisa del tejado, dentro de un porche, bajo un balcón o en una fachada orientada al norte mirando hacia el jardín. Esos lugares protegen la lente de las gotas de lluvia, evitan contraluces solares cegadores y dificultan que un intruso la alcance.",
+        "El problema surge cuando la cámara lleva el panel solar pegado encima de su propia carcasa (modelos todo-en-uno). Al quedar bajo el alero o en sombra permanente, una placa fotovoltaica recibe apenas luz difusa y genera entre un 5 % y un 15 % de su potencia nominal. El resultado es que la batería va bajando poco a poco hasta apagarse cada pocas semanas, obligándote a subir con una escalera a cargarla por USB. Puedes ver modelos de ambos tipos en <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>."
+      ],
+      "bullets": [
+        "<strong>Panel integrado (1,5W a 2,5W):</strong> diseño compacto de un solo bloque, estética más limpia y cero cables colgando.",
+        "<strong>Panel externo con cable de 4 m (3W a 6W):</strong> superficie fotovoltaica mucho mayor y libertad total para buscar el sol."
+      ]
+    },
+    {
+      "id": "comparativa-potencia-rendimiento-invierno",
+      "heading": "Diferencia real de potencia (2W vs 6W) y rendimiento en invierno",
+      "level": 2,
+      "paragraphs": [
+        "Por pura física de espacio, un panel integrado sobre una cámara compacta rara vez supera los 2 o 2,5 vatios pico. En verano con 10 horas de sol directo suele bastar para compensar 15–20 disparos diarios del sensor PIR, pero en diciembre o en zonas nubladas se queda muy corto.",
+        "En cambio, los paneles externos separados (como los de 5W o 6W de Reolink, Tapo o Eufy) tienen más del doble de superficie de células monocristalinas. Incluso en días parcialmente nublados cosechan energía suficiente para mantener cargada la cámara, y permiten ajustar exactamente la inclinación vertical de la placa según la época del año tal como explicamos en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a>."
+      ],
+      "table": {
+        "caption": "Panel Solar Integrado vs Panel Externo con Cable de 4 metros",
+        "headers": [
+          "Característica",
+          "Panel Integrado en Cámara",
+          "Panel Externo Separado (4 m)"
+        ],
+        "rows": [
+          [
+            "Potencia habitual",
+            "1,5 W – 2,5 W",
+            "3 W – 6 W"
+          ],
+          [
+            "Instalación bajo porche/alero",
+            "No (queda en sombra y no carga)",
+            "Sí (cámara en sombra, panel al sol)"
+          ],
+          [
+            "Exposición de la batería al calor",
+            "Alta (la cámara recibe sol directo)",
+            "Baja (la cámara queda a la sombra)"
+          ],
+          [
+            "Estética y montaje",
+            "1 solo soporte sin cables",
+            "2 soportes + cable de 3–4 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventaja-termica-bateria-sombra",
+      "heading": "La ventaja térmica oculta: proteger la batería del sol de agosto",
+      "level": 2,
+      "paragraphs": [
+        "Hay un beneficio poco mencionado de separar la placa solar de la cámara: la salud de la batería de litio y de la tarjeta microSD. Si instalas una cámara con panel integrado a pleno sol de agosto en Andalucía, Madrid o México para que pueda cargarse, la carcasa se calienta hasta superar los 55–65 °C durante horas. Ese calor constante degrada mucho antes las celdas de litio.",
+        "Con un panel externo de 4 metros, dejas la cámara a la sombra fresca del alero y expones únicamente el panel fotovoltaico (que no contiene baterías ni memoria flash) al sol directo del tejado. Para entender cómo influye el número de eventos diarios en la descarga, consulta <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Al conectar un panel solar externo mediante cable USB-C o MicroUSB, verifica que el capuchón de goma impermeable encaje perfectamente en el puerto de la cámara y deja un pequeño bucle de goteo hacia abajo para que la lluvia no entre por el conector."
+      }
+    },
+    {
+      "id": "camaras-4g-fincas-necesidad-panel-externo",
+      "heading": "Por qué las cámaras 4G con tarjeta SIM exigen casi siempre panel externo",
+      "level": 2,
+      "paragraphs": [
+        "Si vigilas una finca, obra o huerta sin Wi-Fi utilizando una cámara celular de nuestra guía de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>, el consumo energético en reposo es bastante más alto que en una cámara Wi-Fi porque el módem 4G LTE consume más batería buscando cobertura. En estos equipos, un panel externo de 5W o 6W bien orientado es prácticamente obligatorio para no quedarte sin vigilancia en invierno. Y para calcular cuánto espacio ocuparán los clips por eventos en microSD, puedes usar nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "cuando-si-elegir-panel-integrado",
+      "heading": "Cuándo sí tiene sentido elegir un modelo de panel integrado",
+      "level": 2,
+      "paragraphs": [
+        "Un modelo compacto con panel integrado (o desmontable sobre el cuerpo, como ciertas SoloCam) sí es una buena compra cuando vas a montar la cámara en un poste de madera abierto, en la columna exterior de una verja o en una pared soleada sin tejadillo donde el sol incide directamente sobre la lente al menos 3–4 horas al día y prefieres hacer solo dos taladros sin ningún cable a la vista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo añadir un cable alargador USB si 4 metros no me llegan hasta el tejado?",
+      "answer": "Sí, pero ten cuidado con la caída de voltaje: no uses alargadores baratos de más de 3–5 metros adicionales ni cables de mala calidad, y asegúrate de sellar la unión intermedia con cinta autovulcanizable o dentro de una caja estanca."
+    },
+    {
+      "question": "¿Puedo usar un panel solar universal de otra marca en mi cámara?",
+      "answer": "No siempre es recomendable. Algunas cámaras usan conectores USB-C con junta de goma propietaria para mantener el grado IP66; un conector genérico dejaría entrar agua de lluvia dentro de la cámara."
+    },
+    {
+      "question": "¿El panel solar sigue cargando un poco en días nublados?",
+      "answer": "Sí, pero la producción cae entre un 70 % y un 85 % respecto a un día despejado. Por eso los paneles externos grandes de 5W–6W marcan tanta diferencia en semanas seguidas de nubes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

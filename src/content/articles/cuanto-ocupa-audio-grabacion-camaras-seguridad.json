@@ -1,0 +1,140 @@
+{
+  "id": 318,
+  "slug": "cuanto-ocupa-audio-grabacion-camaras-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cuánto Espacio Ocupa Grabar Audio en Cámaras de Seguridad",
+  "metaDescription": "Consumo real de códecs G.711 y AAC (64–128 kbps) frente al vídeo y aspectos legales sobre la grabación de conversaciones en España.",
+  "primaryKeyword": "cuanto espacio ocupa audio grabacion camara",
+  "secondaryKeywords": [
+    "cuanto espacio ocupa audio grabacion camara guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Códecs AAC / G.711 (64–128 kbps)",
+    "storageSpec": "Apenas ~0,7 a 1,4 GB por día",
+    "connectivitySpec": "Impacto < 2% en disco NVR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Grabar audio en una cámara de seguridad ocupa poquísimo espacio: los códecs habituales (G.711 a 64 kbps o AAC a 64–128 kbps) consumen entre 0,68 GB y 1,35 GB al día en grabación continua 24/7, lo que representa menos del 2% del peso total de un flujo de vídeo 4K. El verdadero motivo para desactivar el micrófono en exteriores o comercios es legal, no de almacenamiento.",
+  "sections": [
+    {
+      "id": "peso-real-del-audio-frente-al-video",
+      "heading": "Cuánto pesan los códecs de audio G.711 y AAC frente al flujo de vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios desactivan la grabación de sonido pensando que así ahorrarán la mitad de espacio en su tarjeta microSD o en el disco duro del NVR. En realidad, el audio digital comprimido para voz ocupa una fracción minúscula comparado con el vídeo de alta definición.",
+        "Las cámaras IP domésticas y profesionales utilizan principalmente dos estándares de audio: **G.711** (64 kbps sin compresión compleja, muy usado en intercomunicadores y CCTV clásico) y **AAC** (entre 64 kbps y 128 kbps, mucho más nítido para distinguir palabras). A 64 kbps constantes, el audio genera solo 28,8 MB por hora (~690 MB en 24 horas). Frente a los 64,8 GB diarios de una cámara 4K a 6 Mbps, el audio supone apenas un 1% adicional."
+      ],
+      "bullets": [
+        "<strong>Audio AAC 64 kbps:</strong> ~0,69 GB / día en grabación continua 24/7.",
+        "<strong>Audio AAC 128 kbps:</strong> ~1,38 GB / día en grabación continua 24/7.",
+        "<strong>Impacto en microSD de 128 GB:</strong> Quita menos de una hora de retención total frente a grabar solo vídeo."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-audio-vs-video",
+      "heading": "Comparativa de consumo diario: vídeo solo frente a vídeo + audio",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar mejor lo despreciable que resulta el peso del micrófono en cualquier cálculo de retención, observa esta tabla comparativa sobre una cámara grabando las 24 horas del día. Si quieres proyectar exactamente cuántos días caben en tu disco duro NVR de 1 TB a 8 TB, consulta <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro en NVR</a> o nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Consumo diario de audio frente al flujo principal de vídeo en 24/7",
+        "headers": [
+          "Flujo configurado (24/7)",
+          "Bitrate vídeo H.265",
+          "Consumo vídeo/día",
+          "Consumo audio/día (AAC 64k)",
+          "Porcentaje que suma el audio"
+        ],
+        "rows": [
+          [
+            "1080p Full HD + Audio",
+            "2.048 kbps",
+            "~21,6 GB",
+            "~0,69 GB",
+            "+3,1%"
+          ],
+          [
+            "2K QHD + Audio",
+            "4.096 kbps",
+            "~43,2 GB",
+            "~0,69 GB",
+            "+1,6%"
+          ],
+          [
+            "4K UHD + Audio",
+            "6.144 kbps",
+            "~64,8 GB",
+            "~0,69 GB",
+            "+1,0%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aspectos-legales-grabar-audio-espana",
+      "heading": "El verdadero límite del audio: qué dice la ley sobre grabar conversaciones",
+      "level": 2,
+      "paragraphs": [
+        "Aunque en almacenamiento el audio casi no cueste espacio, en el plano legal la situación cambia radicalmente. En España y gran parte de Latinoamérica, la normativa de protección de datos (RGPD y AEPD) considera la grabación continua de audio en espacios laborales, comercios o zonas comunes como una medida mucho más intrusiva que la captación de imagen, al poder registrar conversaciones privadas de clientes o empleados en las que el titular de la cámara no participa.",
+        "Por ello, en tiendas, oficinas o comunidades de vecinos la recomendación legal habitual es desactivar la grabación de micrófono en el menú del grabador NVR (dejando únicamente el flujo de vídeo) salvo en puntos muy específicos justificados por seguridad extrema. En el interior estrictamente privado de tu domicilio particular sí puedes grabar audio, siempre sin captar conversaciones de la vía pública o de vecinos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas cámaras PoE en un negocio o comunidad y la normativa te obliga a no registrar sonido, desmarca la casilla \"Grabar Audio\" en los ajustes de codificación del NVR o de la cámara para que ni siquiera quede pista de audio en los archivos del disco duro."
+      }
+    },
+    {
+      "id": "calidad-disco-y-nvr",
+      "heading": "¿Afecta el audio al rendimiento de escritura del disco duro del NVR?",
+      "level": 2,
+      "paragraphs": [
+        "No. El audio se multiplexa dentro del mismo contenedor de vídeo (MP4 o flujo propietario) junto a los fotogramas, por lo que no genera archivos paralelos ni carga extra relevante para el disco duro CMR. Para mantener la estabilidad del grabador en escritura 24/7, lo importante sigue siendo elegir el disco adecuado como explicamos en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>, <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a> y <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR</a>."
+      ]
+    },
+    {
+      "id": "deteccion-sonido-y-microfonos-externos",
+      "heading": "Detección de sonido anormal frente a grabación continua del micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre **grabar** la pista de sonido dentro del vídeo y activar las **alertas por ruido** (como llanto de bebés, ladridos o rotura de cristales). Cuando activas la detección de sonido en una cámara de interior, el procesador analiza el nivel de decibelios en tiempo real para enviarte una notificación aunque no haya movimiento visual en la escena.",
+        "Esta función tampoco aumenta el tamaño de los archivos en disco si la cámara graba 24/7, aunque en cámaras configuradas por eventos un ruido fuerte en el exterior —como un trueno o un camión pasando— puede disparar clips innecesarios y llenar antes la tarjeta microSD. Por eso, en cámaras exteriores de fachada lo más recomendable es desactivar las alertas acústicas y dejar únicamente la detección visual inteligente de personas y vehículos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué algunas cámaras graban el audio con ruido metálico o robótico?",
+      "answer": "Suele ocurrir cuando la cámara utiliza el códec antiguo G.711 con una frecuencia de muestreo baja de 8 kHz (calidad telefónica básica). Si tu cámara o NVR permite cambiar el formato de audio en los ajustes de flujo a AAC a 16 kHz o 32 kHz, la claridad de la voz mejora enormemente."
+    },
+    {
+      "question": "¿Si desactivo la grabación de audio puedo seguir usando el audio bidireccional en directo?",
+      "answer": "En la mayoría de cámaras IP sí es posible distinguir entre el micrófono en directo (para hablar y escuchar en tiempo real cuando abres la app) y el registro de audio dentro del archivo grabado, aunque algunos modelos económicos apagan el micrófono por completo al desactivar el audio."
+    },
+    {
+      "question": "¿Consume más datos móviles 4G ver una cámara en directo si tiene el audio activado?",
+      "answer": "Apenas unos 8 KB por segundo (menos de 0,5 MB por minuto de visualización), por lo que en una tarifa móvil 4G el impacto del audio frente al vídeo es prácticamente nulo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

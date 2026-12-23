@@ -1,0 +1,143 @@
+{
+  "id": 252,
+  "slug": "como-limpiar-lente-camara-seguridad-sin-rayarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Limpiar la Lente de tus Cámaras Sin Rayar la Óptica",
+  "metaDescription": "Materiales seguros (microfibra óptica, aire soplado) y productos prohibidos que opacan el policarbonato o destruyen el tratamiento antirreflejos.",
+  "primaryKeyword": "como limpiar lente camara seguridad sin rayarla",
+  "secondaryKeywords": [
+    "como limpiar lente camara seguridad sin rayarla guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Óptica Vidrio y Policarbonato",
+    "storageSpec": "Mantenimiento Preventivo",
+    "connectivitySpec": "Interior y Exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1052,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar la lente de una cámara de seguridad sin rayarla, retira primero el polvo suelto con una pera de aire soplado, humedece ligeramente una bayeta de microfibra óptica con líquido específico para gafas o lentes (sin alcohol ni amoníaco) y limpia en espiral suave desde el centro hacia los bordes.",
+  "sections": [
+    {
+      "id": "por-que-se-raya-lente",
+      "heading": "Por qué una mala limpieza arruina la visión nocturna de tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las cámaras domésticas no llevan un cristal mineral duro como el de un objetivo réflex, sino lentes frontales de policarbonato o cúpulas acrílicas recubiertas con una fina película antirreflejos. Si pasas un pañuelo de papel o la manga de la camisa en seco sobre polvo acumulado, los granos microscópicos de sílice actúan como papel de lija y crean decenas de microarañazos circulares.",
+        "De día apenas notarás esos arañazos, pero al caer la noche los LED infrarrojos incidirán sobre las rayaduras dispersando la luz por toda la imagen, creando una neblina blanquecina que impide reconocer caras. Este mismo problema óptico ocurre cuando instalas una de las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> tras una ventana sucia, como detallamos en la guía sobre <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">reflejos nocturnos detrás de un cristal</a>."
+      ],
+      "bullets": [
+        "<strong>Falsas alarmas por suciedad:</strong> Telarañas, huellas de grasa o gotas secas reflejan el infrarrojo y disparan la detección de movimiento constantemente.",
+        "<strong>Pérdida de enfoque:</strong> La grasa de los dedos suaviza el contraste y reduce la nitidez real de un sensor 2K o 4K al nivel de un 720p."
+      ]
+    },
+    {
+      "id": "materiales-seguros-vs-prohibidos",
+      "heading": "Materiales seguros frente a productos domésticos prohibidos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la óptica, reúne únicamente utensilios diseñados para fotografía o gafas graduadas. No necesitas kits caros: una pera de aire de goma, un paño de microfibra de tejido liso (no de rizo grueso de cocina) y un pulverizador de solución neutra para lentes cubren el 100% de los casos tanto en cámaras de interior como en cúpulas exteriores.",
+        "Evita por completo los limpiacristales domésticos convencionales. Productos como el amoníaco, la acetona o el alcohol isopropílico puro atacan los plásticos ópticos, resecan las juntas de goma estancas y vuelven opaco el policarbonato de forma irreversible."
+      ],
+      "table": {
+        "caption": "Guía rápida de productos permitidos y prohibidos en ópticas de vigilancia",
+        "headers": [
+          "Material o Producto",
+          "¿Es seguro?",
+          "Efecto sobre la lente o cúpula"
+        ],
+        "rows": [
+          [
+            "Pera de aire soplado",
+            "Sí (imprescindible)",
+            "Retira arena, polen y polvo sin contacto físico"
+          ],
+          [
+            "Microfibra óptica lisa",
+            "Sí",
+            "Arrastra grasa sin rayar el recubrimiento antirreflejos"
+          ],
+          [
+            "Líquido limpiagafas sin alcohol",
+            "Sí (aplicado al paño)",
+            "Disuelve huellas y restos orgánicos sin dañar juntas"
+          ],
+          [
+            "Papel de cocina o servilletas",
+            "No (Prohibido)",
+            "Las fibras de celulosa rayan el policarbonato"
+          ],
+          [
+            "Limpiacristales con amoníaco",
+            "No (Prohibido)",
+            "Quema el tratamiento antirreflejos y agrieta el acrílico"
+          ],
+          [
+            "Alcohol 96° o acetona",
+            "No (Prohibido)",
+            "Opaca el plástico transparente al instante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-limpieza",
+      "heading": "Método paso a paso para limpiar lentes y domos en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Primero, desenchufa o pon en modo privacidad la cámara si es motorizada para evitar forzar los engranajes al sujetarla. Sopla toda la superficie frontal con la pera de aire manteniendo la boquilla a dos centímetros; nunca soples con la boca porque proyectarás microgotas de saliva difíciles de secar. Si hay polvo pegado en el borde del bisel, retíralo suavemente con un pincel de cerdas blandas.",
+        "A continuación, pulveriza una sola gota de líquido limpiador sobre la esquina del paño de microfibra —nunca directamente sobre la cámara para que no se filtre humedad dentro de la carcasa— y describe movimientos circulares muy suaves desde el centro de la lente hacia el exterior. Termina repasando con una parte seca de la misma bayeta para eliminar cualquier rastro de humedad antes de recolocar el equipo siguiendo nuestros consejos sobre <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tienes cámaras instaladas en habitaciones con mascotas o niños pequeños, revisa la lente cada dos meses: las huellas de nariz o manos suelen desenfocar la imagen justo en el centro. Para esos entornos conviene elegir modelos de nuestras guías para vigilar mascotas y bebés desde el móvil."
+      },
+      "bullets": [
+        "<strong>En cámaras domo exteriores:</strong> Lava primero la cúpula con agua tibia jabonosa muy diluida si tiene barro seco antes de pasar la microfibra.",
+        "<strong>Para más recomendaciones de interior:</strong> Consulta <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ]
+    },
+    {
+      "id": "cada-cuanto-limpiar-y-telaranas",
+      "heading": "Cada cuánto limpiar la cámara y cómo evitar insectos frente al objetivo",
+      "level": 2,
+      "paragraphs": [
+        "En interiores bastará con una limpieza ligera cada tres o seis meses, salvo que la cámara esté cerca de la cocina donde se acumula grasa en suspensión. En exteriores o porches, conviene inspeccionar la óptica al inicio de la primavera y del otoño, ya que el calor tenue de los LED infrarrojos atrae arañas e insectos nocturnos que tejen hilos justo delante del sensor.",
+        "Para reducir las telarañas sin ensuciar el cristal, limpia el cuerpo plástico exterior alrededor de la lente con un paño humedecido en unas gotas de repelente suave o aceite esencial de menta, procurando no tocar nunca el vidrio central. Mantener el entorno limpio ahorra decenas de falsas notificaciones y evita que la grabación por eventos llene tu tarjeta de memoria con clips de insectos pasando frente al objetivo; si quieres calcular cuánto espacio pierdes con falsos avisos, compruébalo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar toallitas húmedas de gafas para limpiar la cámara de seguridad?",
+      "answer": "Sí, siempre que la etiqueta indique expresamente que no contienen alcohol ni acetona y estén húmedas (no secas). Úsalas con presión mínima tras haber soplado antes el polvo grueso para no arrastrar partículas abrasivas."
+    },
+    {
+      "question": "¿Cómo quito la niebla blanca que sale de noche en la imagen?",
+      "answer": "La niebla nocturna suele deberse a suciedad en la lente, gotas de condensación o un aro de goma mal ajustado que deja escapar luz infrarroja dentro de la cúpula. Limpia bien el frontal con microfibra y comprueba que no haya ningún objeto o pared pegada a menos de 20 cm del borde."
+    },
+    {
+      "question": "¿Se puede reparar una lente de policarbonato que ya está rayada?",
+      "answer": "Los microarañazos profundos en lentes pequeñas no suelen pulirse bien porque los kits abrasivos alteran la curvatura óptica y deforman la imagen. Si es una cúpula domo externa independiente, puedes sustituir solo la tapa acrílica de repuesto; si es la lente directa, suele tocar cambiar la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

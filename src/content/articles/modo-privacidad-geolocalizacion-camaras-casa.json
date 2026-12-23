@@ -1,0 +1,142 @@
+{
+  "id": 92,
+  "slug": "modo-privacidad-geolocalizacion-camaras-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Activar el Modo Privacidad Automático al Llegar a Casa",
+  "metaDescription": "Configura geofencing (ubicación GPS), horarios y rutinas Alexa/Google Home para cerrar el obturador físico de tus cámaras interiores automáticamente.",
+  "primaryKeyword": "activar modo privacidad automatico camaras casa",
+  "secondaryKeywords": [
+    "activar modo privacidad automatico camaras casa guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Geofencing · Horarios · Voz",
+    "storageSpec": "Ahorra microSD al estar en casa",
+    "connectivitySpec": "Tapo, Xiaomi, Eufy, Alexa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para activar el modo privacidad automáticamente al llegar a casa, utiliza la función de geofencing (ubicación GPS del móvil) dentro de la app de tu cámara —como Modo En Casa/Fuera en Tapo o Eufy— o crea una rutina vinculada a la red Wi-Fi en Alexa, Google Home o HomeKit que cierre el obturador físico y detenga la grabación en microSD.",
+  "sections": [
+    {
+      "id": "privacidad-fisica-vs-software",
+      "heading": "Modo privacidad físico frente a pausa por software: diferencias clave",
+      "level": 2,
+      "paragraphs": [
+        "Colocar cámaras dentro del salón o el recibidor genera una duda lógica en cualquier hogar: no querer sentirse grabado mientras cenas o ves una película en pijama. Además, desactivar las cámaras interiores cuando estás en casa tiene un beneficio técnico directo: dejas de llenar la tarjeta microSD con miles de clips cotidianos tuyos caminando por el pasillo.",
+        "Al automatizar este apagado conviene distinguir entre dos niveles de privacidad. El bloqueo por software corta la transmisión de vídeo y la escritura en microSD, aunque la lente sigue apuntando a la estancia. El obturador físico motorizado (presente en modelos de nuestra comparativa de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> como la Tapo C225 o la Xiaomi C500 Pro) gira mecánicamente la lente hacia el interior del chasis o baja una tapa opaca, ofreciendo tranquilidad visual inmediata."
+      ]
+    },
+    {
+      "id": "metodos-automatizacion-comparativa",
+      "heading": "Métodos para automatizar el modo privacidad según tu marca",
+      "level": 2,
+      "paragraphs": [
+        "No todas las aplicaciones ofrecen el mismo nivel de automatización nativa. Mientras algunas marcas permiten disparar el modo privacidad por ubicación GPS de varios teléfonos familiares, otras solo admiten horarios fijos o requieren apoyarse en Alexa, Google Home o Apple Home.",
+        "Revisa en la tabla inferior qué método funciona mejor según el ecosistema de cámaras que tengas instalado en casa."
+      ],
+      "table": {
+        "caption": "Opciones de automatización del modo privacidad por plataforma",
+        "headers": [
+          "Método de disparo",
+          "Marcas compatibles",
+          "Ventaja principal",
+          "Limitación habitual"
+        ],
+        "rows": [
+          [
+            "Geofencing nativo (GPS)",
+            "Tapo (Modo Casa/Fuera), Eufy, Arlo",
+            "Se activa solo al entrar en un radio de 100–300 m",
+            "Consume algo de batería en el móvil si el GPS es continuo"
+          ],
+          [
+            "Programación horaria fija",
+            "Tapo, EZVIZ, Xiaomi, Imou",
+            "Fiable al 100% sin depender del teléfono",
+            "No se adapta si sales o vuelves antes de tu horario"
+          ],
+          [
+            "Rutinas Alexa / Google Home",
+            "Casi todas las Wi-Fi recientes",
+            "Permite comando de voz ('Alexa, estoy en casa')",
+            "Algunas marcas exigen PIN o bloquean apagar cámaras por voz"
+          ],
+          [
+            "Conexión a Wi-Fi / HomeKit",
+            "Aqara, Eufy (HomeKit), Home Assistant",
+            "Privacidad local sin GPS constante en la nube",
+            "Requiere centralita (Apple TV, HomePod o servidor local)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-configurar-geofencing-paso-a-paso",
+      "heading": "Cómo configurar el geofencing paso a paso (ejemplo Tapo y Eufy)",
+      "level": 2,
+      "paragraphs": [
+        "Para que la cámara se oculte al entrar por la puerta, abre la aplicación oficial (por ejemplo, TP-Link Tapo o Eufy Security) y entra en el apartado Inteligente o Modos de Seguridad. Crea dos escenas o estados: 'En Casa' (cámaras interiores en Modo Privacidad activado y notificaciones apagadas) y 'Fuera de Casa' (Modo Privacidad desactivado y detección de personas activa).",
+        "Después, crea una automatización basada en Ubicación (Geofencing): fija el punto en tu vivienda con un radio mínimo de 150 a 200 metros. Configura dos disparadores: 'Al llegar' activa el modo En Casa, y 'Al salir' activa el modo Fuera de Casa. Si en la vivienda viven dos o más personas, asegúrate de añadir los teléfonos de todos los miembros a la regla de ubicación para que no se active la alarma si uno sale y el otro sigue dentro."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En Android e iOS, concede a la app de la cámara permiso de Ubicación 'Permitir siempre' y desactiva la optimización de batería agresiva para esa aplicación; de lo contrario, el teléfono dormirá el GPS y la cámara seguirá grabando cuando llegues a casa."
+      }
+    },
+    {
+      "id": "ahorro-almacenamiento-y-ubicacion",
+      "heading": "Cuánto almacenamiento ahorras y dónde colocar la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas fuera ocho horas al día y duermes ocho horas en casa, tener las cámaras interiores en modo privacidad mientras estás despierto en el salón reduce hasta un 60% el volumen de clips cotidianos inútiles cuando grabas por eventos. Esto alarga la vida útil de tu tarjeta microSD y hace mucho más rápido revisar el historial cuando realmente ocurre algo anómalo (puedes calcular el impacto exacto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>).",
+        "Recuerda que desactivar la cámara interior al llegar no te deja desprotegido si combinas bien la instalación: mantén activas las cámaras exteriores o la de la entrada, revisa <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar cámaras interiores sin puntos ciegos</a> y evita orientarlas hacia ventanas de noche para no sufrir <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">reflejos en cristales</a>. Si usas la cámara también para vigilar animales cuando sales, consulta las <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para mascotas y bebés</a>."
+      ],
+      "bullets": [
+        "<strong>Enchufe inteligente como plan B:</strong> Si tienes una cámara antigua sin modo privacidad ni geofencing, conéctala a un enchufe inteligente Wi-Fi que se apague automáticamente cuando tu móvil se conecte al router."
+      ]
+    },
+    {
+      "id": "solucion-fallos-geofencing",
+      "heading": "Qué hacer si el modo privacidad automático falla al llegar",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que la lente sigue abierta diez minutos después de cruzar la puerta, revisa dos ajustes en tu móvil: el ahorro de datos en segundo plano y el uso de Wi-Fi para mejorar la precisión de ubicación. En móviles Xiaomi, Huawei o Samsung con capas de ahorro agresivo, conviene fijar la app de la cámara como 'Sin restricciones' en los ajustes de batería.",
+        "Como respaldo adicional, añade una programación horaria nocturna o una rutina de voz con Alexa o Google Home para cerrar todas las cámaras interiores con una sola frase si alguna vez falla la geolocalización."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El modo privacidad corta por completo la grabación en la tarjeta microSD?",
+      "answer": "Sí. Cuando activas el modo privacidad en marcas como Tapo, Xiaomi, EZVIZ o Eufy, la cámara detiene tanto la transmisión en directo como la grabación local en microSD y la detección de movimiento hasta que vuelves a desactivarlo."
+    },
+    {
+      "question": "¿Qué pasa si salgo de casa pero mi pareja se queda dentro?",
+      "answer": "En sistemas que soportan geofencing multiusuario (como Eufy, Arlo o HomeKit), puedes configurar la regla como 'Cuando la última persona salga de casa'. Si tu marca solo admite un móvil, es mejor usar rutinas manuales de voz o un enchufe inteligente ligado al estado de presencia."
+    },
+    {
+      "question": "¿Puedo hacer que solo se pongan en privacidad algunas cámaras y no todas?",
+      "answer": "Sí. Al crear las escenas 'En Casa' y 'Fuera de Casa', puedes elegir individualmente qué cámaras entran en modo privacidad (por ejemplo, salón y dormitorio) y mantener activas las del garaje, pasillo de entrada o jardín exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

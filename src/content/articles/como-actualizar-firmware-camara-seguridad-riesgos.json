@@ -1,0 +1,142 @@
+{
+  "id": 300,
+  "slug": "como-actualizar-firmware-camara-seguridad-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "Cómo Actualizar el Firmware de tus Cámaras Sin Dejarlas Inservibles",
+  "metaDescription": "Buenas prácticas antes de actualizar, cómo evitar cortes de corriente durante el flasheo y por qué algunos parches cambian funciones RTSP/ONVIF.",
+  "primaryKeyword": "actualizar firmware camara seguridad sin bloquearla",
+  "secondaryKeywords": [
+    "actualizar firmware camara seguridad sin bloquearla guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Seguridad y Parches OTA",
+    "storageSpec": "Evita bricks y fallos SD",
+    "connectivitySpec": "Wi-Fi estable · RTSP/ONVIF"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 949,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para actualizar el firmware de una cámara de seguridad sin riesgo de bloquearla (brick), lee primero las notas de la versión por si elimina compatibilidad RTSP/ONVIF, asegúrate de que la señal Wi-Fi sea fuerte y nunca cortes la alimentación eléctrica durante los 3–5 minutos de instalación. Si tienes varias cámaras iguales, actualiza primero una de prueba.",
+  "sections": [
+    {
+      "id": "riesgos-reales-actualizar-firmware",
+      "heading": "Por qué una actualización puede dejar la cámara bloqueada o sin RTSP",
+      "level": 2,
+      "paragraphs": [
+        "Actualizar el firmware de las cámaras es importante para cerrar agujeros de seguridad y corregir errores de conexión. Sin embargo, flashear la memoria interna de una cámara IP conlleva dos riesgos concretos: un corte de corriente justo cuando está sobrescribiendo el arranque (lo que puede dejar el dispositivo inutilizable, conocido como 'brick') y la pérdida inesperada de funciones locales.",
+        "De forma ocasional, algunos fabricantes han publicado actualizaciones que desactivan protocolos abiertos como RTSP u ONVIF en modelos antiguos, o que cambian la sensibilidad de detección de movimiento. Por eso conviene seguir una rutina mínima de precaución antes de pulsar 'Actualizar todo'."
+      ]
+    },
+    {
+      "id": "checklist-antes-de-actualizar",
+      "heading": "Lista de comprobación antes de lanzar una actualización OTA",
+      "level": 2,
+      "paragraphs": [
+        "Antes de confirmar el aviso de nuevo firmware en tu app (Tapo, EZVIZ, Xiaomi, Eufy o Reolink), repasa los cinco puntos de control de la tabla inferior."
+      ],
+      "table": {
+        "caption": "Protocolo seguro previo a actualizar el firmware de cámaras de vigilancia",
+        "headers": [
+          "Comprobación previa",
+          "Por qué es necesaria",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Leer notas de la versión (Changelog)",
+            "Evita sorpresas con RTSP/ONVIF o cambios de app",
+            "Revisa qué corrige o modifica antes de aceptar"
+          ],
+          [
+            "Estabilidad eléctrica (y batería >50%)",
+            "Un apagón a mitad de escritura corrompe el arranque",
+            "No actualices durante tormentas o cortes programados"
+          ],
+          [
+            "Señal Wi-Fi fuerte (RSSI > -65 dBm)",
+            "Evita descargas corruptas en cámaras lejanas",
+            "No actualices si la cámara tiene cortes de red"
+          ],
+          [
+            "Actualizar de una en una",
+            "Si un parche tiene un bug, solo afecta a 1 unidad",
+            "Prueba primero en una cámara secundaria 48 horas"
+          ],
+          [
+            "Exportar clips importantes antes",
+            "Algunas actualizaciones reinician ajustes o SD",
+            "Descarga vídeos clave al móvil antes de empezar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "actualizacion-automatica-vs-manual",
+      "heading": "Desactivar las actualizaciones automáticas nocturnas si usas NVR o domótica",
+      "level": 2,
+      "paragraphs": [
+        "Muchas aplicaciones activan por defecto la casilla 'Actualización automática de madrugada'. Para un usuario doméstico estándar suele ser cómodo, pero si integras tus <a href=\"/mejores-camaras-seguridad-wifi-interior/\">cámaras Wi-Fi de interior</a> o de <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mascotas y bebés</a> en Home Assistant, Frigate o un grabador NVR externo, es mejor desactivar las actualizaciones automáticas.",
+        "De ese modo decides tú el momento exacto en que actualizas (cuando estás en casa, nunca estando de viaje a 500 kilómetros por si la cámara no reconecta sola al router tras reiniciar)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca actualices el firmware de tus cámaras estando de viaje fuera de casa. Si el equipo requiere un reinicio manual de corriente o pierde la configuración Wi-Fi tras el parche, te quedarás sin visión remota hasta que regreses."
+      }
+    },
+    {
+      "id": "que-hacer-si-se-cuelga-actualizando",
+      "heading": "Qué hacer si la cámara se queda bloqueada con luz fija tras actualizar",
+      "level": 2,
+      "paragraphs": [
+        "Si tras pulsar actualizar la cámara tarda más de 10 minutos sin responder, no la desenchufes inmediatamente a los tres minutos: algunas cámaras tardan hasta 6 o 7 minutos en descomprimir el paquete y reiniciar los motores.",
+        "Pasados 15 minutos sin señal en la app, comprueba primero en la lista de dispositivos de tu router si ha vuelto a conectarse. Si el LED sigue fijo sin parpadear, desenchúfala 30 segundos y vuelve a conectarla. Si no arranca, mantén pulsado el botón de Reset durante 15 segundos para intentar restaurar de fábrica; en marcas como Reolink o Tapo, si el fallo persiste por error de actualización OTA oficial, tramita la garantía directamente."
+      ]
+    },
+    {
+      "id": "ubicacion-y-almacenamiento-tras-parche",
+      "heading": "Revisiones tras actualizar: detección, cristal y tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "Una vez completado el parche, entra en los ajustes de la cámara y verifica tres cosas: que la grabación continua o por eventos en microSD siga activa (consulta nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> si ajustas resolución/bitrate), que las zonas de detección no se hayan borrado y que los infrarrojos no estén activados si la tienes orientada según nuestra guía de <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara detrás de un cristal</a> o <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">colocación sin puntos ciegos</a>.",
+        "También es recomendable comprobar que la reproducción en directo y el audio bidireccional respondan con normalidad tanto desde tu red Wi-Fi doméstica como desde datos móviles 4G. Si integrabas la cámara en un NVR o servidor doméstico mediante RTSP u ONVIF, verifica en ese mismo momento que la cuenta local de cámara siga activa y no haya cambiado la contraseña ni los permisos de acceso tras el reinicio del firmware. Si notas cortes de imagen tras actualizar, reinicia el router y la cámara una vez."
+      ],
+      "bullets": [
+        "<strong>No fuerces firmwares de otra región:</strong> Si importas una cámara versión asiática o estadounidense, instalar un archivo europeo manual puede bloquear la app.",
+        "<strong>Comprueba la tarjeta microSD tras reiniciar:</strong> Verifica que el estado de la memoria siga indicando 'Normal' y grabando clips nuevos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio actualizar el firmware de las cámaras si ya funcionan bien?",
+      "answer": "Es muy recomendable cuando el parche corrige vulnerabilidades de seguridad o fallos de desconexión Wi-Fi. Si tu cámara está en una red local completamente aislada sin internet, puedes espaciar las actualizaciones y aplicarlas solo cuando aporten mejoras reales."
+    },
+    {
+      "question": "¿Se borran los vídeos de la tarjeta microSD al actualizar el firmware?",
+      "answer": "En el 95% de los casos las grabaciones previas en la microSD se conservan intactas. No obstante, siempre es buena práctica descargar al teléfono cualquier clip importante antes de lanzar una actualización mayor."
+    },
+    {
+      "question": "¿Cuánto tarda normalmente en actualizarse una cámara IP?",
+      "answer": "Entre 2 y 5 minutos desde que descarga el archivo hasta que reinicia y vuelve a aparecer en línea en la aplicación móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

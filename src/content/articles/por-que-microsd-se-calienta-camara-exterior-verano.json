@@ -1,0 +1,136 @@
+{
+  "id": 262,
+  "slug": "por-que-microsd-se-calienta-camara-exterior-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Calor Extremo en Exteriores: Cómo Protege una MicroSD Industrial",
+  "metaDescription": "Por qué la carcasa al sol alcanza 65–75 °C en verano y cómo las tarjetas Endurance evitan la retención defectuosa de carga en celdas NAND.",
+  "primaryKeyword": "calor extremo dana microsd camara exterior verano",
+  "secondaryKeywords": [
+    "calor extremo dana microsd camara exterior verano guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Rango térmico -25 °C a +85 °C",
+    "storageSpec": "NAND Endurance vs TLC estándar",
+    "connectivitySpec": "Fachadas al sol · Grabación 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En verano, una cámara exterior expuesta al sol directo supera fácilmente los 65–75 °C en su interior al sumar el calor ambiental con el generado por el procesador de vídeo. Ese calor acelera la fuga de electrones en las celdas NAND de tarjetas microSD comunes (limitadas a 70 °C), provocando archivos corruptos. Las tarjetas High/MAX Endurance soportan hasta 85 °C con retención de carga estable.",
+  "sections": [
+    {
+      "id": "por-que-sube-tanto-la-temperatura-interior",
+      "heading": "Efecto invernadero en fachadas: por qué la cámara llega a 70 °C en agosto",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el parte meteorológico marque 38 °C a la sombra, una cámara de vigilancia sellada con grado IP66/IP67 carece de ventilación hacia el exterior. Si está atornillada en una pared orientada al sur o al oeste recibiendo radiación solar directa, la carcasa absorbe calor sin poder disiparlo, elevando la temperatura interna entre 20 °C y 30 °C por encima del ambiente.",
+        "A ese calor externo hay que añadir el calor propio del chip codificador de vídeo (SoC), del módulo Wi-Fi/4G y de la tarjeta microSD escribiendo datos de forma continua. En conjunto, la ranura de memoria trabaja habitualmente entre 60 °C y 75 °C durante las tardes de verano."
+      ],
+      "bullets": [
+        "<strong>Cámaras negras o grises oscuras:</strong> Absorben hasta un 30% más de radiación solar que las carcasas blancas mate.",
+        "<strong>Focos LED e infrarrojos:</strong> Por la noche, los diodos IR generan calor adicional dentro del frontal, aunque la temperatura ambiente sea más fresca."
+      ]
+    },
+    {
+      "id": "que-ocurre-en-la-memoria-nand-con-el-calor",
+      "heading": "Qué le pasa físicamente a una microSD estándar cuando pasa de 70 °C",
+      "level": 2,
+      "paragraphs": [
+        "Las tarjetas microSD guardan los datos atrapando electrones dentro de minúsculas celdas de memoria flash NAND. Cuando la temperatura supera el límite térmico de diseño de la tarjeta (habitualmente 70 °C en tarjetas estándar de consumo para móviles o fotografía), aumenta la energía térmica de los electrones y se acelera la pérdida de carga.",
+        "En términos prácticos, el vídeo que grabaste el martes puede volverse ilegible el viernes, o el controlador de la tarjeta entra en bloqueo de protección ('solo lectura') para evitar perder todo el índice de archivos. Por eso insistimos siempre en elegir modelos de nuestra guía de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> o alternativas probadas en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ],
+      "table": {
+        "caption": "Comportamiento térmico: MicroSD estándar vs Gama Endurance / Industrial",
+        "headers": [
+          "Tipo de Tarjeta MicroSD",
+          "Rango térmico operativo",
+          "Estabilidad a 70 °C (24/7)",
+          "Resultado típico en verano"
+        ],
+        "rows": [
+          [
+            "Estándar (ej. Ultra / Canvas Select)",
+            "0 °C a 70 °C (o -25 °C a 85 °C sin carga continua)",
+            "Baja (estrés térmico + sobrescritura)",
+            "Cortes de grabación o error SD tras 3–9 meses"
+          ],
+          [
+            "High Endurance (ej. SanDisk High)",
+            "-25 °C a +85 °C en operación continua",
+            "Alta (NAND optimizada para calor)",
+            "Estable años en uso por eventos o 24/7 suave"
+          ],
+          [
+            "PRO / MAX Endurance (Samsung / SanDisk)",
+            "-25 °C a +85 °C certificada",
+            "Muy alta (controladora con ECC reforzado)",
+            "Soporta varios veranos seguidos al sol 24/7"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara está al sol directo en zonas muy cálidas (Andalucía, Extremadura, Levante o México/Latinoamérica), añade una pequeña visera plástica blanca por encima del soporte para darle sombra a mediodía: bajarás hasta 10 °C la temperatura de la microSD."
+      }
+    },
+    {
+      "id": "como-reducir-el-calor-de-la-tarjeta-en-verano",
+      "heading": "4 medidas prácticas para evitar que el calor queme la memoria",
+      "level": 2,
+      "paragraphs": [
+        "Además de montar una tarjeta certificada hasta +85 °C como las Samsung PRO Endurance o SanDisk MAX Endurance, puedes ayudar térmicamente a la cámara desde la propia instalación y configuración. En primer lugar, siempre que la fachada lo permita, coloca la cámara justo debajo del alero del tejado o de un voladizo para evitar el sol vertical de las 12:00 a las 17:00.",
+        "En segundo lugar, evita tarjetas demasiado pequeñas (de 16 GB o 32 GB) si grabas de forma continua 24/7: al llenarse cada día o cada dos días, la memoria sufre ciclos constantes de borrado que elevan su temperatura interna. Una tarjeta de 128 GB o 256 GB reparte el desgaste térmico entre ocho veces más celdas. Consulta las retenciones exactas en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a> o en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    },
+    {
+      "id": "sintomas-de-dano-termico-y-recuperacion",
+      "heading": "Síntomas de que el verano ya ha dañado tu tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "El primer aviso de degradación térmica suele ser intermitente: la aplicación muestra huecos negros de varios minutos en la línea temporal de las horas centrales de la tarde, o la cámara se reinicia sola cuando intentas reproducir un vídeo guardado. Si el problema avanza, aparecerá el clásico mensaje de 'Tarjeta SD dañada' o 'Necesita formateo'.",
+        "Cuando ocurra eso tras una ola de calor, no insistas en formatearla cinco veces seguidas para seguir usándola: una memoria NAND degradada térmicamente volverá a fallar en pocos días. Revisa el diagnóstico completo en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y su solución</a> y sustitúyela por una unidad Endurance nueva."
+      ]
+    },
+    {
+      "id": "alternativa-nvr-interior-en-climas-extremos",
+      "heading": "Cuándo conviene sacar el almacenamiento de la fachada hacia un NVR interior",
+      "level": 2,
+      "paragraphs": [
+        "En regiones donde el termómetro exterior roza los 45 °C a la sombra durante semanas y necesitas grabación continua 24/7 en 4K sin ningún fallo posible, la solución definitiva es no depender únicamente de una memoria flash metida dentro de la carcasa al sol. Si usas cámaras cableadas PoE o Wi-Fi compatibles con ONVIF/RTSP conectadas a un grabador NVR dentro de casa (a 24 °C con aire acondicionado o en un pasillo fresco), el disco duro CMR trabajará en condiciones óptimas todo el año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que la tarjeta microSD salga muy caliente al sacarla de la cámara?",
+      "answer": "Sí, es completamente normal que esté tibia o bastante caliente al tacto (entre 45 °C y 65 °C) porque está en contacto directo con la placa base del procesador de vídeo que funciona las 24 horas. Solo es peligroso si supera los 70–85 °C en tarjetas no preparadas."
+    },
+    {
+      "question": "¿Las tarjetas High Endurance también soportan heladas bajo cero en invierno?",
+      "answer": "Sí. Casi todas las tarjetas High, PRO y MAX Endurance están certificadas para operar desde -25 °C hasta +85 °C, soportando sin problemas las heladas nocturnas de invierno y el calor intenso del verano."
+    },
+    {
+      "question": "¿Sirve pintar de blanco una cámara oscura para que se caliente menos?",
+      "answer": "Es más sencillo y seguro colocar una pequeña visera o tejadillo blanco por encima de la cámara sin tapar el ángulo de visión ni las rejillas o sensores. Pintar directamente el chasis puede anular la garantía o bloquear el sensor crepuscular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

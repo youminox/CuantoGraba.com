@@ -1,0 +1,130 @@
+{
+  "id": 166,
+  "slug": "cuantos-anos-dura-disco-duro-videovigilancia-24-7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cuántos Años Dura un Disco Duro Grabando 24/7 (y Señales de Fallo)",
+  "metaDescription": "Vida útil media de 3 a 5 años en escritura ininterrumpida, cómo interpretar alertas S.M.A.R.T. y pitidos del grabador antes de perder grabaciones.",
+  "primaryKeyword": "cuantos anos dura disco duro videovigilancia 24 7",
+  "secondaryKeywords": [
+    "cuantos anos dura disco duro videovigilancia 24 7 guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Vida útil media 3 a 6 años (24/7)",
+    "storageSpec": "Carga CMR 180–550 TB/año",
+    "connectivitySpec": "Monitorización S.M.A.R.T."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1074,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un disco duro específico para videovigilancia CMR (como WD Purple o Seagate SkyHawk) dura entre 4 y 6 años grabando de forma continua 24/7 en un ambiente ventilado. En cambio, un disco duro convencional de ordenador de sobremesa o tecnología SMR suele fallar entre los 12 y 24 meses bajo escritura ininterrumpida, mostrando sectores reasignados en S.M.A.R.T. y pitidos de alarma en el NVR.",
+  "sections": [
+    {
+      "id": "vida-util-real-segun-tipo-disco",
+      "heading": "Por qué un disco duro normal muere antes en un grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Un disco duro de ordenador doméstico está diseñado para encenderse unas 8 horas al día, leer archivos de forma esporádica y entrar en reposo. En un grabador NVR o DVR ocurre exactamente lo contrario: los platos giran las 8.760 horas del año sin detenerse nunca, y los cabezales escriben vídeo sin pausa mientras borran los bloques más antiguos.",
+        "Cuando montas un disco estándar de escritorio —especialmente los modelos SMR económicos— en un grabador 24/7, la carga anual de escritura supera rápidamente su límite de diseño (~55 TB/año). En cambio, los discos dedicados CMR están certificados para soportar entre 180 TB y 550 TB escritos cada año. Puedes comparar gamas concretas en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a> y en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ],
+      "bullets": [
+        "<strong>Disco escritorio SMR:</strong> 1 a 2 años de vida media en 24/7 (no recomendado).",
+        "<strong>Disco vigilancia CMR (WD Purple / SkyHawk):</strong> 4 a 6 años en condiciones térmicas normales.",
+        "<strong>Disco vigilancia Pro / AI (7200 RPM):</strong> 5 a 7 años con 5 años de garantía oficial."
+      ]
+    },
+    {
+      "id": "factores-que-acortan-la-vida-del-hdd",
+      "heading": "Los tres enemigos silenciosos que acortan la vida del disco duro",
+      "level": 2,
+      "paragraphs": [
+        "El primer enemigo es la temperatura. Si encierras el grabador NVR dentro de un mueble cerrado sin rejillas de ventilación, el disco duro supera fácilmente los 55 °C en verano. A partir de 50 °C sostenidos, la tasa de fallos mecánicos se duplica respecto a un disco que trabaja fresco entre 32 °C y 42 °C.",
+        "El segundo enemigo son los microcortes eléctricos sin SAI, que obligan a los cabezales a aparcar de emergencia mientras escriben. El tercero es usar una capacidad demasiado pequeña: un disco de 1 TB con cuatro cámaras 4K se sobrescribe cada 3 días, acumulando muchos más ciclos de escritura por sector que un disco de 4 TB u 8 TB. Consulta <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1 TB a 8 TB</a> para elegir un tamaño equilibrado que no trabaje siempre al límite de su capacidad."
+      ],
+      "table": {
+        "caption": "Vida útil estimada y garantía según gama de disco duro en grabación 24/7",
+        "headers": [
+          "Tipo de disco duro",
+          "Carga anual (WRL)",
+          "Garantía fabricante",
+          "Vida útil habitual 24/7"
+        ],
+        "rows": [
+          [
+            "Escritorio estándar (SMR)",
+            "~55 TB / año",
+            "2 años",
+            "1 – 2 años (riesgo cortes)"
+          ],
+          [
+            "Vigilancia CMR (Purple / SkyHawk)",
+            "180 TB / año",
+            "3 años",
+            "4 – 6 años"
+          ],
+          [
+            "Vigilancia Pro / AI (Purple Pro / SkyHawk AI)",
+            "550 TB / año",
+            "5 años",
+            "5 – 7+ años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-aviso-smart-y-pitidos",
+      "heading": "Señales de que tu disco duro está a punto de fallar antes de perder vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Casi ningún disco duro muere de un segundo para otro sin avisar antes. Los grabadores NVR modernos monitorizan continuamente el estado S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology) y emiten señales claras cuando detectan degradación:",
+        "Si escuchas pitidos intermitentes procedentes del grabador, ves que la línea de tiempo tiene huecos en blanco donde falta grabación o el NVR muestra el estado \"HDD Error\" o \"Anormal\", entra en el menú de almacenamiento y revisa los atributos S.M.A.R.T. Valores distintos de cero en *Reallocated Sector Count* (sectores reasignados) o *Current Pending Sector Count* indican que el disco debe sustituirse de inmediato."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Activa las alertas por correo electrónico o notificación push para \"Excepción de HDD / Disco Lleno o Dañado\" dentro de la configuración de tu NVR: te enterarás en el móvil el mismo día que aparezca el primer sector defectuoso."
+      }
+    },
+    {
+      "id": "importancia-cmr-y-dimensionamiento",
+      "heading": "Por qué elegir tecnología CMR y dimensionar bien los terabytes",
+      "level": 2,
+      "paragraphs": [
+        "Asegurarte de que tu disco de recambio utiliza tecnología de grabación magnética convencional (CMR) y no SMR es vital para evitar degradación prematura de rendimiento; revisa los detalles técnicos en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros de videovigilancia</a>.",
+        "Al sustituir un disco envejecido a los cuatro o cinco años, aprovecha para recalcular si tus cámaras actuales necesitan mayor retención usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> y evita repetir una capacidad que se quede justa.",
+        "También conviene realizar una breve inspección física anual del interior del grabador NVR: retira con aire comprimido el polvo acumulado en las rejillas de entrada y en las aspas del ventilador de la caja. Un ventilador atascado por pelusas eleva la temperatura interna del disco duro en 10 °C o más durante los meses de verano, acortando drásticamente la vida útil de los rodamientos y del motor de giro. Si el grabador está en un armario cerrado, deja la puerta ligeramente entreabierta o instala un extractor silencioso USB para mantener el flujo de aire constante y evitar apagados térmicos imprevistos. Igualmente, anota la fecha de instalación sobre el propio chasis para saber exactamente cuántos años lleva funcionando el disco sin tener que abrir el equipo, y guarda copia de la factura por si necesitas tramitar la garantía oficial de tres o cinco años con el fabricante sin contratiempos ni demoras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué pita el grabador NVR de repente aunque las cámaras se sigan viendo en directo?",
+      "answer": "El pitido continuo o intermitente del zumbador interno del NVR casi siempre indica un fallo de lectura/escritura en el disco duro, que el disco se ha desconectado internamente o que tiene un sector dañado. Las cámaras se siguen viendo en directo pero NO se están grabando en ese momento."
+    },
+    {
+      "question": "¿Es malo apagar y encender el NVR todos los días para ahorrar desgaste al disco duro?",
+      "answer": "Sí, es contraproducente. El mayor desgaste mecánico de un disco duro de vigilancia ocurre durante los ciclos de arranque y frenado del motor, no durante el giro continuo estable. Los discos CMR están fabricados para permanecer encendidos 24/7 sin apagados diarios."
+    },
+    {
+      "question": "¿Cuándo conviene cambiar preventivamente un disco duro de videovigilancia?",
+      "answer": "En instalaciones críticas de negocios o comunidades de vecinos se recomienda sustituir preventivamente los discos duros entre los 4 y 5 años de uso continuo (o en cuanto superen las 40.000 horas de encendido), incluso antes de que aparezcan errores S.M.A.R.T."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

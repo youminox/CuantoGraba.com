@@ -1,0 +1,252 @@
+{
+  "id": 139,
+  "slug": "samsung-870-evo-sata-homebase-nvr-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Samsung 870 EVO SATA 2.5\" en HomeBase 3 y Mini-NVR: Análisis",
+  "metaDescription": "Por qué el SSD Samsung 870 EVO SATA 2.5\" es el favorito para Eufy HomeBase 3 y NVR silenciosos en dormitorios: 0 dB, resistencia TBW y velocidad de clips.",
+  "primaryKeyword": "samsung 870 evo sata homebase 3 nvr analisis",
+  "secondaryKeywords": [
+    "samsung 870 evo sata homebase 3 nvr analisis amazon",
+    "samsung 870 evo sata homebase 3 nvr analisis espana",
+    "samsung 870 evo 1tb sata opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO 1TB SATA",
+    "Samsung 870 EVO 2TB SATA",
+    "Seagate BarraCuda 2.5 2TB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "SSD SATA III 2.5\" · 560 MB/s · 0 dB silencio total",
+    "storageSpec": "1 TB (600 TBW) / 2 TB (1.200 TBW) · Memoria TLC + DRAM",
+    "connectivitySpec": "Compatible Eufy HomeBase 3 (S380) y Mini-NVR 2.5\""
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1888,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SSD Samsung 870 EVO SATA de 2,5 pulgadas es la unidad más recomendada para ampliar una Eufy HomeBase 3 o montar un mini-NVR en dormitorios y salones. Su funcionamiento 100% silencioso (0 dB), bajísimo consumo térmico, memoria TLC con caché DRAM y enorme resistencia (600 TBW en 1 TB y 1.200 TBW en 2 TB) superan ampliamente a los discos mecánicos de 2,5\" en fiabilidad y velocidad al abrir clips.",
+  "comparisonTable": {
+    "caption": "Comparativa de unidades SATA 2,5\" para HomeBase 3 y Mini-NVR silenciosos",
+    "headers": [
+      "Modelo",
+      "Tipo y Capacidad",
+      "Resistencia (TBW)",
+      "Ruido / Vibración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO 1TB SATA",
+        "SSD TLC + DRAM · 1 TB",
+        "600 TBW (5 años garantía)",
+        "0 dB (sin partes móviles)",
+        "HomeBase 3 con 2-6 cámaras por eventos"
+      ],
+      [
+        "Samsung 870 EVO 2TB SATA",
+        "SSD TLC + DRAM · 2 TB",
+        "1.200 TBW (5 años garantía)",
+        "0 dB (sin partes móviles)",
+        "HomeBase 3 con cámaras 4K / 24/7 moderado"
+      ],
+      [
+        "Seagate BarraCuda 2.5\" 2TB",
+        "HDD mecánico SMR · 2 TB",
+        "55 TB/año (uso ligero)",
+        "Audible (chasquidos y giro)",
+        "Solo presupuestos muy ajustados con pocos clips"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO 1TB SATA",
+      "badge": "🏆 Análisis Principal · Favorito HomeBase 3",
+      "bestFor": "Propietarios de Eufy HomeBase 3 con 2 a 6 cámaras a batería/solares que buscan silencio total y respuesta instantánea",
+      "resolutionSpec": "Interfaz SATA III 6 Gbps · Factor de forma 2,5\" (7 mm)",
+      "storageSpec": "1 TB · Resistencia certificada 600 TBW · Caché LPDDR4 de 1 GB",
+      "connectivitySpec": "Compatible 100% con Eufy HomeBase 3 (S380), Tapo H500 y Mini-NVR",
+      "priceRange": "80–100 € / $",
+      "keySpecs": [
+        "Memoria NAND Flash V-NAND 3-bit MLC (TLC) mucho más duradera que QLC",
+        "Controlador Samsung MKX con memoria caché DRAM dedicada",
+        "Cero vibraciones, cero ruido mecánico y mínima emisión de calor",
+        "5 años de garantía limitada o hasta alcanzar 600 TB escritos"
+      ],
+      "pros": [
+        "Carga los clips de vídeo desde la app mucho más rápido que un disco mecánico",
+        "Silencio absoluto (0 dB): ideal si la HomeBase está en la mesita o el salón",
+        "600 TBW permiten más de una década grabando clips de eventos"
+      ],
+      "cons": [
+        "Precio por terabyte superior al de un HDD mecánico de 3,5\"",
+        "En grabación continua 24/7 con 8 cámaras 4K agotaría su TBW antes que un WD Purple"
+      ],
+      "analysis": "El Samsung 870 EVO de 1 TB se ha convertido en el estándar de facto entre los usuarios de Eufy HomeBase 3 (S380) por una razón muy simple: la HomeBase 3 está diseñada para colocarse junto al router en el salón o en un despacho, y solo admite unidades de 2,5 pulgadas. Instalar un disco duro mecánico portátil de 2,5\" introduce un zumbido constante y tecnología SMR lenta que hace sufrir a la app al cargar miniaturas. Con el 870 EVO eliminas por completo el ruido (0 dB), reduces el consumo eléctrico a apenas 2W en escritura y obtienes una resistencia oficial de 600 TBW gracias a sus celdas TLC con DRAM. En una instalación típica de 4 cámaras por eventos (unos 2 a 4 GB diarios), 1 TB almacena cerca de un año de clips y tardarías décadas en agotar su límite de escritura.",
+      "queryES": "Samsung 870 EVO 1TB SATA amazon",
+      "queryUS": "Samsung 870 EVO 1TB SATA SSD"
+    },
+    {
+      "name": "Samsung 870 EVO 2TB SATA",
+      "badge": "💾 Mayor Capacidad y Doble TBW",
+      "bestFor": "Quienes tienen 6+ cámaras 4K o combinan cámaras cableadas continuas en la HomeBase 3",
+      "resolutionSpec": "Interfaz SATA III 6 Gbps · 2,5 pulgadas",
+      "storageSpec": "2 TB · Resistencia certificada 1.200 TBW · Caché DRAM 2 GB",
+      "connectivitySpec": "Enchufar y formatear en HomeBase 3 o Mini-NVR compacto",
+      "priceRange": "145–175 € / $",
+      "keySpecs": [
+        "Doble de resistencia: 1.200 TBW certificados de fábrica",
+        "Capacidad para guardar semanas de grabación continua en 2 o 3 cámaras",
+        "Mismo perfil térmico frío y silencio absoluto de la serie EVO",
+        "Garantía oficial de 5 años"
+      ],
+      "pros": [
+        "1.200 TBW soportan incluso grabación continua 24/7 de 2-4 cámaras durante años",
+        "Evita tener que abrir el grabador para ampliar espacio a medio plazo"
+      ],
+      "cons": [
+        "Inversión notable frente a un disco duro mecánico de 3,5\" si tienes un NVR grande",
+        "Desaprovechado si solo tienes un timbre y dos cámaras solares"
+      ],
+      "analysis": "La versión de 2 TB del Samsung 870 EVO duplica no solo el espacio disponible sino también la resistencia total hasta los 1.200 terabytes escritos (TBW). Esto lo hace especialmente interesante si vinculas a tu HomeBase 3 cámaras cableadas (como las Eufy Indoor Cam o Floodlight) que graban de forma continua 24/7 además de las cámaras a batería. Con 4 cámaras grabando continuamente a unos 3 Mbps medios (~1,3 TB al mes entre todas), los 1.200 TBW equivalen teóricamente a más de 70 años de escritura antes de alcanzar el límite garantizado, aunque por desgaste electrónico natural conviene planificar un reemplazo preventivo cada 5 a 7 años.",
+      "queryES": "Samsung 870 EVO 2TB SATA amazon",
+      "queryUS": "Samsung 870 EVO 2TB SATA SSD"
+    },
+    {
+      "name": "Seagate BarraCuda 2.5 2TB",
+      "badge": "💶 Alternativa Mecánica Económica",
+      "bestFor": "Presupuestos muy ajustados con 1 o 2 cámaras por eventos que aceptan algo de ruido",
+      "resolutionSpec": "HDD SATA III 2,5\" · 5400 RPM · Caché 128 MB",
+      "storageSpec": "2 TB · Grabación SMR · 55 TB/año carga recomendada",
+      "connectivitySpec": "Compatible físicamente con bahías de 2,5\" (7 mm)",
+      "priceRange": "65–80 € / $",
+      "keySpecs": [
+        "2 TB de capacidad a casi la mitad de precio que un SSD equivalente",
+        "Altura delgada de 7 mm compatible con la bandeja de la HomeBase 3",
+        "Tecnología SMR (Shingled Magnetic Recording) de alta densidad",
+        "Consumo moderado en reposo"
+      ],
+      "pros": [
+        "El terabyte más barato disponible en formato compacto de 2,5 pulgadas",
+        "Cumple en instalaciones muy ligeras con pocos clips diarios"
+      ],
+      "cons": [
+        "Al ser SMR y mecánico, se vuelve lento al sobrescribir y cargar varios clips a la vez",
+        "Emite vibración y clics audibles en habitaciones silenciosas"
+      ],
+      "analysis": "El Seagate BarraCuda de 2,5 pulgadas es la alternativa mecánica barata que muchos usuarios prueban primero para ahorrar dinero en su HomeBase 3. Físicamente encaja en la bandeja de 7 mm y ofrece 2 TB por menos de 80 euros. Sin embargo, todos los discos mecánicos modernos de 2,5\" y 2 TB utilizan grabación solapada SMR y están diseñados para portátiles con baja carga anual (55 TB/año). En videovigilancia continua sufren caídas de rendimiento al sobrescribir bloques antiguos y generan un leve ruido de giro constante. Por la diferencia de precio actual, el Samsung 870 EVO de 1 TB resulta mucho más recomendable.",
+      "queryES": "Seagate BarraCuda 2.5 2TB amazon",
+      "queryUS": "Seagate BarraCuda 2TB 2.5 inch SATA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ssd-tlc-dram-en-homebase-3",
+      "heading": "Por qué un SSD TLC con DRAM supera a los HDD de 2,5\" en HomeBase 3",
+      "level": 2,
+      "paragraphs": [
+        "Las centralitas compactas como la Eufy HomeBase 3 o los mini-NVR de sobremesa tienen un límite físico importante: su bahía interna acepta únicamente unidades SATA de 2,5 pulgadas. A diferencia del formato grande de 3,5 pulgadas —donde reinan discos CMR robustos como los analizados en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>—, prácticamente todos los discos mecánicos de 2,5 pulgadas de más de 1 TB que quedan en el mercado usan tecnología SMR.",
+        "Como explicamos en nuestra guía sobre <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros de videovigilancia</a>, el formato SMR penaliza gravemente la escritura continua y la lectura simultánea de vídeo. El SSD Samsung 870 EVO esquiva ese problema por completo al no tener cabezales mecánicos, y además evita el desgaste prematuro de los SSD baratos sin DRAM (como muchos modelos QLC económicos) gracias a su memoria TLC de alta durabilidad."
+      ],
+      "bullets": [
+        "<strong>0 dB reales:</strong> sin motor girando ni chasquidos de lectura nocturnos.",
+        "<strong>Acceso instantáneo:</strong> al pulsar una notificación en el móvil, el clip abre sin esperar a que un disco mecánico despierte del reposo.",
+        "<strong>Menor temperatura:</strong> mantiene la HomeBase 3 fresca sin forzar su pequeño ventilador interno."
+      ]
+    },
+    {
+      "id": "cuanto-dura-ssd-grabando-video-tbw",
+      "heading": "Cuánto dura un SSD grabando vídeo: cálculo real de TBW",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que un SSD se quema en pocos meses si se utiliza para cámaras de seguridad. Eso ocurría con unidades antiguas de baja capacidad o en sistemas comerciales con decenas de cámaras 4K grabando sin parar. Con las cifras reales de resistencia (TBW: Terabytes Written) del Samsung 870 EVO, puedes calcular su vida útil exacta en segundos.",
+        "En una HomeBase 3 grabando clips de eventos de 4 o 6 cámaras a batería, la escritura diaria rara vez supera los 3 a 5 GB al día (unos 1,8 TB al año). Con 600 TBW garantizados en el modelo de 1 TB, necesitarías más de 300 años para agotar las celdas por desgaste de escritura. Incluso si grabaras 24/7 con cuatro cámaras 2K a 3 Mbps continuos (unos 47 TB al año), el modelo de 1 TB aguantaría casi 13 años teóricos y el de 2 TB (1.200 TBW) superaría los 25 años. Puedes estimar tu consumo diario exacto en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Vida útil teórica del Samsung 870 EVO según intensidad de grabación",
+        "headers": [
+          "Escenario de uso",
+          "Escritura anual estimada",
+          "Años hasta 600 TBW (1 TB)",
+          "Años hasta 1.200 TBW (2 TB)"
+        ],
+        "rows": [
+          [
+            "4 cámaras por eventos (HomeBase 3)",
+            "~1,8 TB / año",
+            ">100 años (límite electrónico ~8-10 años)",
+            ">100 años"
+          ],
+          [
+            "2 cámaras 2K continuas 24/7 (3 Mbps c/u)",
+            "~23,6 TB / año",
+            "~25 años",
+            "~50 años"
+          ],
+          [
+            "4 cámaras 2K continuas 24/7 (3 Mbps c/u)",
+            "~47,3 TB / año",
+            "~12,6 años",
+            "~25 años"
+          ],
+          [
+            "8 cámaras 4K continuas 24/7 (6 Mbps c/u)",
+            "~189 TB / año",
+            "~3,1 años (mejor usar HDD 3,5\" CMR)",
+            "~6,3 años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-homebase-3-formato",
+      "heading": "Instalación paso a paso en Eufy HomeBase 3 y NVR compactos",
+      "level": 2,
+      "paragraphs": [
+        "Montar el Samsung 870 EVO en una Eufy HomeBase 3 lleva menos de tres minutos y no anula la garantía de la centralita. Desenchufa la HomeBase de la corriente, retira la tapa superior a presión, afloja el único tornillo que sujeta la bandeja metálica de 2,5 pulgadas y atornilla el SSD con los cuatro tornillos laterales incluidos en la caja de Eufy.",
+        "Al volver a encender la HomeBase 3, la aplicación Eufy Security detectará el nuevo disco y te pedirá formatearlo una sola vez para cifrar la partición. Si estás montando un NVR tradicional de 3,5 pulgadas (como un Reolink RLN8-410), recuerda que ahí sí te compensa más un disco duro de vigilancia tradicional por precio por terabyte; puedes comparar opciones en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a> o revisar <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1TB a 8TB</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Asegúrate de comprar el Samsung 870 EVO en formato SATA de 2,5 pulgadas (modelo MZ-77E1T0B/EU o MZ-77E2T0B/EU) y nunca un SSD M.2 NVMe tipo 980/990, ya que estos últimos no son compatibles físicamente con la HomeBase 3 ni con grabadores SATA."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué capacidad del Samsung 870 EVO elegir según tus cámaras",
+    "paragraphs": [
+      "Si tu sistema se basa exclusivamente en cámaras a batería, solares o un videotimbre (como la Eufy SoloCam S220 o S330) conectados a una HomeBase 3, el Samsung 870 EVO de 1 TB es el punto dulce indiscutible: ofrece espacio para muchos meses o incluso más de un año de clips sin sobreescribir nada, cuesta menos de 100 euros y mantiene 600 TBW de respaldo.",
+      "Da el salto al modelo de 2 TB únicamente si planeas conectar también varias cámaras cableadas con grabación continua 24/7 o si tienes más de seis cámaras 4K con mucha actividad diaria. Por encima de ocho cámaras 4K continuas, es preferible pasar a un grabador NVR con discos mecánicos CMR de 3,5 pulgadas (4 TB u 8 TB) pensados para esa carga masiva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Samsung 870 EVO es compatible 100% con Eufy HomeBase 3 sin adaptadores?",
+      "answer": "Sí. Tiene el tamaño exacto de 2,5 pulgadas y grosor de 7 mm con conector SATA estándar que exige la bandeja interna de la HomeBase 3 (S380). Solo tienes que colocarlo, atornillarlo y formatear desde la app."
+    },
+    {
+      "question": "¿Es mejor el Samsung 870 EVO que el 870 QVO para videovigilancia?",
+      "answer": "Sí, claramente. El 870 EVO utiliza memoria TLC mucho más resistente a escrituras constantes (600 TBW por cada 1 TB frente a 360 TBW en el QVO) y no sufre caídas bruscas de velocidad cuando se llena la caché."
+    },
+    {
+      "question": "¿Puedo usar este SSD en un grabador NVR grande de 3,5 pulgadas como Reolink o Hikvision?",
+      "answer": "Técnicamente funciona si usas un adaptador metálico de 2,5\" a 3,5\", pero por precio por terabyte no suele compensar frente a un WD Purple o Seagate SkyHawk de 4 TB u 8 TB salvo que el ruido del grabador sea crítico para ti."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa"
+  ]
+}

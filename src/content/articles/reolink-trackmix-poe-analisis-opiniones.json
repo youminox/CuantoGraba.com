@@ -1,0 +1,263 @@
+{
+  "id": 103,
+  "slug": "reolink-trackmix-poe-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Reolink TrackMix PoE: Análisis 4K Doble Lente Cableada",
+  "metaDescription": "Análisis técnico de la Reolink TrackMix PoE: alimentación estable por Ethernet, seguimiento automático con zoom híbrido 6x y doble canal en grabadores NVR.",
+  "primaryKeyword": "reolink trackmix poe analisis opiniones",
+  "secondaryKeywords": [
+    "reolink trackmix poe analisis opiniones amazon",
+    "reolink trackmix poe analisis opiniones espana",
+    "reolink trackmix poe opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink TrackMix PoE",
+    "Reolink Duo 3 PoE",
+    "Reolink RLC-823S2"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Doble Lente 4K + Teleobjetivo 6x",
+    "storageSpec": "microSD 256 GB + Doble canal NVR",
+    "connectivitySpec": "PoE 802.3af · PTZ 355°/90°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Reolink TrackMix PoE combina en un solo cuerpo motorizado dos cámaras sincronizadas: una lente gran angular 4K (104°) que mantiene siempre el contexto general y un teleobjetivo que hace zoom híbrido 6x y sigue automáticamente a personas, vehículos o mascotas en 355° horizontales. Alimentada por un único cable PoE 802.3af, graba ambos flujos en microSD o en dos canales de un NVR sin cuotas mensuales.",
+  "comparisonTable": {
+    "caption": "Reolink TrackMix PoE frente a otras cámaras PoE avanzadas de la marca",
+    "headers": [
+      "Modelo",
+      "Óptica y Cobertura",
+      "Seguimiento (Auto-Tracking)",
+      "Consumo / PoE",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink TrackMix PoE",
+        "Doble lente: 4K gran angular + Tele 6x",
+        "Sí (Giro 355°/90° + Zoom simultáneo)",
+        "PoE 802.3af (<15 W)",
+        "Patios, fincas y naves con seguimiento + contexto"
+      ],
+      [
+        "Reolink Duo 3 PoE",
+        "Doble sensor 16 MP panorámico 180°",
+        "No (fija de 180°)",
+        "PoE 802.3af (<15 W)",
+        "Cubrir fachadas enteras sin mover motores"
+      ],
+      [
+        "Reolink RLC-823S2",
+        "1 lente 4K · Zoom óptico 16x real",
+        "Sí (PTZ 360° alta velocidad)",
+        "PoE+ 802.3at (25 W)",
+        "Vigilancia a muy larga distancia (40–80 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink TrackMix PoE",
+      "badge": "🏆 Protagonista del Análisis",
+      "bestFor": "Jardines amplios, entradas de naves y parkings donde importa ver el plano general y el detalle a la vez",
+      "resolutionSpec": "Gran angular 4K (8 MP) + Telefoto 1080p (zoom híbrido 6x)",
+      "storageSpec": "microSD hasta 256 GB + NVR (ocupa 2 canales en pantalla)",
+      "connectivitySpec": "PoE 802.3af · IP65 · Audio bidireccional",
+      "priceRange": "155–185 € / $",
+      "keySpecs": [
+        "Vista dual simultánea: plano general + primer plano con seguimiento",
+        "Rotación motorizada 355° horizontal y 90° vertical con retorno a punto base",
+        "Visión nocturna mixta: infrarrojos 30 m + focos LED blancos para color",
+        "Compatible con estándar PoE 802.3af (funciona en cualquier switch PoE normal)"
+      ],
+      "pros": [
+        "No pierdes nunca la vista general mientras la cámara hace zoom sobre un intruso",
+        "Solo requiere PoE 802.3af estándar (no exige switches PoE+ caros)",
+        "Seguimiento automático muy preciso de personas, coches y mascotas sin cuotas"
+      ],
+      "cons": [
+        "La lente telefoto usa sensor 1080p (el zoom 6x es híbrido óptico+digital, no 6x óptico puro)",
+        "Graba dos flujos independientes, consumiendo el doble de canales en algunos NVR"
+      ],
+      "analysis": "El problema clásico de cualquier cámara PTZ tradicional cuando sigue a una persona con zoom es que deja totalmente ciego el resto del patio: si entran dos personas por lados opuestos, la cámara persigue a una y no ves a la otra. La Reolink TrackMix PoE soluciona esto integrando dos objetivos paralelos en la misma cabeza motorizada. La lente de 2,8 mm captura una vista general 4K de 104° mientras la segunda lente de 8 mm aplica zoom híbrido 6x para seguir en primer plano al objetivo detectado, mostrando ambas vistas a la vez en pantalla dividida. Al funcionar por PoE 802.3af (<15 W), la respuesta de giro y la apertura de vídeo son inmediatas y estables sin cortes Wi-Fi. En almacenamiento, admite microSD hasta 256 GB o grabación directa en NVR Reolink (donde ambos flujos suman ~60–70 GB al día en grabación continua 24/7 H.265). Además, la detección local de personas, vehículos y mascotas se ejecuta en el propio chip de la cámara sin depender de servidores externos ni pagar cuotas mensuales, permitiendo configurar alertas muy precisas incluso en parcelas con vegetación.",
+      "queryES": "Reolink TrackMix PoE amazon",
+      "queryUS": "Reolink TrackMix PoE 4K dual lens"
+    },
+    {
+      "name": "Reolink Duo 3 PoE",
+      "badge": "🌐 Mejor Panorámica 180° Sin Motores",
+      "bestFor": "Fachadas anchas y jardines donde prefieres cero partes móviles",
+      "resolutionSpec": "16 MP UHD (7680 × 2160) · 180° reales",
+      "storageSpec": "microSD hasta 256 GB + NVR compatible 16 MP",
+      "connectivitySpec": "PoE 802.3af · IP67",
+      "priceRange": "165–195 € / $",
+      "keySpecs": [
+        "Une dos sensores de 8 MP en una única imagen panorámica continua de 180°",
+        "Sin motores ni engranajes que puedan desgastarse con el paso de los años",
+        "Protección superior IP67 y focos LED integrados",
+        "Seguimiento de movimiento digital sobre el lienzo de 16 MP"
+      ],
+      "pros": [
+        "Cubre de extremo a extremo de una fachada sin esperar a que gire ningún motor",
+        "Cero desgaste mecánico a largo plazo y protección IP67",
+        "Ocupa un único canal en el NVR al unir ambos sensores en la propia cámara"
+      ],
+      "cons": [
+        "Al no girar, no puede mirar hacia atrás (solo cubre 180° frontales)",
+        "Su enorme resolución de 16 MP no es compatible con grabadores NVR antiguos"
+      ],
+      "analysis": "La Reolink Duo 3 PoE adopta el enfoque opuesto a la TrackMix: en lugar de mover un cabezal motorizado para seguir objetivos, junta dos sensores 4K en un único cuerpo fijo para crear una imagen panorámica continua de 180° y 16 megapíxeles. Es ideal si montas la cámara en el centro de una fachada larga y quieres vigilar todo el jardín a la vez sin puntos ciegos ni motores expuestos al polvo o hielo. Su nivel de estanqueidad IP67 y su carcasa metálica resisten tormentas intensas sin mantenimiento mecánico, y al fusionar las dos imágenes internamente solo ocupa un canal de vídeo en tu grabador NVR. A cambio, pierdes el zoom de acercamiento para detalles lejanos y los 355° de giro de la TrackMix PoE.",
+      "queryES": "Reolink Duo 3 PoE amazon",
+      "queryUS": "Reolink Duo 3 PoE 16MP"
+    },
+    {
+      "name": "Reolink RLC-823S2",
+      "badge": "🔭 Mejor Zoom Óptico 16x Larga Distancia",
+      "bestFor": "Grandes fincas, aparcamientos industriales y vigilancia a 50+ metros",
+      "resolutionSpec": "4K UHD (8 MP) · Zoom óptico 16x real",
+      "storageSpec": "microSD hasta 256 GB + NVR",
+      "connectivitySpec": "PoE+ 802.3at (25 W) · IP66",
+      "priceRange": "250–310 € / $",
+      "keySpecs": [
+        "Zoom óptico motorizado 16x puro manteniendo 4K completos",
+        "Infrarrojos de largo alcance hasta 80 metros + focos",
+        "Giro continuo 360° de alta velocidad con patrullas automáticas",
+        "Carcasa domo PTZ profesional de gran tamaño"
+      ],
+      "pros": [
+        "Nitidez imbatible a 40–60 metros gracias al zoom óptico 16x real",
+        "Alcance nocturno IR de 80 metros muy superior al de la TrackMix",
+        "Rotación continua 360° sin tope físico"
+      ],
+      "cons": [
+        "Cuesta casi el doble y exige un switch PoE+ (802.3at) por su mayor consumo",
+        "No tiene segunda lente gran angular fija para mantener contexto al hacer zoom"
+      ],
+      "analysis": "La Reolink RLC-823S2 es una domo PTZ de gran formato pensada para distancias donde el zoom híbrido 6x de la TrackMix se queda corto. Su óptica de 16x reales permite leer una matrícula o identificar un rostro a más de 45 metros con total claridad, y sus infrarrojos alcanzan los 80 metros de noche. Además, su rotación continua de 360° sin tope mecánico permite programar patrullas automáticas por distintos puntos predefinidos en naves industriales o explotaciones agrícolas. Sin embargo, exige mayor presupuesto, un switch PoE+ 802.3at de al menos 25 W por puerto y carece de la doble pantalla simultánea que hace tan práctica a la TrackMix en entornos domésticos.",
+      "queryES": "Reolink RLC-823S2 amazon",
+      "queryUS": "Reolink RLC-823S2 16x PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-doble-flujo-en-nvr",
+      "heading": "Doble lente y doble flujo: cómo la gestionan los NVR y switches PoE",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la Duo 3 (que fusiona sus dos sensores en una sola imagen), la Reolink TrackMix PoE envía dos señales de vídeo independientes por el mismo cable Ethernet: el canal 1 corresponde al gran angular 4K y el canal 2 al teleobjetivo con zoom.",
+        "Esto tiene una implicación importante si la conectas a uno de los <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>: en grabadores Reolink modernos aparece como dos vistas separadas (consumiendo capacidad de procesamiento, aunque por un solo puerto físico PoE), y en servidores como Frigate o Synology Surveillance Station puedes añadir ambos flujos RTSP por separado o usar únicamente el gran angular para grabación continua. Para entender cómo se alimenta por un único cable de red, consulta <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ],
+      "bullets": [
+        "<strong>Consumo eléctrico contenido:</strong> Funciona con PoE estándar 802.3af (<15 W), compatible con cualquier switch básico o NVR PoE.",
+        "<strong>En la app Reolink:</strong> Muestra ambas lentes apiladas o en Picture-in-Picture de forma fluida y sincronizada.",
+        "<strong>Auto-Tracking inteligente:</strong> Puedes elegir si quieres que siga personas, vehículos, mascotas o todos a la vez, y fijar un punto de reposo al que volver tras 30 segundos."
+      ]
+    },
+    {
+      "id": "consumo-de-almacenamiento-y-bitrate",
+      "heading": "Consumo real de espacio grabando dos flujos 24/7 en microSD o NVR",
+      "level": 2,
+      "paragraphs": [
+        "Al grabar simultáneamente el flujo 4K (4096 kbps por defecto) y el flujo teleobjetivo 1080p (1536–2048 kbps), el bitrate combinado de la TrackMix PoE ronda los 6 Mbps (unos 64 GB diarios grabando 24/7 en códec H.265). En una tarjeta microSD de 256 GB, esto se traduce en casi 4 días de grabación continua de ambas lentes, o más de un mes si configuras grabación continua del gran angular y grabación solo por eventos en el canal telefoto.",
+        "Si la integras en alguno de los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a> con un disco duro de 4 TB, dispondrás de casi dos meses de historial completo de ambos sensores. Puedes calcular la cifra exacta para tu disco en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Retención estimada de la Reolink TrackMix PoE grabando ambos canales (H.265)",
+        "headers": [
+          "Soporte",
+          "Ambos canales 24/7 (~6 Mbps)",
+          "Solo por eventos (aprox. 2 h/día)"
+        ],
+        "rows": [
+          [
+            "microSD 128 GB",
+            "~1,8 días",
+            "~22 días"
+          ],
+          [
+            "microSD 256 GB",
+            "~3,6 días",
+            "~45 días"
+          ],
+          [
+            "NVR con 2 TB (solo TrackMix)",
+            "~28 días",
+            "> 1 año"
+          ],
+          [
+            "NVR con 4 TB (solo TrackMix)",
+            "~56 días",
+            "> 2 años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguimiento-nocturno-y-disuasion",
+      "heading": "Rendimiento nocturno: infrarrojos vs focos LED en seguimiento",
+      "level": 2,
+      "paragraphs": [
+        "Durante la noche, la TrackMix PoE permite trabajar con infrarrojos hasta 30 metros o activar sus dos focos LED integrados cuando detecta una persona o coche. Al combinarse con la rotación automática de 355°, el foco sigue físicamente al intruso mientras recorre el patio, aumentando enormemente el efecto disuasorio.",
+        "Conviene instalarla en una esquina de fachada o en un poste a unos 3 metros de altura para que tenga espacio libre de giro sin chocar con canalones o paredes cercanas. Si dudas entre un sistema IP PoE como este o aprovechar cable coaxial antiguo, revisa <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Configura siempre las «Zonas de detección» y el límite de distancia en la app de la TrackMix PoE para evitar que la cámara se ponga a seguir coches que pasan por la carretera pública fuera de tu valla."
+      }
+    },
+    {
+      "id": "instalacion-cableado-y-compatibilidad-nvr",
+      "heading": "Cableado Ethernet, montaje en pared o techo y compatibilidad ONVIF/RTSP",
+      "level": 2,
+      "paragraphs": [
+        "La instalación física de la Reolink TrackMix PoE es notablemente sencilla gracias a su soporte articulado compatible tanto con montaje en pared vertical como en techo horizontal (por ejemplo, bajo el voladizo de un tejado). Al recibir energía y datos por un único cable de red Cat5e o Cat6 de cobre puro, puedes ubicarla hasta a 100 metros de distancia del switch PoE o del grabador sin sufrir caídas de señal ni depender de enchufes exteriores vulnerables a la lluvia. Si vas a tirar cableado nuevo por fachada, conviene proteger el tramo final con tubo corrugado de exterior o una caja de derivación estanca IP65 para resguardar la unión RJ-45.",
+        "Para quienes integran sus cámaras en sistemas propios fuera de la app oficial, la TrackMix PoE soporta RTSP, RTMP, ONVIF y tiene integración nativa con Home Assistant. De este modo puedes grabar el flujo 4K gran angular de forma continua en un servidor Frigate o Synology Surveillance Station y activar únicamente la grabación del canal telefoto cuando se dispara una alerta de persona o vehículo. Además, la aplicación de escritorio Reolink Client para Windows y Mac permite descargar clips completos en MP4 o configurar máscaras de privacidad permanentes sobre ventanas vecinas o vías públicas."
+      ],
+      "bullets": [
+        "<strong>Conector impermeable incluido:</strong> Protege la unión RJ-45 frente a condensación y lluvia directa.",
+        "<strong>Botón de reset protegido:</strong> Ubicado junto a la ranura microSD bajo tapa atornillada con junta de goma.",
+        "<strong>Audio bidireccional integrado:</strong> Micrófono sensible y altavoz con potencia suficiente para dar avisos claros a distancia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir la Reolink TrackMix PoE frente a una cámara fija o PTZ clásica",
+    "paragraphs": [
+      "La Reolink TrackMix PoE es la cámara más versátil de su categoría para fincas, chalets, entradas de garaje amplias y patios comerciales donde una sola cámara fija dejaría ángulos muertos. Al ofrecer alimentación PoE estándar, te olvidas de cargar baterías y de sufrir retrasos de activación, mientras que su doble lente elimina el punto débil de las cámaras PTZ tradicionales que pierden la vista general en cuanto hacen zoom. Es especialmente recomendable en esquinas de fachada desde las que puedas barrer tanto el acceso peatonal como la zona de aparcamiento con un solo punto de cableado Ethernet.",
+      "Antes de comprarla, asegúrate de que tu punto de montaje tiene cable Ethernet conectado a un switch PoE o NVR compatible (si tu NVR es de hace muchos años o de otra marca, verifica que admita cámaras de doble canal o conéctala primero al switch y agrégala por RTSP/ONVIF). Ten en cuenta también que si grabas los dos flujos 24/7 necesitarás una tarjeta microSD High Endurance de 256 GB para retener casi 4 días, o un NVR con disco duro de 2 TB o 4 TB si buscas entre uno y dos meses de historial continuo. Si buscas cubrir un pasillo estrecho o una puerta pequeña de menos de 5 metros, no necesitas una cámara motorizada: una bullet fija 4K como la RLC-810A te costará la mitad y consumirá menos espacio en disco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito un switch PoE+ (802.3at) especial para la Reolink TrackMix PoE?",
+      "answer": "No. A pesar de tener doble lente y motores de giro, su consumo máximo ronda los 12–15 W y funciona perfectamente con switches PoE estándar IEEE 802.3af o directamente enchufada a los puertos traseros de un NVR PoE de Reolink."
+    },
+    {
+      "question": "¿El zoom 6x de la TrackMix PoE es óptico o digital?",
+      "answer": "Es un zoom híbrido 6x: combina la lente gran angular de 2,8 mm con una segunda lente telefoto de 8 mm (~2,8x óptico real respecto a la primera) y aplica recorte digital sobre ella hasta alcanzar 6x."
+    },
+    {
+      "question": "¿Puedo desactivar el giro automático y dejarla apuntando a un sitio fijo?",
+      "answer": "Sí. Puedes desactivar el Auto-Tracking en un clic desde la app, moverla manualmente cuando quieras o programar un punto «Monitor» fijo al que regrese automáticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

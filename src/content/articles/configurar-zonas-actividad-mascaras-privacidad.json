@@ -1,0 +1,137 @@
+{
+  "id": 110,
+  "slug": "configurar-zonas-actividad-mascaras-privacidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cómo Configurar Zonas de Actividad y Máscaras Negras de Privacidad",
+  "metaDescription": "Dibuja polígonos de detección y bloques negros permanentes sobre aceras o ventanas vecinas para cumplir la ley y reducir grabaciones innecesarias.",
+  "primaryKeyword": "configurar zonas actividad mascaras privacidad camara",
+  "secondaryKeywords": [
+    "configurar zonas actividad mascaras privacidad camara guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Zonas de Detección + Privacy Masking (Tapo, Reolink, Hikvision)",
+    "storageSpec": "Ahorra hasta un 70 % de eventos falsos y espacio",
+    "connectivitySpec": "Cumplimiento legal en vía pública y vecinos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1135,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar zonas de actividad limita dónde dispara alertas la cámara (por ejemplo, solo dentro de tu jardín), mientras que las máscaras de privacidad dibujan recuadros negros opacos sobre aceras públicas o ventanas vecinas para que nunca queden grabadas en la microSD o NVR. Combinar ambas herramientas evita sanciones legales por captar vía pública y multiplica los días útiles de almacenamiento.",
+  "sections": [
+    {
+      "id": "diferencia-zona-actividad-vs-mascara-privacidad",
+      "heading": "Diferencia entre zona de actividad y máscara negra de privacidad",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas confunden ambas funciones dentro de la app de su cámara, y el error puede salir caro a nivel legal o de batería. Una <strong>zona de actividad</strong> (o zona de detección de movimiento) es un filtro de alertas: la cámara sigue viendo toda la imagen —incluida la calle o la casa del vecino—, pero solo te envía notificación al móvil o graba evento cuando algo cruza el polígono que has dibujado sobre tu parcela.",
+        "Por el contrario, una <strong>máscara de privacidad</strong> (Privacy Mask) bloquea físicamente los píxeles antes de codificar el vídeo. Dibuja un rectángulo negro sólido sobre la ventana de enfrente, la acera o el patio colindante, de modo que esa zona no se ve ni en directo ni en las grabaciones guardadas. Es imprescindible en muchas instalaciones de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">cámaras de seguridad Wi-Fi exterior</a> cuando la orientación mínima de la lente alcanza un trozo de calle."
+      ],
+      "bullets": [
+        "<strong>Zona de actividad:</strong> filtra falsas alarmas (coches pasando, ramas de árboles) y ahorra espacio en grabación por eventos.",
+        "<strong>Máscara de privacidad:</strong> oculta de forma permanente e irreversible zonas ajenas para respetar la normativa de protección de datos."
+      ]
+    },
+    {
+      "id": "como-dibujar-zonas-correctamente",
+      "heading": "Cómo dibujar zonas de actividad sin perder detecciones reales",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir el menú 'Detección y alertas > Zona de actividad' en apps como Tapo, EZVIZ o Reolink, aparece una cuadrícula o un polígono editable sobre la imagen en directo. El fallo más común es ajustar la línea exactamente al borde de tu valla o puerta: si un intruso camina pegado al muro, parte de su cuerpo queda fuera del área marcada y la cámara puede tardar en disparar la grabación.",
+        "Deja un margen interior coherente y excluye explícitamente elementos móviles continuos: copas de árboles que se mueven con el viento, banderas, farolas que atraen insectos por la noche o el reflejo de los faros de coches sobre el pavimento. Si tu cámara cuenta con focos disuasorios, ajustar bien la zona evitará que el jardín se ilumine cada vez que pasa un gato; puedes ver qué modelos gestionan mejor esto en <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a>."
+      ],
+      "table": {
+        "caption": "Impacto de configurar zonas y máscaras en almacenamiento y falsas alarmas",
+        "headers": [
+          "Escenario en fachada",
+          "Sin configurar",
+          "Con Zonas + Máscaras",
+          "Beneficio principal"
+        ],
+        "rows": [
+          [
+            "Jardín junto a calle transitada",
+            "150–300 avisos/día",
+            "5–15 avisos/día",
+            "Reduce ~90 % notificaciones y alarga batería"
+          ],
+          [
+            "Cámara con foco LED disuasorio",
+            "Se enciende con cada coche",
+            "Solo al entrar en porche",
+            "Evita molestias a vecinos y desgaste LED"
+          ],
+          [
+            "Lente que alcanza ventana ajena",
+            "Riesgo de denuncia AEPD",
+            "Bloque negro permanente",
+            "Cumplimiento legal y privacidad garantizada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-mascaras-privacidad",
+      "heading": "Cómo activar máscaras de privacidad en Tapo, Reolink y Hikvision",
+      "level": 2,
+      "paragraphs": [
+        "En <strong>TP-Link Tapo</strong>: entra en Ajustes de cámara > 'Zonas de privacidad' > pulsa 'Añadir zona de privacidad' y arrastra las esquinas del rectángulo negro sobre la acera o ventana vecina (permite hasta 4 bloques simultáneos). En <strong>Reolink</strong>: ve a Ajustes > Cámara > Mostrar > 'Máscara de privacidad' y dibuja hasta 4 áreas opacas directamente sobre el flujo de vídeo.",
+        "En sistemas <strong>Hikvision o Dahua</strong>, la opción se encuentra dentro de Configuración > Imagen > Máscara de privacidad (permite entre 4 y 8 zonas). Ten muy presente que si la cámara es motorizada (PTZ con giro 360°), las máscaras fijas solo cubren una posición concreta salvo en modelos profesionales con seguimiento de coordenadas 3D; en cámaras PTZ domésticas, desactiva el patrullaje automático si hay viviendas colindantes."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si activas una máscara de privacidad negra sobre una calle transitada, desactiva también la detección de movimiento en esa misma franja o comprueba que el algoritmo no siga disparando alertas por sombras que salen del bloque negro."
+      }
+    },
+    {
+      "id": "ahorro-almacenamiento-vision-nocturna",
+      "heading": "Ahorro real de almacenamiento y efecto en la visión nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Además de la tranquilidad legal, ocultar zonas con tráfico constante (como una carretera al fondo) reduce el bitrate variable (VBR) en cámaras configuradas con H.264/H.265: al ser un rectángulo negro uniforme sin cambios de píxeles, el codificador apenas gasta datos en esa región de la pantalla. En grabación por eventos, la mejora es aún más drástica porque pasas de grabar cientos de clips vacíos al día a guardar únicamente entradas reales en tu parcela.",
+        "Para calcular cuántos días adicionales ganas en tu tarjeta microSD o NVR reduciendo eventos falsos, introduce tu uso real en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Si además tienes dudas sobre cómo afectan los reflectores infrarrojos o el grado de sellado al rendimiento nocturno exterior, revisa <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm y Starlight</a> y <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ]
+    },
+    {
+      "id": "checklist-legal-exterior",
+      "heading": "Comprobación final antes de dejar la cámara grabando",
+      "level": 2,
+      "paragraphs": [
+        "Una vez dibujadas las zonas de actividad y las máscaras de privacidad, haz una prueba física real: sal a la calle y camina por la acera frente a tu puerta para verificar en la reproducción grabada que tu silueta queda tapada por el bloque negro y que no salta ninguna notificación. Después, entra en tu parcela por distintos ángulos para confirmar que la detección sí se activa a tiempo.",
+        "Si tu cámara apunta hacia una entrada exterior, recuerda colocar el cartel informativo homologado de zona videovigilada en un lugar visible aunque hayas enmascarado la acera. Con esa combinación técnica y documental tendrás una instalación limpia, eficiente en almacenamiento y libre de conflictos vecinales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las máscaras de privacidad se aplican también al vídeo guardado en la microSD?",
+      "answer": "Sí. A diferencia de un simple filtro de pantalla, la máscara de privacidad se incrusta en la imagen antes de guardarse en la tarjeta microSD o NVR, por lo que el área tapada es irrecuperable en las grabaciones."
+    },
+    {
+      "question": "¿Por qué mi cámara sigue grabando coches si dibujé una zona de actividad?",
+      "answer": "Si tienes activada la grabación continua 24/7, la cámara grabará todo el encuadre sin importar la zona de actividad. Además, por la noche los faros de los coches proyectan haces de luz dentro de tu zona privada que pueden disparar sensores de píxeles si no usas detección de silueta humana."
+    },
+    {
+      "question": "¿Funcionan las máscaras de privacidad en cámaras giratorias 360° (PTZ)?",
+      "answer": "En cámaras PTZ domésticas económicas, la máscara suele quedarse fija sobre el encuadre de la pantalla aunque muevas la lente, tapando zonas equivocadas al girar. Por eso es mejor usar cámaras fijas o desactivar el giro automático si hay ventanas vecinas cerca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

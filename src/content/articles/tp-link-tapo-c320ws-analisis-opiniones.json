@@ -1,0 +1,254 @@
+{
+  "id": 83,
+  "slug": "tp-link-tapo-c320ws-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "TP-Link Tapo C320WS: Análisis 2K QHD Color y Opiniones",
+  "metaDescription": "Review completa de la TP-Link Tapo C320WS exterior: visión nocturna en color Starlight, detección gratuita por IA y grabación continua 24/7 sin cuotas.",
+  "primaryKeyword": "tp-link tapo c320ws analisis opiniones",
+  "secondaryKeywords": [
+    "tp-link tapo c320ws analisis opiniones amazon",
+    "tp-link tapo c320ws analisis opiniones espana",
+    "tp-link tapo c320ws opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C320WS",
+    "TP-Link Tapo C325WB",
+    "TP-Link Tapo C310"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K QHD 4MP (2560×1440) · Starlight",
+    "storageSpec": "microSD hasta 256 GB · 9–10 días",
+    "connectivitySpec": "Wi-Fi Dual Antena + RJ45 · IP66"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1689,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La TP-Link Tapo C320WS es la cámara fija exterior Wi-Fi más equilibrada en gama económica si buscas vigilancia puntual de una entrada, garaje o pasillo lateral sin cuotas. Ofrece resolución 2K QHD (4MP), visión nocturna en color Starlight con focos LED disuasorios, sirena integrada, doble antena Wi-Fi más puerto Ethernet RJ45 y grabación continua en microSD hasta 256 GB, situándose justo entre la básica C310 y la avanzada C325WB ColorPro.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama fija exterior TP-Link Tapo: C320WS vs C325WB vs C310",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo C320WS",
+        "2K QHD 4MP · Starlight + LEDs",
+        "microSD hasta 256 GB + ONVIF",
+        "Sí (IA personas/movimiento)",
+        "Entradas y patios calidad-precio"
+      ],
+      [
+        "TP-Link Tapo C325WB",
+        "2K QHD 4MP · ColorPro F1.0",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (IA personas, mascotas, coches)",
+        "Color real de noche sin focos"
+      ],
+      [
+        "TP-Link Tapo C310",
+        "2K 3MP · Solo IR blanco y negro",
+        "microSD hasta 128 GB + ONVIF",
+        "Sí (detección básica)",
+        "Presupuesto mínimo para exterior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C320WS",
+      "badge": "🏆 Protagonista Analizada",
+      "bestFor": "Puertas de garaje, porches y pasos laterales con presupuesto contenido",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · F1.6",
+      "storageSpec": "microSD hasta 256 GB + RTSP/ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz (2 antenas) + RJ45",
+      "priceRange": "40–50 € / $",
+      "keySpecs": [
+        "Sensor 2K QHD 4MP con tecnología Starlight para color con poca luz",
+        "Doble foco LED blanco disuasorio y sirena de alarma integrada",
+        "Certificación IP66 resistente a lluvia intensa y polvo",
+        "Doble antena externa Wi-Fi y puerto Ethernet RJ45 estanco"
+      ],
+      "pros": [
+        "Excelente relación precio-prestaciones frente a modelos 1080p o solo IR",
+        "Incluye conexión por cable Ethernet RJ45 además de Wi-Fi de doble antena",
+        "Compatible con ONVIF/RTSP y grabación 24/7 en microSD sin cuotas"
+      ],
+      "cons": [
+        "Tope oficial de microSD en 256 GB (la C325WB y C520WS admiten 512 GB)",
+        "Al ser fija, cubre un plano único de unos 104° horizontales"
+      ],
+      "analysis": "La TP-Link Tapo C320WS lleva años siendo una de las cámaras tipo bala más vendidas en Amazon España y Latinoamérica porque acierta en lo esencial por unos 45 euros. Al prescindir de motores de rotación 360°, concentra su presupuesto en una carcasa robusta IP66, dos antenas Wi-Fi externas que atraviesan muros con soltura y un sensor 2K QHD con tecnología Starlight. De día entrega un detalle muy nítido a 10–15 metros; de noche permite alternar entre infrarrojos clásicos de 850 nm (hasta 30 metros en blanco y negro), visión en color apoyada en luz ambiental o encendido automático de sus focos LED cuando alguien cruza la zona vigilada. Su puerto RJ45 estanco garantiza que nunca te quedarás colgado si el Wi-Fi no llega bien al garaje. En almacenamiento local admite microSD de hasta 256 GB en H.264, reteniendo entre 9 y 10 días completos de grabación continua 24/7.",
+      "queryES": "TP-Link Tapo C320WS camara exterior amazon",
+      "queryUS": "TP-Link Tapo C320WS 2K QHD Outdoor"
+    },
+    {
+      "name": "TP-Link Tapo C325WB",
+      "badge": "🌙 Alternativa ColorPro F1.0",
+      "bestFor": "Zonas muy oscuras donde quieres color real sin encender focos llamativos",
+      "resolutionSpec": "2K QHD 4MP (2688×1520) · F1.0",
+      "storageSpec": "microSD hasta 512 GB + ONVIF/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45 · IP66",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Óptica ultra luminosa F1.0 con sensor de gran tamaño 1/1.79\"",
+        "Visión nocturna ColorPro en color natural sin focos ni IR",
+        "Ranura microSD ampliada hasta 512 GB",
+        "IA gratuita más completa (personas, vehículos y mascotas)"
+      ],
+      "pros": [
+        "Visión nocturna en color muy superior a la C320WS en oscuridad casi total",
+        "No atrae insectos hacia la lente al prescindir de luz LED o IR",
+        "Duplica el tope de microSD hasta 512 GB"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Tapo C320WS",
+        "Cuerpo algo más grande y llamativo"
+      ],
+      "analysis": "Si comparas la Tapo C320WS con su hermana mayor la Tapo C325WB, la diferencia está enteramente en la noche y en la capacidad de almacenamiento. Mientras la C320WS necesita encender sus focos blancos para ver en color cuando cae la oscuridad total, la C325WB incorpora una lente F1.0 que capta tanta luz residual que ve en color sin emitir luz alguna, además de doblar la capacidad microSD hasta 512 GB. Merece pagar la diferencia si vigilas una calle sin farolas o no quieres que un foco delate dónde está la cámara.",
+      "queryES": "TP-Link Tapo C325WB ColorPro amazon",
+      "queryUS": "TP-Link Tapo C325WB ColorPro"
+    },
+    {
+      "name": "TP-Link Tapo C310",
+      "badge": "💶 Alternativa Básica Solo IR",
+      "bestFor": "Presupuestos mínimos donde solo interesa detección nocturna en blanco y negro",
+      "resolutionSpec": "2K 3MP (2304×1296)",
+      "storageSpec": "microSD hasta 128 GB + ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45 · IP66",
+      "priceRange": "28–35 € / $",
+      "keySpecs": [
+        "Resolución 3MP con compresión H.264",
+        "Visión nocturna infrarroja tradicional en blanco y negro",
+        "Doble antena Wi-Fi + puerto Ethernet RJ45",
+        "Certificación exterior IP66"
+      ],
+      "pros": [
+        "Precio muy bajo para cubrir puntos secundarios sin importancia estética",
+        "Misma estabilidad de red con doble antena y RJ45 que la C320WS"
+      ],
+      "cons": [
+        "Sin focos LED ni visión nocturna en color",
+        "Tope de microSD reducido a 128 GB (unos 5 días en 24/7)"
+      ],
+      "analysis": "La Tapo C310 es el escalón de entrada en cámaras exteriores cableadas de TP-Link. Aunque comparte la carcasa IP66 y el puerto Ethernet con la C320WS, recorta en tres frentes: baja de 4MP a 3MP, elimina los focos LED y el sensor Starlight (de noche solo graba en blanco y negro infrarrojo), y limita la tarjeta microSD a 128 GB. Por apenas 10 euros de diferencia, la C320WS ofrece mucha mejor experiencia nocturna y el doble de retención local.",
+      "queryES": "TP-Link Tapo C310 camara exterior amazon",
+      "queryUS": "TP-Link Tapo C310 2K Outdoor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-diurna-vision-nocturna-c320ws",
+      "heading": "Rendimiento óptico de la Tapo C320WS de día y de noche",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones diurnas, el sensor de 4 megapíxeles (2560×1440) de la Tapo C320WS ofrece una nitidez muy superior a los antiguos sensores 1080p, permitiendo identificar rostros con claridad hasta unos 10–12 metros y leer matrículas de vehículos estacionados dentro de una entrada privada. Su soporte de montaje articulado se fija con tres tornillos y permite girar y bloquear el cabezal en cualquier ángulo sin holguras.",
+        "De noche, la combinación de sensor Starlight y dos focos LED integrados te da flexibilidad total. Puedes dejarla grabando discretamente con infrarrojos de 850 nm hasta 30 metros y programar los focos blancos para que se enciendan únicamente como elemento disuasorio al detectar una persona, momento en el que la grabación pasa al instante a todo color. Si quieres comparar esta tecnología frente a sistemas sin luz auxiliar, revisa nuestra guía de <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>."
+      ],
+      "bullets": [
+        "<strong>Focos disuasorios:</strong> su potencia es auxiliar (unos 100–150 lúmenes); si necesitas iluminar todo un patio o rampa grande, revisa las <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras exteriores con proyector LED y sirena</a>.",
+        "<strong>Audio bidireccional:</strong> incorpora micrófono y altavoz integrados para hablar con repartidores o activar la sirena desde el móvil."
+      ]
+    },
+    {
+      "id": "instalacion-ip66-conectividad-wifi-ethernet",
+      "heading": "Resistencia IP66, doble antena Wi-Fi y conexión Ethernet RJ45",
+      "level": 2,
+      "paragraphs": [
+        "La carcasa sellada IP66 de la Tapo C320WS soporta lluvia intensa, granizo ligero y polvo sin problemas, siempre que protejas el empalme de alimentación y el conector RJ45 dentro de una caja estanca de superficie. El cable de corriente suministrado mide 3 metros y termina en un transformador DC de 9V que debe ir enchufado a cubierto.",
+        "Su doble antena Wi-Fi externa marca una diferencia palpable frente a cámaras compactas sin varillas cuando atraviesa fachadas de ladrillo o doble acristalamiento. Y si instalas la cámara en un garaje lejano donde no llega el Wi-Fi, puedes conectar un cable de red Ethernet directamente a su puerto RJ45. Para entender mejor qué aguanta su certificación frente a otros estándares, consulta <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si montas varias cámaras fijas en una misma fachada, recuerda que la Tapo C320WS es una cámara fija de 104° horizontales; si necesitas cubrir dos esquinas a la vez o seguir movimiento 360°, compara alternativas en <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>."
+      }
+    },
+    {
+      "id": "almacenamiento-microsd-256gb-onvif",
+      "heading": "Cuántos días graba la Tapo C320WS en microSD y soporte ONVIF",
+      "level": 2,
+      "paragraphs": [
+        "La Tapo C320WS graba de forma continua 24/7 o por eventos en tarjetas microSD de hasta 256 GB sin ningún coste mensual. Al utilizar códec H.264 en 2K QHD, genera unos 24–26 GB diarios en grabación ininterrumpida, lo que se traduce en casi 10 días completos en una tarjeta de 256 GB antes de empezar a sobrescribir los archivos más antiguos.",
+        "Además, permite activar el acceso local RTSP y ONVIF para enviar copia de seguridad en tiempo real a un grabador NVR, NAS Synology o sistema Home Assistant dentro de casa. Puedes calcular exactamente cuántos días te durará cada capacidad de tarjeta o disco duro en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Días de grabación estimados en TP-Link Tapo C320WS (2K QHD · H.264)",
+        "headers": [
+          "Capacidad microSD",
+          "Grabación continua 24/7",
+          "Solo por eventos (2 h/día)",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "64 GB",
+            "2,3 días",
+            "26 – 30 días",
+            "Solo eventos puntuales"
+          ],
+          [
+            "128 GB",
+            "4,8 días",
+            "52 – 60 días",
+            "Uso mixto en accesos"
+          ],
+          [
+            "256 GB",
+            "9,5 – 10 días",
+            "Más de 3 meses",
+            "Ideal para grabación 24/7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "app-tapo-ia-gratuita-opiniones",
+      "heading": "Experiencia en la app Tapo, IA gratuita y opiniones reales",
+      "level": 2,
+      "paragraphs": [
+        "Quienes instalan la Tapo C320WS destacan tres aspectos en sus valoraciones: la facilidad para emparejarla en dos minutos desde la app Tapo, la estabilidad de la conexión Wi-Fi frente a cámaras genéricas chinas y el hecho de no tener que pagar suscripciones para recibir alertas inteligentes de detección de personas o cruce de línea. Como punto mejorable, la compresión H.264 obliga a invertir en tarjetas de 256 GB si quieres superar la semana en grabación continua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la TP-Link Tapo C320WS y cuándo subir de gama",
+    "paragraphs": [
+      "La TP-Link Tapo C320WS es la elección idónea si buscas una cámara exterior fija fiable por unos 45 euros para vigilar la puerta de entrada, un paso lateral o la rampa de un garaje con visión nocturna en color y cero cuotas. Su puerto Ethernet RJ45 y su soporte ONVIF la hacen mucho más versátil que las cámaras cerradas de batería.",
+      "Solo merece la pena gastar más en la Tapo C325WB si el punto a vigilar está en penumbra casi total y no quieres encender focos LED blancos que llamen la atención, o en un domo motorizado 360° si necesitas cubrir un patio abierto desde una sola esquina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La TP-Link Tapo C320WS es PoE o necesita enchufe?",
+      "answer": "Necesita su adaptador de corriente DC de 9V incluido. Aunque tiene un puerto Ethernet RJ45 para transmitir datos por cable de red, no es compatible con alimentación PoE nativa (salvo que uses un divisor/splitter PoE externo)."
+    },
+    {
+      "question": "¿Puedo usar la Tapo C320WS sin tarjeta microSD?",
+      "answer": "Sin tarjeta microSD podrás ver la imagen en directo y recibir avisos de movimiento en el móvil, pero no quedará guardado ningún historial de vídeo salvo que contrates Tapo Care o la grabes en un NVR por RTSP."
+    },
+    {
+      "question": "¿Graba sonido además de vídeo?",
+      "answer": "Sí, integra un micrófono sensible que graba el audio ambiente junto con la pista de vídeo y un altavoz para comunicación bidireccional o disparo de sirena."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

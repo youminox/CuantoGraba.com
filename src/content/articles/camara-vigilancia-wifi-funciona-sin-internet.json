@@ -1,0 +1,149 @@
+{
+  "id": 36,
+  "slug": "camara-vigilancia-wifi-funciona-sin-internet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-interior",
+  "title": "¿Funciona una Cámara de Seguridad Wi-Fi Sin Internet?",
+  "metaDescription": "Qué sigue grabando una cámara IP en microSD o NVR cuando se cae la fibra óptica y qué modelos permiten ver grabaciones en red local sin nube.",
+  "primaryKeyword": "camara vigilancia wifi funciona sin internet",
+  "secondaryKeywords": [
+    "camara vigilancia wifi funciona sin internet guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p a 4K · RTSP / ONVIF",
+    "storageSpec": "microSD local / NVR · Graba offline",
+    "connectivitySpec": "Wi-Fi LAN local · Sin nube"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, una cámara de seguridad Wi-Fi con ranura microSD o conectada a un NVR sigue grabando vídeo localmente aunque se corte la conexión a internet, siempre que conserve alimentación eléctrica. Sin embargo, mientras dure la caída de la fibra óptica no recibirás notificaciones en el móvil ni podrás ver la imagen en directo desde fuera de casa, salvo en modelos con acceso local RTSP/ONVIF dentro de la misma red.",
+  "sections": [
+    {
+      "id": "diferencia-entre-wifi-local-e-internet",
+      "heading": "Wi-Fi local vs acceso a internet: qué ocurre cuando se cae la fibra",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir dos conceptos que suelen confundirse: la red Wi-Fi interna de tu router (LAN) y la salida a internet hacia servidores externos (WAN). Si tu operadora de fibra óptica sufre una avería pero el router sigue encendido en casa, la red Wi-Fi doméstica continúa operativa y la cámara sigue manteniendo su dirección IP local.",
+        "En cambio, si lo que ocurre es que apagas el router por completo o te llevas la cámara a una casa rural sin ningún tipo de router ni internet, el comportamiento cambia según la marca. La mayoría de cámaras Wi-Fi de consumo (como TP-Link Tapo, EZVIZ o Reolink) necesitan conectarse a internet al menos una vez durante la configuración inicial para vincularse con tu cuenta en la nube; una vez configuradas y con una tarjeta microSD insertada, casi todas siguen grabando de forma autónoma aunque pierdan la red."
+      ],
+      "bullets": [
+        "<strong>Grabación continua en microSD:</strong> No depende de internet en absoluto; la cámara escribe los bloques de vídeo directamente en su memoria.",
+        "<strong>Detección por IA en el dispositivo:</strong> Modelos con chip de IA local (Tapo, Reolink, Eufy) siguen detectando personas sin servidor externo."
+      ]
+    },
+    {
+      "id": "que-funciones-se-pierden-sin-internet",
+      "heading": "Qué sigue funcionando y qué se pierde exactamente sin conexión",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar sorpresas en una segunda residencia o en un local donde a veces falla el ADSL, es importante saber con exactitud qué funciones dependen de la nube y cuáles son locales. Incluso cuando la cámara está grabando sin problemas en su microSD, la ausencia de internet bloquea cualquier comunicación entre tu vivienda y tu smartphone cuando estás en la calle.",
+        "Además, hay un detalle técnico relevante en algunas cámaras económicas: tras un corte de luz simultáneo (se va la electricidad y vuelve antes que internet), ciertas cámaras que no tienen reloj interno con pila (RTC) pueden registrar los vídeos con una fecha errónea hasta que recuperan la sincronización horaria NTP por internet."
+      ],
+      "table": {
+        "caption": "Comportamiento de una cámara Wi-Fi estándar con y sin conexión a internet",
+        "headers": [
+          "Función de la cámara",
+          "Sin internet (Router encendido)",
+          "Sin router ni Wi-Fi",
+          "Con tarjeta microSD puesta"
+        ],
+        "rows": [
+          [
+            "Grabación continua 24/7",
+            "Sí (en microSD o NVR)",
+            "Sí (en la mayoría tras config. inicial)",
+            "Imprescindible"
+          ],
+          [
+            "Grabación por movimiento",
+            "Sí (PIR o análisis de píxeles)",
+            "Sí (si la IA es local)",
+            "Imprescindible"
+          ],
+          [
+            "Ver directo desde fuera de casa",
+            "No",
+            "No",
+            "No influye"
+          ],
+          [
+            "Notificaciones push al móvil",
+            "No",
+            "No",
+            "No influye"
+          ],
+          [
+            "Ver directo en casa (misma red)",
+            "Solo con RTSP / ONVIF o app LAN",
+            "No",
+            "Sí para revisar historial"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a usar una cámara Wi-Fi en un lugar con cortes frecuentes de internet, elige un modelo compatible con RTSP/ONVIF (como Tapo C210/C520WS o Reolink) y graba en microSD: podrás verla desde un PC local con VLC aunque la fibra esté caída."
+      }
+    },
+    {
+      "id": "como-ver-camara-en-red-local-sin-internet",
+      "heading": "Cómo ver la cámara en casa sin internet usando RTSP, ONVIF o NVR",
+      "level": 2,
+      "paragraphs": [
+        "Muchas aplicaciones móviles modernas (sobre todo las basadas en la nube como Tuya/Smart Life o algunas versiones de EZVIZ) bloquean el acceso incluso estando en el sofá de tu salón si no detectan salida a internet para autenticar tu usuario. Sin embargo, si eliges cámaras con protocolos estándar abiertos, puedes saltarte esa limitación.",
+        "Activando RTSP u ONVIF en los ajustes avanzados de modelos de marcas como TP-Link Tapo o Reolink (que analizamos en las <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a>), puedes conectar la cámara a un grabador NVR doméstico, a un NAS o a un ordenador en la misma red Wi-Fi y visualizar las grabaciones sin que haya internet en el edificio."
+      ]
+    },
+    {
+      "id": "alternativas-reales-donde-no-hay-wifi",
+      "heading": "Qué hacer si necesitas vigilancia en un sitio sin internet ni router",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo no es protegerte frente a una caída puntual de la fibra, sino vigilar una caseta, un garaje lejano o una segunda vivienda donde directamente no hay contrato de internet, instalar una cámara Wi-Fi sin red es muy incómodo: cada vez que quieras comprobar qué ha pasado tendrás que desplazarte hasta allí, sacar la tarjeta microSD y leerla en un portátil.",
+        "En esos casos tienes dos caminos prácticos: o bien instalas un pequeño router 4G doméstico con tarjeta SIM para dar conexión a tus cámaras Wi-Fi interiores, o bien optas directamente por una cámara con módem 4G integrado. Si la ubicación es interior pero cerca de una ventana, recuerda además revisar <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">por qué una cámara detrás de un cristal se ve blanca de noche</a> y <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara de seguridad interior sin puntos ciegos</a>."
+      ]
+    },
+    {
+      "id": "dimensionar-microsd-para-grabacion-offline",
+      "heading": "Cuánta capacidad microSD necesitas si la cámara graba desconectada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una cámara trabaja en modo autónomo offline guardando todo en su tarjeta interna sin poder avisarte al móvil, la capacidad de retención cobra el doble de importancia: si pasa algo un lunes y no vas a recoger la tarjeta hasta dos semanas después, necesitas que el bucle de grabación no haya sobrescrito ya ese día.",
+        "Calcula siempre un margen mínimo de 15 a 30 días de grabación continua usando tarjetas High Endurance de 128 GB o 256 GB. Puedes comprobar el número exacto de días según el bitrate y la resolución de tu equipo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cámara Tapo o EZVIZ sigue grabando en la microSD si se va internet?",
+      "answer": "Sí. Una vez configurada inicialmente y con la tarjeta microSD formateada dentro, tanto las cámaras Tapo como EZVIZ y Reolink continúan grabando de forma continua o por movimiento en la tarjeta aunque se corte la conexión a internet, siempre que sigan recibiendo corriente eléctrica."
+    },
+    {
+      "question": "¿Puedo configurar por primera vez una cámara Wi-Fi sin tener internet?",
+      "answer": "En el 95% de las cámaras Wi-Fi domésticas actuales, no. La primera vinculación en la app requiere internet para registrar el equipo en tu cuenta y descargar certificados. Como truco, puedes compartir datos Wi-Fi con tu móvil (zona Wi-Fi) para configurarla y luego dejarla grabando offline en su microSD."
+    },
+    {
+      "question": "¿Existen cámaras que creen su propia red Wi-Fi sin router?",
+      "answer": "Sí, algunos modelos específicos incorporan modo AP (Punto de Acceso) directo para conectarte con el móvil a pocos metros y descargar vídeos sin router, aunque es una función poco común en cámaras domésticas estándar y suele verse más en cámaras de acción o kits NVR inalámbricos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil",
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche"
+  ]
+}

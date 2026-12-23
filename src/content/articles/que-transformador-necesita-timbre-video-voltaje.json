@@ -1,0 +1,141 @@
+{
+  "id": 84,
+  "slug": "que-transformador-necesita-timbre-video-voltaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Qué Transformador (16V–24V) Necesita un Videoportero Inteligente",
+  "metaDescription": "Cómo medir con polímetro tu instalación actual y qué fuente DIN de carril elegir si tu timbre antiguo solo entrega 8V insuficientes.",
+  "primaryKeyword": "transformador voltaje 16v 24v timbre inteligente",
+  "secondaryKeywords": [
+    "transformador voltaje 16v 24v timbre inteligente guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Alimentación 16V–24V AC · 10–30 VA",
+    "storageSpec": "Grabación estable 24/7 sin cortes",
+    "connectivitySpec": "Carril DIN cuadro eléctrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1047,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La inmensa mayoría de timbres con cámara Wi-Fi cableados (Ring, Reolink, Eufy, Google Nest) necesitan un transformador de 16V a 24V de corriente alterna (AC) con una potencia mínima de 10 VA a 30 VA (o 12V–24V AC/DC según modelo). Si tu vivienda antigua en España o Latinoamérica tiene un zumbador clásico de 8V AC, el videoportero se reiniciará al pulsar el botón o al encender los infrarrojos nocturnos.",
+  "sections": [
+    {
+      "id": "por-que-fallan-timbres-antiguos-8v-12v",
+      "heading": "Por qué el transformador antiguo de 8V hace que el videotimbre falle",
+      "level": 2,
+      "paragraphs": [
+        "En miles de viviendas construidas entre los años 80 y 2010, el timbre mecánico de la puerta funciona con un pequeño transformador de 8V AC (y apenas 4–8 VA de potencia) alojado dentro del cuadro eléctrico o integrado en la propia caja del carillón. Ese voltaje basta para mover una bobina electromecánica durante un segundo, pero resulta insuficiente para alimentar un procesador de vídeo, un módulo Wi-Fi, un sensor 2K/4K y LEDs infrarrojos funcionando de forma continua.",
+        "Cuando conectas un videoportero moderno a una línea de 8V AC, el síntoma clásico es que la cámara enciende, pero se apaga de golpe cuando alguien pulsa el timbre (porque el consumo sube al cerrar el circuito del carillón) o cuando anochece y se activan los infrarrojos. Si estás evaluando modelos cableados, revisa antes nuestra comparativa de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> y el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">análisis del Reolink Video Doorbell</a>."
+      ],
+      "bullets": [
+        "<strong>Voltaje vs Potencia (VA):</strong> no solo importa llegar a 16V o 24V; el transformador debe entregar al menos 15–30 VA para soportar picos de llamada y Wi-Fi.",
+        "<strong>Corriente alterna (AC) vs continua (DC):</strong> casi todos los videotimbres aceptan 16–24V AC, pero algunos modelos específicos (como Reolink WiFi) admiten también fuentes de 12V–24V DC."
+      ]
+    },
+    {
+      "id": "como-medir-voltaje-timbre-con-polimetro",
+      "heading": "Cómo medir el voltaje actual de tu pulsador con un polímetro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un transformador nuevo, comprueba qué llega exactamente a los dos cables del pulsador exterior. Desmonta el botón antiguo de la pared dejando los dos hilos al aire sin que se toquen. Pon un polímetro digital en la escala de corriente alterna (V~ o ACV, rango 200V) y apoya una punta en cada cable.",
+        "La lectura en vacío suele marcar algo por encima del valor nominal (por ejemplo, un transformador de 8V puede leer 9,5V sin carga, y uno de 12V puede marcar 14V). Si ves entre 8V y 11V, deberás sustituir el transformador. Si marca entre 16V y 24V AC, verifica en el cuadro eléctrico cuántos VA (voltiamperios) o amperios entrega para confirmar que supera los 10–15 VA."
+      ],
+      "table": {
+        "caption": "Requisitos eléctricos habituales de los videoporteros más vendidos",
+        "headers": [
+          "Modelo de videoportero",
+          "Voltaje admitido",
+          "Potencia mínima",
+          "Compatible con 8V antiguo"
+        ],
+        "rows": [
+          [
+            "Ring Video Doorbell Pro 2",
+            "16V – 24V AC (50/60 Hz)",
+            "10 – 40 VA",
+            "No (requiere cambiar transformador)"
+          ],
+          [
+            "Reolink Video Doorbell WiFi",
+            "12V – 24V AC o 24V DC",
+            "~12–15 VA / 0,5A",
+            "No (8V es insuficiente)"
+          ],
+          [
+            "Eufy Video Doorbell E340 / 2K",
+            "16V – 24V AC",
+            "30 VA recomendados",
+            "Solo carga lenta en batería, no óptimo"
+          ],
+          [
+            "Google Nest Doorbell (cable)",
+            "16V – 24V AC",
+            "10 – 40 VA",
+            "No (se reinicia o no suena)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-transformador-carril-din-elegir",
+      "heading": "Qué transformador de carril DIN elegir en el cuadro eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Si tu instalación actual entrega 8V o 12V justos, la solución más limpia y segura es sustituir el viejo transformador del cuadro general por un transformador modular de carril DIN de seguridad (norma EN 61558) con salida configurable de 12V / 24V AC y al menos 15 VA o 24 VA (por ejemplo, de marcas como ABB, Schneider, Legrand o modelos específicos de Ring/Eufy de 24V).",
+        "Ocupa apenas 2 o 3 módulos en el cuadro eléctrico junto a los magnetotérmicos, no se calienta en exceso funcionando las 24 horas y te permite aprovechar los mismos dos hilos de cobre que ya van empotrados hasta la puerta de la calle. Recuerda cortar siempre el interruptor general antes de manipular el cuadro eléctrico o encargar el cambio a un electricista autorizado. Puedes ver el proceso de cableado completo en <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu carillón interior de pasillo es de 8V y cambias el transformador del cuadro a 24V AC, el timbre antiguo podría quemarse si sigue en serie. En ese caso, anula o puentea el carillón antiguo (usando el módulo bypass incluido con el videotimbre) y utiliza el altavoz inalámbrico Chime que viene en la caja."
+      }
+    },
+    {
+      "id": "diferencia-grabacion-continua-vs-bateria",
+      "heading": "Por qué un buen transformador desbloquea grabación continua y pre-roll",
+      "level": 2,
+      "paragraphs": [
+        "Alimentar el videoportero con un transformador estable de 16V–24V AC no solo evita quedarte sin batería en invierno: desbloquea funciones clave de seguridad. Modelos como el Reolink Video Doorbell WiFi pueden grabar de forma continua 24/7 en tarjeta microSD de hasta 256 GB o en un grabador NVR por ONVIF, algo imposible en timbres de batería. Para dimensionar cuántos días retendrá tu timbre según resolución y códec, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "aspectos-legales-comunidad-vecinos",
+      "heading": "Última comprobación antes de instalar: normativa en portales",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cambiar el transformador y fijar el videoportero en la entrada de un piso comunitario, recuerda revisar si la lente apunta hacia zonas comunes de paso de vecinos. Te explicamos qué dice la ley y cómo usar máscaras de privacidad en <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de mirilla digital y timbre en comunidad de vecinos</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cargador enchufable de 24V AC si no quiero tocar el cuadro eléctrico?",
+      "answer": "Sí. Existen adaptadores enchufables de 18V o 24V AC con cable largo de 5 metros diseñados específicamente para videotimbres. Solo tienes que llevar el cable desde un enchufe interior hasta los dos bornes traseros del timbre."
+    },
+    {
+      "question": "¿Qué ocurre si conecto un timbre de 16–24V a una salida de 12V?",
+      "answer": "Algunos modelos (como Reolink) funcionan correctamente a 12V, pero otros (como Ring Pro 2 o Nest) exigen mínimo 16V AC y presentarán cortes de Wi-Fi, parpadeos o fallos al disparar el carillón."
+    },
+    {
+      "question": "¿Importa la polaridad (+ y -) en los cables del transformador?",
+      "answer": "Si el transformador entrega corriente alterna (AC), no existe polaridad positiva ni negativa: puedes conectar cualquiera de los dos hilos en cualquiera de los dos tornillos traseros del timbre. Solo importa la polaridad si usas una fuente de corriente continua (DC)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

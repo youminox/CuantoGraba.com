@@ -1,0 +1,143 @@
+{
+  "id": 100,
+  "slug": "cuanto-graba-timbre-con-camara-microsd-eventos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cuántos Días Graba un Timbre con Vídeo en 8 GB, 64 GB o 128 GB",
+  "metaDescription": "Estimación real comparando un timbre grabando solo eventos/llamadas frente a un videoportero PoE grabando en continuo 24/7.",
+  "primaryKeyword": "cuanto graba timbre camara microsd dias",
+  "secondaryKeywords": [
+    "cuanto graba timbre camara microsd dias guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1080p / 2K+ (H.264 / H.265)",
+    "storageSpec": "8 GB eMMC vs 64–256 GB SD",
+    "connectivitySpec": "Eventos vs Grabación 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un timbre con vídeo que graba únicamente por eventos y llamadas (entre 15 y 25 clips diarios de 20 segundos) consume apenas 100 a 180 MB al día, por lo que 8 GB internos duran entre 40 y 65 días, y 64 GB superan el año de historial. En cambio, un videoportero cableado o PoE 2K+ grabando en continuo 24/7 consume unos 22 a 28 GB diarios, llenando una microSD de 64 GB en 2,5 días y una de 128 GB en unos 5 días.",
+  "sections": [
+    {
+      "id": "diferencia-brutal-entre-eventos-y-24-7",
+      "heading": "Por qué 8 GB duran dos meses por eventos y apenas horas en grabación continua",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas especificaciones de videoporteros inteligentes, llama la atención que marcas como Eufy integren 8 GB de memoria interna fija mientras que modelos como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell</a> admitan tarjetas microSD de hasta 256 GB. La razón está en el modo de grabación para el que ha sido diseñado cada equipo.",
+        "Un timbre a batería (o configurado solo por detección de personas y pulsaciones) pasa más del 98 % del día inactivo. Si recibe 20 visitas o detecciones diarias y guarda clips de 20 segundos en resolución 2K a 2048 kbps, apenas genera 400 segundos de vídeo al día (unos 100 MB). Por el contrario, un timbre cableado o PoE grabando 24/7 registra 86.400 segundos diarios sin pausa, multiplicando por más de doscientas veces el espacio consumido cada jornada."
+      ],
+      "bullets": [
+        "<strong>Modo solo llamadas/eventos (típico batería):</strong> Consumo de 80 a 200 MB/día según tráfico en la puerta.",
+        "<strong>Modo continuo 24/7 (solo cableados y PoE):</strong> Consumo de 16 a 30 GB/día según resolución y códec.",
+        "<strong>Pre-grabación (Pre-Roll):</strong> Añade 4–6 segundos a cada clip de evento sin disparar el consumo diario."
+      ]
+    },
+    {
+      "id": "tabla-dias-reales-por-capacidad",
+      "heading": "Tabla real de días de grabación en 8 GB, 64 GB, 128 GB y 256 GB",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular con realismo cuántos días caben en tu timbre, hay que descontar primero un 8–10 % de espacio reservado por el sistema de archivos y el firmware del dispositivo (por ejemplo, una microSD de 128 GB deja unos 116 GB útiles). A partir de ahí, el factor decisivo es el tráfico real de tu rellano o calle y el códec utilizado.",
+        "Si tu puerta da a un pasillo comunitario con mucho tránsito de vecinos, el número de eventos puede subir de 20 a 80 diarios, reduciendo a una cuarta parte la autonomía de la memoria. Puedes ajustar exactamente tus horas o minutos diarios de grabación en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras y timbres</a>."
+      ],
+      "table": {
+        "caption": "Días aproximados de historial en un timbre 2K (2048 kbps) según capacidad y modo",
+        "headers": [
+          "Capacidad",
+          "Solo eventos (20 clips/día de 20 s)",
+          "Tránsito alto (80 clips/día de 25 s)",
+          "Grabación continua 24/7 (cable/PoE)"
+        ],
+        "rows": [
+          [
+            "8 GB (eMMC interna)",
+            "~60 – 75 días",
+            "~12 – 15 días",
+            "No compatible (~7 horas)"
+          ],
+          [
+            "64 GB (microSD)",
+            "> 1 año",
+            "~105 – 125 días",
+            "~2,5 – 3 días"
+          ],
+          [
+            "128 GB (microSD)",
+            "> 2 años",
+            "~210 – 250 días",
+            "~5 – 6 días"
+          ],
+          [
+            "256 GB (microSD)",
+            "> 4 años",
+            "> 1 año",
+            "~10 – 12 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ampliar-retencion-sin-pagar-nube",
+      "heading": "Cómo conseguir más de 30 días en grabación 24/7 sin pagar cuotas",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas conservar varias semanas de grabación continua 24/7 en tu videoportero (por ejemplo en un chalet o local comercial), una tarjeta microSD suele quedarse en 5 a 12 días. La solución sin suscripciones consiste en enlazar un timbre cableado o PoE compatible con ONVIF/RTSP hacia un grabador NVR doméstico con disco duro de 2 TB o 4 TB, donde un solo canal 2K puede retener más de 80 a 160 días seguidos.",
+        "Si todavía estás eligiendo equipo, revisa nuestra comparativa de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> y aprende cómo aprovechar tu instalación existente en <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo conectar un timbre con vídeo al cableado del timbre antiguo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En edificios de pisos en España, recuerda que la normativa de la AEPD limita por norma general la conservación de imágenes a un máximo de 30 días y exige permiso de la comunidad si grabas zonas comunes. Revisa siempre nuestra guía de normativa antes de activar la grabación continua."
+      }
+    },
+    {
+      "id": "tipo-de-microsd-recomendada-en-timbres",
+      "heading": "Qué tarjeta microSD comprar para un timbre exterior",
+      "level": 2,
+      "paragraphs": [
+        "Un timbre con vídeo colocado en una fachada exterior sufre cambios térmicos mucho más severos que una cámara de salón: desde heladas invernales hasta 50 °C bajo el sol de verano. Por eso, si vas a grabar 24/7 en tarjeta, evita tarjetas estándar económicas y monta siempre una microSD High Endurance o MAX Endurance certificada entre -25 °C y 85 °C.",
+        "Si vives en una comunidad de vecinos, no olvides comprobar los requisitos legales en <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">es legal poner una mirilla digital o timbre con cámara en un piso</a> antes de configurar la retención de clips."
+      ]
+    },
+    {
+      "id": "resumen-capacidad-ideal",
+      "heading": "Capacidad recomendada según tu tipo de timbre",
+      "level": 2,
+      "paragraphs": [
+        "Para timbres que graban solo eventos y llamadas, 64 GB son más que suficientes para olvidar el espacio durante todo el año, mientras que 8 GB internos cubren sobradamente el límite legal habitual de 30 días en viviendas unifamiliares tranquilas. En cambio, para timbres cableados o PoE con grabación continua 24/7, el mínimo práctico recomendable hoy es 128 GB (5–6 días) o 256 GB (10–12 días), reservando siempre tarjetas High Endurance para evitar bloqueos prematuros por desgaste de escritura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa cuando se llena la memoria de 8 GB o la tarjeta microSD del timbre?",
+      "answer": "Todos los timbres inteligentes utilizan grabación en bucle (sobrescritura cíclica): en cuanto la memoria alcanza el 100 %, borran automáticamente los clips más antiguos para dejar sitio a los nuevos sin detener nunca la grabación."
+    },
+    {
+      "question": "¿Grabar en 2K consume el doble que en 1080p en un timbre?",
+      "answer": "No necesariamente el doble. Si el timbre 2K utiliza compresión H.265 moderna frente a un timbre 1080p antiguo en H.264, el consumo diario puede ser prácticamente idéntico (en torno a 1,5–2 Mbps) pero con mucha mayor nitidez."
+    },
+    {
+      "question": "¿Puedo guardar las grabaciones de mi timbre si me lo roban de la puerta?",
+      "answer": "Si la tarjeta microSD va dentro del propio timbre exterior, al arrancarlo se llevan la tarjeta. Para evitarlo, elige modelos que guarden en una base interior (como HomeBase / Hub) o timbres cableados/PoE que envíen la copia en tiempo real a un NVR dentro de casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

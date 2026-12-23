@@ -1,0 +1,147 @@
+{
+  "id": 230,
+  "slug": "ssd-vs-hdd-grabadores-nvr-durabilidad-tbw",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "SSD vs HDD en Grabadores NVR 24/7: Cálculo Real de Desgaste TBW",
+  "metaDescription": "Cuántos años aguanta un SSD de 2 TB con 1.200 TBW grabando 4 cámaras en continuo frente a un disco mecánico CMR tradicional.",
+  "primaryKeyword": "ssd vs hdd grabador nvr durabilidad tbw",
+  "secondaryKeywords": [
+    "ssd vs hdd grabador nvr durabilidad tbw guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "SSD SATA (TBW) vs HDD CMR (MTBF)",
+    "storageSpec": "4 cámaras 24/7: ~55–80 TB escritos/año",
+    "connectivitySpec": "Silencio 0 dB vs Coste por TB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un SSD SATA de 2 TB con 1.200 TBW de resistencia aguanta alrededor de 15 años grabando 4 cámaras 2K en continuo (unos 80 TB al año), pero un SSD económico de 1 TB con 300 TBW se agotaría en menos de 4 años. Aunque el SSD ofrece 0 dB de ruido y menor calor para mini-NVR en dormitorios, los HDD CMR de videovigilancia (WD Purple o Seagate SkyHawk) siguen ganando en coste por terabyte para grandes capacidades.",
+  "sections": [
+    {
+      "id": "como-se-calcula-desgaste-tbw-en-nvr",
+      "heading": "Qué es el TBW de un SSD y cómo se calcula su vida útil en un NVR",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro mecánico tradicional (HDD) cuya vida útil se mide en horas medias entre fallos (MTBF) y carga anual, las celdas NAND de un SSD tienen un número finito de ciclos de borrado y escritura. Los fabricantes expresan ese límite mediante el parámetro TBW (Terabytes Written): la cantidad total de terabytes que puedes escribir en la unidad antes de que alcance el fin de su garantía.",
+        "En un grabador NVR que funciona 24/7, la fórmula para saber cuántos años durará un SSD es muy sencilla: divide el TBW certificado del SSD entre los terabytes que escriben tus cámaras en un año completo. Por ejemplo, 4 cámaras 2K configuradas a 4 Mbps constantes (unos 16 Mbps totales) escriben 172,8 GB al día, lo que equivale a unos 63 TB al año. Con esa carga, un SSD de 2 TB con 1.200 TBW (como un Samsung 870 EVO de 2 TB) tardaría unos 19 años teóricos en consumir su TBW; en cambio, un SSD barato QLC de 1 TB con apenas 200 TBW llegaría a su límite en poco más de 3 años."
+      ],
+      "bullets": [
+        "<strong>Fórmula rápida:</strong> TB_año = (Mbps totales × 86.400 × 365) / (8 × 1.000.000).",
+        "<strong>Evita SSD QLC sin caché DRAM:</strong> tienen TBW muy bajos y caen en velocidad al llenarse.",
+        "<strong>Apuesta por TLC con alto TBW:</strong> ofrecen entre 600 TBW (1 TB) y 2.400 TBW (4 TB)."
+      ]
+    },
+    {
+      "id": "tabla-durabilidad-real-ssd-vs-hdd",
+      "heading": "Tabla real de desgaste: cuántas cámaras 24/7 soporta cada SSD",
+      "level": 2,
+      "paragraphs": [
+        "Para ver claramente cuándo compensa un SSD y cuándo es mejor un disco mecánico CMR, conviene cruzar el consumo anual de cámaras en H.265 con las cifras oficiales de TBW de unidades reales del mercado. Si quieres saber cuántos días de historial te dará cada capacidad, puedes comprobarlo en la <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a> o revisar <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a>."
+      ],
+      "table": {
+        "caption": "Vida útil estimada por TBW en grabación continua 24/7 (H.265)",
+        "headers": [
+          "Escenario de cámaras (24/7)",
+          "Escritura anual",
+          "SSD 1 TB (600 TBW)",
+          "SSD 2 TB (1.200 TBW)",
+          "HDD CCTV CMR (180 TB/año)"
+        ],
+        "rows": [
+          [
+            "2 cámaras 2K (8 Mbps total)",
+            "~31,5 TB/año",
+            "~19 años",
+            "~38 años",
+            "5–8+ años mecánicos"
+          ],
+          [
+            "4 cámaras 2K (16 Mbps total)",
+            "~63 TB/año",
+            "~9,5 años",
+            "~19 años",
+            "5–8+ años mecánicos"
+          ],
+          [
+            "4 cámaras 4K (28 Mbps total)",
+            "~110 TB/año",
+            "~5,4 años",
+            "~10,9 años",
+            "5–8+ años mecánicos"
+          ],
+          [
+            "8 cámaras 4K (56 Mbps total)",
+            "~220 TB/año",
+            "~2,7 años (no apto)",
+            "~5,4 años",
+            "Usar gama Pro/AI (300–550 TB/año)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "silencio-calor-y-consumo-electrico",
+      "heading": "Silencio absoluto, temperatura y consumo: cuándo gana el SSD",
+      "level": 2,
+      "paragraphs": [
+        "Donde el SSD arrasa al disco duro mecánico es en acústica, vibraciones y consumo eléctrico. Un disco mecánico de 3,5 pulgadas emite un zumbido constante de giro y clics de cabezal al escribir múltiples canales, algo molesto si tienes el mini-NVR o una centralita como la eufy HomeBase 3 en el salón o cerca de un dormitorio.",
+        "Un SSD SATA de 2,5 pulgadas funciona a 0 dB reales, consume entre 1,5W y 2,5W (frente a los 5–7W de un HDD de 3,5\") y no necesita picos de arranque de 12V, permitiendo incluso que un pequeño SAI o Mini UPS mantenga el grabador encendido durante mucho más tiempo sin luz. Además, al acceder a la línea de tiempo desde la app móvil, la búsqueda aleatoria de clips en un SSD es instantánea."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu grabador NVR tiene bahía SATA de 3,5\" estándar, puedes instalar igualmente un SSD de 2,5\" usando un adaptador metálico de 2,5\" a 3,5\" de apenas 5 euros."
+      }
+    },
+    {
+      "id": "precio-por-terabyte-y-capacidad-hdd-cmr",
+      "heading": "Coste por terabyte y por qué el HDD CMR sigue dominando en 4–16 TB",
+      "level": 2,
+      "paragraphs": [
+        "El freno principal del SSD en videovigilancia no es su durabilidad en sistemas domésticos de 2 a 4 cámaras —como hemos visto, un buen SSD TLC dura muchos años—, sino el precio por terabyte cuando necesitas gran capacidad. Un HDD específico para videovigilancia de 4 TB cuesta menos que un SSD de 1 TB de calidad, y en 8 TB o 12 TB la diferencia económica a favor del disco mecánico es abismal.",
+        "Además, los discos mecánicos dedicados están diseñados con grabación magnética convencional (CMR) y firmware de streaming para trabajar 24/7 sin degradación por ciclos de escritura. Si vas a montar un grabador de 4 a 16 cámaras en un garaje, trastero o armario rack donde el ligero zumbido no molesta, consulta nuestras guías de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a>, la <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">comparativa WD Purple vs Seagate SkyHawk</a> y la diferencia de <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR</a>."
+      ]
+    },
+    {
+      "id": "el-factor-trim-y-grabacion-por-eventos",
+      "heading": "Cómo alargar la vida de un SSD si lo usas en un NVR o HomeBase",
+      "level": 2,
+      "paragraphs": [
+        "Si decides instalar un SSD en un mini-NVR silencioso o en una centralita doméstica, recuerda dos detalles: primero, si configuras el grabador para guardar solo clips por detección de movimiento (en lugar de 24/7), el desgaste TBW caerá en picado hasta ser prácticamente despreciable (apenas 2–5 TB al año). Segundo, deja siempre un 10 % de margen o evita modelos ultraeconómicos sin caché DRAM para que la controladora del SSD gestione la sobrescritura circular sin ralentizaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un NVR estándar reconoce un SSD SATA sin configuraciones especiales?",
+      "answer": "Sí. Para el grabador NVR, un SSD SATA de 2,5 pulgadas es exactamente igual que un disco duro SATA convencional; basta conectarlo, formatearlo desde el menú de almacenamiento del NVR y empezará a grabar al instante."
+    },
+    {
+      "question": "¿Qué pasa cuando un SSD alcanza su límite de TBW en un NVR?",
+      "answer": "El SSD no explota al llegar al TBW exacto, pero sus celdas empiezan a desgastarse y la controladora acaba bloqueando la unidad en modo de solo lectura para proteger los datos existentes, momento en que el NVR dará error de escritura."
+    },
+    {
+      "question": "¿Es mejor un SSD o un HDD para una eufy HomeBase 3 o un NVR en el salón?",
+      "answer": "Para una eufy HomeBase 3 (que solo graba clips por eventos y suele estar en el salón) o un mini-NVR en un dormitorio, el SSD SATA de 2,5\" es muy superior por su silencio total de 0 dB y rapidez al abrir vídeos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": 101,
+  "slug": "reolink-altas-pt-ultra-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Reolink Altas PT Ultra: Grabación Continua con Batería 20Ah",
+  "metaDescription": "Analizamos la innovadora Reolink Altas PT Ultra: batería de 20.000 mAh capaz de grabar de forma continua y con pre-grabación real de 10 segundos con sol.",
+  "primaryKeyword": "reolink altas pt ultra analisis opiniones",
+  "secondaryKeywords": [
+    "reolink altas pt ultra analisis opiniones amazon",
+    "reolink altas pt ultra analisis opiniones espana",
+    "reolink altas pt ultra opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink Altas PT Ultra",
+    "Reolink Argus PT Ultra",
+    "eufyCam S3 Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K UHD · ColorX F1.0 sin IR",
+    "storageSpec": "Batería 20.000 mAh · microSD 512 GB",
+    "connectivitySpec": "Wi-Fi 6 · Solar 6W/12W · Pre-roll 10s"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "10 min de lectura",
+  "wordCount": 1921,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Reolink Altas PT Ultra rompe la regla histórica de las cámaras sin cables: gracias a su gigantesca batería de 20.000 mAh y a la gestión energética de su sensor ColorX F1.0, es la primera cámara solar de batería capaz de grabar de forma continua (hasta 96 horas seguidas sin sol o indefinidamente con panel solar de 6 W/12 W) y ofrecer pre-grabación real de 10 segundos en modo detección. Graba en 4K sin cuotas en microSD hasta 512 GB o Home Hub.",
+  "comparisonTable": {
+    "caption": "Reolink Altas PT Ultra frente a sus rivales solares de gama alta",
+    "headers": [
+      "Modelo",
+      "Batería y Grabación Continua",
+      "Pre-grabación",
+      "Almacenamiento y Visión Nocturna",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink Altas PT Ultra",
+        "20.000 mAh · Continua 24/7 o por horas",
+        "Sí (10 segundos reales)",
+        "microSD 512 GB + Home Hub · ColorX F1.0",
+        "Fincas y jardines sin cables que exigen 24/7"
+      ],
+      [
+        "Reolink Argus PT Ultra",
+        "21,6 Wh (~6.000 mAh) · Solo eventos",
+        "No",
+        "microSD 128 GB · IR 850 nm + Focos",
+        "Vigilancia solar ligera por eventos"
+      ],
+      [
+        "eufyCam S3 Pro",
+        "13.000 mAh · Solo eventos (24/7 con cable)",
+        "No sin cable USB",
+        "16 GB + HomeBase 3 · MaxColor F1.0",
+        "Ecosistema Eufy multi-cámara con panel integrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Altas PT Ultra",
+      "badge": "🏆 Protagonista del Análisis",
+      "bestFor": "Parcelas, entradas sin electricidad y obras que necesitan pre-grabación o 24/7",
+      "resolutionSpec": "4K UHD (8 MP) · Apertura F1.0 ColorX · 15 fps",
+      "storageSpec": "microSD hasta 512 GB + Reolink Home Hub",
+      "connectivitySpec": "Wi-Fi 6 (2.4/5 GHz) · Pan 355° / Tilt 90°",
+      "priceRange": "195–240 € / $",
+      "keySpecs": [
+        "Batería masiva de 20.000 mAh (hasta 8 días grabando 12 h/día sin recarga)",
+        "Pre-grabación de 10 segundos reales en modo evento (nunca pierdes el inicio)",
+        "Visión nocturna ColorX F1.0 en color real sin LEDs infrarrojos",
+        "Compatible con panel solar Reolink de 6 W o 12 W para autonomía continua"
+      ],
+      "pros": [
+        "Única cámara PTZ a batería con pre-grabación de 10 s y modo continuo real",
+        "Admite tarjetas microSD de hasta 512 GB y enlace con Reolink Home Hub",
+        "Wi-Fi 6 dual-band y seguimiento automático de personas y vehículos"
+      ],
+      "cons": [
+        "Cuerpo voluminoso y pesado (~900 g) por su batería interna de 20.000 mAh",
+        "Para mantener grabación continua 24/7 todo el año requiere el panel solar de 6 W/12 W muy bien orientado"
+      ],
+      "analysis": "Hasta ahora, elegir una cámara solar significaba aceptar dos sacrificios: perder los primeros segundos de cada intrusión por culpa del sensor PIR dormido y renunciar a la grabación continua. La Reolink Altas PT Ultra cambia las reglas gracias a una batería interna de 20.000 mAh (casi cuatro veces la capacidad de una cámara solar convencional) y a un procesador de bajo consumo. En modo Pre-grabación, captura continuamente en caché para guardar los 10 segundos previos al disparo PIR, logrando clips completos desde que aparece el vehículo o persona. Si activas el modo de grabación continua (por ejemplo 12 horas nocturnas o 24/7), la batería aguanta hasta 4 días completos sin nada de sol, y con un panel solar de 6 W o 12 W bien orientado recupera la carga diaria. En almacenamiento admite microSD hasta 512 GB (unos 15 días en continuo 4K a 15 fps H.265) y envío al Reolink Home Hub sin cuotas.",
+      "queryES": "Reolink Altas PT Ultra amazon",
+      "queryUS": "Reolink Altas PT Ultra 4K solar"
+    },
+    {
+      "name": "Reolink Argus PT Ultra",
+      "badge": "☀️ Alternativa Ligera por Eventos",
+      "bestFor": "Zonas de poco paso donde basta grabar clips por detección PIR",
+      "resolutionSpec": "4K UHD (8 MP) · F2.0 · 15 fps",
+      "storageSpec": "microSD hasta 128 GB + Home Hub",
+      "connectivitySpec": "Wi-Fi 2.4/5 GHz · Motorizada 355°/140°",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Resolución 4K real con paneo 355° e inclinación 140°",
+        "Visión nocturna mixta: infrarrojos 850 nm + focos LED blancos",
+        "Diseño más ligero y compacto para postes o fachadas finas",
+        "Detección local de personas, vehículos y mascotas sin cuotas"
+      ],
+      "pros": [
+        "Más económica y fácil de atornillar en soportes ligeros",
+        "Incluye infrarrojos tradicionales para oscuridad 100 % absoluta",
+        "Panel solar pequeño de 6 W suficiente para meses de autonomía por eventos"
+      ],
+      "cons": [
+        "No tiene pre-grabación ni grabación continua 24/7",
+        "Batería mucho menor (~6.000 mAh) y límite de microSD de 128 GB"
+      ],
+      "analysis": "La Reolink Argus PT Ultra sigue siendo una excelente opción cuando no necesitas grabación continua ni pre-grabación de 10 segundos. Es más ligera, algo más barata y cuenta con LEDs infrarrojos de 850 nm que le permiten ver en oscuridad total sin encender focos blancos, algo útil en fincas aisladas donde no quieres revelar la cámara. Sin embargo, si tu entrada tiene movimiento frecuente o quieres evitar que un coche rápido pase antes de que el sensor PIR despierte la cámara, la Altas PT Ultra juega en otra liga.",
+      "queryES": "Reolink Argus PT Ultra amazon",
+      "queryUS": "Reolink Argus PT Ultra 4K"
+    },
+    {
+      "name": "eufyCam S3 Pro",
+      "badge": "🏠 Alternativa Ecosistema HomeBase",
+      "bestFor": "Viviendas que centralizan varias cámaras en HomeBase 3 con disco duro",
+      "resolutionSpec": "4K UHD · MaxColor Vision F1.0",
+      "storageSpec": "16 GB internos + HomeBase 3 (hasta 16 TB)",
+      "connectivitySpec": "Wi-Fi + Radar/PIR · Panel SolarPlus 2.0 integrado",
+      "priceRange": "220–270 € / $ (unidad / kit)",
+      "keySpecs": [
+        "Panel solar integrado en el cuerpo superior (y opción de panel externo)",
+        "Doble detección Radar + PIR para reducir falsas alarmas por viento",
+        "Visión nocturna MaxColor F1.0 comparable a ColorX",
+        "Almacenamiento seguro dentro de casa en HomeBase 3"
+      ],
+      "pros": [
+        "Grabaciones protegidas en casa dentro de HomeBase 3 (si roban la cámara no pierden el vídeo)",
+        "Sensor radar muy preciso frente a ramas movidas por el viento",
+        "Estética compacta con panel solar integrado en la parte superior"
+      ],
+      "cons": [
+        "Es una cámara fija (no gira 355° como la Altas PT Ultra)",
+        "Solo graba 24/7 si la conectas por cable USB-C constante, no con batería"
+      ],
+      "analysis": "La eufyCam S3 Pro compite directamente en calidad nocturna F1.0 y en filosofía sin cuotas, aportando la ventaja de centralizar el vídeo en la HomeBase 3 dentro de casa (donde puedes instalar un SSD de varios terabytes). Además, su sensor combinado de radar y PIR reduce drásticamente las falsas detecciones. No obstante, es una cámara fija sin motorización PTZ y no permite grabación continua ni pre-grabación larga funcionando solo con batería y sol, terreno donde la Reolink Altas PT Ultra sigue siendo única.",
+      "queryES": "eufyCam S3 Pro amazon",
+      "queryUS": "eufyCam S3 Pro 4K solar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bateria-20ah-y-pregrabacion-10s",
+      "heading": "Batería de 20.000 mAh: cómo logra pre-grabación de 10 s y modo continuo",
+      "level": 2,
+      "paragraphs": [
+        "El gran talón de Aquiles de cualquier cámara de batería convencional es el retraso de despertar del sensor PIR. Puedes leer en detalle cómo limita la autonomía en nuestra guía sobre <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara de seguridad realmente</a>. Reolink ha atacado este problema desde la raíz multiplicando la capacidad de la celda hasta 20.000 mAh (72 Wh), equivalente a cuatro baterías estándar juntas.",
+        "Con esa reserva energética, la Altas PT Ultra ofrece tres modos inéditos en una cámara inalámbrica: grabación estándar por detección PIR (hasta 16 meses teóricos con 5 minutos al día), modo Pre-grabación (mantiene el búfer activo para guardar los 10 segundos previos a cada evento) y modo Grabación Continua (programable por franjas horarias o 24 horas seguidas durante varios días incluso sin sol)."
+      ],
+      "bullets": [
+        "<strong>Pre-grabación 10 segundos:</strong> Hasta 14 días de autonomía por carga en modo Pre-recording sin panel solar, o continua con sol.",
+        "<strong>Grabación continua (4K H.265):</strong> Hasta 96 horas seguidas (4 días de 24 h, u 8 días grabando 12 h/día) con una sola carga.",
+        "<strong>Carga rápida USB-C y solar:</strong> Admite tanto carga por USB-C como paneles solares Reolink de 6 W y 12 W."
+      ]
+    },
+    {
+      "id": "orientacion-panel-solar-en-invierno",
+      "heading": "Cuánta potencia solar necesita en invierno para no agotarse",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la cámara puede funcionar con el panel solar estándar de 6 W en verano o en modo Pre-grabación, si tu objetivo es mantenerla grabando de forma continua 12 o 24 horas al día durante los meses de diciembre y enero en España, conviene ser realista con la irradiación solar. En días cortos y nublados, una hora de sol efectivo con un panel de 6 W apenas repone entre 3 y 4 Wh.",
+        "Por eso, para uso continuo intensivo en invierno recomendamos elegir el pack con panel solar de 12 W o programar la grabación continua únicamente en las franjas críticas (por ejemplo, de 20:00 a 08:00) dejando el día en modo Pre-grabación de 10 segundos. Revisa nuestros consejos prácticos sobre <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de una cámara de seguridad en invierno</a> para maximizar la carga."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Configura la Altas PT Ultra en modo «Pre-grabación» durante el día y «Grabación continua» durante la noche: obtendrás vigilancia 100 % ininterrumpida en las horas vulnerables reduciendo a la mitad el consumo energético diario."
+      }
+    },
+    {
+      "id": "vision-nocturna-colorx-y-almacenamiento",
+      "heading": "Visión nocturna ColorX F1.0 y días de grabación en microSD 512 GB",
+      "level": 2,
+      "paragraphs": [
+        "La Reolink Altas PT Ultra prescinde de los LEDs infrarrojos en favor del sensor ColorX 1/1.8\" y lente F1.0. Esto no solo entrega imágenes nocturnas en color con apenas luz residual de luna o farolas, sino que también ahorra energía al no tener que alimentar una matriz de infrarrojos toda la noche. Si la zona está completamente negra, dispone de un foco LED cálido integrado que puede activarse solo ante detecciones.",
+        "En almacenamiento, admite tarjetas microSD de hasta 512 GB y sincronización con el Reolink Home Hub dentro de casa. Como graba en 4K a 15 fps con códec H.265 (aproximadamente 3072 kbps), consume unos 32 GB por cada 24 horas de vídeo continuo. Puedes simular distintas franjas horarias en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Días de grabación en la Reolink Altas PT Ultra (4K 15 fps H.265 ~3072 kbps)",
+        "headers": [
+          "Tarjeta microSD",
+          "Continua 24 h/día",
+          "Continua nocturna (12 h/día)",
+          "Solo Pre-grabación (eventos)"
+        ],
+        "rows": [
+          [
+            "128 GB",
+            "~3,6 días",
+            "~7,2 días",
+            "~40 – 60 días"
+          ],
+          [
+            "256 GB",
+            "~7,2 días",
+            "~14,5 días",
+            "~80 – 120 días"
+          ],
+          [
+            "512 GB",
+            "~14,5 días",
+            "~29 días",
+            "> 6 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternativas-sin-cables-y-4g",
+      "heading": "¿Qué pasa si tampoco tienes Wi-Fi en la finca?",
+      "level": 2,
+      "paragraphs": [
+        "La Altas PT Ultra utiliza Wi-Fi 6 de doble banda (2,4 y 5 GHz), por lo que necesita cobertura de un router doméstico o un router 4G cercano. Si vas a vigilar una parcela agrícola o una obra completamente aislada sin internet, puedes combinarla con un router 4G o comparar con opciones autónomas en nuestra guía de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Reolink Altas PT Ultra compensa frente a una cámara solar estándar",
+    "paragraphs": [
+      "La Reolink Altas PT Ultra cuesta alrededor de 60 a 80 euros más que una cámara solar PTZ convencional, pero resuelve el mayor defecto de toda la categoría: perder el inicio de los eventos o no poder grabar en continuo cuando hace falta. Si vigilas una obra, un camino de entrada con coches rápidos o un jardín grande donde una cámara por eventos llega tarde, es probablemente la única cámara sin cables del mercado que cumple sin frustraciones.",
+      "Eso sí, ten en cuenta su peso y su dependencia solar si activas el modo continuo: colócala en un soporte firme atornillado a pared o poste metálico y acompaña la cámara de un panel solar de 6 W o 12 W orientado al sur sin sombras. Y si deseas proteger los vídeos frente a un posible robo de la cámara exterior, añade un Reolink Home Hub dentro de la vivienda para guardar una copia local segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puede la Reolink Altas PT Ultra grabar 24/7 todo el año solo con el panel solar?",
+      "answer": "En modo Pre-grabación de 10 segundos sí mantiene autonomía indefinida todo el año con pocas horas de sol. En grabación continua real 24/7, aguanta indefinidamente en primavera y verano con panel solar de 6 W/12 W, pero en semanas muy nubladas de invierno puede requerir limitar el modo continuo a las horas nocturnas."
+    },
+    {
+      "question": "¿Funciona la Altas PT Ultra con un grabador NVR PoE de Reolink?",
+      "answer": "Sí puede vincularse con el Reolink Home Hub y con ciertos NVR modernos de Reolink en la misma red local Wi-Fi, aunque al ser una cámara a batería optimizada para bajo consumo, el flujo RTSP continuo 24/7 hacia NVR de terceros está más restringido que en cámaras PoE cableadas."
+    },
+    {
+      "question": "¿Qué tarjeta microSD debo comprar para la Reolink Altas PT Ultra?",
+      "answer": "Si vas a usar el modo de grabación continua o Pre-grabación intensiva, instala siempre una microSD High Endurance de 256 GB o 512 GB (como Samsung PRO Endurance o SanDisk MAX Endurance) para soportar la escritura constante bajo temperaturas exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 221,
+  "slug": "samsung-pro-endurance-vs-sandisk-max-endurance",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Samsung PRO Endurance vs SanDisk MAX Endurance: Duelo 24/7",
+  "metaDescription": "Enfrentamos las dos tarjetas microSD más duraderas del mercado: 140.160 h de Samsung frente a la garantía de 15 años de SanDisk MAX Endurance.",
+  "primaryKeyword": "samsung pro endurance vs sandisk max endurance",
+  "secondaryKeywords": [
+    "samsung pro endurance vs sandisk max endurance amazon",
+    "samsung pro endurance vs sandisk max endurance espana",
+    "samsung pro endurance 256gb opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Samsung PRO Endurance 256GB",
+    "SanDisk MAX Endurance 256GB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "U3 / V30 · 4K UHD y Full HD 24/7",
+    "storageSpec": "Hasta 256 GB · 120.000–140.160 h",
+    "connectivitySpec": "Garantía 5 años (Samsung) vs 15 años (SanDisk)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1587,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la Samsung PRO Endurance como la SanDisk MAX Endurance son las tarjetas microSD más resistentes para grabación continua 24/7. La Samsung PRO Endurance (256 GB) destaca por ofrecer hasta 140.160 horas de grabación certificada (16 años en Full HD) y un precio por gigabyte más económico. La SanDisk MAX Endurance (256 GB) responde con hasta 120.000 horas y una garantía oficial de hasta 15 años, ideal si buscas respaldo comercial a largo plazo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Samsung PRO Endurance vs SanDisk MAX Endurance (256 GB)",
+    "headers": [
+      "Parámetro técnico",
+      "Samsung PRO Endurance 256GB",
+      "SanDisk MAX Endurance 256GB",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Horas certificadas (256 GB)",
+        "Hasta 140.160 horas (Full HD)",
+        "Hasta 120.000 horas (Full HD)",
+        "Samsung PRO Endurance"
+      ],
+      [
+        "Garantía oficial en 256 GB",
+        "5 años limitada (videovigilancia)",
+        "15 años limitada (videovigilancia)",
+        "SanDisk MAX Endurance"
+      ],
+      [
+        "Velocidad lectura / escritura",
+        "Hasta 100 MB/s / 40 MB/s (U3 V30)",
+        "Hasta 100 MB/s / 40 MB/s (U3 V30)",
+        "Empate técnico"
+      ],
+      [
+        "Rango térmico operativo",
+        "-25 °C a 85 °C",
+        "-25 °C a 85 °C",
+        "Empate técnico"
+      ],
+      [
+        "Precio medio por 256 GB",
+        "28 – 36 € / $",
+        "38 – 49 € / $",
+        "Samsung PRO Endurance"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung PRO Endurance 256GB",
+      "badge": "🏆 Mejor Relación Durabilidad-Precio",
+      "bestFor": "Cámaras IP 24/7 (Tapo, EZVIZ, Reolink) que buscan máxima resistencia al mejor precio por GB",
+      "resolutionSpec": "4K UHD y Full HD continuo · U3 / V30 / Class 10",
+      "storageSpec": "256 GB (~238 GB útiles) · Hasta 140.160 h certificadas",
+      "connectivitySpec": "microSDXC UHS-I · Resistente 6-proof",
+      "priceRange": "28–36 € / $",
+      "keySpecs": [
+        "Hasta 140.160 horas de grabación continua en el corte de 256 GB",
+        "Certificación U3 y V30 (30 MB/s mínimos para flujos 4K H.265)",
+        "Lectura hasta 100 MB/s y escritura hasta 40 MB/s",
+        "Protección contra agua, imanes, rayos X, desgaste y -25 °C a 85 °C"
+      ],
+      "pros": [
+        "Cuesta entre un 20 % y un 30 % menos que la SanDisk MAX Endurance",
+        "Cifra récord de horas de escritura declaradas (140.160 h en 256 GB)",
+        "Excelente compatibilidad con cámaras TP-Link Tapo, Reolink y EZVIZ"
+      ],
+      "cons": [
+        "Su garantía oficial es de 5 años en 256 GB (frente a 15 años de SanDisk)",
+        "No existe en capacidad de 512 GB dentro de la línea PRO Endurance"
+      ],
+      "analysis": "La Samsung PRO Endurance de nueva generación (modelo blanco) se ha convertido en la tarjeta de referencia para instalaciones domésticas y de pequeños comercios que graban 24 horas al día. Fabricada con memoria NAND Flash de grado empresarial seleccionada por Samsung, promete hasta 140.160 horas de escritura continua en su versión de 256 GB (tomando como referencia un flujo Full HD de unos 26 Mbps / 3,25 MB/s). En una cámara IP moderna configurada en 2K o 4K H.265 (que suele rondar entre 3 y 6 Mbps), el desgaste diario de escritura es incluso menor que el escenario de prueba de Samsung, lo que se traduce en años de funcionamiento estable sin errores de sectores defectuosos. En pruebas reales de descarga de clips desde la app móvil, sus 100 MB/s de lectura y su certificación V30 permiten saltar por la línea de tiempo con agilidad, sin sufrir los cuelgues que padecen las tarjetas estándar cuando alcanzan el 100 % de capacidad y empiezan a sobrescribir en bucle.",
+      "queryES": "Samsung PRO Endurance 256GB microSD",
+      "queryUS": "Samsung PRO Endurance 256GB microSD"
+    },
+    {
+      "name": "SanDisk MAX Endurance 256GB",
+      "badge": "🛡️ Mejor Garantía (15 Años)",
+      "bestFor": "Cámaras de difícil acceso en fachada o altura donde quieres máxima garantía oficial del fabricante",
+      "resolutionSpec": "4K UHD y Full HD continuo · U3 / V30",
+      "storageSpec": "256 GB (~238 GB útiles) · Hasta 120.000 h certificadas",
+      "connectivitySpec": "microSDXC UHS-I · Resistente a clima extremo",
+      "priceRange": "38–49 € / $",
+      "keySpecs": [
+        "Garantía limitada de hasta 15 años en la versión de 256 GB",
+        "Diseñada para hasta 120.000 horas de grabación continua",
+        "Lectura hasta 100 MB/s y escritura hasta 40 MB/s (U3 / V30)",
+        "Tolerancia térmica extrema de -25 °C a 85 °C y a golpes"
+      ],
+      "pros": [
+        "Garantía líder del sector de 15 años para uso específico en videovigilancia",
+        "Controlador muy estable frente a cortes repentinos de luz sin SAI",
+        "Rendimiento sostenido V30 idéntico al de la Samsung en flujos 4K"
+      ],
+      "cons": [
+        "Precio notablemente más alto que la Samsung PRO Endurance de igual capacidad",
+        "Tope máximo de capacidad de 256 GB"
+      ],
+      "analysis": "La SanDisk MAX Endurance es la evolución superior de la clásica SanDisk High Endurance, pensada para quienes instalan una cámara en lo alto de una fachada con escalera larga o en una segunda residencia donde no pueden subir a cambiar la tarjeta cada dos años. Su argumento diferencial es indiscutible: Western Digital respalda el modelo de 256 GB con una garantía de 15 años (3 años en 32 GB, 5 años en 64 GB, 10 años en 128 GB y 15 años en 256 GB) cubriendo expresamente el uso en videovigilancia 24/7 y dashcams. Al igual que su rival de Samsung, incorpora soporte V30 para grabar vídeo 4K sin pérdida de fotogramas y soporta temperaturas extremas de hasta 85 °C bajo carcasas negras expuestas al sol de verano. Su único freno es el sobreprecio frente a la Samsung PRO Endurance, que rinde prácticamente igual en velocidad y horas teóricas.",
+      "queryES": "SanDisk MAX Endurance 256GB microSD",
+      "queryUS": "SanDisk MAX Endurance 256GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-horas-y-garantia",
+      "heading": "140.160 horas de Samsung vs 15 años de garantía de SanDisk: qué significan",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece contradictorio que Samsung declare más horas de resistencia (140.160 horas equivalen a 16 años continuos) y ofrezca 5 años de garantía, mientras SanDisk declara 120.000 horas (13,7 años) y ofrece 15 años de garantía. La explicación está en cómo calcula cada fabricante su resistencia: las horas reales dependen de cuántos gigabytes escriba tu cámara al día (TBW total de las celdas).",
+        "En una cámara 4K que graba 24/7 a 6 Mbps (unos 65 GB al día), llenarás una tarjeta de 256 GB cada 3,6 días. Eso supone unos 100 ciclos completos de escritura al año. Tanto las celdas de Samsung como las de SanDisk están preparadas para soportar miles de ciclos P/E (Program/Erase), por lo que en ambos casos superarán con holgura los 5 a 8 años reales antes de mostrar desgaste. Puedes consultar más detalles sobre estas cifras en nuestra guía de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a>."
+      ],
+      "bullets": [
+        "<strong>Corte de 64 GB o 128 GB:</strong> si grabas 24/7 en 2K/4K, evítalos; al tener menos capacidad se sobrescriben el doble o el cuádruple de veces al año que la de 256 GB.",
+        "<strong>Corte de 256 GB:</strong> es el punto óptimo en ambas marcas porque reparte el desgaste entre más bloques de memoria (wear leveling)."
+      ]
+    },
+    {
+      "id": "rendimiento-4k-y-cortes-de-luz",
+      "heading": "Rendimiento en grabación 4K H.265 y resistencia a apagones",
+      "level": 2,
+      "paragraphs": [
+        "Las primeras generaciones de tarjetas Endurance eran clase U1 (10 MB/s mínimos), suficientes para 1080p pero justas para cámaras 4K de alto bitrate o doble lente. Tanto la Samsung PRO Endurance actual como la SanDisk MAX Endurance cumplen la norma U3 / V30, garantizando al menos 30 MB/s (240 Mbps) de escritura continua.",
+        "Esto significa que incluso si conectas dos flujos de vídeo simultáneos o descargas clips por Wi-Fi mientras la cámara sigue grabando, el controlador no se ahoga. Además, ambas gamas gestionan mejor la recuperación de tablas de archivos exFAT tras un corte repentino de electricidad en casa, reduciendo la probabilidad de encontrarte con el temido <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">error de tarjeta SD en la cámara</a>."
+      ],
+      "callout": {
+        "label": "Dato clave de durabilidad",
+        "text": "Una tarjeta de 256 GB dura aproximadamente cuatro veces más que una de 64 GB del mismo modelo grabando la misma cámara, porque cada celda física sufre cuatro veces menos borrados al año."
+      }
+    },
+    {
+      "id": "cuantos-dias-graban-en-256gb",
+      "heading": "Cuántos días reales graban estas tarjetas de 256 GB según tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en Samsung PRO Endurance como en SanDisk MAX Endurance de 256 GB dispondrás de unos 238 GB útiles tras el formateo. El historial de días que obtendrás depende del códec (H.265 ahorra casi la mitad frente a H.264) y de si grabas en modo continuo 24/7 o solo por eventos de movimiento.",
+        "Si necesitas estimar la duración exacta para tu bitrate o comparar con tarjetas de 32 GB a 512 GB, revisa nuestra tabla de <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba cada tarjeta microSD</a> o haz el cálculo personalizado en la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a>. Para modelos específicos de TP-Link, también puedes consultar la guía de <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo comprar Samsung PRO Endurance y cuándo SanDisk MAX Endurance",
+    "paragraphs": [
+      "En la práctica diaria, la velocidad de lectura (100 MB/s), la escritura sostenida (V30 / 40 MB/s) y la resistencia térmica (-25 °C a 85 °C) de ambas tarjetas son prácticamente idénticas. Por ello, la decisión inteligente para el 80 % de los usuarios es comprar la Samsung PRO Endurance de 256 GB: cuesta unos 10 euros menos por unidad, ofrece 140.160 horas certificadas y cumple de sobra en cualquier cámara Tapo, EZVIZ, Reolink o Imou.",
+      "Reserva la SanDisk MAX Endurance de 256 GB si vas a equipar cámaras exteriores instaladas a gran altura o en una segunda vivienda remota, donde los 15 años de garantía oficial para videovigilancia te dan un respaldo comercial extra a largo plazo, o si encuentras una oferta puntual donde iguale en precio a la Samsung."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más en grabación 24/7: Samsung PRO Endurance o SanDisk MAX Endurance?",
+      "answer": "En la capacidad de 256 GB ambas ofrecen una vida útil muy similar de entre 6 y 10+ años en cámaras IP H.265 modernas. Samsung declara ligeramente más horas (140.160 h frente a 120.000 h), mientras que SanDisk ofrece mayor garantía comercial (15 años frente a 5 años)."
+    },
+    {
+      "question": "¿Sirven para cámaras 4K de marcas como Tapo, Reolink o EZVIZ?",
+      "answer": "Sí. Ambas cuentan con certificación U3 y V30 (30 MB/s mínimos de escritura), superando con enorme margen los 1 a 2 MB/s reales que consume una cámara de seguridad 4K."
+    },
+    {
+      "question": "¿Por qué no existen en 512 GB con la misma etiqueta MAX/PRO Endurance?",
+      "answer": "Las celdas NAND de alta resistencia (tipo MLC o pSLC/TLC seleccionadas) tienen mayor coste de fabricación por gigabyte, por lo que ambos fabricantes centran sus líneas de resistencia extrema hasta 256 GB para mantener un precio accesible."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion",
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": 277,
+  "slug": "camaras-ezviz-comparativa-modelos-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cámaras EZVIZ: Comparativa de Modelos y Cuál Elegir",
+  "metaDescription": "Guía completa de la marca EZVIZ (filial de Hikvision): gamas C6N, H8c, H9c Dual, EB8 4G y mirillas DP2C, grabación microSD y nube CloudPlay.",
+  "primaryKeyword": "camaras ezviz comparativa modelos amazon",
+  "secondaryKeywords": [
+    "camaras ezviz comparativa modelos amazon amazon",
+    "camaras ezviz comparativa modelos amazon espana",
+    "ezviz c6n opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ C6N",
+    "EZVIZ H8c Pro 2K",
+    "EZVIZ H9c Dual 3K",
+    "EZVIZ EB8 4G",
+    "EZVIZ DP2C"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p a Dual 3K (5MP) · H.265",
+    "storageSpec": "microSD hasta 512 GB + NVR / CloudPlay",
+    "connectivitySpec": "Wi-Fi / Ethernet / 4G LTE · Filial Hikvision"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1686,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "EZVIZ (la división de consumo de Hikvision) ofrece uno de los catálogos más fiables en Amazon con grabación local gratuita en microSD de hasta 512 GB en sus modelos actuales. Para interior destaca la económica C6N; para exteriores motorizados la H8c Pro 2K (o la doble lente H9c Dual 3K para cubrir dos zonas a la vez); para fincas sin Wi-Fi la EB8 4G; y para puertas de piso la mirilla digital DP2C.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama EZVIZ: interior, exterior, doble lente, 4G y mirilla",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ C6N",
+        "1080p / 2K 4MP · H.265",
+        "microSD hasta 256 GB + RJ45",
+        "Sí (local en microSD)",
+        "Interior básico con puerto Ethernet"
+      ],
+      [
+        "EZVIZ H8c Pro 2K",
+        "2K+ 4MP (o 1080p) · H.265",
+        "microSD hasta 512 GB + RJ45",
+        "Sí (local en microSD)",
+        "Fachadas y patios 360° calidad-precio"
+      ],
+      [
+        "EZVIZ H9c Dual 3K",
+        "Doble lente 3K + 3K · H.265",
+        "microSD hasta 512 GB + RJ45",
+        "Sí (local 2 canales)",
+        "Esquinas de jardín: vista fija + giro 360°"
+      ],
+      [
+        "EZVIZ EB8 4G",
+        "2K 3MP · H.265 · Batería 10.400 mAh",
+        "microSD hasta 512 GB",
+        "Sí (solo tarifa SIM)",
+        "Fincas rústicas y obras sin Wi-Fi ni luz"
+      ],
+      [
+        "EZVIZ DP2C",
+        "1080p Full HD · Pantalla 4,3\"",
+        "microSD hasta 256 GB (en pantalla)",
+        "Sí (mirilla sin cuotas)",
+        "Puertas de piso sin obra ni taladros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ C6N",
+      "badge": "🏠 Económica de Interior",
+      "bestFor": "Salones, dormitorios y oficinas pequeñas con presupuesto bajo",
+      "resolutionSpec": "1080p Full HD / 2K 4MP · H.264/H.265",
+      "storageSpec": "microSD hasta 256 GB + NVR EZVIZ",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "25–36 € / $",
+      "keySpecs": [
+        "Giro motorizado 340° horizontal y 55° vertical",
+        "Puerto Ethernet RJ45 trasero además de Wi-Fi",
+        "Seguimiento inteligente de movimiento y audio bidireccional",
+        "Visión nocturna infrarroja Smart IR hasta 10 metros"
+      ],
+      "pros": [
+        "Muy barata e incluye puerto de red cableada RJ45",
+        "Smart IR evita quemar caras cuando alguien se acerca a la lente",
+        "Fácil integración en la app unificada de EZVIZ"
+      ],
+      "cons": [
+        "La versión base 1080p tiene menos detalle que rivales 2K",
+        "Límite de microSD en 256 GB frente a 512 GB de gamas nuevas"
+      ],
+      "analysis": "La EZVIZ C6N es el modelo de entrada clásico para interior. Heredando la fiabilidad electrónica de Hikvision, destaca frente a otras cámaras de 25 euros por incluir puerto Ethernet RJ45 y ajuste Smart IR automático (que atenúa los LEDs infrarrojos si una persona se acerca a un metro para no sobreexponer su rostro). En versión 2K 4MP ofrece entre 12 y 15 días continuos en 256 GB H.265 sin pagar nube.",
+      "queryES": "EZVIZ C6N amazon",
+      "queryUS": "EZVIZ C6N indoor security camera"
+    },
+    {
+      "name": "EZVIZ H8c Pro 2K",
+      "badge": "🏆 Mejor Exterior 360° Calidad-Precio",
+      "bestFor": "Entradas de garaje, patios y fachadas residenciales",
+      "resolutionSpec": "2K+ 4MP (2560×1440) · H.265",
+      "storageSpec": "microSD hasta 512 GB + NVR/RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Ethernet RJ45 · 12V DC",
+      "priceRange": "49–69 € / $",
+      "keySpecs": [
+        "Rotación motorizada 350°/80° con retorno automático a punto fijo",
+        "Hasta 12 ángulos predefinidos de vigilancia rápida",
+        "Doble foco LED disuasorio y sirena activa integrada",
+        "Ranura microSD sellada de hasta 512 GB"
+      ],
+      "pros": [
+        "Equilibrio imbatible entre resolución 2K+, motorización y precio",
+        "Admite tarjetas de 512 GB superando las 3 semanas en H.265",
+        "Puerto RJ45 incluido si el Wi-Fi exterior es débil"
+      ],
+      "cons": [
+        "Cable de alimentación corto de serie (suele pedir alargador 12V)",
+        "Solo banda Wi-Fi de 2.4 GHz"
+      ],
+      "analysis": "La EZVIZ H8c Pro 2K es la cámara exterior más vendida de la marca porque resuelve el problema típico de las cámaras motorizadas: tras seguir a una persona por el jardín, vuelve automáticamente a su encuadre principal. Su doble foco permite grabar en color al detectar movimiento y la ranura de 512 GB en H.265 asegura semanas de historial continuo 24/7 sin cuotas.",
+      "queryES": "EZVIZ H8c Pro 2K amazon",
+      "queryUS": "EZVIZ H8c Pro 2K outdoor camera"
+    },
+    {
+      "name": "EZVIZ H9c Dual 3K",
+      "badge": "👁️ Doble Lente 3K + 3K",
+      "bestFor": "Esquinas de chalet donde quieres vigilar dos zonas a la vez",
+      "resolutionSpec": "Doble sensor 3K (5MP) + 3K (5MP) · H.265",
+      "storageSpec": "microSD hasta 512 GB + NVR",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Ethernet RJ45 · IP66",
+      "priceRange": "99–129 € / $",
+      "keySpecs": [
+        "Lente superior fija gran angular 130° + lente inferior motorizada 360°",
+        "Co-detección inteligente: la lente fija guía a la motorizada para hacer seguimiento",
+        "Detección local de personas y vehículos sin suscripción",
+        "Visión nocturna dual a color con focos integrados"
+      ],
+      "pros": [
+        "Dos cámaras independientes en un solo cable y un solo punto de montaje",
+        "Nunca pierdes de vista la puerta principal aunque el domo inferior gire hacia el jardín",
+        "Excelente nitidez 3K en ambas lentes"
+      ],
+      "cons": [
+        "Al grabar dos flujos 3K a la vez en la misma microSD, reduce a la mitad los días de retención",
+        "Carcasa más grande y llamativa que la H8c"
+      ],
+      "analysis": "La EZVIZ H9c Dual 3K es una evolución brillante del formato domo exterior: integra dos cámaras completas en un único cuerpo. La lente superior apunta fija hacia la entrada o calle mientras la inferior gira 360° patrullando el patio. Si la cámara fija detecta una persona entrando, ordena instantáneamente al domo inferior que gire y la siga de cerca. Recuerda que al grabar dos flujos simultáneos en una tarjeta de 512 GB, obtendrás unos 10–12 días continuos en H.265.",
+      "queryES": "EZVIZ H9c Dual 3K amazon",
+      "queryUS": "EZVIZ H9c Dual 3K camera"
+    },
+    {
+      "name": "EZVIZ EB8 4G",
+      "badge": "📡 Mejor 4G Autónoma para Fincas",
+      "bestFor": "Parcelas, naves y caravanas sin Wi-Fi ni electricidad",
+      "resolutionSpec": "2K 3MP (2304×1296) · H.265",
+      "storageSpec": "microSD hasta 512 GB",
+      "connectivitySpec": "4G LTE (Micro SIM) · Batería 10.400 mAh",
+      "priceRange": "159–195 € / $",
+      "keySpecs": [
+        "Conectividad móvil 4G LTE independiente de routers",
+        "Batería integrada de 10.400 mAh compatible con panel solar EZVIZ",
+        "GPS integrado para rastrear la ubicación de la cámara",
+        "Giro 340°/65° y ranura microSD hasta 512 GB"
+      ],
+      "pros": [
+        "Batería gigante ideal para aguantar inviernos nublados",
+        "GPS útil en obras o fincas extensas",
+        "Hasta 512 GB para meses de clips por eventos"
+      ],
+      "cons": [
+        "No graba 24/7 continuo (solo por detección PIR)",
+        "Requiere tarifa móvil SIM con datos"
+      ],
+      "analysis": "Para ubicaciones aisladas sin fibra ni enchufes, la EZVIZ EB8 4G combina conectividad 4G LTE con una batería de 10.400 mAh muy resistente. Graba clips en 2K H.265 al detectar personas mediante su sensor térmico PIR y consume muy pocos gigas al mes en la SIM si solo abres el directo puntualmente.",
+      "queryES": "EZVIZ EB8 4G amazon",
+      "queryUS": "EZVIZ EB8 4G LTE camera"
+    },
+    {
+      "name": "EZVIZ DP2C",
+      "badge": "🚪 Mejor Mirilla Digital Sin Cuotas",
+      "bestFor": "Puertas de pisos y apartamentos sin timbres exteriores",
+      "resolutionSpec": "1080p Full HD · Gran angular 155°",
+      "storageSpec": "microSD hasta 256 GB (en pantalla interior)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 4.600 mAh",
+      "priceRange": "119–149 € / $",
+      "keySpecs": [
+        "Pantalla LCD interior a color de 4,3 pulgadas para ver quién llama",
+        "Sustituye la mirilla óptica tradicional (puertas de 35 a 105 mm)",
+        "Detección de movimiento PIR con alertas al móvil",
+        "Tarjeta microSD protegida dentro de la pantalla en casa"
+      ],
+      "pros": [
+        "Cero cables y totalmente segura (la microSD está dentro de la vivienda)",
+        "Permite a personas mayores ver quién llama desde la pantalla sin usar el móvil",
+        "Instalación limpia aprovechando el agujero existente"
+      ],
+      "cons": [
+        "Solo graba eventos de movimiento o llamada (no 24/7)",
+        "Wi-Fi 2.4 GHz algo justo si el router está muy lejos de la puerta blindada"
+      ],
+      "analysis": "La EZVIZ DP2C es la mirilla digital más popular de Amazon porque une pantalla interior de 4,3 pulgadas, avisos al móvil cuando alguien llama o merodea y almacenamiento en microSD hasta 256 GB dentro del módulo interior de la puerta, sin cuotas mensuales.",
+      "queryES": "EZVIZ DP2C mirilla digital amazon",
+      "queryUS": "EZVIZ DP2C peephole doorbell"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nube-cloudplay-vs-grabacion-local-ezviz",
+      "heading": "Nube CloudPlay vs tarjeta microSD local en EZVIZ: ¿es obligatorio pagar?",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar cualquier cámara EZVIZ por primera vez, la aplicación ofrece una prueba gratuita de su nube <strong>CloudPlay</strong>. Esto lleva a muchos usuarios a pensar erróneamente que la cámara dejará de grabar al terminar el mes de prueba. Nada más lejos de la realidad: todas las cámaras EZVIZ actuales graban de forma gratuita e ilimitada en tarjeta microSD.",
+        "Además, en los modelos cableados (C6N, H8c, H9c) puedes habilitar la grabación continua 24/7 en H.265 sin pagar un euro y ajustar los días de retención con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. CloudPlay solo resulta útil si quieres una copia de respaldo fuera de casa por si un ladrón arranca físicamente la cámara exterior."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si activas el cifrado de imagen en EZVIZ (viene activado por defecto con una contraseña o el código de verificación de la etiqueta), nadie podrá ver tus vídeos ni aunque saque la tarjeta microSD, pero recuerda guardar ese código si vas a conectar la cámara a un grabador NVR por RTSP."
+      }
+    },
+    {
+      "id": "proteccion-ip-y-vision-nocturna-en-ezviz",
+      "heading": "Resistencia exterior IP y modos nocturnos en la gama EZVIZ",
+      "level": 2,
+      "paragraphs": [
+        "En exteriores, modelos como la H8c Pro y la H9c Dual soportan lluvia directa, polvo y temperaturas extremas bajo cero. Para saber qué grado de exposición soporta cada carcasa sin riesgo de filtraciones, consulta nuestra guía de <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>.",
+        "Respecto a la visión nocturna, EZVIZ combina infrarrojos tradicionales de 850 nm con focos LED blancos de disuasión activa en modo «Visión nocturna inteligente»: graba en blanco y negro discreto hasta que detecta una silueta humana, momento en que enciende los focos para grabar a color. Puedes comparar esta tecnología con Starlight y ColorX en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>."
+      ]
+    },
+    {
+      "id": "integracion-con-hikvision-nvr-y-onvif",
+      "heading": "Compatibilidad con grabadores NVR Hikvision y RTSP",
+      "level": 2,
+      "paragraphs": [
+        "Al ser filial directa de Hikvision, la mayoría de cámaras Wi-Fi/Ethernet cableadas de EZVIZ comparten arquitectura de streaming compatible con grabadores NVR Hikvision, HiWatch y software ONVIF/RTSP mediante la aplicación de escritorio EZVIZ Studio (activando RTSP en los ajustes de red local).",
+        "Eso sí, si quieres evitar cables eléctricos y buscas una centralización profesional de 4 a 8 cámaras en un único disco duro de varios terabytes, te convendrá valorar sistemas PoE dedicados o combinarlas dentro de nuestra guía de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras Wi-Fi de exterior</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cámara EZVIZ elegir según tu vivienda",
+    "paragraphs": [
+      "Dentro de la gama EZVIZ, el salto clave en calidad-precio está en evitar las versiones antiguas de 1080p en exteriores y apostar por los sensores 2K+ y 3K. Para un patio o entrada de garaje estándar, la <strong>H8c Pro 2K</strong> sigue siendo la compra maestra dentro de las <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a>; si quieres vigilar dos direcciones opuestas desde una sola esquina sin puntos ciegos, la <strong>H9c Dual 3K</strong> ahorra instalar dos cámaras.",
+      "Para interior económico elige la <strong>C6N</strong>, para fincas aisladas sin fibra la <strong>EB8 4G</strong> y para la puerta principal de un piso donde no puedes poner cámaras en el rellano, la mirilla <strong>DP2C</strong>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cámaras EZVIZ siguen grabando si no contrato CloudPlay?",
+      "answer": "Sí, al 100 %. Insertando una tarjeta microSD (hasta 256 GB o 512 GB según modelo), la cámara graba de forma local sin cuotas mensuales ni limitaciones de funciones básicas como alertas de personas."
+    },
+    {
+      "question": "¿Puedo ver mis cámaras EZVIZ en el ordenador Windows o Mac?",
+      "answer": "Sí. EZVIZ ofrece el programa gratuito «EZVIZ Studio» para Windows (donde además puedes habilitar el flujo RTSP y ajustes avanzados de red local), y también puedes visualizarlas en directo desde su portal web."
+    },
+    {
+      "question": "¿Las cámaras EZVIZ funcionan con Alexa y Google Home?",
+      "answer": "Sí, toda la gama actual es compatible con Amazon Alexa (Echo Show) y Google Home/Chromecast. Solo recuerda desactivar el «Cifrado de imagen» en los ajustes de la cámara si tu pantalla inteligente muestra pantalla negra al pedir el vídeo."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": 290,
+  "slug": "camaras-seguridad-zonas-costeras-salitre-corrosion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cámaras de Vigilancia en Zonas Costeras: Protección Contra el Salitre",
+  "metaDescription": "Qué materiales de carcasa y tornillería inoxidable (AISI 316) resisten la brisa marina sin corroer soportes ni conectores en menos de un año.",
+  "primaryKeyword": "camaras seguridad zonas costeras salitre corrosion",
+  "secondaryKeywords": [
+    "camaras seguridad zonas costeras salitre corrosion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Policarbonato / Aluminio Marino + Tornillos AISI 316",
+    "storageSpec": "Cajas estancas IP66/IP67 para conectores",
+    "connectivitySpec": "Grasa dieléctrica en RJ45 y mantenimiento anual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En zonas costeras expuestas al salitre, los soportes de acero pintado barato y los conectores RJ45 sin proteger se oxidan y fallan en menos de un año. Para evitarlo, prioriza carcasas de policarbonato de alta densidad o aluminio anodizado sin tornillos de hierro a la vista, sustituye la tornillería de montaje por acero inoxidable A4 (AISI 316), guarda el empalme de cables dentro de una caja estanca IP66/IP67 y sella los pines con grasa dieléctrica.",
+  "sections": [
+    {
+      "id": "como-destruye-el-salitre-una-camara",
+      "heading": "Por qué el ambiente marino destroza cámaras IP66 en pocos meses",
+      "level": 2,
+      "paragraphs": [
+        "La certificación IP66 o IP67 garantiza estanqueidad frente a agua dulce y polvo, pero no certifica resistencia contra la niebla salina corrosiva de primera línea de playa. El cloruro sódico en suspensión se deposita sobre las juntas de goma, ataca la pintura electrostática de los soportes de aluminio fundido generando ampollas blancas de óxido y penetra por capilaridad dentro de los conectores hembra RJ45 o de 12V.",
+        "En menos de doce meses, los tornillos de ajuste incluidos en muchas cámaras domésticas quedan soldados por el óxido —haciendo imposible reorientar la lente— y los pines dorados del conector de red se sulfatan de verde hasta cortar la alimentación. Revisa primero qué significan realmente los sellados en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ],
+      "bullets": [
+        "<strong>El punto más débil:</strong> el rabillo de cables que sale por detrás de la cámara (conector RJ45, botón de reset físico y toma 12V) es donde antes entra la corrosión.",
+        "<strong>Motores PTZ expuestos:</strong> las cámaras giratorias exteriores tienen juntas móviles que sufren más frente a cristales de sal que las cámaras fijas tipo bullet o domo."
+      ]
+    },
+    {
+      "id": "materiales-carcasa-tornilleria-aisi-316",
+      "heading": "Materiales recomendados: policarbonato vs. aluminio y tornillería AISI 316",
+      "level": 2,
+      "paragraphs": [
+        "En primera línea de costa (a menos de 500 metros del mar), las carcasas de policarbonato/ABS estabilizado contra rayos UV suelen envejecer mejor estéticamente que el aluminio pintado barato, porque el plástico técnico nunca sufre corrosión galvánica ni descascarillado. Si prefieres cuerpo metálico antivandálico, busca aluminio con recubrimiento marino o cámaras tipo torreta/domo con mínima tornillería exterior.",
+        "Independientemente de la cámara que elijas de nuestra guía de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> o con <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">foco LED y sirena</a>, tira los tacos y tornillos estándar de la caja y compra en ferretería tornillería de <strong>acero inoxidable A4 (AISI 316)</strong>. El inoxidable normal A2 (304) acaba presentando manchas de óxido superficial frente al mar, mientras que el A4 resiste intacto."
+      ],
+      "table": {
+        "caption": "Resistencia de materiales frente a la brisa marina y salitre",
+        "headers": [
+          "Elemento",
+          "Material estándar (Evitar)",
+          "Material recomendado en costa",
+          "Durabilidad esperada"
+        ],
+        "rows": [
+          [
+            "Tornillos de soporte a pared",
+            "Acero zincado o Inox A2 (304)",
+            "Acero Inoxidable A4 (AISI 316)",
+            "> 10 años sin agarrotarse"
+          ],
+          [
+            "Carcasa de la cámara",
+            "Chapa pintada económica",
+            "Policarbonato UV o Aluminio anodizado",
+            "5–8 años sin desconchones"
+          ],
+          [
+            "Empalme de cables RJ45/12V",
+            "Cinta aislante al aire",
+            "Caja estanca PVC IP66 + Grasa dieléctrica",
+            "Cero sulfatación de pines"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteger-conectores-caja-estanca-grasa",
+      "heading": "Cómo sellar conectores RJ45 y ranuras microSD contra la humedad salina",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la cámara incluya un capuchón de plástico para el cable Ethernet, nunca dejes ese empalme colgando al aire bajo la lluvia o la brisa marina. Introduce siempre todo el manojo de cables traseros dentro de una caja de derivación estanca de PVC/policarbonato IP66/IP67 atornillada a la pared junto a la cámara, utilizando prensaestopas de goma para la entrada del cable.",
+        "Antes de acoplar el conector RJ45 o el jack de corriente de 12V, aplica una pequeña cantidad de <strong>grasa dieléctrica de silicona</strong> en el interior del conector y sella con cinta vulcanizada (autovulcanizable) el botón físico de Reset del cable, que suele ser un coladero de humedad. Si grabas localmente en microSD, asegúrate de que la tapita de goma queda perfectamente asentada."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En viviendas de costa, evita cámaras exteriores con motores giratorios PTZ si están totalmente a la intemperie frente al mar; una cámara fija sin piezas móviles tiene la mitad de juntas expuestas y dura el doble de años."
+      }
+    },
+    {
+      "id": "impacto-salitre-en-lentes-y-vision-nocturna",
+      "heading": "Costra de sal en el cristal de la lente y reflejos nocturnos",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los meses, la brisa marina deposita una fina película blanquecina de sal sobre el cristal frontal de la cámara. De día apenas se nota, pero al encenderse los LED infrarrojos por la noche, esa costra salina dispersa la luz infrarroja creando una neblina blanca que impide ver nada.",
+        "Programa una limpieza suave cada 3 o 4 meses pasando un paño de microfibra humedecido en agua dulce (nunca en seco porque los cristales de sal rayan el recubrimiento antirreflejos de la lente). Puedes ver más detalles sobre el comportamiento nocturno en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR y Starlight</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-almacenamiento-segunda-residencia",
+      "heading": "Cálculo de almacenamiento para segundas residencias en la playa",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras en zonas costeras protegen apartamentos o chalets vacacionales que permanecen vacíos durante meses fuera de temporada. En esos casos, conviene contar con al menos 2 a 4 semanas de grabación continua en microSD de 256 GB o en NVR, de modo que si ocurre un fallo eléctrico o incidencia tengas margen suficiente de historial.",
+        "Puedes calcular exactamente cuántos días retiene tu instalación según tu resolución en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Además, si la vivienda queda cerrada durante meses, resulta muy recomendable conectar la cámara exterior o el grabador NVR a un SAI doméstico para evitar que los microcortes eléctricos frecuentes en zonas de playa durante temporales corrompan la tarjeta microSD o el disco duro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una cámara IP66 estándar en primera línea de playa?",
+      "answer": "Sí puede funcionar varios años, pero solo si proteges los conectores traseros dentro de una caja estanca IP66, usas tornillería inoxidable A4 (AISI 316) y limpias la sal del cristal periódicamente."
+    },
+    {
+      "question": "¿Es mejor una cámara de plástico policarbonato o de metal junto al mar?",
+      "answer": "El policarbonato de buena calidad resiste mejor el salitre sin sufrir corrosión galvánica ni burbujas en la pintura, aunque el aluminio marino anodizado de marcas profesionales también aguanta bien."
+    },
+    {
+      "question": "¿Puedo usar silicona normal para sellar el conector RJ45?",
+      "answer": "No uses silicona acética de baño porque sus vapores corroen los pines de cobre del Ethernet. Usa grasa dieléctrica de silicona neutra o cinta autovulcanizable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": 224,
+  "slug": "mejorar-cobertura-4g-finca-camara-sim-rural",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cómo Comprobar y Mejorar la Cobertura 4G en una Finca Rural",
+  "metaDescription": "Cómo medir la señal dBm con tu móvil antes de comprar la cámara, elegir operadora con mejor antena cercana y alternativas con router 4G + antena externa.",
+  "primaryKeyword": "mejorar cobertura 4g camara seguridad finca rural",
+  "secondaryKeywords": [
+    "mejorar cobertura 4g camara seguridad finca rural guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Señal 4G LTE: RSRP en dBm",
+    "storageSpec": "Mala señal = mayor gasto de batería",
+    "connectivitySpec": "SIM multioperador o Router 4G + SMA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1112,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de instalar una cámara 4G en una finca rural, mide la señal real en dBm (RSRP) con tu móvil exactamente en el punto de montaje: necesitas al menos entre -80 dBm y -100 dBm para ver vídeo fluido. Si la señal es peor de -105 dBm, prueba una SIM de la operadora con antena más cercana o instala un router 4G con antena direccional externa (SMA) y cámaras Wi-Fi convencionales.",
+  "sections": [
+    {
+      "id": "medir-cobertura-real-en-dbm",
+      "heading": "Cómo medir la señal 4G real en dBm antes de comprar la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Fiar tu instalación a las «rayitas» de cobertura de la pantalla del teléfono es un error frecuente en zonas rurales: dos móviles distintos pueden mostrar dos rayas mientras la señal real oscila entre usable y completamente inestable para subir vídeo en directo.",
+        "Para obtener una lectura técnica fiable, colócate exactamente en la pared o poste donde irá la cámara (a unos 2,5 metros de altura) y abre una app gratuita de diagnóstico de red (como Network Cell Info Lite en Android) o el modo Field Test en iPhone (*3001#12345#*). Fíjate en el valor RSRP (Reference Signal Received Power), medido en números negativos en dBm: cuanto más cercano a cero sea el número, más fuerte es la señal."
+      ],
+      "table": {
+        "caption": "Interpretación de señal 4G RSRP (dBm) para cámaras de vigilancia",
+        "headers": [
+          "Valor RSRP (dBm)",
+          "Calidad de enlace",
+          "Comportamiento en cámara 4G"
+        ],
+        "rows": [
+          [
+            "Mayor de -80 dBm (ej. -72 dBm)",
+            "Excelente",
+            "Streaming 2K/4K instantáneo y batería muy estable"
+          ],
+          [
+            "Entre -81 y -95 dBm",
+            "Buena",
+            "Alertas rápidas y vídeo fluido sin cortes"
+          ],
+          [
+            "Entre -96 y -105 dBm",
+            "Justa / Límite",
+            "Posible retardo al abrir directo; baja calidad a SD si falla"
+          ],
+          [
+            "Menor de -106 dBm (ej. -114 dBm)",
+            "Muy pobre",
+            "Desconexiones frecuentes y consumo extremo de batería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "elegir-operadora-y-bandas-rurales",
+      "heading": "Elegir la operadora correcta y comprobar las bandas B20 (800 MHz)",
+      "level": 2,
+      "paragraphs": [
+        "En España y gran parte de Europa, la cobertura en fincas alejadas depende sobre todo de la banda B20 (800 MHz) y B28 (700 MHz), cuyas ondas viajan muchos kilómetros y atraviesan mejor arboledas y muros que las frecuencias altas de ciudad (1800 o 2600 MHz). Asegúrate siempre de que las <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras de seguridad 4G con tarjeta SIM</a> que compres soporten las bandas B1, B3, B7, B8 y B20 europeas.",
+        "Además, no todas las operadoras tienen antenas en el mismo cerro. Antes de contratar una tarifa, consulta mapas oficiales de cobertura o lleva tarjetas prepago económicas de las tres redes principales (Movistar, Orange/MásMóvil y Vodafone) para probar cuál ofrece mejor RSRP y velocidad de subida (al menos 2–3 Mbps de subida) en tu parcela."
+      ],
+      "bullets": [
+        "<strong>Velocidad de subida:</strong> importa más que la de bajada; exige mínimo 2 Mbps estables de subida.",
+        "<strong>SIM sin PIN:</strong> desactiva siempre el código PIN de la tarjeta SIM en un móvil antes de insertarla en la cámara.",
+        "<strong>Múltiples cámaras:</strong> si vas a poner varias, una sola SIM en un router 4G resulta mucho más barata que pagar 4 tarjetas SIM."
+      ]
+    },
+    {
+      "id": "impacto-mala-senal-en-bateria",
+      "heading": "Por qué una mala cobertura 4G agota la batería solar en pocos días",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una cámara 4G trabaja con una señal débil de -110 dBm, su módem celular aumenta automáticamente la potencia de transmisión al máximo para intentar mantener el registro en la torre móvil y reintenta enviar paquetes de datos perdidos una y otra vez.",
+        "Ese esfuerzo continuo multiplica por dos o por tres el consumo energético en reposo, haciendo que incluso un panel solar de 6W no logre compensar la descarga en invierno. Para evitar quedarte sin vigilancia en diciembre, combina una buena señal con las pautas de <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a> y revisa <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Aunque la señal 4G sea floja, la cámara seguirá grabando todos los clips normalmente en su tarjeta microSD interna. Lo que fallará con mala cobertura es el envío de la notificación al móvil y la visualización en directo."
+      }
+    },
+    {
+      "id": "solucion-router-4g-con-antena-externa",
+      "heading": "La solución definitiva en zonas difíciles: Router 4G + antena exterior SMA",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cámaras 4G compactas llevan antenas internas pequeñas que no permiten conectar antenas externas de alta ganancia. Si tu finca tiene cobertura débil (-105 dBm o peor) o quieres instalar dos o tres cámaras, la arquitectura más fiable consiste en colocar un router 4G LTE con conectores SMA externos dentro de una caseta o caja estanca.",
+        "Al router le conectas una antena exterior omnidireccional o direccional MIMO apuntando hacia la torre de telefonía más cercana (a menudo en un mástil de 3–4 metros sobre el tejado). Esa ganancia extra puede mejorar la señal en 10 o 15 dB, convirtiendo una conexión imposible en un enlace estable que da Wi-Fi local a <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">cámaras solares Wi-Fi sin cables</a>."
+      ]
+    },
+    {
+      "id": "altura-obstaculos-y-datos-moviles",
+      "heading": "Ubicación física y consumo real de datos móviles de la tarifa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un metro de diferencia en la altura de instalación o mover la cámara al otro lado de una chapa metálica puede cambiar la señal 4G drásticamente. Evita montar cámaras 4G pegadas a cubiertas de panel sándwich metálico o dentro de naves cerradas sin sacar la antena al exterior.",
+        "Respecto al consumo de gigabytes de tu tarifa móvil, recuerda que las cámaras 4G graban en la tarjeta microSD y solo consumen datos de tu SIM cuando ves el vídeo en directo o descargas clips desde el móvil. Con un uso normal (alertas y revisiones puntuales), una tarifa de 5 a 10 GB mensuales suele bastar. Si quieres calcular cuántos días retendrá la tarjeta microSD de la cámara según tus eventos diarios, utiliza la <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gigas al mes consume una cámara de seguridad 4G?",
+      "answer": "En reposo apenas consume unos pocos megabytes al día para mantener la conexión. El consumo real ocurre al ver vídeo en directo o reproducir grabaciones de la microSD: unos 15–30 MB por minuto en HD/2K. Con revisiones normales, 5 a 10 GB mensuales son suficientes."
+    },
+    {
+      "question": "¿Puedo poner una tarjeta SIM multioperador o de IoT en una cámara 4G?",
+      "answer": "Sí, muchas cámaras incluyen una SIM multioperador que se conecta automáticamente a la antena más fuerte de la zona, aunque suelen ser más caras por gigabyte que contratar una SIM nacional convencional sin permanencia (como Digi, Simyo o Lowi) tras comprobar qué red llega mejor."
+    },
+    {
+      "question": "¿Qué hago si en la finca hay cobertura en el tejado pero no a la altura de la puerta?",
+      "answer": "Instala un router 4G con antena externa en el punto alto del tejado (alimentado por un pequeño kit solar o corriente si hay) y distribuye Wi-Fi hacia cámaras Wi-Fi convencionales colocadas en las puertas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

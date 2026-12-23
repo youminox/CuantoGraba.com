@@ -1,0 +1,141 @@
+{
+  "id": 88,
+  "slug": "cuantos-ciclos-escritura-aguanta-microsd-24-7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cuánto Dura una MicroSD Grabando 24/7: Cálculo Real de Ciclos P/E",
+  "metaDescription": "Por qué una tarjeta de 256 GB dura el doble de años que una de 128 GB grabando lo mismo (menor amplificación de escritura y desgaste distribuido).",
+  "primaryKeyword": "vida util ciclos escritura microsd grabando 24 7",
+  "secondaryKeywords": [
+    "vida util ciclos escritura microsd grabando 24 7 guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Ciclos P/E TLC · 1.500–3.000 ciclos",
+    "storageSpec": "High/MAX Endurance · 24/7",
+    "connectivitySpec": "Cámaras IP Wi-Fi / PoE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1093,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tarjeta microSD High Endurance grabando 24/7 suele durar entre 2 y 5 años reales dependiendo de su capacidad y del bitrate de la cámara. La regla clave de los ciclos de borrado y escritura (P/E) es que duplicar la capacidad de la tarjeta (por ejemplo, pasar de 128 GB a 256 GB) duplica exactamente su vida útil en años, porque cada celda de memoria se sobrescribe la mitad de veces al mes.",
+  "sections": [
+    {
+      "id": "que-son-ciclos-pe-memoria-nand-flash",
+      "heading": "Qué son los ciclos P/E y por qué mueren las tarjetas en videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro magnético tradicional, la memoria flash NAND de una tarjeta microSD tiene un número finito de veces que cada celda puede borrarse y volver a escribirse antes de perder la capacidad de retener carga eléctrica. A cada ciclo completo de borrado y escritura se le llama ciclo P/E (Program/Erase).",
+        "En una cámara de fotos o un smartphone, apenas realizas unas decenas de ciclos al año. Pero una cámara de seguridad grabando vídeo continuo 24/7 en bucle sobrescribe toda la tarjeta una y otra vez sin descanso. Cuando se agotan los ciclos P/E de los bloques principales, el controlador de la tarjeta la bloquea en modo «solo lectura» para proteger los datos existentes, provocando el temido aviso de error de grabación en la app, un problema que analizamos en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara da error de tarjeta SD y su solución</a>."
+      ],
+      "bullets": [
+        "<strong>Tarjetas estándar (no Endurance):</strong> usan memoria TLC/QLC sin optimización para escritura continua y suelen fallar entre los 3 y 9 meses grabando 24/7.",
+        "<strong>Tarjetas High / MAX Endurance:</strong> emplean NAND seleccionada con algoritmos de nivelación de desgaste (wear leveling) y mayor margen de reserva, aguantando entre 1.500 y más de 5.000 ciclos P/E equivalentes."
+      ]
+    },
+    {
+      "id": "por-que-256gb-dura-doble-anos-que-128gb",
+      "heading": "La matemática del desgaste: por qué 256 GB dura el doble de años que 128 GB",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra una tarjeta de 64 GB pensando que «con guardar 2 días de grabación me basta». Es un error muy caro a medio plazo. Supongamos que una cámara 2K QHD genera 25 GB de vídeo cada día. Si montas una tarjeta de 64 GB, llenarás y borrarás toda la tarjeta cada 2,5 días, acumulando unos 145 ciclos P/E completos al año.",
+        "Si en lugar de 64 GB montas una tarjeta de 256 GB en la misma cámara, solo llenarás la tarjeta una vez cada 10 días, reduciendo el desgaste a apenas 36 ciclos al año. Con la misma tecnología de memoria, la tarjeta de 256 GB durará exactamente cuatro veces más años que la de 64 GB, además de darte cuatro veces más días de historial ante un robo o incidencia. Puedes comprobar cuántos días tarda en llenarse cada capacidad en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a>."
+      ],
+      "table": {
+        "caption": "Vida útil estimada grabando 24/7 a ~25 GB/día (cámara 2K H.264/H.265)",
+        "headers": [
+          "Capacidad microSD",
+          "Días por ciclo completo",
+          "Ciclos/año",
+          "Vida útil estimada (2.000 ciclos P/E)*"
+        ],
+        "rows": [
+          [
+            "64 GB High Endurance",
+            "~2,4 días",
+            "~150 ciclos/año",
+            "~1,5 – 2 años (con WAF)"
+          ],
+          [
+            "128 GB High Endurance",
+            "~4,8 días",
+            "~76 ciclos/año",
+            "~3 – 4 años"
+          ],
+          [
+            "256 GB High Endurance",
+            "~9,6 días",
+            "~38 ciclos/año",
+            "~6 – 8 años"
+          ],
+          [
+            "512 GB High Endurance",
+            "~19,2 días",
+            "~19 ciclos/año",
+            "Más de 10 años (supera a la cámara)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "amplificacion-escritura-waf-temperatura-exterior",
+      "heading": "Amplificación de escritura (WAF) y el impacto del calor exterior",
+      "level": 2,
+      "paragraphs": [
+        "En el cálculo teórico anterior hay un factor real que acorta la vida útil si la tarjeta es mala o está casi llena: la amplificación de escritura (WAF). Como las cámaras graban cientos de archivos pequeños de 1 a 5 minutos y los borran constantemente, el controlador de la microSD tiene que reubicar bloques internos continuamente, multiplicando las escrituras reales por 1,5x o 2x respecto al peso del vídeo.",
+        "Además, en cámaras instaladas al sol en verano, la temperatura interna alcanza fácilmente los 55–65 °C, lo que acelera la degradación del óxido de las celdas NAND. Por eso los fabricantes serios especifican horas garantizadas (TBW o horas de vídeo Full HD): por ejemplo, una Samsung PRO Endurance de 256 GB garantiza hasta 140.160 horas (unos 16 años en Full HD estándar). Revisa los modelos más fiables en <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> y en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara graba 24/7, no compres tarjetas de 32 GB o 64 GB aunque te sobre con dos días de historial: la inversión extra de una High Endurance de 128 GB o 256 GB se amortiza sola al multiplicar por 2 o por 4 los años antes de tener que subirte a una escalera a cambiarla."
+      }
+    },
+    {
+      "id": "como-alargar-vida-microsd-ajustes-camara",
+      "heading": "Ajustes en la cámara para duplicar la duración de tu tarjeta",
+      "level": 2,
+      "paragraphs": [
+        "Puedes reducir drásticamente los gigas escritos al día sin perder seguridad real aplicando tres ajustes sencillos: activa el códec H.265 si tu cámara lo permite (reduce el tráfico diario hasta un 40 %), baja la tasa de fotogramas de 30 fps a 15–20 fps y formatea siempre la tarjeta desde la propia aplicación de la cámara antes del primer uso para alinear el tamaño de bloque."
+      ]
+    },
+    {
+      "id": "calculadora-retencion-y-desgaste",
+      "heading": "Calcula tu consumo diario antes de elegir capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Cada resolución y bitrate cambia por completo cuántos gigabytes se escriben cada 24 horas sobre la memoria flash. Antes de comprar la tarjeta definitiva para tu cámara Wi-Fi o PoE, introduce tu resolución y horas de grabación diarias en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> para dimensionar la capacidad con margen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no sirve una tarjeta microSD normal SanDisk Ultra o Samsung EVO para grabar 24/7?",
+      "answer": "Porque las tarjetas normales no están diseñadas para escritura continua en bucle y su garantía queda anulada si se usan en cámaras de vigilancia o dashcams. Suelen corromperse o bloquearse en solo lectura a los pocos meses."
+    },
+    {
+      "question": "¿Se puede reparar una microSD que ha agotado sus ciclos P/E y está en modo solo lectura?",
+      "answer": "No. Cuando el controlador bloquea la tarjeta en modo solo lectura por desgaste físico de las celdas NAND, es irreversible; podrás leer o copiar los vídeos antiguos a un ordenador, pero tendrás que sustituir la tarjeta por una nueva."
+    },
+    {
+      "question": "¿Dura más la microSD si grabo solo por detección de movimiento?",
+      "answer": "Sí, muchísimo más. Al grabar únicamente 1 o 2 horas al día en lugar de 24 horas seguidas, reduces los ciclos P/E en más de un 90 %, haciendo que incluso una tarjeta de 64 GB o 128 GB dure muchos años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

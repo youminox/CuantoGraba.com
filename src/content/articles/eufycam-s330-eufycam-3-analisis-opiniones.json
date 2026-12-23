@@ -1,0 +1,219 @@
+{
+  "id": 149,
+  "slug": "eufycam-s330-eufycam-3-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "eufyCam 3 (S330) + HomeBase 3: Análisis Kit 4K Solar",
+  "metaDescription": "Review del kit eufyCam S330 4K con energía solar Forever Power y HomeBase S380 ampliable hasta 16 TB: reconocimiento facial BionicMind y cero cuotas.",
+  "primaryKeyword": "eufycam s330 eufycam 3 analisis opiniones",
+  "secondaryKeywords": [
+    "eufycam s330 eufycam 3 analisis opiniones amazon",
+    "eufycam s330 eufycam 3 analisis opiniones espana",
+    "eufycam s330 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "eufyCam S330",
+    "eufyCam S3 Pro",
+    "Reolink Argus 4 Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K UHD (8 MP) · Lente f/1.4 + Foco LED",
+    "storageSpec": "HomeBase 3: 16 GB + SATA 2.5\" hasta 16 TB",
+    "connectivitySpec": "Solar integrado + Wi-Fi Sub-1G/2.4G · IP67"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "9 min de lectura",
+  "wordCount": 1798,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El kit eufyCam 3 (S330) con HomeBase 3 (S380) es una de las soluciones inalámbricas 4K sin cuotas más sólidas para viviendas unifamiliares. Cada cámara integra su propio panel solar superior (2 horas de sol diario bastan para mantener la carga) y envía todas las grabaciones cifradas a la centralita interior HomeBase 3, ampliable con un disco duro o SSD SATA de 2,5 pulgadas hasta 16 TB para guardar años de clips sin pagar nube.",
+  "comparisonTable": {
+    "caption": "Comparativa de la eufyCam S330 frente a alternativas solares 4K sin cuotas",
+    "headers": [
+      "Modelo",
+      "Resolución / Noche",
+      "Almacenamiento local",
+      "Panel solar",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "eufyCam S330 (eufyCam 3)",
+        "4K UHD · IR + Foco LED",
+        "HomeBase 3 (16 GB + SATA 16 TB)",
+        "Integrado en carcasa",
+        "Kits multicámara 4K con almacenamiento centralizado"
+      ],
+      [
+        "eufyCam S3 Pro",
+        "4K UHD · MaxColor Vision",
+        "HomeBase 3 (16 GB + SATA 16 TB)",
+        "SolarPlus 2.0 + externo",
+        "Visión nocturna en color sin foco en oscuridad casi total"
+      ],
+      [
+        "Reolink Argus 4 Pro",
+        "4K 180° Dual · ColorX",
+        "microSD hasta 512 GB",
+        "Externo USB-C 6W",
+        "Cámara individual sin centralita con ángulo ultra amplio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "eufyCam S330",
+      "badge": "🏆 Mejor Kit Solar 4K Centralizado",
+      "bestFor": "Chalets y adosados que buscan 2 a 4 cámaras sin cables con almacenamiento seguro dentro de casa",
+      "resolutionSpec": "4K UHD (3840x2160) · Apertura f/1.4",
+      "storageSpec": "HomeBase 3 (16 GB eMMC + bahía SATA 2.5\" hasta 16 TB)",
+      "connectivitySpec": "Enlace propietario a HomeBase 3 (Ethernet al router) · IP67",
+      "priceRange": "379–469 € / $ (kit 2 cámaras + HomeBase 3)",
+      "keySpecs": [
+        "Panel solar monocristalino integrado en la parte superior de cada cámara",
+        "Centralita HomeBase S380 con IA BionicMind (reconocimiento facial y vehículos)",
+        "Bahía interna SATA 2,5\" para instalar HDD o SSD de hasta 16 TB",
+        "Certificación IP67 resistente a lluvia intensa y polvo"
+      ],
+      "pros": [
+        "Almacenamiento centralizado dentro de casa: si roban la cámara, el vídeo está a salvo en la HomeBase",
+        "Con solo 2 horas de sol directo al día se mantiene al 100 % sin cables ni paneles extra",
+        "Reconocimiento facial local BionicMind sin pagar suscripción mensual"
+      ],
+      "cons": [
+        "El panel integrado obliga a montar la cámara donde dé el sol (no sirve bajo tejados oscuros sin panel externo)",
+        "Solo graba clips por movimiento (no admite grabación continua 24/7)"
+      ],
+      "analysis": "La eufyCam S330 (comercializada como eufyCam 3) destaca frente a las cámaras solares individuales con tarjeta microSD por su arquitectura centrada en la HomeBase 3 (S380). En lugar de guardar las grabaciones dentro de la propia cámara exterior —expuesta a robos o manipulaciones—, cada cámara transmite los clips de vídeo 4K cifrados directamente a la base conectada a tu router en el interior de la vivienda. De serie incluye 16 GB eMMC, pero su gran baza es la bahía SATA de 2,5 pulgadas: basta añadir un SSD económico de 1 TB o un disco de 2 TB para conservar literalmente años de clips de detección sin pagar un céntimo en cuotas. Además, la HomeBase 3 aporta el chip BionicMind, capaz de aprender los rostros de tu familia para evitar enviarte alertas cada vez que sales al jardín. En calidad de imagen, el sensor 4K con lente f/1.4 permite leer matrículas en entradas residenciales de día, y sus focos LED integrados iluminan a color cuando detectan movimiento nocturno.",
+      "queryES": "eufyCam S330 eufyCam 3 kit",
+      "queryUS": "eufyCam S330 eufyCam 3 kit"
+    },
+    {
+      "name": "eufyCam S3 Pro",
+      "badge": "🌙 Mejor Visión Nocturna Color",
+      "bestFor": "Quienes buscan la evolución directa de la S330 con visión nocturna ColorX sin foco y soporte 24/7 por USB",
+      "resolutionSpec": "4K UHD · MaxColor Vision (f/1.0)",
+      "storageSpec": "HomeBase 3 (16 GB + SATA 2.5\" hasta 16 TB)",
+      "connectivitySpec": "SolarPlus 2.0 + Radar + PIR · IP67",
+      "priceRange": "449–549 € / $ (kit 2 cámaras + HomeBase 3)",
+      "keySpecs": [
+        "Tecnología MaxColor Vision: imagen a color de noche sin encender focos",
+        "Doble sensor de detección (Radar + PIR) para menos falsas alarmas",
+        "Panel solar integrado un 50 % más eficiente + entrada USB-C para panel externo",
+        "Compatible con Apple HomeKit y grabación continua 24/7 solo si se enchufa por USB-C"
+      ],
+      "pros": [
+        "Salto notable en claridad nocturna sin delatar la cámara con un foco LED",
+        "Sensor radar + PIR reduce falsas activaciones por ramas o sombras",
+        "Admite panel solar externo si quieres colocar la cámara bajo un porche"
+      ],
+      "cons": [
+        "Precio sensiblemente más alto que el kit S330",
+        "En modo batería sigue grabando solo por eventos (24/7 exige cable USB-C a enchufe)"
+      ],
+      "analysis": "La eufyCam S3 Pro es la sucesora directa de la S330 dentro del ecosistema HomeBase 3. Mantiene la misma filosofía de almacenamiento local cifrado ampliable hasta 16 TB y cero cuotas, pero soluciona dos limitaciones de la S330: mejora drásticamente la visión nocturna mediante una lente ultrarrápida f/1.0 que capta color real con luz ambiental mínima sin encender focos llamativos, y añade un sensor radar junto al PIR tradicional para filtrar falsas alarmas con mayor precisión. Si tu presupuesto alcanza la S3 Pro y vigilas zonas con muy poca luz, merece la pena la diferencia; si tienes buena iluminación de calle o jardín, la S330 sigue ofreciendo una relación calidad-precio excelente.",
+      "queryES": "eufyCam S3 Pro kit",
+      "queryUS": "eufyCam S3 Pro kit"
+    },
+    {
+      "name": "Reolink Argus 4 Pro",
+      "badge": "📐 Mejor Ángulo 180° Sin Centralita",
+      "bestFor": "Fachadas anchas o jardines donde una sola cámara de 180° sustituye a dos cámaras",
+      "resolutionSpec": "4K 180° Dual Lens · ColorX nocturno",
+      "storageSpec": "microSD hasta 512 GB + Reolink Home Hub opcional",
+      "connectivitySpec": "Wi-Fi 6 Dual Band · Panel solar externo 6W",
+      "priceRange": "179–219 € / $ (con panel solar)",
+      "keySpecs": [
+        "Doble lente cosida para ofrecer 180° horizontales sin puntos ciegos",
+        "Visión nocturna ColorX f/1.0 en color sin infrarrojos ni focos",
+        "Wi-Fi 6 y batería interna de larga duración con panel externo 6W",
+        "Ranura microSD hasta 512 GB directamente en la cámara"
+      ],
+      "pros": [
+        "Cubre 180° reales con un solo equipo, ahorrando instalar dos cámaras en esquina",
+        "Panel solar externo de 6W con cable de 4 m para poner la cámara a la sombra",
+        "No requiere comprar una centralita HomeBase para empezar a grabar"
+      ],
+      "cons": [
+        "Al guardar en microSD interna, un robo físico de la cámara se lleva las grabaciones (salvo añadir Hub)",
+        "No incluye reconocimiento facial avanzado como BionicMind"
+      ],
+      "analysis": "La Reolink Argus 4 Pro es la gran alternativa fuera del ecosistema Eufy si necesitas cubrir un jardín o fachada muy ancha con una única cámara solar 4K. Sus dos objetivos se unen por software para entregar una panorámica de 180 grados en 4K, eliminando la necesidad de comprar dos cámaras separadas. Gracias a su panel solar externo de 6W con cable largo, puedes colocar la cámara protegida bajo un alero y llevar el panel al tejado, algo imposible en la eufyCam S330 sin accesorios adicionales. Su soporte para microSD de hasta 512 GB ofrece meses de retención de clips por movimiento sin cuotas.",
+      "queryES": "Reolink Argus 4 Pro panel solar",
+      "queryUS": "Reolink Argus 4 Pro solar panel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-forever-power-en-invierno",
+      "heading": "Autonomía solar real en invierno y colocación sin sombras",
+      "level": 2,
+      "paragraphs": [
+        "Eufy denomina Forever Power al sistema solar integrado en la parte superior de la eufyCam S330. En condiciones reales, cada cámara incorpora una batería interna de gran capacidad (13.400 mAh) combinada con un panel monocristalino integrado que aporta hasta unos 180–200 mAh diarios con apenas 2 horas de sol directo. En uso residencial normal (15 a 30 detecciones diarias), la cámara permanece entre el 90 % y el 100 % todo el año.",
+        "El único punto crítico es la ubicación: al estar el panel pegado al chasis de la cámara, no puedes esconder la cámara bajo un porche profundo o un alero que proyecte sombra constante. Si necesitas instalar una unidad en sombra, tendrás que valorar la eufyCam S3 Pro con panel externo o seguir nuestros consejos sobre <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar un panel solar en invierno</a> y <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a>."
+      ],
+      "bullets": [
+        "<strong>Batería de 13.400 mAh:</strong> ofrece hasta 6–12 meses de reserva incluso si pasa semanas con cielo cubierto.",
+        "<strong>Protección bajo cero:</strong> como toda batería Li-ion, pausa la recarga solar por debajo de 0 °C para proteger las celdas.",
+        "<strong>Sin cableado exterior:</strong> instalación en 10 minutos con dos tornillos por cámara."
+      ]
+    },
+    {
+      "id": "homebase-3-almacenamiento-16tb",
+      "heading": "HomeBase 3 (S380): disco duro de 2,5\" hasta 16 TB y BionicMind",
+      "level": 2,
+      "paragraphs": [
+        "La verdadera joya del kit es la centralita HomeBase 3. De fábrica trae 16 GB de memoria eMMC integrados, suficientes para varios meses de clips cortos si solo tienes 2 cámaras con poca actividad. Sin embargo, levantando la tapa superior puedes atornillar cualquier disco duro mecánico o SSD SATA de 2,5 pulgadas (hasta 16 TB, aunque con un SSD de 1 TB como el Samsung 870 EVO tendrás silencio absoluto de 0 dB y espacio para años).",
+        "Al grabar únicamente clips de 10 a 60 segundos activados por movimiento (no 24/7), el consumo diario por cámara ronda los 200–600 MB al día. Con un SSD de 1 TB y 4 cámaras eufyCam S330, el historial puede superar los 4 o 5 años antes de empezar a sobrescribir. Puedes comprobar cómo varía la retención según el número de clips diarios en la <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a>."
+      ],
+      "callout": {
+        "label": "Recomendación de disco para HomeBase 3",
+        "text": "Instala un SSD SATA de 2,5\" de 1 TB en lugar de un disco duro mecánico tradicional: consume menos energía, no vibra, es totalmente silencioso en el salón y abre los clips 4K en la app mucho más rápido."
+      }
+    },
+    {
+      "id": "calidad-4k-y-vision-nocturna",
+      "heading": "Calidad de imagen 4K, ángulo de 135° y visión nocturna",
+      "level": 2,
+      "paragraphs": [
+        "La eufyCam S330 monta un sensor 4K (3840x2160 píxeles) con un amplio campo de visión diagonal de 135° y apertura f/1.4. De día, la nitidez permite distinguir rostros a 8–10 metros y leer matrículas de coches estacionados en la entrada sin la distorsión pixelada de las cámaras 1080p.",
+        "De noche puedes alternar entre infrarrojos discretos en blanco y negro o activar el foco LED integrado cuando detecta movimiento para grabar a color. Si quieres comparar este sistema con otras opciones inalámbricas del mercado, visita nuestras comparativas de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras 4G con tarjeta SIM</a> para fincas sin Wi-Fi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre eufyCam S330, S3 Pro y Reolink Argus 4 Pro",
+    "paragraphs": [
+      "El kit eufyCam S330 + HomeBase 3 es la compra más equilibrada si buscas un sistema multicámara limpio, sin cables ni paneles sueltos colgando por la fachada, y quieres la tranquilidad de que todas las grabaciones 4K queden cifradas dentro de casa en un SSD ampliable sin pagar cuotas mensuales. Es ideal para chalets con jardín donde las cámaras reciben al menos dos horas de sol directo al día.",
+      "Da el salto a la eufyCam S3 Pro si tu entrada está completamente a oscuras por la noche y quieres imagen en color sin encender un foco LED disuasorio, o si necesitas colocar una cámara bajo techo usando un panel externo. Por el contrario, elige la Reolink Argus 4 Pro si solo necesitas una cámara panorámica de 180° para cubrir toda una fachada de golpe y prefieres no instalar una centralita junto al router."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La eufyCam S330 puede grabar 24/7 de forma continua?",
+      "answer": "No. Al funcionar con batería y panel solar integrado, la eufyCam S330 graba exclusivamente clips activados por detección de movimiento (personas, vehículos o mascotas) para garantizar su autonomía energética."
+    },
+    {
+      "question": "¿Cuántos días graban los 16 GB internos de la HomeBase 3 sin añadir disco?",
+      "answer": "Con un kit de 2 cámaras y unas 20–30 detecciones diarias en 4K, los 16 GB internos suelen durar entre 1 y 3 meses antes de sobrescribirse. Si añades un SSD de 1 TB, tendrás espacio para varios años de clips."
+    },
+    {
+      "question": "¿Las cámaras S330 se conectan al Wi-Fi de mi router o a la HomeBase 3?",
+      "answer": "Se conectan directamente a la señal inalámbrica dedicada que emite la HomeBase 3 (que va conectada por cable Ethernet al router). Esto reduce la saturación de tu Wi-Fi doméstico y mejora el cifrado."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

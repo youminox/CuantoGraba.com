@@ -1,0 +1,147 @@
+{
+  "id": 63,
+  "slug": "distancia-maxima-cable-ethernet-poe-100-metros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Distancia Máxima de un Cable PoE (100 m) y Cómo Superarla Hasta 250 m",
+  "metaDescription": "Cuándo funciona el modo Extend a 10 Mbps de switches PoE, cómo usar extensores repetidores PoE en cascada y límites físicos del cobre.",
+  "primaryKeyword": "distancia maxima cable ethernet poe camaras 250m",
+  "secondaryKeywords": [
+    "distancia maxima cable ethernet poe camaras 250m guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Estándar 100 m (1 Gbps) · Extend 250 m (10 Mbps)",
+    "storageSpec": "Cat5e / Cat6 100% Cobre puro",
+    "connectivitySpec": "Extensores PoE / Fibra óptica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1332,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia máxima oficial de un cable Ethernet PoE para datos y energía es de 100 metros (328 pies) utilizando cable Cat5e o Cat6 de cobre puro. Para alcanzar hasta 250 metros sin instalar un punto de luz intermedio, puedes activar el modo Extend de tu switch PoE (que reduce la velocidad a 10 Mbps) o intercalar un extensor repetidor PoE cada 100 metros.",
+  "sections": [
+    {
+      "id": "por-que-limite-ethernet-es-100-metros",
+      "heading": "Por qué el límite físico de Ethernet PoE está fijado en 100 metros",
+      "level": 2,
+      "paragraphs": [
+        "El estándar IEEE 802.3 establece un límite máximo de 100 metros de extremo a extremo para cables de par trenzado (90 metros de cableado estructurado sólido más 10 metros repartidos entre latiguillos de conexión). Esta barrera responde a dos fenómenos físicos simultáneos: la atenuación de la señal de datos de alta frecuencia y la caída de voltaje de la corriente continua por resistencia del cobre.",
+        "A partir de los 100 metros, las colisiones temporales y la pérdida de intensidad en los pulsos de datos provocan pérdida de paquetes, cortes en el flujo RTSP y desconexiones en el NVR. Al mismo tiempo, enviar 48 V DC a través de cientos de metros de hilo fino de calibre 24 AWG o 23 AWG genera una caída de tensión notable. Si el cable además es de mala calidad o de aluminio recubierto de cobre, la cámara ni siquiera arrancará a los 40 metros."
+      ],
+      "bullets": [
+        "<strong>Calibre del conductor:</strong> un cable Cat6 de cobre puro de 23 AWG tiene menor resistencia eléctrica por metro que un Cat5e de 24 AWG, entregando más voltaje limpio al final de la línea.",
+        "<strong>Consumo de la cámara:</strong> a 95 metros, una cámara fija de 7 W suele funcionar bien, pero una cámara PTZ de 22 W puede sufrir reinicios nocturnos por caída de tensión."
+      ]
+    },
+    {
+      "id": "como-funciona-modo-extend-250-metros",
+      "heading": "Modo Extend (250 m) en switches PoE: ventajas y letra pequeña",
+      "level": 2,
+      "paragraphs": [
+        "Muchos <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switches PoE diseñados para videovigilancia</a> incorporan un pequeño interruptor físico frontal etiquetado como «Extend» o «CCTV Mode». Al activarlo, los puertos pasan de negociar a 100 Mbps o 1000 Mbps a trabajar exclusivamente a <strong>10 Mbps Half/Full Duplex</strong>. Al reducir drásticamente la frecuencia de la señal de datos, el cable tolera mucha más atenuación y logra mantener el enlace activo hasta 250 metros.",
+        "¿Es suficiente un enlace de 10 Mbps para una cámara de seguridad moderna? Para una sola cámara por cable, sí: una cámara 4K UHD comprimida en H.265 suele emitir un bitrate de entre 4 y 8 Mbps, como puedes comprobar configurando parámetros en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Sin embargo, el modo Extend tiene limitaciones importantes que debes conocer antes de tirar 200 metros de bobina:"
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para superar los 100 metros en instalaciones PoE",
+        "headers": [
+          "Método de extensión",
+          "Distancia máxima",
+          "Velocidad de enlace",
+          "Potencia útil aproximada al final"
+        ],
+        "rows": [
+          [
+            "Cable Cat6 cobre directo",
+            "100 metros",
+            "100 / 1000 Mbps",
+            "Hasta 12,95 W (af) / 25,5 W (at)"
+          ],
+          [
+            "Modo Extend del Switch PoE",
+            "250 metros",
+            "10 Mbps",
+            "8 – 11 W (solo cámaras fijas de bajo consumo)"
+          ],
+          [
+            "Extensor / Repetidor PoE (1 unidad)",
+            "200 metros (100+100)",
+            "100 Mbps",
+            "18 – 20 W si se alimenta con PoE+ (802.3at)"
+          ],
+          [
+            "Conversor Media Converter + Fibra",
+            "2 a 20 kilómetros",
+            "1000 Mbps",
+            "Requiere punto de luz en el extremo remoto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "extensores-repetidores-poe-en-cascada",
+      "heading": "Extensores PoE activos en cascada: mantener 100 Mbps hasta 300 metros",
+      "level": 2,
+      "paragraphs": [
+        "Si el modo Extend a 10 Mbps se queda corto para una cámara 4K con bitrate alto, o si tu NVR no dispone de interruptor Extend, la solución más limpia son los <strong>extensores o repetidores PoE activos</strong> (también llamados PoE Extenders). Se trata de pequeñas cajas estancas IP67 que se intercalan a mitad del recorrido, alrededor de los 90 o 100 metros, sin necesidad de enchufe eléctrico.",
+        "El extensor toma una pequeña parte de la energía PoE entrante (alrededor de 1,5 a 2 W) para regenerar por completo tanto la señal de datos a 100 Mbps como el voltaje de alimentación para otros 100 metros adicionales. Algunos modelos permiten encadenar hasta dos o tres extensores en serie para alcanzar 300 o 400 metros, siempre que el switch inicial entregue suficiente potencia, por ejemplo mediante un puerto PoE+ 802.3at como explicamos en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">cómo calcular el PoE Budget</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a colocar un extensor PoE en cascada a 100 metros para llegar hasta los 200 metros, alimenta ese puerto desde un switch PoE+ (802.3at de 30 W) o un inyector PoE+ en el origen. Si partes de un puerto 802.3af básico (15,4 W), la pérdida de los dos tramos y el consumo del extensor dejarán a la cámara sin fuerza por la noche."
+      }
+    },
+    {
+      "id": "importancia-critica-cable-cobre-puro",
+      "heading": "El requisito obligatorio: cable 100 % cobre puro y calibre adecuado",
+      "level": 2,
+      "paragraphs": [
+        "Ningún modo Extend ni extensor PoE funcionará si intentas ahorrar dinero en la bobina de cable. En el mercado abundan cables Ethernet baratos etiquetados como «Cat6» fabricados con CCA (Copper Clad Aluminum, aluminio recubierto de una fina capa de cobre). El aluminio tiene una resistencia eléctrica un 55 % superior al cobre puro.",
+        "En tiradas cortas de 10 o 15 metros dentro de casa, un cable CCA puede pasar desapercibido; pero a partir de 40 u 80 metros provoca caídas de voltaje severas, calentamiento de la cubierta y reinicios aleatorios de la cámara. Para cualquier instalación exterior o superior a 30 metros, exige siempre cable certificado <strong>100 % cobre puro (Bare Copper)</strong> de calibre 23 AWG o 24 AWG con cubierta exterior PE resistente a rayos UV si va a ir por fachada o enterrado en tubo."
+      ],
+      "bullets": [
+        "<strong>Verifica la resistencia:</strong> un buen cable Cat6 de cobre puro tiene una resistencia aproximada de 7 a 9 ohmios por cada 100 metros; el CCA supera los 14–16 ohmios.",
+        "<strong>Protege el sistema eléctrico:</strong> en tiradas largas exteriores, un rayo cercano induce sobretensiones en el cableado; protege tu switch y NVR con un <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">SAI con protección contra picos</a> y calcula su respaldo en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI</a>."
+      ]
+    },
+    {
+      "id": "cuando-abandonar-cobre-y-usar-fibra-o-radioenlace",
+      "heading": "Cuándo olvidar el cable Ethernet y pasar a fibra óptica o radioenlace",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los extensores PoE permiten llegar a 200 o 250 metros, si necesitas llevar cámaras a una nave agrícola, una caseta de aperos o un portón situado a más de 250 metros, el cobre deja de ser práctico y seguro. En esas distancias, las diferencias de potencial de tierra entre dos edificios conectados por cobre pueden dañar los puertos de red durante una tormenta.",
+        "Si dispones de corriente eléctrica en el punto remoto, la opción profesional es tender un cable de fibra óptica preconectorizado con dos conversores de medios (Media Converters) y un pequeño switch PoE local, o bien instalar una pareja de antenas punto a punto (radioenlace Wi-Fi direccional en 5 GHz) si hay visión directa sin árboles ni muros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El modo Extend a 250 metros funciona con cualquier cable de red?",
+      "answer": "No. Para superar los 150–250 metros con el modo Extend es imprescindible utilizar cable Ethernet Cat5e o Cat6 100 % cobre puro (23 AWG o 24 AWG). Con cable CCA de aluminio recubierto, la caída de voltaje impedirá que la cámara encienda los infrarrojos mucho antes de llegar a los 200 metros."
+    },
+    {
+      "question": "¿Puedo conectar dos cámaras al final de un cable de 200 metros?",
+      "answer": "Solo si usas un extensor PoE de dos salidas alimentado por un puerto PoE+ (802.3at) o PoE++ (802.3bt) en el origen, y siempre que ambas cámaras sean fijas de bajo consumo (6–7 W cada una). Con el modo Extend de 10 Mbps no es recomendable dividir el enlace."
+    },
+    {
+      "question": "¿Afecta el modo Extend de 10 Mbps a la calidad de grabación 4K?",
+      "answer": "Si la cámara graba en H.265 a un bitrate de 4 a 6 Mbps, un enlace estable de 10 Mbps es suficiente para transmitir el vídeo al NVR. Sin embargo, si configuras la cámara en H.264 con bitrate alto (8–12 Mbps), sufrirás tirones y pérdida de fotogramas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

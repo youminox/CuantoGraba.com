@@ -1,0 +1,283 @@
+{
+  "id": 255,
+  "slug": "camaras-interior-wifi-doble-banda-5ghz",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "camaras-interior",
+  "title": "Mejores Cámaras de Seguridad Interior Wi-Fi Doble Banda 5 GHz",
+  "metaDescription": "Qué cámaras domésticas soportan Wi-Fi 5 GHz y Wi-Fi 6 para evitar saturaciones en pisos con muchos routers vecinos y lograr streaming fluido en 2K/4K.",
+  "primaryKeyword": "camaras interior wifi doble banda 5ghz",
+  "secondaryKeywords": [
+    "camaras interior wifi doble banda 5ghz amazon",
+    "camaras interior wifi doble banda 5ghz espana",
+    "xiaomi smart camera c400 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Smart Camera C400",
+    "Xiaomi Smart Camera C500 Pro",
+    "Eufy Indoor Cam S350",
+    "Aqara Camera Hub G3"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2.5K a 4K UHD · H.265",
+    "storageSpec": "microSD 128–256 GB + NAS / HomeKit",
+    "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz & Wi-Fi 6"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1689,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si vives en un edificio con decenas de redes vecinas saturando los 2.4 GHz, las mejores cámaras de seguridad interior con Wi-Fi de doble banda 5 GHz son la Xiaomi Smart Camera C500 Pro (3K con escudo físico), la Eufy Indoor Cam S350 (Wi-Fi 6 y doble lente 4K) y la económica Xiaomi Smart Camera C400 (2.5K). Para usuarios de Apple HomeKit y domótica Zigbee destaca además la Aqara Camera Hub G3.",
+  "comparisonTable": {
+    "caption": "Comparativa de cámaras de interior con Wi-Fi 5 GHz y Wi-Fi 6 sin cuotas",
+    "headers": [
+      "Modelo",
+      "Wi-Fi y Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Xiaomi Smart Camera C400",
+        "Dual 2.4/5 GHz · 2.5K 4MP",
+        "microSD hasta 256 GB + NAS SMB",
+        "Sí (cero cuotas)",
+        "Mejor calidad-precio 5 GHz"
+      ],
+      [
+        "Xiaomi Smart Camera C500 Pro",
+        "Dual 2.4/5 GHz · 3K 5MP HDR",
+        "microSD hasta 256 GB + NAS SMB",
+        "Sí (IA local + escudo físico)",
+        "Privacidad física y contraluces"
+      ],
+      [
+        "Eufy Indoor Cam S350",
+        "Wi-Fi 6 Dual Band · Dual 4K+2K",
+        "microSD hasta 128 GB + HomeBase 3",
+        "Sí (IA personas/mascotas)",
+        "Máxima fluidez y zoom 8x"
+      ],
+      [
+        "Aqara Camera Hub G3",
+        "Dual 2.4/5 GHz · 2K (1296p)",
+        "microSD hasta 128 GB + HomeKit",
+        "Sí (HomeKit + Hub Zigbee)",
+        "Domótica Apple HomeKit y Zigbee"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Smart Camera C400",
+      "badge": "🏆 Mejor Calidad-Precio 5 GHz",
+      "bestFor": "Pisos urbanos saturados de Wi-Fi que buscan nitidez 2.5K e IR invisible por menos de 50 €",
+      "resolutionSpec": "2.5K 4MP (2560×1440) · F1.4 · H.265",
+      "storageSpec": "microSD hasta 256 GB + NAS SMB",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4 / 5 GHz",
+      "priceRange": "39–49 € / $",
+      "keySpecs": [
+        "Conectividad Wi-Fi de doble banda 2.4 GHz y 5 GHz",
+        "Sensor 2.5K de 4MP con apertura luminosa F1.4",
+        "LEDs infrarrojos de 940 nm totalmente invisibles de noche",
+        "Soporte de copia de seguridad directa a NAS por SMB"
+      ],
+      "pros": [
+        "Precio muy ajustado para incluir Wi-Fi 5 GHz y apertura F1.4",
+        "Sin resplandor rojo nocturno gracias a los 940 nm (ideal dormitorios)",
+        "Compresión H.265 que estira la microSD de 256 GB casi dos semanas"
+      ],
+      "cons": [
+        "No incluye tapa física para ocultar la lente como la C500 Pro",
+        "No incluye el adaptador de enchufe USB en la caja en varias versiones EU"
+      ],
+      "analysis": "La Xiaomi Smart Camera C400 es el punto de entrada más inteligente cuando sufres microcortes en 2.4 GHz dentro de un piso rodeado de routers vecinos. Al conectarse a la banda de 5 GHz del router del salón, evita interferencias de microondas, dispositivos Bluetooth y redes adyacentes, logrando que la vista en directo 2.5K abra sin retardo. Su apertura F1.4 capta mucha luz en penumbra y sus LEDs de 940 nm son completamente invisibles en dormitorios. Con una microSD de 256 GB graba alrededor de 11–13 días continuos 24/7 en H.265 sin pagar suscripciones.",
+      "queryES": "Xiaomi Smart Camera C400 2.5K amazon",
+      "queryUS": "Xiaomi Smart Camera C400 2.5K"
+    },
+    {
+      "name": "Xiaomi Smart Camera C500 Pro",
+      "badge": "🔒 Mejor Privacidad Física 5 GHz",
+      "bestFor": "Salones con ventanales luminosos que exigen HDR, 3K y bloqueo físico de lente",
+      "resolutionSpec": "3K 5MP (2960×1666) · HDR · H.265",
+      "storageSpec": "microSD hasta 256 GB + NAS SMB",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4 / 5 GHz",
+      "priceRange": "55–68 € / $",
+      "keySpecs": [
+        "Resolución 3K de 5 megapíxeles con modo HDR para contraluces",
+        "Escudo físico motorizado que oculta la lente dentro de la carcasa",
+        "Wi-Fi Dual Band 2.4/5 GHz y chip de cifrado MJA1",
+        "Detección inteligente local de personas y mascotas sin cuotas"
+      ],
+      "pros": [
+        "El modo HDR evita que la imagen salga quemada si apunta hacia una ventana",
+        "Privacidad física real programable por horarios en Xiaomi Home",
+        "Detalle 3K muy nítido al hacer zoom digital"
+      ],
+      "cons": [
+        "Sin protocolo RTSP/ONVIF abierto para grabadores NVR universales",
+        "Tope de microSD en 256 GB"
+      ],
+      "analysis": "La Xiaomi Smart Camera C500 Pro mejora a la C400 en tres frentes concretos: sube a 5 megapíxeles (3K), añade rango dinámico HDR real para que una ventana soleada al fondo no oscurezca los rostros en el salón, e incorpora un obturador físico que esconde el objetivo hacia arriba cuando estás en casa. Manteniendo el Wi-Fi de 5 GHz y el volcado directo a NAS por SMB, es una opción sobresaliente si valoras la privacidad sin pagar cuotas.",
+      "queryES": "Xiaomi Smart Camera C500 Pro 3K amazon",
+      "queryUS": "Xiaomi Smart Camera C500 Pro 3K"
+    },
+    {
+      "name": "Eufy Indoor Cam S350",
+      "badge": "🚀 Mejor Wi-Fi 6 + Doble Lente 4K",
+      "bestFor": "Salones amplios que necesitan Wi-Fi 6 y zoom híbrido 8x sin pixelar",
+      "resolutionSpec": "Dual 4K + 2K Teleobjetivo (Zoom 8x)",
+      "storageSpec": "microSD hasta 128 GB + HomeBase 3",
+      "connectivitySpec": "Wi-Fi 6 Dual Band 2.4 / 5 GHz",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Módulo Wi-Fi 6 (802.11ax) de doble banda 2.4 y 5 GHz",
+        "Doble cámara 4K gran angular + 2K teleobjetivo en pantalla dividida",
+        "Giro 360° con modo privacidad hacia atrás",
+        "Compatible con Eufy HomeBase 3 para almacenamiento en disco duro"
+      ],
+      "pros": [
+        "El Wi-Fi 6 maneja sin despeinarse dos flujos simultáneos 4K+2K",
+        "Zoom óptico/híbrido 8x muy superior al zoom digital de cualquier cámara",
+        "IA local rápida y sin suscripciones"
+      ],
+      "cons": [
+        "Ranura microSD limitada a 128 GB (solo ~3–4 días en grabación continua)",
+        "Precio superior al doble que la Xiaomi C400"
+      ],
+      "analysis": "Si tienes un router Wi-Fi 6 moderno y quieres lo máximo en velocidad de respuesta y calidad óptica, la Eufy Indoor Cam S350 juega en otra liga. Sus dos lentes (4K abierta y 2K teleobjetivo) transmiten en paralelo con una latencia mínima gracias al chip Wi-Fi 6 en 5 GHz. Es la única cámara de esta lista capaz de hacer zoom limpio a 10 metros sin pixelar la imagen.",
+      "queryES": "Eufy Indoor Cam S350 4K amazon",
+      "queryUS": "Eufy Indoor Cam S350 4K"
+    },
+    {
+      "name": "Aqara Camera Hub G3",
+      "badge": "🍏 Mejor HomeKit y Hub Zigbee",
+      "bestFor": "Hogares con Apple HomeKit que quieren centralita domótica Zigbee integrada",
+      "resolutionSpec": "2K (2304×1296) · Reconocimiento gestos",
+      "storageSpec": "microSD hasta 128 GB + iCloud HomeKit",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4 / 5 GHz + Zigbee 3.0",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Soporte oficial Apple HomeKit Secure Video y Google/Alexa",
+        "Funciona además como Hub Zigbee 3.0 para sensores de puerta y movimiento",
+        "Emisor infrarrojo 360° para controlar aires acondicionados o TV",
+        "Wi-Fi de doble banda 2.4 GHz y 5 GHz"
+      ],
+      "pros": [
+        "Tres dispositivos en uno: cámara 2K, hub Zigbee y mando IR universal",
+        "Modo privacidad físico con simpática cubierta protectora",
+        "Integración impecable en la app Casa de Apple"
+      ],
+      "cons": [
+        "HomeKit limita la grabación en iCloud a 1080p",
+        "Precio elevado si no vas a aprovechar sus funciones domóticas Zigbee"
+      ],
+      "analysis": "La Aqara Camera Hub G3 es mucho más que una cámara Wi-Fi de 5 GHz: integra una centralita Zigbee 3.0 capaz de enlazar hasta 128 sensores de puertas, fugas de agua o enchufes inteligentes Aqara, además de un emisor infrarrojo para encender el aire acondicionado desde el móvil. Si usas Apple HomeKit, su conectividad en 5 GHz garantiza una respuesta inmediata en el iPhone y Apple TV.",
+      "queryES": "Aqara Camera Hub G3 amazon",
+      "queryUS": "Aqara Camera Hub G3 2K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-wifi-5ghz-en-pisos",
+      "heading": "Por qué muchas cámaras fallan en 2.4 GHz y cuándo necesitas 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras económicas (incluidas las populares Tapo C210 y C225) operan exclusivamente en la banda Wi-Fi de 2.4 GHz. En chalets aislados eso es una ventaja porque los 2.4 GHz atraviesan mejor las paredes, pero dentro de un bloque de pisos urbanos esa banda solo tiene 3 canales que no se solapan (1, 6 y 11) compartidos con 20 o 30 routers vecinos, teclados inalámbricos y microondas.",
+        "El resultado es conocido: abres la app y la imagen tarda 8 segundos en cargar, se congela al mover el cabezal o pierde la conexión por las tardes cuando todos los vecinos ven streaming. Pasar a una cámara con Wi-Fi de 5 GHz desbloquea decenas de canales limpios y mucho más ancho de banda para flujos 2.5K, 3K y 4K sin microcortes."
+      ],
+      "bullets": [
+        "<strong>Regla de distancia:</strong> la banda de 5 GHz rinde de maravilla dentro de la misma habitación o a través de 1 tabique fino, pero pierde fuerza tras 2 o 3 muros gruesos.",
+        "<strong>No separes el SSID si tienes malla Mesh:</strong> los routers modernos gestionan bien el band steering, aunque algunas cámaras permiten forzar 5 GHz desde la app."
+      ]
+    },
+    {
+      "id": "almacenamiento-local-microsd-nas-5ghz",
+      "heading": "Ventajas de los 5 GHz al hacer copia en NAS o revisar grabaciones",
+      "level": 2,
+      "paragraphs": [
+        "El beneficio del Wi-Fi 5 GHz no solo se nota al ver el directo en 4K, sino también cuando descargas un clip largo de la tarjeta microSD al móvil o cuando configuras la copia automática en red local hacia un NAS (función disponible por SMB en las Xiaomi C400 y C500 Pro). La transferencia de archivos es hasta cuatro veces más rápida que en 2.4 GHz saturados.",
+        "Recuerda dimensionar la capacidad de tu tarjeta High Endurance según la resolución elegida en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>, y revisa dónde colocarla para cubrir puertas y pasillos en <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de bandas Wi-Fi en interiores domésticos",
+        "headers": [
+          "Parámetro",
+          "Wi-Fi 2.4 GHz",
+          "Wi-Fi 5 GHz / Wi-Fi 6"
+        ],
+        "rows": [
+          [
+            "Velocidad real típica",
+            "20 – 50 Mbps",
+            "150 – 600+ Mbps"
+          ],
+          [
+            "Saturación en edificios",
+            "Muy alta (solo 3 canales limpios)",
+            "Muy baja (múltiples canales DFS/no solapados)"
+          ],
+          [
+            "Penetración de muros gruesos",
+            "Alta (mayor alcance)",
+            "Media-Baja (ideal 1–2 estancias)"
+          ],
+          [
+            "Carga del directo 3K/4K",
+            "Más lenta (2–6 s)",
+            "Casi instantánea (< 1,5 s)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu piso es muy grande y el router está a tres paredes de distancia, una cámara de 5 GHz puede cambiar automáticamente a 2.4 GHz para no desconectarse. Comprueba en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a> o <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">cámaras para mascotas y bebés</a> qué opción encaja mejor con tu distribución."
+      }
+    },
+    {
+      "id": "privacidad-reflejos-y-red-mesh-5ghz",
+      "heading": "Privacidad en casa, reflejos nocturnos y redes Mesh",
+      "level": 2,
+      "paragraphs": [
+        "En interiores domésticos, la estabilidad del Wi-Fi de 5 GHz facilita integrar cámaras con redes Mesh modernas siempre que no separes manualmente los nombres de red con configuraciones incompatibles durante el emparejamiento inicial. Si algún modelo requiere 2,4 GHz solo para el código QR inicial, puedes conectarlo ahí y luego pasarlo a 5 GHz o aprovechar el cambio automático de banda.",
+        "Además, si colocas la cámara en una estantería mirando hacia un patio o calle a través de la ventana, recuerda desactivar los LEDs infrarrojos en la app para evitar el destello blanco nocturno contra el vidrio, tal como explicamos en nuestra guía sobre <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara de seguridad detrás de cristal y reflejos de noche</a>. Y si prefieres no grabar cuando estás en casa, activa las rutinas de geovallado o el obturador físico motorizado en modelos como Xiaomi C500 Pro o Aqara G3."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu piso y tu router",
+    "paragraphs": [
+      "Si buscas la mejor relación calidad-precio con Wi-Fi 5 GHz para vigilar un dormitorio infantil o un salón urbano, la Xiaomi Smart Camera C400 ofrece nitidez 2.5K, infrarrojos invisibles de 940 nm y soporte de 256 GB por menos de 50 euros. Si quieres añadir obturador físico de privacidad y modo HDR frente a ventanales, sube a la Xiaomi Smart Camera C500 Pro.",
+      "Para salones amplios donde quieras hacer zoom óptico/híbrido 8x con Wi-Fi 6 de máxima velocidad, elige la Eufy Indoor Cam S350; y si todo tu hogar gira en torno a Apple HomeKit y sensores Zigbee, la Aqara Camera Hub G3 es la centralita más completa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si mi cámara solo tiene Wi-Fi 2.4 GHz funcionará con mi router de fibra moderno?",
+      "answer": "Sí. Todos los routers de fibra actuales emiten simultáneamente en 2.4 GHz y 5 GHz. El único requisito es que durante la configuración inicial conectes temporalmente tu móvil a la red 2.4 GHz si el router las tiene separadas."
+    },
+    {
+      "question": "¿Gasta más electricidad una cámara operando en 5 GHz?",
+      "answer": "La diferencia es insignificante (menos de 0,5 vatios), alrededor de unos 3–4 euros de electricidad al año estando encendida 24/7."
+    },
+    {
+      "question": "¿Puedo poner una cámara 5 GHz detrás de una ventana mirando a la calle?",
+      "answer": "Sí, el Wi-Fi 5 GHz funciona sin problemas dentro de casa junto a la ventana; solo recuerda apagar los LEDs infrarrojos en la app como explicamos en <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámaras detrás del cristal y reflejos nocturnos</a>."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

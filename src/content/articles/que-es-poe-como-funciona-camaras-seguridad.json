@@ -1,0 +1,142 @@
+{
+  "id": 45,
+  "slug": "que-es-poe-como-funciona-camaras-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Qué es PoE y Por Qué Es Superior al Wi-Fi en Videovigilancia",
+  "metaDescription": "Cómo viajan datos y electricidad por un único cable Ethernet, ventajas frente a inhibidores Wi-Fi y estabilidad real en grabación continua 24/7.",
+  "primaryKeyword": "que es poe camaras seguridad como funciona",
+  "secondaryKeywords": [
+    "que es poe camaras seguridad como funciona guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "4K / 8MP sin compresión extra",
+    "storageSpec": "Grabación 24/7 directa a NVR",
+    "connectivitySpec": "IEEE 802.3af/at · Hasta 100 m"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1042,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "PoE (Power over Ethernet) es una tecnología estandarizada que transmite datos de vídeo y energía eléctrica continua (48V) simultáneamente por un único cable de red Ethernet (Cat5e/Cat6) hasta 100 metros de distancia. En videovigilancia es muy superior al Wi-Fi porque elimina caídas de señal, es inmune a saturación inalámbrica o inhibidores de frecuencia y permite grabar 24/7 en 4K directamente en un NVR.",
+  "sections": [
+    {
+      "id": "como-viajan-datos-electricidad-mismo-cable",
+      "heading": "Cómo viajan datos y electricidad por un único cable Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Un cable Ethernet estándar (Cat5e o Cat6) contiene cuatro pares de hilos de cobre trenzados. Gracias a los estándares internacionales IEEE 802.3af (PoE hasta 15,4 W) e IEEE 802.3at (PoE+ hasta 30 W), un switch PoE o un grabador NVR inyecta corriente continua de unos 48 voltios sin interferir con los paquetes de datos digitales de vídeo.",
+        "Antes de enviar electricidad, el equipo emisor realiza una comprobación de firma eléctrica en milisegundos: si detecta que al otro lado hay una cámara IP compatible con PoE, suministra la potencia justa; si conectas un portátil o un dispositivo sin PoE, solo envía datos, evitando cualquier cortocircuito. Este diseño simplifica enormemente la instalación exterior porque no necesitas llevar un enchufe de 220V hasta el techo del porche o la esquina de la fachada."
+      ],
+      "bullets": [
+        "<strong>Alcance de hasta 100 metros sin repetidores:</strong> puedes cubrir naves, chalets o parcelas largas con un único tirón de cable Cat6.",
+        "<strong>Un solo punto eléctrico centralizado:</strong> si conectas el NVR PoE y el router a un pequeño SAI (UPS) dentro de casa, todas las cámaras seguirán grabando aunque corten la luz general."
+      ]
+    },
+    {
+      "id": "ventajas-poe-frente-wifi-inhibidores-estabilidad",
+      "heading": "Por qué PoE supera al Wi-Fi en estabilidad, latencia y seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las cámaras Wi-Fi actuales funcionan muy bien en pisos pequeños, dependen siempre de un medio compartido e inestable. Paredes de hormigón, microondas, redes vecinas o simplemente cuatro cámaras 2K transmitiendo a la vez terminan provocando microcortes, pérdida de fotogramas y retardo al abrir la app. Además, cualquier cámara Wi-Fi puede quedar desconectada mediante ataques de desautenticación Wi-Fi o inhibidores de 2.4/5 GHz.",
+        "Una cámara PoE conectada por cable físico a un grabador local mantiene un enlace dedicado de 100 Mbps o 1000 Mbps las 24 horas. No sufre interferencias de radiofrecuencia, soporta bitrates altos en 4K UHD sin pixelar escenas con lluvia o viento, y permite aprovechar protocolos abiertos como los que explicamos en <a href=\"/que-es-onvif-rtsp-camaras-ip-compatibilidad/\">qué son ONVIF y RTSP en cámaras IP</a>."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Cámaras PoE cableadas vs Cámaras Wi-Fi",
+        "headers": [
+          "Criterio técnico",
+          "Sistema PoE + NVR",
+          "Cámara Wi-Fi doméstica"
+        ],
+        "rows": [
+          [
+            "Cableado necesario",
+            "1 cable Ethernet (datos + luz)",
+            "Cable de corriente DC + Wi-Fi"
+          ],
+          [
+            "Estabilidad en 4K 24/7",
+            "99,9 % sin microcortes",
+            "Variable según muros y saturación"
+          ],
+          [
+            "Vulnerabilidad a inhibidores",
+            "Inmune (enlace cableado)",
+            "Vulnerable en bandas 2.4 / 5 GHz"
+          ],
+          [
+            "Respaldo ante corte de luz",
+            "Fácil con 1 solo SAI junto al NVR",
+            "Complejo si están enchufadas lejos"
+          ],
+          [
+            "Almacenamiento habitual",
+            "Disco duro NVR (1 TB a 16 TB)",
+            "microSD local (64 GB a 512 GB)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estandares-poe-af-at-pasivo-cuidado",
+      "heading": "Estándares IEEE 802.3af/at frente a PoE pasivo: qué debes vigilar",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar cámaras o switches PoE, fíjate siempre en que especifiquen compatibilidad con el estándar activo IEEE 802.3af (hasta 15,4 W, suficiente para casi cualquier cámara fija de 4MP a 8MP con infrarrojos) o IEEE 802.3at PoE+ (hasta 30 W, necesario para domos motorizados PTZ con calefactor o focos LED potentes).",
+        "Evita confundirlos con inyectores de «PoE pasivo» de 12V o 24V usados en algunas antenas antiguas, ya que envían voltaje fijo sin negociación previa y pueden quemar una cámara estándar. Si buscas soluciones listas para conectar y grabar sin errores de compatibilidad, revisa nuestra selección de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Para instalaciones exteriores bajo sol o lluvia, utiliza siempre cable Ethernet Cat6 100 % cobre (evita el aluminio bañado en cobre CCA) con cubierta PE negra si queda a la intemperie. El cable CCA tiene mayor resistencia eléctrica y provoca caídas de tensión PoE a partir de 30–40 metros."
+      }
+    },
+    {
+      "id": "almacenamiento-centralizado-nvr-grabacion-continua",
+      "heading": "Grabación centralizada en disco duro: la gran ventaja oculta del PoE",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la estabilidad de red, la gran diferencia práctica del PoE es dónde se guardan las pruebas. En una cámara Wi-Fi exterior con microSD, si un intruso alcanza la cámara y la arranca, se lleva las grabaciones consigo. En un sistema PoE, las cámaras envían el vídeo en tiempo real hacia un grabador guardado bajo llave en el interior de la vivienda, equipado con discos duros CMR de videovigilancia de varios terabytes.",
+        "Esto permite conservar entre 15 y 60 días de grabación continua 24/7 de varias cámaras 4K simultáneas. Si estás evaluando montar un sistema propio o elegir grabador, te ayudamos a dimensionar el disco duro en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> y a comparar opciones en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>."
+      ]
+    },
+    {
+      "id": "cuando-elegir-poe-vs-dvr-o-wifi",
+      "heading": "Cuándo compensa instalar PoE y cuándo no hace falta",
+      "level": 2,
+      "paragraphs": [
+        "El PoE es la elección indiscutible en obra nueva, reformas, chalets, locales comerciales y cualquier vivienda donde puedas pasar un cable de red por falso techo o tubo corrugado. Su fiabilidad a diez años vista supera ampliamente a cualquier sistema inalámbrico. Por el contrario, si vives de alquiler sin permiso para taladrar o ya tienes un cableado coaxial antiguo tirado por la fachada, te interesará comparar este enfoque con los grabadores analógicos en <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre grabador NVR y DVR</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un enchufe cerca de cada cámara PoE?",
+      "answer": "No. La cámara PoE recibe tanto los datos como la electricidad a través del propio cable Ethernet procedente del grabador NVR o de un switch PoE situado junto al router."
+    },
+    {
+      "question": "¿Puedo conectar una cámara PoE directamente a un router normal de fibra?",
+      "answer": "Los routers domésticos de fibra no entregan energía PoE por sus puertos LAN. Si no usas un NVR con puertos PoE integrados, necesitarás intercalar un switch PoE o un inyector PoE (802.3af/at) entre el router y la cámara."
+    },
+    {
+      "question": "¿Hasta qué distancia funciona una cámara PoE sin perder calidad de vídeo?",
+      "answer": "El estándar Ethernet garantiza transmisión íntegra de datos y energía hasta 100 metros utilizando cable Cat5e o Cat6 de cobre puro. No hay pérdida progresiva de calidad ni interferencias en esos 100 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "que-es-onvif-rtsp-camaras-ip-compatibilidad"
+  ]
+}

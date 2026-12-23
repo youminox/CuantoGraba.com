@@ -1,0 +1,247 @@
+{
+  "id": 85,
+  "slug": "reolink-argus-pt-ultra-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Reolink Argus PT Ultra: Análisis 4K Motorizada 360° Solar",
+  "metaDescription": "Análisis completo de la Reolink Argus PT Ultra 4K: giro 355°, carga solar de 6W, retención de eventos en microSD y comparativa con Eufy SoloCam S340.",
+  "primaryKeyword": "reolink argus pt ultra analisis opiniones",
+  "secondaryKeywords": [
+    "reolink argus pt ultra analisis opiniones amazon",
+    "reolink argus pt ultra analisis opiniones espana",
+    "reolink argus pt ultra opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink Argus PT Ultra",
+    "Eufy SoloCam S340",
+    "Reolink Altas PT Ultra"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K UHD 8MP (3840×2160) · H.265",
+    "storageSpec": "microSD hasta 128 GB · Eventos",
+    "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz · Solar 6W"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1705,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Reolink Argus PT Ultra es una de las mejores cámaras solares motorizadas 4K UHD sin cuotas del mercado gracias a su sensor de 8 megapíxeles, giro horizontal de 355°, Wi-Fi de doble banda 2.4/5 GHz y panel solar separado de 6W que se puede orientar al sol aunque la cámara quede bajo sombra. Frente a la Eufy SoloCam S340 pierde el doble objetivo con zoom óptico, pero ofrece microSD extraíble hasta 128 GB y conexión en 5 GHz.",
+  "comparisonTable": {
+    "caption": "Reolink Argus PT Ultra frente a sus rivales solares motorizadas 360°",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink Argus PT Ultra",
+        "4K UHD 8MP · Giro 355°",
+        "microSD hasta 128 GB + Home Hub",
+        "Sí (IA personas, coches, mascotas)",
+        "Jardines con sombra y Wi-Fi 5 GHz"
+      ],
+      [
+        "Eufy SoloCam S340",
+        "Dual 3K + 2K (Zoom híbrido 8x)",
+        "8 GB eMMC integrada (+ HomeBase 3)",
+        "Sí (IA local gratuita)",
+        "Panel integrado y zoom a distancia"
+      ],
+      [
+        "Reolink Altas PT Ultra",
+        "4K ColorX + Pre-grabación",
+        "microSD hasta 512 GB · Batería 20Ah",
+        "Sí (grabación continua hasta 12 días)",
+        "Autonomía extrema y pre-roll"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink Argus PT Ultra",
+      "badge": "🏆 Protagonista Analizada",
+      "bestFor": "Patios y fachadas sombrías donde necesitas separar el panel solar de 6W y grabar en 4K",
+      "resolutionSpec": "4K UHD 8MP (3840×2160) · H.265",
+      "storageSpec": "microSD hasta 128 GB + Reolink Home Hub",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4 / 5 GHz · USB-C",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Resolución real 4K 8MP con compresión H.265",
+        "Giro horizontal 355° e inclinación vertical 140° controlada desde la app",
+        "Panel solar Reolink de 6W separado con cable largo de 4 metros",
+        "IA gratuita para personas, vehículos y mascotas + focos y sirena"
+      ],
+      "pros": [
+        "El panel solar separado de 6W permite poner la cámara bajo techo y el panel al sol",
+        "Wi-Fi de doble banda 2.4 y 5 GHz muy fluido para abrir vídeo 4K",
+        "Ranura microSD estándar sin suscripciones mensuales"
+      ],
+      "cons": [
+        "Solo graba por eventos PIR (no tiene grabación continua 24/7 por batería)",
+        "No realiza seguimiento automático motorizado (auto-tracking) por ahorro de batería"
+      ],
+      "analysis": "La Reolink Argus PT Ultra responde a una necesidad muy concreta: llevar resolución 4K real y cobertura panorámica motorizada allí donde no hay enchufes ni cables de red. Su sensor de 8 megapíxeles (3840×2160) capta matrículas y rostros a media distancia con mucha mayor nitidez que los modelos 2K convencionales. Aunque su batería interna de 21,6 Wh está pensada para despertar únicamente mediante el sensor PIR, el kit con el panel solar de 6W (frente a los 3W antiguos) mantiene la carga al 95–100 % durante casi todo el año con apenas un par de horas de sol directo al día. Un detalle fundamental es que el panel se conecta mediante un cable USB-C de 4 metros: puedes esconder la cámara bajo un porche protegido de la lluvia y subir la placa fotovoltaica al tejado mirando al sur. Acepta tarjetas microSD de hasta 128 GB para guardar miles de clips de eventos 4K, o puede enlazarse a un Reolink Home Hub dentro de casa.",
+      "queryES": "Reolink Argus PT Ultra 4K solar amazon",
+      "queryUS": "Reolink Argus PT Ultra 4K Solar"
+    },
+    {
+      "name": "Eufy SoloCam S340",
+      "badge": "🔭 Alternativa Doble Lente + Zoom",
+      "bestFor": "Quienes prefieren panel solar compacto integrado y zoom óptico/híbrido 8x",
+      "resolutionSpec": "Dual 3K Gran Angular + 2K Tele",
+      "storageSpec": "8 GB eMMC integrada (+ HomeBase 3)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Panel 2.2W",
+      "priceRange": "155–189 € / $",
+      "keySpecs": [
+        "Doble cámara 3K + 2K con seguimiento automático 360° de personas",
+        "Panel solar desmontable integrado sobre la propia carcasa",
+        "8 GB de memoria interna eMMC sin necesidad de comprar microSD",
+        "Compatible con HomeBase 3 para ampliar a terabytes dentro de casa"
+      ],
+      "pros": [
+        "Sí realiza seguimiento motorizado automático de intrusos pese a ser solar",
+        "El teleobjetivo 2K acerca rostros y matrículas mucho mejor que el zoom digital",
+        "Instalación ultracompacta si el punto de montaje recibe sol directo"
+      ],
+      "cons": [
+        "Memoria interna fija de 8 GB (no admite tarjeta microSD en la cámara)",
+        "Su panel de 2,2W es menos potente que el de 6W de Reolink en inviernos nublados"
+      ],
+      "analysis": "La Eufy SoloCam S340 es la rival directa por excelencia de la Argus PT Ultra. Aporta dos ventajas muy llamativas: doble lente con teleobjetivo para hacer zoom 8x con nitidez y seguimiento motorizado automático cuando alguien cruza el jardín. Sin embargo, cede terreno frente a la Reolink en dos puntos prácticos: solo tiene 8 GB de memoria interna no ampliable mediante microSD (obligando a comprar una HomeBase 3 aparte si quieres meses de historial) y su panel solar de 2,2W tarda más en recuperar carga en invierno que el panel de 6W de Reolink.",
+      "queryES": "Eufy SoloCam S340 amazon",
+      "queryUS": "Eufy SoloCam S340 Dual Camera"
+    },
+    {
+      "name": "Reolink Altas PT Ultra",
+      "badge": "🔋 Alternativa Batería Masiva 20.000 mAh",
+      "bestFor": "Quienes necesitan pre-grabación en batería o varios días de grabación continua solar",
+      "resolutionSpec": "4K ColorX F1.0 · Giro 355°",
+      "storageSpec": "microSD hasta 512 GB · Pre-roll",
+      "connectivitySpec": "Wi-Fi 6 Dual Band · Batería 20Ah",
+      "priceRange": "199–239 € / $",
+      "keySpecs": [
+        "Batería gigante de 20.000 mAh capaz de pre-grabar antes del evento",
+        "Sensor ColorX F1.0 nocturno en color real sin focos LED",
+        "Admite tarjetas microSD de hasta 512 GB",
+        "Soporte Wi-Fi 6 de doble banda"
+      ],
+      "pros": [
+        "Permite grabar de forma continua o con pre-roll de 10 segundos pese a no tener cables",
+        "Visión nocturna ColorX sin focos blancos ni infrarrojos",
+        "Cuadruplica la capacidad microSD hasta 512 GB"
+      ],
+      "cons": [
+        "Precio notablemente más alto y cuerpo mucho más pesado y voluminoso",
+        "Si grabas continuo 24/7 sin mucho sol, agota incluso los 20.000 mAh en unos días"
+      ],
+      "analysis": "La Reolink Altas PT Ultra es la evolución superior de la propia marca para quienes quieren lo imposible en una cámara sin cables: grabación continua o pre-grabación previa al disparo PIR junto a visión nocturna ColorX F1.0. Su batería de 20.000 mAh casi triplica la de la Argus PT Ultra y admite microSD de 512 GB, aunque su precio y volumen son claramente superiores.",
+      "queryES": "Reolink Altas PT Ultra 4K amazon",
+      "queryUS": "Reolink Altas PT Ultra 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-4k-giro-355-sin-cables",
+      "heading": "Calidad 4K real, giro de 355° y por qué no hace seguimiento automático",
+      "level": 2,
+      "paragraphs": [
+        "En cámaras alimentadas por batería, muchos compradores se sorprenden al descubrir que la Reolink Argus PT Ultra no gira automáticamente siguiendo a una persona mientras camina (auto-tracking), sino que permite girar manualmente 355° en horizontal y 140° en vertical desde la app para revisar cualquier rincón del patio o fijar puntos de vigilancia preestablecidos.",
+        "La razón es estrictamente energética: mover dos motores paso a paso de forma constante cada vez que pasa un perro o un coche multiplicaría el consumo eléctrico y vaciaría la batería en días nublados. A cambio, su sensor 4K de 8 megapíxeles ofrece una amplitud y nitidez suficientes para cubrir un frente entero sin necesidad de mover el cabezal en cada evento, manteniendo un balance energético excelente cuando se combina con su panel solar de 6W."
+      ],
+      "bullets": [
+        "<strong>Focos LED e IR 850 nm:</strong> de noche puedes grabar discretamente en infrarrojo hasta 10 metros o encender sus focos LED para disuadir y grabar en color.",
+        "<strong>Wi-Fi 5 GHz:</strong> útil si el router está cerca de la ventana, reduciendo mucho el tiempo que tarda en abrir el directo 4K en el móvil."
+      ]
+    },
+    {
+      "id": "panel-solar-6w-invierno-orientacion",
+      "heading": "Panel solar de 6W: autonomía real en verano e invierno",
+      "level": 2,
+      "paragraphs": [
+        "El gran acierto del kit de la Argus PT Ultra es incluir el panel solar Reolink de 6W en lugar de las placas de 2W o 3W de generaciones anteriores. Con un cable de 4 metros resistente al agua, puedes instalar la cámara bajo un porche sombrío y colocar el panel en el punto más soleado de la fachada o tejado.",
+        "En primavera y verano la batería se mantiene prácticamente siempre al 100 % incluso con 20–30 detecciones diarias. En invierno, recuerda que las celdas de litio dejan de cargarse por debajo de 0 °C por protección térmica del BMS y que conviene inclinar la placa hacia el sol bajo de diciembre siguiendo <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de tu cámara en invierno</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Para evitar que el sensor PIR desperdicie batería grabando ramas o reflejos, monta la cámara a unos 2,5 metros en ángulo diagonal respecto al paso; descubre cómo optimizarlo en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>."
+      }
+    },
+    {
+      "id": "almacenamiento-microsd-128gb-eventos-4k",
+      "heading": "Almacenamiento en microSD (hasta 128 GB) y Reolink Home Hub",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una cámara de disparo por sensor PIR, la Reolink Argus PT Ultra no graba de forma continua 24/7, sino clips de 10 a 30 segundos cada vez que detecta movimiento en 4K H.265 (con un bitrate aproximado de 4 a 5 Mbps). Esto hace que el espacio en la tarjeta microSD rinda muchísimo tiempo: cada clip de 15 segundos ocupa apenas unos 8–10 MB.",
+        "Con una tarjeta microSD High Endurance de 64 GB puedes almacenar más de 5.000 eventos, y con el máximo soportado de 128 GB superarás los 10.000 clips de vídeo (varios meses de actividad doméstica normal). Si quieres proteger las grabaciones dentro de casa frente a robos, puedes enlazarla a un Reolink Home Hub, y si buscas comparar con otras opciones sin cables revisa <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> o <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras 4G con tarjeta SIM</a>. Calcula tu retención exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "table": {
+        "caption": "Capacidad estimada de eventos 4K H.265 en Reolink Argus PT Ultra",
+        "headers": [
+          "Capacidad microSD",
+          "Clips de 15 seg (4K)",
+          "Duración con 20 eventos/día",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "32 GB",
+            "~2.800 clips",
+            "~4,5 meses",
+            "Patios con poco tránsito"
+          ],
+          [
+            "64 GB",
+            "~5.600 clips",
+            "~9 meses",
+            "Equilibrio ideal estándar"
+          ],
+          [
+            "128 GB (Máx.)",
+            "~11.200 clips",
+            "Más de 1 año",
+            "Entradas muy transitadas"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién es la Reolink Argus PT Ultra y cuándo elegir otro modelo",
+    "paragraphs": [
+      "La Reolink Argus PT Ultra es la elección ideal si necesitas vigilar una terraza, jardín o segunda residencia sin corriente eléctrica, quieres resolución 4K real sin cuotas mensuales y necesitas separar el panel solar de 6W de la cámara para que capte sol directo.",
+      "Solo deberías mirar otra alternativa si exiges seguimiento motorizado automático (disponible en la Eufy SoloCam S340), si necesitas pre-grabación antes del evento en batería (Reolink Altas PT Ultra) o si en tu finca no hay router Wi-Fi disponible, caso en el que necesitarás una cámara 4G con tarjeta SIM."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Reolink Argus PT Ultra graba las 24 horas seguidas?",
+      "answer": "No. Al funcionar con batería y panel solar, permanece en reposo y solo graba clips cuando su sensor PIR detecta movimiento de personas, coches o mascotas, o cuando tú entras a ver el directo."
+    },
+    {
+      "question": "¿Necesito pagar alguna suscripción mensual para usar la Reolink Argus PT Ultra?",
+      "answer": "No. Las alertas inteligentes por IA (personas, vehículos, mascotas), el acceso remoto desde el móvil y la grabación en tarjeta microSD hasta 128 GB son totalmente gratuitos sin cuotas."
+    },
+    {
+      "question": "¿Incluye el panel solar en la caja?",
+      "answer": "En Amazon se vende tanto la cámara suelta como el pack oficial con el Reolink Solar Panel 2 de 6W incluido. Conviene comprar siempre el kit con panel solar de 6W para olvidarte de recargarla manualmente."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

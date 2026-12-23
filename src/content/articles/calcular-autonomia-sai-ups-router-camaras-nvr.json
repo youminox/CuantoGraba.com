@@ -1,0 +1,154 @@
+{
+  "id": 61,
+  "slug": "calcular-autonomia-sai-ups-router-camaras-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Calcular Cuántas Horas Aguanta un SAI (UPS) con tu Router y NVR",
+  "metaDescription": "Fórmula sencilla en vatios y Wh para estimar con precisión la duración real de un Mini UPS o SAI de 700–1200 VA durante un corte eléctrico.",
+  "primaryKeyword": "calcular autonomia sai ups router nvr camaras",
+  "secondaryKeywords": [
+    "calcular autonomia sai ups router nvr camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Cálculo en Wh y Vatios reales (W)",
+    "storageSpec": "Router + Switch PoE + NVR con HDD",
+    "connectivitySpec": "SAI 700–1200 VA / Mini UPS DC 12V"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular cuántas horas aguanta un SAI con tu sistema de videovigilancia, multiplica la capacidad de su batería (Voltios × Amperios-hora) por 0,85 de eficiencia y divide el resultado entre el consumo real en vatios (W) de tus equipos. Por ejemplo, un SAI típico de 800 VA con una batería de 12V 9Ah almacena unos 108 Wh teóricos (~91 Wh útiles), lo que mantiene un NVR y 4 cámaras PoE (35 W) durante unas 2 horas y media.",
+  "sections": [
+    {
+      "id": "por-que-no-basta-mirar-los-va",
+      "heading": "Por qué los VA del SAI engañan si buscas autonomía en horas",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar un sistema de alimentación ininterrumpida (SAI o UPS) es fijarse únicamente en los voltiamperios (VA) de la caja: 600 VA, 800 VA o 1200 VA. Ese dato indica la potencia máxima instantánea que el inversor puede entregar antes de sobrecargarse, pero no te dice cuánta energía almacena la batería en su interior ni cuántas horas seguirá grabando tu NVR cuando salte el diferencial o alguien corte la luz.",
+        "Un SAI tradicional de 700 VA o 900 VA diseñado para ordenadores de sobremesa suele montar en su interior una única batería de plomo-ácido sellada (AGM) de 12 V y 7 Ah o 9 Ah. Esto equivale a apenas 84 Wh o 108 Wh brutos de energía. Si conectas un equipo que consume poco, durará bastante; si conectas un monitor de 24 pulgadas junto al NVR, la batería se agotará en 20 minutos. Si todavía estás eligiendo equipo, puedes ver modelos probados en nuestra guía de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y Mini UPS para cámaras sin luz</a>."
+      ],
+      "bullets": [
+        "<strong>Potencia aparente (VA) vs Potencia real (W):</strong> en la mayoría de SAIs domésticos el factor de potencia es 0,55–0,65, así que un SAI de 800 VA soporta unos 480 W de carga máxima.",
+        "<strong>Eficiencia del inversor:</strong> convertir 12 V en corriente continua (batería) a 230 V en alterna (enchufe) tiene pérdidas del 15 % al 20 % en calor.",
+        "<strong>Profundidad de descarga (DoD):</strong> las baterías de plomo-ácido no se descargan al 100 % para evitar daños; la electrónica corta antes, reduciendo la energía útil real."
+      ]
+    },
+    {
+      "id": "formula-exacta-wh-y-consumo-real",
+      "heading": "La fórmula exacta en Wh para calcular las horas de respaldo",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una cifra realista antes de comprar o instalar, olvida las gráficas optimistas del fabricante y aplica una fórmula física directa basada en vatios-hora (Wh). Solo necesitas dos datos: la especificación de la batería interna del SAI (por ejemplo, 1 × 12V 9Ah, o 2 × 12V 9Ah en modelos de 1200–1500 VA) y la suma de vatios que consumen tu router, tu switch y tu grabador.",
+        "La ecuación práctica es: <strong>Horas de autonomía = (V × Ah × N.º baterías × Eficiencia) / Consumo total en W</strong>. En SAIs tradicionales de 230 V con inversor AC, usa un factor de eficiencia de <strong>0,80</strong>. En Mini UPS de corriente continua (que alimentan directamente a 12 V DC sin pasar por un inversor AC), las pérdidas son menores y puedes usar un factor de <strong>0,90</strong>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca uses el consumo máximo impreso en la fuente de alimentación del router o del NVR (por ejemplo, 12V 2A = 24 W). Ese es el techo de la fuente, no el consumo real. Un router doméstico suele gastar entre 7 y 11 W reales, y un NVR con un disco duro de 3,5\" ronda los 12–16 W en grabación."
+      }
+    },
+    {
+      "id": "consumos-reales-equipos-videovigilancia",
+      "heading": "Consumo real de cada equipo en un sistema de videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "Para afinar tu cálculo sin necesidad de comprar un medidor de consumo de enchufe, puedes utilizar los valores medios medidos en instalaciones domésticas y de pequeñas oficinas. Ten muy en cuenta que las cámaras de seguridad consumen casi el doble de noche cuando se encienden los LEDs infrarrojos o los focos blancos disuasorios, un detalle que también explicamos en nuestro artículo sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y cómo calcular el PoE budget</a>.",
+        "La siguiente tabla reúne los consumos reales habituales y sirve como base para sumar la carga total que vas a conectar a tu SAI:"
+      ],
+      "table": {
+        "caption": "Consumo eléctrico real estimado de equipos de red y videovigilancia",
+        "headers": [
+          "Equipo conectado al SAI",
+          "Consumo medio diurno",
+          "Consumo pico nocturno (IR activo)",
+          "Notas de alimentación"
+        ],
+        "rows": [
+          [
+            "Router fibra óptica + ONT",
+            "8 – 12 W",
+            "8 – 12 W",
+            "Constante las 24 horas"
+          ],
+          [
+            "Cámara IP Wi-Fi fija (2K/4K)",
+            "3 – 4,5 W",
+            "6 – 8 W",
+            "Alimentación 5V USB o 12V DC"
+          ],
+          [
+            "Cámara IP PoE fija (4MP/8MP)",
+            "4 – 5 W",
+            "7 – 10 W",
+            "Alimentada desde el switch PoE o NVR"
+          ],
+          [
+            "Switch PoE 8 puertos (solo electrónica)",
+            "4 – 6 W",
+            "4 – 6 W",
+            "Sumar el consumo de las cámaras conectadas"
+          ],
+          [
+            "NVR de 4–8 canales con 1 HDD 3,5\"",
+            "12 – 16 W",
+            "12 – 16 W",
+            "Pico de 20 W solo en el arranque del disco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ejemplos-practicos-mini-ups-vs-sai-tradicional",
+      "heading": "Ejemplos reales: Mini UPS para router vs SAI de 1200 VA para NVR",
+      "level": 2,
+      "paragraphs": [
+        "Veamos cómo se traduce la fórmula en dos escenarios muy habituales. En el primero, quieres proteger únicamente tu router de fibra y dos cámaras Wi-Fi interiores que graban en microSD durante un corte de luz. Si usas un Mini UPS de litio de 20.000 mAh (74 Wh nominales a 3,7 V, eficiencia DC ~0,90), dispones de unos 66,6 Wh útiles. Con un consumo conjunto de 18 W (10 W del router y 4 W por cada cámara), obtendrás 66,6 / 18 = <strong>3,7 horas de autonomía silenciosa</strong> sin inversores ruidosos.",
+        "En el segundo escenario, proteges un router (10 W), un NVR con un disco duro de vigilancia (14 W) y 4 cámaras PoE exteriores funcionando de noche (4 × 8 W = 32 W), además de las pérdidas del <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE silencioso</a> (5 W). El consumo total asciende a 61 W. Con un SAI estándar de 800 VA (1 batería de 12V 9Ah = 108 Wh × 0,80 = 86 Wh útiles), aguantará apenas <strong>1 hora y 24 minutos</strong>. Si subes a un SAI de 1200–1500 VA con doble batería (2 × 12V 9Ah = 216 Wh × 0,80 = 172 Wh útiles), superarás las <strong>2 horas y 45 minutos</strong> de grabación continua."
+      ],
+      "bullets": [
+        "<strong>Desconecta el monitor del NVR:</strong> deja la pantalla conectada a un enchufe normal sin SAI; un monitor encendido consume 25–35 W que reducen tu autonomía a la mitad sin aportar nada a la grabación.",
+        "<strong>Activa solo grabación esencial:</strong> si tu sistema graba en local y ya has calculado tus días de retención en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>, recuerda que el NVR sigue grabando en el disco duro aunque se caiga Internet, siempre que el propio NVR y el switch PoE tengan respaldo del SAI."
+      ]
+    },
+    {
+      "id": "mantenimiento-baterias-y-estaciones-energia",
+      "heading": "Degradación de baterías y cuándo pasar a una estación LiFePO4",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que las baterías de plomo-ácido (AGM) presentes en la mayoría de SAIs de 700 a 1200 VA pierden capacidad con el paso del tiempo, especialmente si el armario o cuarto técnico donde está el NVR supera los 25–30 °C. A partir del segundo o tercer año, una batería de 9 Ah puede ofrecer solo un 60 % o 70 % de su autonomía original.",
+        "Si necesitas superar las 6, 12 o 24 horas de respaldo ante cortes prolongados en zonas rurales o segundas residencias, los SAIs convencionales se quedan cortos. En esos casos resulta mucho más rentable dar el salto a una estación de energía portátil con función UPS y baterías LiFePO4 de 500 Wh o 1.000 Wh, capaces de mantener un NVR completo y cuatro cámaras PoE durante toda una noche entera sin degradarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un SAI de 700 VA con un router y 2 cámaras?",
+      "answer": "Un SAI de 700 VA suele llevar una batería de 12V 7Ah (~67 Wh útiles). Con un router de 10 W y dos cámaras Wi-Fi o PoE consumiendo unos 12 W entre ambas (22 W en total), tendrás alrededor de 3 horas de autonomía real."
+    },
+    {
+      "question": "¿Es mejor un Mini UPS de 12V o un SAI normal para las cámaras?",
+      "answer": "Si solo vas a alimentar el router y cámaras Wi-Fi con entrada de 12V o 5V USB, un Mini UPS de litio es más eficiente, silencioso y duradero. Si tienes un NVR con disco duro de 3,5 pulgadas y un switch PoE con enchufe de 230 V, necesitas obligatoriamente un SAI tradicional con tomas Schuko."
+    },
+    {
+      "question": "¿Puedo conectar un switch PoE a cualquier SAI económico?",
+      "answer": "Sí, los switches PoE modernos utilizan fuentes de alimentación conmutadas que aceptan sin problema la onda sinusoidal simulada de los SAIs económicos offline o interactivos. Solo los servidores con fuentes PFC activas muy sensibles requieren SAIs de onda sinusoidal pura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "distancia-maxima-cable-ethernet-poe-100-metros"
+  ]
+}

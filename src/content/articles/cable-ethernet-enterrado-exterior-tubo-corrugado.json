@@ -1,0 +1,129 @@
+{
+  "id": 170,
+  "slug": "cable-ethernet-enterrado-exterior-tubo-corrugado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Pasar Cable Ethernet por el Jardín Hasta un Garaje o Muro",
+  "metaDescription": "Diferencia entre cable exterior con cubierta PE UV, cable con gel hidrófugo para enterramiento directo y uso de tubo corrugado estanco.",
+  "primaryKeyword": "enterrar cable ethernet exterior camaras jardin",
+  "secondaryKeywords": [
+    "enterrar cable ethernet exterior camaras jardin guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Cat6 100% Cobre (Nunca CCA)",
+    "storageSpec": "Tiradas PoE hasta 100 metros",
+    "connectivitySpec": "Cubierta PE UV / Tubo enterrado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para llevar un cable Ethernet PoE por el jardín hasta un muro o garaje sin que se pudra en dos inviernos, nunca uses cable gris de interior (PVC). Utiliza cable Cat6 de cobre puro con cubierta exterior de polietileno (PE) resistente a rayos UV o cable con gel hidrófugo, pásalo por dentro de tubo corrugado reforzado de doble capa enterrado a 30–40 cm y protege los conectores RJ45 en cajas estancas.",
+  "sections": [
+    {
+      "id": "por-que-falla-cable-interior-en-jardin",
+      "heading": "Por qué un cable Ethernet estándar se estropea en pocos meses al aire libre",
+      "level": 2,
+      "paragraphs": [
+        "El cable de red gris o azul habitual de oficinas lleva una cubierta de PVC pensada para interiores secos. Cuando lo dejas expuesto al sol en una valla o enterrado bajo tierra húmeda, la radiación ultravioleta reseca y agrieta el plástico en menos de un año. Por esas microfisuras entra agua de lluvia que avanza por capilaridad hasta oxidar los hilos y cortocircuitar los 48V del sistema PoE.",
+        "Igual de peligroso es comprar bobinas baratas de aluminio bañado en cobre (CCA). Además de ofrecer mucha mayor resistencia eléctrica —provocando caídas de voltaje en tiradas PoE de más de 30 metros—, el aluminio se sulfata y se parte con la humedad con enorme rapidez. Exige siempre cable marcado como 100% cobre sólido (Solid Bare Copper)."
+      ],
+      "bullets": [
+        "<strong>Cubierta PE (Polietileno):</strong> Negra, rígida y resistente al sol directo UV y la humedad.",
+        "<strong>Cable con gel hidrófugo (Direct Burial):</strong> Relleno interno gelatinoso que bloquea el paso del agua aunque se pinche la cubierta."
+      ]
+    },
+    {
+      "id": "tubo-corrugado-vs-enterramiento-directo",
+      "heading": "Tubo corrugado enterrado frente a cable de enterramiento directo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque compres cable certificado para enterramiento directo (Direct Burial), en una vivienda particular es casi siempre mejor pasarlo por dentro de un tubo corrugado de doble pared (generalmente rojo o negro de 25 a 40 mm de diámetro) enterrado en una zanja de 30 a 40 cm de profundidad.",
+        "El tubo protege el cable frente a golpes accidentales con una azada o pala al plantar en el jardín, evita mordeduras de roedores y, lo más importante, te permite pasar un segundo cable de red en el futuro con ayuda de una guía sin volver a abrir la zanja. Deja siempre un cordel guía dentro del tubo tras pasar el primer cable."
+      ],
+      "table": {
+        "caption": "Tipos de cable Ethernet para exteriores y su uso recomendado en cámaras PoE",
+        "headers": [
+          "Tipo de cable Ethernet",
+          "Resistencia UV y agua",
+          "Uso recomendado",
+          "¿Necesita tubo?"
+        ],
+        "rows": [
+          [
+            "PVC Interior (Gris estándar)",
+            "Nula (se agrieta <1 año)",
+            "Solo dentro de casa o falsos techos",
+            "No apto para exterior"
+          ],
+          [
+            "Exterior PE (Polietileno negro)",
+            "Alta frente a sol y lluvia",
+            "Grapado en fachada o dentro de tubo",
+            "Sí si va enterrado bajo tierra"
+          ],
+          [
+            "Enterramiento directo (PE + Gel)",
+            "Máxima (doble cubierta + gel)",
+            "Zanjas en jardín y zonas encharcadas",
+            "Recomendable corrugado por seguridad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-sobretensiones-y-poe",
+      "heading": "Aislamiento eléctrico, distancia máxima y protección frente a tormentas",
+      "level": 2,
+      "paragraphs": [
+        "El estándar PoE (802.3af / 802.3at) permite tiradas de hasta 100 metros totales entre el switch o grabador NVR y la cámara del muro del jardín. Puedes calcular si tu switch tiene potencia suficiente para distancias largas en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE Budget</a> y revisar equipos adecuados en <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a>.",
+        "Un aspecto técnico muy importante al enterrar cables largos por el jardín es la protección frente a descargas atmosféricas inducidas durante tormentas eléctricas. Si cae un rayo cerca, un cable enterrado de 50 metros actúa como antena que puede quemar los puertos del NVR. Instalar un pequeño protector de sobretensiones Ethernet RJ45 con toma a tierra antes de entrar en el grabador y respaldar el sistema con un SAI —como explicamos en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y UPS para cámaras</a> y <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">calcular autonomía SAI/UPS</a>— blinda la instalación."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca metas un cable Ethernet en el mismo tubo corrugado que un cable eléctrico de 230V: además de estar prohibido por normativa de baja tensión, la corriente alterna induce interferencias y presenta riesgo grave si falla el aislamiento."
+      }
+    },
+    {
+      "id": "sellado-cajas-y-capacidad",
+      "heading": "Cómo sellar la salida en el muro y calcular la grabación del sistema",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el tubo del suelo junto al muro o garaje, termina siempre con una caja de registro estanca IP65/IP66 usando prensaestopas de goma para que el agua no entre dentro del tubo. Guarda el conector RJ45 de la cámara y su capuchón impermeable dentro de esa caja estanca, nunca colgado al aire libre.",
+        "Una vez tengas la cámara del garaje o del portón conectada de forma estable por cable, proyecta exactamente cuántos días de grabación te ofrecerá tu disco duro NVR o microSD usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a> y ajusta el bitrate según tus días objetivo.",
+        "Antes de tapar definitivamente la zanja con tierra y césped, realiza una prueba completa con la cámara conectada y el grabador NVR encendido durante al menos veinte minutos para confirmar que el enlace negocia a la velocidad correcta, que la alimentación PoE llega estable sin caídas y que los conectores RJ45 crimpados en ambos extremos no presentan ningún falso contacto. Hacer esta verificación previa con la zanja abierta te ahorrará tener que desenterrar el tubo corrugado si algún hilo del conector quedó mal crimpado o si el radio de curvatura en alguna esquina estranguló el cable, garantizando una conexión fiable para años incluso bajo lluvia intensa o heladas de invierno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo enterrar el cable de 18 metros blanco que viene en la caja de mi kit Reolink?",
+      "answer": "No directamente en tierra. Esos cables premontados tienen cubierta de PVC para interior o fachadas protegidas, no polietileno resistente a humedad subterránea. Si los pasas por jardín, mételos obligatoriamente dentro de un tubo corrugado estanco sin empalmes subterráneos, o compra un rollo de cable Cat6 exterior PE."
+    },
+    {
+      "question": "¿Se pierde velocidad o calidad 4K si el cable enterrado mide 60 o 80 metros?",
+      "answer": "No, siempre que uses cable Cat5e o Cat6 de 100% cobre sólido (nunca CCA). El estándar Ethernet Gigabit y PoE garantiza transmisión íntegra de datos y energía hasta los 100 metros sin pérdida alguna de resolución ni de fotogramas."
+    },
+    {
+      "question": "¿Es mejor cable Cat6 apantallado (FTP/STP) o sin apantallar (UTP) para el jardín?",
+      "answer": "Si el cable va en su propio tubo separado de líneas eléctricas de 230V, un cable UTP Cat6 exterior de cobre puro es más fácil de crimpar y no requiere puesta a tierra especial. Solo usa cable apantallado FTP si pasa cerca de motores de portones o cables de potencia, conectando su malla a tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

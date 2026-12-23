@@ -1,0 +1,136 @@
+{
+  "id": 268,
+  "slug": "camara-solar-funciona-dias-nublados-lluvia-semanas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cómo Rinde una Cámara Solar tras Dos Semanas de Lluvia y Nubes",
+  "metaDescription": "Reserva de días sin sol según capacidad de batería y cuánta energía residual genera un panel monocristalino de 6W en días cubiertos.",
+  "primaryKeyword": "camara solar funciona dias nublados lluvia",
+  "secondaryKeywords": [
+    "camara solar funciona dias nublados lluvia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Baterías 5.200 a 15.000 mAh",
+    "storageSpec": "Eventos PIR · Consumo en reposo ~1%",
+    "connectivitySpec": "Panel monocristalino 2W vs 6W"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cámara solar bien dimensionada sigue funcionando sin problemas tras dos semanas seguidas de lluvia y nubes gracias a su batería interna de reserva (entre 6.000 y 15.000 mAh), que aporta entre 45 y 90 días de autonomía con un promedio de 15 eventos diarios. Además, un panel monocristalino de 6 W sigue generando entre un 10% y un 20% de carga residual con luz difusa.",
+  "sections": [
+    {
+      "id": "mito-del-corte-inmediato-cuando-llueve",
+      "heading": "Por qué no se apaga el primer día nublado: el colchón de la batería interna",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los miedos más repetidos antes de comprar una cámara solar sin cables es pensar que, si llegan diez días seguidos de temporal en noviembre, la cámara dejará de vigilar. En realidad, el panel fotovoltaico no alimenta directamente el circuito de la cámara en tiempo real: su única misión es ir recargando la batería de ion-litio integrada.",
+        "Cuando la batería parte al 100%, actúa como un depósito enorme de reserva. Con un uso doméstico normal (15 a 20 activaciones diarias de 15 segundos), una cámara estándar con batería de 6.000 a 10.000 mAh apenas consume entre un 1% y un 2% de carga al día. Eso significa que tras dos semanas completas de cielo cubierto, lo habitual es que la batería haya bajado apenas del 100% al 75–85%. Puedes profundizar en estos cálculos en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara de seguridad realmente</a>."
+      ],
+      "bullets": [
+        "<strong>Cuidado con la lluvia intensa nocturna:</strong> Si orientas la cámara hacia árboles que se agitan con el vendaval, las falsas alarmas pueden multiplicar el consumo diario.",
+        "<strong>Cámaras 4G vs Wi-Fi:</strong> Las cámaras 4G LTE con SIM consumen algo más de batería en reposo que las Wi-Fi, por lo que requieren paneles más potentes en invierno."
+      ]
+    },
+    {
+      "id": "tabla-autonomia-sin-sol-segun-bateria-y-panel",
+      "heading": "Reserva de días en oscuridad total y aporte de un panel de 2W vs 6W",
+      "level": 2,
+      "paragraphs": [
+        "No todas las placas solares reaccionan igual cuando el cielo está gris. Los paneles monocristalinos modernos de 5 W o 6 W (como los que acompañan a las cámaras Reolink) captan suficiente radiación ultravioleta difusa a través de las nubes como para compensar gran parte del consumo en reposo diario, mientras que los mini paneles integrados de 1 W o 2 W prácticamente dejan de aportar carga útil en días muy cerrados.",
+        "Para elegir equipos con buena reserva en climas lluviosos, consulta nuestras comparativas de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>."
+      ],
+      "table": {
+        "caption": "Autonomía estimada en 2 semanas de lluvia continua (15–20 eventos/día)",
+        "headers": [
+          "Capacidad de Batería + Panel",
+          "Reserva sin nada de sol",
+          "Carga residual en día nublado",
+          "Nivel tras 14 días de lluvia"
+        ],
+        "rows": [
+          [
+            "5.200–6.000 mAh + Panel 2W integrado",
+            "35 a 45 días",
+            "~5–10% (muy baja)",
+            "~65% – 70% restante"
+          ],
+          [
+            "6.000–6.500 mAh + Panel 6W externo",
+            "45 a 55 días",
+            "~15–25% (compensa reposo)",
+            "~80% – 85% restante"
+          ],
+          [
+            "10.000–15.000 mAh + Panel 3–6W",
+            "75 a 110 días",
+            "~15–25%",
+            "~88% – 92% restante"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En regiones del norte con inviernos largos y grises, evita instalar cámaras con panel solar diminuto integrado (1 W) mirando al norte o bajo sombras; opta siempre por un panel externo de 6 W con cable para orientarlo libremente al sur."
+      }
+    },
+    {
+      "id": "el-verdadero-enemigo-el-frio-bajo-cero",
+      "heading": "El verdadero enemigo no son las nubes, sino las heladas por debajo de 0 °C",
+      "level": 2,
+      "paragraphs": [
+        "Más que la lluvia, el factor meteorológico que realmente detiene la carga solar en invierno es la temperatura ambiente. Por seguridad química, los controladores BMS de todas las baterías de ion-litio bloquean automáticamente la entrada de corriente desde el panel solar cuando la batería baja de 0 °C, ya que cargarla congelada provocaría daños irreversibles en sus celdas.",
+        "Durante esos días de helada la cámara seguirá vigilando y grabando gracias a la energía ya almacenada, pero no se recargará hasta que el sol de mediodía temple el chasis por encima de los 2–3 °C. Por eso es fundamental ajustar bien el ángulo de la placa para exprimir el sol bajo invernal, tal como explicamos en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de una cámara de seguridad en invierno</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-tras-temporales-y-almacenamiento",
+      "heading": "Mantenimiento rápido tras temporales y gestión del historial",
+      "level": 2,
+      "paragraphs": [
+        "Después de semanas de lluvia con viento o polvo en suspensión, la superficie del panel solar acumula una película de barro fino que reduce su rendimiento hasta en un 25%. Pasar un paño húmedo por el cristal del panel cada dos o tres meses devuelve su eficiencia máxima al instante.",
+        "Y en cuanto a tus grabaciones locales durante los temporales, recuerda que si el viento dispara más eventos de lo normal, tu tarjeta microSD se llenará algo antes; puedes dimensionar el tamaño recomendado en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    },
+    {
+      "id": "que-hacer-si-baja-del-20-por-ciento",
+      "heading": "Qué hacer si tras un mes gris la batería baja del 20%",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona de niebla persistente durante un mes entero y ves en la app que la batería cae por debajo del 20%, no hace falta desmontar todo el soporte de la pared: basta con conectar temporalmente una batería externa portátil (powerbank USB-C) al puerto de carga de la cámara durante un par de horas, o subir los intervalos de reactivación (cooldown) en la app hasta que vuelva a salir el sol."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se carga algo el panel solar de la cámara en días completamente nublados?",
+      "answer": "Sí, los paneles monocristalinos de buena calidad (especialmente los de 5 W o 6 W) siguen generando entre un 10% y un 20% de su potencia nominal gracias a la luz difusa que atraviesa las nubes, aunque no basta si la cámara tiene decenas de eventos diarios."
+    },
+    {
+      "question": "¿Se estropea el panel solar si le cae lluvia intensa o granizo ligero?",
+      "answer": "No. Los paneles solares para cámaras de vigilancia cuentan con sellado impermeable IP65 o IP66 y superficie laminada en PET o vidrio templado resistente a lluvia intensa y granizo doméstico habitual."
+    },
+    {
+      "question": "¿Cuántos días tarda en cargarse al 100% cuando vuelve a salir el sol?",
+      "answer": "Con un panel externo de 6 W bajo sol directo, una batería que haya bajado al 70% tras dos semanas de lluvia suele recuperar el 100% completo en apenas 2 o 3 días despejados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

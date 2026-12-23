@@ -1,0 +1,278 @@
+{
+  "id": 25,
+  "slug": "mejores-discos-duros-ssd-eufy-homebase-3",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Mejores Discos Duros y SSD 2.5\" para Eufy HomeBase 3 (S380)",
+  "metaDescription": "Qué unidad SATA de 2,5 pulgadas comprar para ampliar tu Eufy HomeBase 3 hasta 16 TB sin sobrecalentamiento ni ruidos: Samsung 870 EVO, Crucial y BarraCuda.",
+  "primaryKeyword": "mejores discos duros ssd eufy homebase 3",
+  "secondaryKeywords": [
+    "mejores discos duros ssd eufy homebase 3 amazon",
+    "mejores discos duros ssd eufy homebase 3 espana",
+    "samsung 870 evo 2tb sata 2.5 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Samsung 870 EVO 2TB SATA 2.5",
+    "Crucial BX500 2TB SATA 2.5",
+    "Seagate BarraCuda 2.5 2TB",
+    "WD Blue SA510 2TB SATA 2.5"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "SATA III 2,5\" (7 mm / 9,5 mm) · Máx. 16 TB",
+    "storageSpec": "1 TB – 4 TB recomendados · Silencio total en SSD",
+    "connectivitySpec": "Compatible 100% con Eufy HomeBase 3 (S380)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 2006,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor disco para ampliar la Eufy HomeBase 3 (S380) es el SSD Samsung 870 EVO de 2,5 pulgadas (1 TB o 2 TB) por su altísima resistencia a escrituras (hasta 1.200 TBW), cero ruido y bajas temperaturas en un chasis compacto. Si buscas máxima capacidad económica para grabación continua con varias cámaras cableadas Eufy, el HDD Seagate BarraCuda 2,5\" de 2 TB o 4 TB ofrece el mejor coste por terabyte.",
+  "comparisonTable": {
+    "caption": "Comparativa de SSD y discos duros 2,5\" compatibles con Eufy HomeBase 3",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Capacidad",
+      "Resistencia / Ruido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Samsung 870 EVO SATA 2,5\"",
+        "SSD TLC",
+        "1 TB / 2 TB / 4 TB",
+        "600–2.400 TBW · 0 dB",
+        "Fiabilidad máxima y grabación 24/7 en silencio"
+      ],
+      [
+        "WD Blue SA510 SATA 2,5\"",
+        "SSD TLC",
+        "1 TB / 2 TB / 4 TB",
+        "400–600 TBW · 0 dB",
+        "Equilibrio entre precio y durabilidad"
+      ],
+      [
+        "Crucial BX500 SATA 2,5\"",
+        "SSD QLC/TLC",
+        "1 TB / 2 TB",
+        "360–720 TBW · 0 dB",
+        "Cámaras a batería que graban solo eventos"
+      ],
+      [
+        "Seagate BarraCuda 2,5\"",
+        "HDD 5400 rpm",
+        "2 TB / 4 TB / 5 TB",
+        "Vibración leve · 22–26 dB",
+        "Máxima capacidad por euro en trasteros/garajes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung 870 EVO 2TB SATA 2.5\"",
+      "badge": "🏆 Mejor SSD por Durabilidad",
+      "bestFor": "Quienes buscan máxima vida útil, silencio absoluto y cero sobrecalentamiento",
+      "resolutionSpec": "SATA III 6 Gb/s · Formato 2,5\" (7 mm)",
+      "storageSpec": "1 TB / 2 TB / 4 TB · Memoria V-NAND 3-bit MLC (TLC)",
+      "connectivitySpec": "Conector SATA estándar · Consumo < 2,5 W",
+      "priceRange": "155–185 € / $ (2 TB)",
+      "keySpecs": [
+        "Resistencia certificada de 1.200 TBW en la versión de 2 TB",
+        "Controlador Samsung MKX optimizado para escrituras sostenidas",
+        "Cero piezas móviles: silencioso y sin vibraciones en muebles",
+        "Caché DRAM LPDDR4 integrada para evitar cuellos de botella"
+      ],
+      "pros": [
+        "Soporta sin degradarse el flujo continuo de cámaras Eufy 24/7 (SoloCam cableadas o Indoor Cam)",
+        "Consumo eléctrico mínimo que mantiene fresca la HomeBase 3",
+        "Respuesta instantánea al revisar la línea temporal de eventos en la app"
+      ],
+      "cons": [
+        "Precio por terabyte más alto que un disco mecánico de 2,5 pulgadas",
+        "Para instalaciones de más de 4 TB el coste se dispara"
+      ],
+      "analysis": "La Eufy HomeBase 3 tiene una bahía interna vertical muy estrecha y ventilación pasiva asistida por un pequeño ventilador inferior. Instalar un SSD como el Samsung 870 EVO de 2 TB es la opción más inteligente a largo plazo: no genera vibraciones, consume apenas 2 vatios en escritura y ofrece una resistencia de 1.200 TBW (terabytes escritos). Incluso si conectas cuatro cámaras 2K grabando de forma continua las 24 horas (unos 30–40 GB al día entre todas), necesitarías más de 80 años de escritura teórica para agotar sus celdas NAND. Al contar con caché DRAM dedicada, tampoco sufre caídas de rendimiento cuando varias cámaras vuelcan clips a la vez mientras tú reproduces un vídeo desde el móvil.",
+      "queryES": "Samsung 870 EVO 2TB SATA 2.5 amazon",
+      "queryUS": "Samsung 870 EVO 2TB 2.5 SATA SSD"
+    },
+    {
+      "name": "WD Blue SA510 2TB SATA 2.5\"",
+      "badge": "⚖️ Mejor Equilibrio SSD",
+      "bestFor": "Sistemas mixtos de timbres y cámaras de exterior a batería",
+      "resolutionSpec": "SATA III 6 Gb/s · Formato 2,5\" (7 mm)",
+      "storageSpec": "1 TB / 2 TB / 4 TB · Memoria NAND TLC",
+      "connectivitySpec": "Conector SATA estándar · Bajo consumo",
+      "priceRange": "125–150 € / $ (2 TB)",
+      "keySpecs": [
+        "500 TBW de resistencia en el modelo de 2 TB",
+        "Grosor ultrafino de 7 mm compatible con la bandeja Eufy",
+        "Operación silenciosa y fría 24/7",
+        "5 años de garantía limitada del fabricante"
+      ],
+      "pros": [
+        "Suele costar entre 25 y 35 € menos que el Samsung 870 EVO",
+        "Rendimiento muy estable para reproducción simultánea en la app Eufy",
+        "Consumo energético reducido ideal para la fuente de alimentación de la S380"
+      ],
+      "cons": [
+        "Carece de caché DRAM física (usa HMB/caché SLC dinámica)",
+        "Menor cifra de TBW que la gama EVO de Samsung"
+      ],
+      "analysis": "El WD Blue SA510 de 2 TB se sitúa como la alternativa directa al Samsung 870 EVO cuando quieres ahorrar algo en el presupuesto sin renunciar a un SSD de marca reconocida. Aunque prescinde de DRAM dedicada, el ancho de banda de la HomeBase 3 —limitado por el Wi-Fi de las cámaras a pocos megabits por segundo— está muy por debajo de la velocidad sostenida de este SSD. Para un hogar típico con 3 a 6 cámaras Eufy que graban por detección de movimiento (entre 2 y 10 GB diarios), sus 500 TBW de resistencia equivalen a décadas de servicio silencioso y sin ruidos nocturnos si colocas la HomeBase 3 en el salón o dormitorio.",
+      "queryES": "WD Blue SA510 2TB SATA 2.5 amazon",
+      "queryUS": "WD Blue SA510 2TB SATA SSD"
+    },
+    {
+      "name": "Crucial BX500 2TB SATA 2.5\"",
+      "badge": "💸 SSD Económico",
+      "bestFor": "Cámaras a batería y timbres Eufy que solo graban clips cortos",
+      "resolutionSpec": "SATA III 6 Gb/s · Formato 2,5\" (7 mm)",
+      "storageSpec": "1 TB / 2 TB · NAND 3D",
+      "connectivitySpec": "Conector SATA estándar",
+      "priceRange": "110–130 € / $ (2 TB)",
+      "keySpecs": [
+        "Precio muy competitivo en capacidades de 1 TB y 2 TB",
+        "Resistencia de 720 TBW en versión de 2 TB",
+        "Cero ruido mecánico",
+        "Instalación directa en la bandeja de la S380"
+      ],
+      "pros": [
+        "La forma más barata de tener 1 TB o 2 TB en estado sólido",
+        "Sobra velocidad para clips de eventos 2K y 4K",
+        "Fácil disponibilidad en Amazon España y EE. UU."
+      ],
+      "cons": [
+        "En escrituras continuas muy largas (múltiples cámaras 24/7) se calienta algo más que el 870 EVO",
+        "3 años de garantía frente a los 5 de Samsung y WD"
+      ],
+      "analysis": "Si tu instalación Eufy se compone principalmente de cámaras a batería (EufyCam 2C, 3, S330 o timbre E340), el volumen de escritura diario rara vez supera los 3 o 4 GB. En ese escenario de clips intermitentes, el Crucial BX500 cumple sobradamente y reduce el desembolso inicial. Se desliza sin holguras en el soporte metálico de la HomeBase 3 y elimina el zumbido de los platos giratorios. Eso sí, si tienes pensado conectar varias cámaras cableadas grabando 24/7, conviene dar el salto al Samsung 870 EVO para evitar saturar su caché SLC.",
+      "queryES": "Crucial BX500 2TB SATA 2.5 amazon",
+      "queryUS": "Crucial BX500 2TB SATA SSD"
+    },
+    {
+      "name": "Seagate BarraCuda 2.5\" 2TB / 4TB",
+      "badge": "📦 Máxima Capacidad Barata",
+      "bestFor": "Usuarios que necesitan 4 TB o 5 TB económicos y tienen la HomeBase lejos del dormitorio",
+      "resolutionSpec": "SATA III · Formato 2,5\" (7 mm en 2 TB / 15 mm en 4–5 TB)",
+      "storageSpec": "2 TB / 4 TB / 5 TB · 5400 RPM",
+      "connectivitySpec": "Conector SATA estándar",
+      "priceRange": "80–135 € / $",
+      "keySpecs": [
+        "Hasta 5 TB en formato de 2,5 pulgadas",
+        "Coste por terabyte muy inferior al de cualquier SSD",
+        "Compatible con grabación cíclica de Eufy",
+        "Versión de 2 TB con grosor estándar de 7 mm"
+      ],
+      "pros": [
+        "Permite alcanzar 4 TB por el precio de un SSD de 2 TB",
+        "Ideal si tienes la HomeBase 3 en un pasillo, cuadro de telecomunicaciones o estudio",
+        "Sin límite de ciclos de escritura NAND"
+      ],
+      "cons": [
+        "Emite un ligero rumor de giro y cabezales al grabar de noche",
+        "Los modelos de 4 TB y 5 TB tienen 15 mm de grosor (caben muy justos o requieren quitar la tapa superior del carrito)"
+      ],
+      "analysis": "El Seagate BarraCuda de 2,5 pulgadas es la opción tradicional cuando prima la capacidad bruta por encima del silencio. Su versión de 2 TB mide 7 mm de grosor y encaja a la perfección con los cuatro tornillos de la bandeja de la HomeBase 3. Ten precaución si eliges los modelos de 4 TB o 5 TB: su chasis de 15 mm de altura es más grueso que la bahía estándar de 9,5 mm, aunque muchos usuarios logran encajarlo sin los tornillos laterales o dejando la bandeja ligeramente guiada. Al ser un disco mecánico SMR de 5400 rpm, genera un leve chasquido al escribir eventos y algo más de calor que un SSD, por lo que no lo recomendamos si la centralita duerme en tu mesilla o junto al televisor.",
+      "queryES": "Seagate BarraCuda 2.5 2TB amazon",
+      "queryUS": "Seagate BarraCuda 2TB 2.5 internal hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-disco-homebase-3",
+      "heading": "Requisitos físicos y técnicos de la bahía de la Eufy HomeBase 3",
+      "level": 2,
+      "paragraphs": [
+        "La Eufy HomeBase 3 (modelo S380) incluye 16 GB de memoria eMMC integrada para empezar a funcionar desde el primer día, pero permite instalar un disco duro o SSD adicional de 2,5 pulgadas con interfaz SATA (hasta 16 TB según especificaciones de Anker/Eufy). No admite unidades de 3,5 pulgadas —como los discos grandes de grabadores NVR— porque requieren alimentación de 12V y no caben en el chasis.",
+        "La bandeja extraíble superior acepta sin modificaciones unidades de 7 mm y 9,5 mm de grosor. Al insertar un disco nuevo por primera vez, la aplicación Eufy Security te pedirá formatearlo en formato propietario cifrado; ten en cuenta que cualquier archivo previo se borrará y que el disco no podrá leerse directamente conectándolo a un PC Windows o Mac."
+      ],
+      "bullets": [
+        "<strong>Tamaño obligatorio:</strong> 2,5 pulgadas SATA (los discos de ordenador de sobremesa de 3,5\" no caben).",
+        "<strong>Grosor recomendado:</strong> 7 mm (todos los SSD SATA) o 9,5 mm para que cierre la tapa y encajen los 4 tornillos."
+      ]
+    },
+    {
+      "id": "ssd-vs-hdd-homebase-3",
+      "heading": "SSD frente a HDD mecánico en la HomeBase 3: cuál dura más",
+      "level": 2,
+      "paragraphs": [
+        "En grabadores NVR tradicionales de 8 o 16 cámaras cableadas siempre recomendamos discos mecánicos CMR de 3,5 pulgadas, como explicamos en nuestra guía sobre <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>. Sin embargo, la Eufy HomeBase 3 es un equipo compacto de salón que en el 90 % de los hogares gestiona cámaras por eventos de movimiento.",
+        "En este escenario de escrituras intermitentes, un SSD SATA de marca fiable (TLC con alto TBW) supera ampliamente a un disco mecánico de 2,5 pulgadas: arranca instantáneamente sin despertar platos dormidos, consume menos vatios, no vibra y soporta mejor pequeños golpes accidentales si alguien mueve el mueble. Además, los discos mecánicos de 2,5 pulgadas actuales suelen usar grabación SMR, que sufre latencias al sobrescribir clips antiguos; puedes profundizar en ello en nuestro artículo sobre <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs. SMR en discos de videovigilancia</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Apaga siempre la HomeBase 3 desde la aplicación o desenchufando la corriente antes de abrir la tapa superior y conectar el disco SATA. Aunque SATA soporta conexión en caliente en PC, hacerlo con la S380 encendida puede corromper el montaje del volumen."
+      }
+    },
+    {
+      "id": "cuantos-dias-graba-homebase-3",
+      "heading": "Cuántos días de grabación consigues con 1 TB, 2 TB o 4 TB en Eufy",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras Eufy 2K y 4K comprimen el vídeo en H.264/H.265 con tasas medias de entre 1,5 y 4 Mbps. Con cuatro cámaras a batería generando 30 eventos diarios de 20 segundos cada una, apenas consumes unos 350 MB al día: un disco de 1 TB tardaría más de 7 años en llenarse. Incluso si tienes dos cámaras interiores o Floodlight cableadas grabando 24/7 en 2K, 2 TB te garantizan varios meses de retención continua.",
+        "Si quieres calcular el espacio exacto según el número de cámaras y su bitrate, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o consulta nuestra tabla de <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1TB, 2TB, 4TB y 8TB</a>."
+      ],
+      "table": {
+        "caption": "Retención estimada en Eufy HomeBase 3 (4 cámaras mixtas)",
+        "headers": [
+          "Capacidad",
+          "Solo eventos (4 cámaras batería)",
+          "Mixto (2 batería + 2 continuas 2K)"
+        ],
+        "rows": [
+          [
+            "1 TB (~930 GB útiles)",
+            "Más de 5 años",
+            "~35–45 días"
+          ],
+          [
+            "2 TB (~1,86 TB útiles)",
+            "Más de 10 años",
+            "~70–90 días"
+          ],
+          [
+            "4 TB (~3,72 TB útiles)",
+            "Más de 20 años",
+            "~140–180 días"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el almacenamiento ideal para tu Eufy HomeBase 3",
+    "paragraphs": [
+      "Lo primero que debes definir es dónde está colocada tu HomeBase 3 y qué tipo de cámaras Eufy vas a enlazar. Si la centralita está en el salón, despacho o dormitorio, descarta los discos duros mecánicos giratorios: el clic constante de los cabezales al indexar notificaciones y el zumbido de 5400 rpm resultan molestos en silencio nocturno. En esos espacios, un SSD de 1 TB o 2 TB (como el Samsung 870 EVO o el WD Blue SA510) aporta silencio absoluto y menor temperatura interna.",
+      "En cuanto a la capacidad, 1 TB o 2 TB cubren sobradamente el 95 % de instalaciones domésticas con cámaras a batería, timbres como el E340 o sensores de movimiento. Solo tiene sentido subir a 4 TB si vas a conectar varias cámaras Eufy con alimentación continua (como la SoloCam E30 cableada o cámaras interiores 2K/4K en modo 24/7) y quieres conservar meses de historial local antes de que el sistema sobrescriba los días más antiguos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un disco duro de 3,5 pulgadas en la Eufy HomeBase 3?",
+      "answer": "No. La bahía interna de la HomeBase 3 (S380) solo admite unidades SATA de 2,5 pulgadas. Los discos de 3,5 pulgadas son demasiado grandes físicamente y necesitan 12V adicionales que el puerto interno no suministra."
+    },
+    {
+      "question": "¿Es mejor un SSD o un HDD para la Eufy HomeBase 3?",
+      "answer": "Para la mayoría de hogares es mejor un SSD SATA de 2,5 pulgadas (como Samsung 870 EVO o WD Blue SA510) porque no hace ruido, no vibra, se calienta menos y soporta sin problemas la grabación por eventos o unas pocas cámaras 24/7."
+    },
+    {
+      "question": "¿Se pierden los vídeos si saco el disco duro de la HomeBase 3?",
+      "answer": "El disco está cifrado y vinculado a tu HomeBase 3. Si lo conectas a un ordenador no podrás ver los archivos MP4; para extraer clips importantes debes descargarlos primero desde la aplicación Eufy Security a tu móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa"
+  ]
+}

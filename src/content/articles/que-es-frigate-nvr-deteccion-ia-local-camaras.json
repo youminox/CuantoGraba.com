@@ -1,0 +1,137 @@
+{
+  "id": 270,
+  "slug": "que-es-frigate-nvr-deteccion-ia-local-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Frigate NVR con IA Local: Convierte Cámaras Baratas en un Sistema Pro",
+  "metaDescription": "Introducción clara a cómo Frigate añade detección ultrarrápida de personas y vehículos en local mediante RTSP sin suscripciones.",
+  "primaryKeyword": "que es frigate nvr deteccion ia local camaras",
+  "secondaryKeywords": [
+    "que es frigate nvr deteccion ia local camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Open Source · Docker / Home Assistant",
+    "storageSpec": "HDD/SSD local · Clips por objeto IA",
+    "connectivitySpec": "RTSP · OpenVINO / Coral TPU"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1031,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Frigate NVR es un grabador de vídeo en red gratuito y de código abierto que corre localmente en Docker o Home Assistant. Toma el flujo RTSP de cualquier cámara IP (incluso modelos económicos sin IA) y analiza cada fotograma en local usando aceleración por hardware para detectar personas, coches, perros o matrículas en milisegundos sin depender de la nube.",
+  "sections": [
+    {
+      "id": "como-funciona-frigate-por-dentro",
+      "heading": "Cómo funciona Frigate NVR y por qué supera a la detección por movimiento clásica",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cámaras económicas detectan movimiento comparando cambios de píxeles entre fotogramas: si una nube tapa el sol, si llueve de noche o si un insecto cruza la lente, la cámara dispara una falsa alarma. Frigate NVR resuelve ese problema de raíz aplicando modelos de visión por computadora (TensorFlow Lite / ONNX / OpenVINO) directamente en tu servidor doméstico.",
+        "Para no saturar el procesador analizando flujos 4K continuamente, Frigate utiliza una arquitectura inteligente de doble flujo: lee el flujo secundario de baja resolución (substream, ej. 640×360 a 5 fps) para buscar objetos en tiempo real, y solo cuando detecta un objeto real de tu lista (por ejemplo, 'person' o 'car' dentro de una zona delimitada) guarda o etiqueta el flujo principal en máxima resolución 2K/4K."
+      ],
+      "bullets": [
+        "<strong>100% privado y offline:</strong> Ninguna imagen sale hacia servidores externos para analizar si hay una persona en tu jardín.",
+        "<strong>Integración nativa con Home Assistant:</strong> Crea sensores binarios instantáneos (<code>binary_sensor.jardin_person_occupancy</code>) para encender luces o enviar fotos a tu móvil."
+      ]
+    },
+    {
+      "id": "hardware-necesario-mini-pc-vs-coral-tpu",
+      "heading": "Qué hardware necesitas: Mini PC Intel N100 vs Google Coral TPU",
+      "level": 2,
+      "paragraphs": [
+        "Ejecutar inferencia de inteligencia artificial únicamente sobre la CPU tradicional consume mucha energía y calienta el ordenador. Por suerte, hoy en día tienes dos formas muy económicas y eficientes de acelerar Frigate en casa: utilizar la gráfica integrada de un procesador Intel moderno (como los populares Mini PC con Intel N100 mediante OpenVINO) o conectar un acelerador USB/M.2 Google Coral Edge TPU.",
+        "Si prefieres una solución comercial cerrada que ya traiga la IA y los puertos PoE listos de fábrica sin tocar archivos YAML ni Docker, revisa nuestras guías de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> y <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "table": {
+        "caption": "Rendimiento y consumo típico de hardware ejecutando Frigate NVR (4–6 cámaras)",
+        "headers": [
+          "Hardware / Acelerador",
+          "Tiempo de inferencia",
+          "Consumo eléctrico",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "Solo CPU (Raspberry Pi 4 / PC viejo)",
+            "80 – 250 ms (Lento)",
+            "8 – 40 W",
+            "No recomendado (>2 cámaras satura CPU)"
+          ],
+          [
+            "Mini PC Intel N100 (OpenVINO iGPU)",
+            "12 – 22 ms (Muy rápido)",
+            "10 – 15 W",
+            "La opción todo-en-uno más práctica hoy"
+          ],
+          [
+            "Google Coral TPU (USB o M.2)",
+            "6 – 10 ms (Ultrarrápido)",
+            "+2 W extra",
+            "Raspberry Pi 4/5 o NAS con muchas cámaras"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a montar Frigate desde cero hoy, un Mini PC con procesador Intel N100 (16 GB RAM + NVMe) cuesta alrededor de 150–180 € y decodifica vídeo por hardware (VAAPI) además de ejecutar la IA con OpenVINO sin necesidad de comprar un Coral TPU aparte."
+      }
+    },
+    {
+      "id": "que-camaras-son-compatibles-con-frigate",
+      "heading": "Qué cámaras funcionan mejor con Frigate (PoE y Wi-Fi RTSP)",
+      "level": 2,
+      "paragraphs": [
+        "Frigate es agnóstico respecto a la marca: solo exige que la cámara emita un flujo continuo RTSP en formato H.264 (o H.265, aunque H.264 es mucho más compatible para verlo directo en navegadores web sin transcodificar). Cámaras PoE de marcas como Reolink (RLC-810A/820A/833A), Hikvision, Dahua, Amcrest o cámaras Wi-Fi enchufadas como TP-Link Tapo (C210, C310, C520WS) funcionan de maravilla.",
+        "Para lograr estabilidad total en 4 a 8 cámaras transmitiendo flujo continuo 24/7 hacia tu servidor Frigate, es muy recomendable usar cableado Ethernet como explicamos en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>. En cambio, las cámaras solares a batería quedan descartadas porque no mantienen el RTSP abierto."
+      ]
+    },
+    {
+      "id": "almacenamiento-inteligente-y-retencion",
+      "heading": "Cómo optimiza Frigate el espacio en disco duro frente a un NVR clásico",
+      "level": 2,
+      "paragraphs": [
+        "Una de las funciones más potentes de Frigate es su política de retención escalonada. Puedes indicarle en la configuración que guarde grabación continua de baja prioridad solo durante los últimos 3 o 5 días, pero que conserve los clips donde la IA detectó una persona o coche durante 30 o 60 días completos.",
+        "De este modo necesitas muchísimo menos espacio de disco duro que en un grabador tradicional que guarda todo por igual, y además encuentras cualquier incidente al instante. Para calcular la capacidad exacta del disco duro que necesitas según tus cámaras y días de retención, usa nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a> y compara arquitecturas en <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ]
+    },
+    {
+      "id": "frigate-plus-y-curva-de-aprendizaje",
+      "heading": "Curva de aprendizaje: ¿es Frigate para todo el mundo?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honesto: Frigate no es un producto plug-and-play de enchufar y listo. Su configuración inicial requiere editar un archivo de texto <code>config.yml</code> para introducir las URLs RTSP de cada cámara, definir las máscaras y ajustar los contenedores Docker o el complemento de Home Assistant.",
+        "Sin embargo, una vez configurado funciona como un reloj durante años, convierte cámaras económicas de 30 euros en un sistema de seguridad con inteligencia artificial muy superior al de marcas comerciales caras, y te libera para siempre de cualquier nube o cuota mensual, dándote control absoluto sobre tus notificaciones y tu privacidad doméstica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Frigate NVR es completamente gratuito?",
+      "answer": "Sí, Frigate es software libre (licencia MIT) y todas sus funciones principales —grabación, detección local de más de 80 tipos de objetos, zonas y alertas en Home Assistant— son 100% gratuitas. Existe una suscripción opcional llamada Frigate+ únicamente si quieres modelos de IA personalizados entrenados por su creador."
+    },
+    {
+      "question": "¿Puedo usar Frigate NVR sin tener Home Assistant?",
+      "answer": "Sí. Aunque su integración con Home Assistant es famosa, Frigate funciona perfectamente de forma independiente en cualquier ordenador, Mini PC o NAS mediante Docker, ofreciendo su propia interfaz web moderna para ver directos y clips."
+    },
+    {
+      "question": "¿Funcionan las cámaras TP-Link Tapo o EZVIZ con Frigate?",
+      "answer": "Las cámaras TP-Link Tapo enchufadas (C200, C210, C310, C320WS, C520WS) funcionan muy bien tras activar la cuenta local RTSP en la app Tapo. En EZVIZ también suele ser posible habilitar el flujo RTSP en red local usando el código de verificación de la etiqueta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

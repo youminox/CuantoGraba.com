@@ -1,0 +1,199 @@
+{
+  "id": 315,
+  "slug": "ezviz-c6n-vs-imou-ranger-2-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-interior",
+  "title": "EZVIZ C6N vs Imou Ranger 2: Qué Cámara 360° Elegir en Casa",
+  "metaDescription": "Comparativa cara a cara entre EZVIZ C6N (Hikvision) e Imou Ranger 2 (Dahua): puerto RJ45, detección de llanto, sirena integrada y coste sin nube.",
+  "primaryKeyword": "ezviz c6n vs imou ranger 2 comparativa",
+  "secondaryKeywords": [
+    "ezviz c6n vs imou ranger 2 comparativa amazon",
+    "ezviz c6n vs imou ranger 2 comparativa espana",
+    "ezviz c6n opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ C6N",
+    "Imou Ranger 2"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p / 2K · Pan & Tilt 360°",
+    "storageSpec": "microSD 256 GB + RTSP/ONVIF",
+    "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto RJ45"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1483,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre la EZVIZ C6N y la Imou Ranger 2, la Imou Ranger 2 gana por puntos en el uso doméstico actual gracias a su detección gratuita de llanto de bebé y sonidos anormales, su sirena disuasoria integrada y sus versiones 2K/4MP con códec H.265. Ambas comparten puerto Ethernet RJ45 trasero, giro de 360° y modo privacidad físico sin cuotas en microSD de hasta 256 GB, pero la EZVIZ C6N clásica se queda en 1080p y H.264.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: EZVIZ C6N frente a Imou Ranger 2",
+    "headers": [
+      "Parámetro",
+      "EZVIZ C6N (Hikvision)",
+      "Imou Ranger 2 (Dahua)",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Resolución y Códec",
+        "1080p Full HD (2MP) · H.264 (o versión 4MP)",
+        "1080p / 2K (3MP) / 4MP · H.265",
+        "Imou Ranger 2"
+      ],
+      [
+        "Puerto Ethernet RJ45",
+        "Sí (10/100 Mbps)",
+        "Sí (10/100 Mbps)",
+        "Empate"
+      ],
+      [
+        "Sirena disuasoria integrada",
+        "No (solo aviso suave/voz)",
+        "Sí (alarma sonora integrada)",
+        "Imou Ranger 2"
+      ],
+      [
+        "Detección de llanto / sonido",
+        "No en versión estándar",
+        "Sí (detección de sonido anormal)",
+        "Imou Ranger 2"
+      ],
+      [
+        "Almacenamiento microSD máx.",
+        "Hasta 256 GB (sin cuotas)",
+        "Hasta 256 GB (sin cuotas)",
+        "Empate"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Imou Ranger 2",
+      "badge": "🏆 Ganadora Más Completa",
+      "bestFor": "Salones, bebés, mascotas y usuarios que buscan H.265 y sirena",
+      "resolutionSpec": "2K (3MP) / 4MP / 1080p · H.265 · Giro 355° H",
+      "storageSpec": "microSD hasta 256 GB + NVR / ONVIF / RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "25–35 € / $",
+      "keySpecs": [
+        "Detección humana IA + detección de sonidos anormales (llanto)",
+        "Sirena integrada disuasoria activable ante intrusos",
+        "Modo privacidad físico que oculta la lente hacia abajo",
+        "Puerto de red RJ45 trasero por si falla el Wi-Fi"
+      ],
+      "pros": [
+        "Compresión H.265 que duplica los días de grabación en la misma microSD",
+        "Incluye sirena y alerta por llanto de bebé sin pagar suscripción",
+        "Soporte abierto ONVIF y RTSP muy fácil de usar con NAS o NVR"
+      ],
+      "cons": [
+        "Cable microUSB de alimentación de 2 metros algo corto para techos altos",
+        "El seguimiento automático puede activarse con mascotas si no filtras por humano"
+      ],
+      "analysis": "Respaldada por Dahua, la Imou Ranger 2 (especialmente en sus variantes recientes de 3MP 2K o 4MP) supera a la veterana EZVIZ C6N en casi cada apartado práctico por prácticamente el mismo precio de 25 a 35 euros. Su mayor ventaja técnica para el almacenamiento es el códec H.265: frente al H.264 de la C6N básica, consume casi la mitad de espacio por hora, permitiendo guardar alrededor de 10 a 12 días de grabación continua 24/7 en una microSD de 256 GB. Además, suma tres funciones muy útiles en casa: sirena integrada, alerta de sonido anormal (genial como vigilabebés improvisado) y detección humana local gratuita. Como extra poco común en cámaras tan baratas, conserva un puerto Ethernet RJ45 por si prefieres cablearla al router.",
+      "queryES": "Imou Ranger 2 camara 360 interior",
+      "queryUS": "Imou Ranger 2 2K indoor pan tilt camera"
+    },
+    {
+      "name": "EZVIZ C6N",
+      "badge": "🛡️ Clásica Fiable Hikvision",
+      "bestFor": "Quienes ya usan la app EZVIZ y buscan sencillez extrema",
+      "resolutionSpec": "1080p Full HD (2MP) · H.264 (existe C6N 4MP)",
+      "storageSpec": "microSD hasta 256 GB + NVR Hikvision/EZVIZ",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "24–32 € / $",
+      "keySpecs": [
+        "Rotación panorámica 340° horizontal y 55° vertical",
+        "IR inteligente que ajusta la intensidad para no quemar caras cerca",
+        "Modo reposo físico que gira la lente dentro de la carcasa",
+        "Puerto RJ45 y compatibilidad con ecosistemas Hikvision"
+      ],
+      "pros": [
+        "Smart IR nocturno excelente que evita rostros blancos sobreexpuestos",
+        "Muy estable en red y fácil de instalar en tres minutos",
+        "Compatible con grabadores NVR de Hikvision y software iVMS-4200"
+      ],
+      "cons": [
+        "La versión estándar 1080p usa códec H.264 más antiguo y pesado",
+        "Carece de sirena integrada y de detección de llanto de bebé"
+      ],
+      "analysis": "La EZVIZ C6N (fabricada por la división de consumo de Hikvision) es uno de los mayores superventas históricos de Amazon en cámaras económicas de interior. Su punto fuerte sigue siendo la estabilidad de su hardware y su función Smart IR nocturna, que regula automáticamente la potencia de los infrarrojos cuando alguien se acerca a un metro de la lente para no quemar el rostro en blanco. Comparte con la Imou Ranger 2 el puerto Ethernet RJ45 y el modo privacidad físico, además de admitir tarjetas microSD de hasta 256 GB sin cuotas obligatorias. Sin embargo, su versión clásica 1080p se ha quedado un paso atrás al carecer de sirena, alerta sonora de llanto y compresión H.265.",
+      "queryES": "EZVIZ C6N camara wifi 360",
+      "queryUS": "EZVIZ C6N 1080p pan tilt indoor camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-imagen-y-h265",
+      "heading": "Calidad de imagen, códec H.265 y consumo real en microSD",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas cámaras ofrecen un diseño esférico motorizado muy parecido, la diferencia de compresión de vídeo impacta directamente en cuántos días caben en tu tarjeta microSD. La EZVIZ C6N estándar de 1080p graba en H.264 con un bitrate cercano a 2 Mbps (~21,6 GB diarios), mientras que la Imou Ranger 2 (2K/3MP) graba en H.265 rondando los 2 Mbps con mucha mayor nitidez.",
+        "En una microSD de 128 GB (~118 GB útiles), ambas rondan los 5 a 5,5 días de grabación continua 24/7, pero la Imou te entrega resolución 2K más nítida en ese mismo espacio. Si quieres ajustar exactamente los días para 64 GB o 256 GB según tu modo de grabación, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. También puedes compararlas con modelos superiores en <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras de seguridad Wi-Fi interior</a>."
+      ],
+      "bullets": [
+        "<strong>Smart IR (EZVIZ):</strong> Mejor control de exposición si la cámara está muy cerca de la cuna o la puerta.",
+        "<strong>Resolución 2K/4MP (Imou):</strong> Más detalle al hacer zoom sobre la cara o manos de un intruso."
+      ]
+    },
+    {
+      "id": "funciones-bebes-mascotas-y-privacidad",
+      "heading": "Uso con bebés, mascotas y modo privacidad cuando estás en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si el objetivo principal es vigilar a un bebé mientras duerme o controlar a tu perro cuando sales a trabajar, la Imou Ranger 2 aporta una ventaja decisiva: su micrófono detecta sonidos anormales o llantos y envía una alerta al instante al teléfono, algo ausente en la EZVIZ C6N básica. Revisa otras alternativas específicas en <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">mejores cámaras para vigilar mascotas y bebés</a>.",
+        "Ambas cámaras incluyen modo privacidad mecánico: al activarlo desde el móvil, el objetivo gira hacia arriba escondiéndose dentro de la carcasa negra para garantizar que nadie graba mientras estás en casa. Recuerda colocarlas en un punto elevado siguiendo <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Ni la EZVIZ C6N ni la Imou Ranger 2 están pensadas para mirar hacia el jardín a través de una ventana cerrada por la noche, ya que sus LEDs infrarrojos rebotan en el vidrio. Si necesitas hacer eso, apaga el IR siguiendo nuestra guía para cámaras detrás de un cristal."
+      }
+    },
+    {
+      "id": "puerto-rj45-y-cristales",
+      "heading": "Puerto Ethernet RJ45, integración RTSP y colocación detrás de cristales",
+      "level": 2,
+      "paragraphs": [
+        "Un rasgo compartido que hace brillar a ambos modelos frente a otras cámaras económicas (como la Tapo C200) es la presencia de un puerto Ethernet RJ45 en la base trasera. Si colocas la cámara en un trastero o garaje donde el Wi-Fi llega débil pero tienes un cable de red o PLC, puedes conectarla por cable para eliminar cortes.",
+        "Ambas admiten visualización en directo por RTSP/ONVIF en red local, aunque Imou facilita ligeramente la activación desde la app sin requerir pasos extra de cifrado. Y si planeas colocar alguna orientada hacia una ventana, consulta <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámara de seguridad detrás de un cristal y reflejos de noche</a>.",
+        "También conviene revisar el consumo de ancho de banda si vas a instalar tres o cuatro cámaras motorizadas en el mismo piso: al activar el códec H.265 en la Imou Ranger 2, cada cámara consume apenas 1,5 a 2 Mbps en la red Wi-Fi doméstica, evitando saturar el router cuando hay videollamadas o streaming 4K en el televisor. En el apartado mecánico, los motores paso a paso de ambos modelos trabajan con un nivel de ruido muy discreto, aunque el giro rápido manual desde la app siempre se escucha levemente en una habitación en completo silencio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuál comprar entre EZVIZ C6N e Imou Ranger 2",
+    "paragraphs": [
+      "Salvo que ya tengas varias cámaras EZVIZ instaladas en casa y quieras mantener todo unificado en la misma aplicación móvil, la Imou Ranger 2 (en su versión 2K de 3MP o 4MP) es una compra superior frente a la EZVIZ C6N clásica. Por prácticamente los mismos 25–32 euros ofrece códec H.265 más eficiente, mayor resolución, sirena disuasoria y detección gratuita de sonidos y llantos.",
+      "En cualquiera de los dos casos, acompaña la cámara con una tarjeta microSD High Endurance de 128 GB o 256 GB para grabar sin cuotas mensuales durante semanas y desactiva los periodos de prueba gratuita de la nube si no quieres suscripciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan la EZVIZ C6N y la Imou Ranger 2 en Wi-Fi de 5 GHz?",
+      "answer": "No en las versiones estándar. Tanto la EZVIZ C6N como la Imou Ranger 2 utilizan exclusivamente la banda Wi-Fi de 2,4 GHz (que atraviesa mejor las paredes de casa). Si tu router emite una sola red combinada, asegúrate de que el móvil esté en 2,4 GHz durante la configuración inicial."
+    },
+    {
+      "question": "¿Se puede apagar la luz azul o verde de estado para no molestar al dormir?",
+      "answer": "Sí. Ambas aplicaciones permiten desactivar el indicador LED luminoso frontal desde los ajustes de la cámara para que quede totalmente a oscuras en un dormitorio."
+    },
+    {
+      "question": "¿Se pueden instalar colgadas del techo boca abajo?",
+      "answer": "Sí. Ambas incluyen en la caja una base circular con tornillos y tacos para fijarlas al techo, y desde la aplicación móvil cuentan con la opción \"Voltear imagen 180°\" para ver el vídeo derecho."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": 37,
+  "slug": "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Qué Significan IP65, IP66, IP67 e IK10 en Cámaras Exteriores",
+  "metaDescription": "Guía clara sobre resistencia al polvo, chorros de lluvia intensa, inmersión temporal y golpes antivandálicos para elegir carcasa según tu clima.",
+  "primaryKeyword": "grados proteccion ip65 ip66 ip67 ik10 camaras",
+  "secondaryKeywords": [
+    "grados proteccion ip65 ip66 ip67 ik10 camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Carcasas exteriores selladas",
+    "storageSpec": "microSD protegida tras junta tórica",
+    "connectivitySpec": "IP65 · IP66 · IP67 · Antivandálico IK10"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1095,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En cámaras de vigilancia exteriores, el código IP indica estanqueidad frente a polvo (primer dígito, 6 es hermético) y agua (segundo dígito): IP65 soporta lluvia moderada, IP66 resiste tormentas con viento fuerte y chorros a presión, e IP67 tolera inmersión temporal de hasta 1 metro. Por su parte, IK10 certifica resistencia física antivandálica frente a impactos de hasta 20 julios.",
+  "sections": [
+    {
+      "id": "como-leer-codigo-ip-en-videovigilancia",
+      "heading": "Cómo descifrar los dos números del código IP en segundos",
+      "level": 2,
+      "paragraphs": [
+        "El estándar internacional IEC 60529 (Ingress Protection) utiliza dos cifras tras las letras IP para medir la estanqueidad real de una carcasa electrónica. En videovigilancia exterior seria, el primer dígito casi siempre debe ser un 6, que garantiza protección total frente a la entrada de polvo fino en suspensión y evita que la arena o el polen ensucien el interior de la óptica.",
+        "La diferencia crítica entre modelos está en el segundo dígito (5, 6 o 7), que mide la resistencia al agua. Muchos usuarios piensan que IP67 es automáticamente superior en todo a IP66, pero técnicamente evalúan pruebas distintas: IP66 prueba chorros potentes de agua a presión (como lluvia lateral empujada por un vendaval), mientras que IP67 prueba inmersión estática en un tanque de agua."
+      ],
+      "bullets": [
+        "<strong>IP65:</strong> Apto para fachadas con alero, porches o lluvia suave vertical.",
+        "<strong>IP66:</strong> Recomendado para paredes expuestas a temporales, viento y lluvia lateral intensa.",
+        "<strong>IP67:</strong> Ideal para postes a la intemperie total, zonas costeras o humedad extrema."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-ip65-ip66-ip67-ik10",
+      "heading": "Diferencias prácticas entre IP65, IP66, IP67 e IK10",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el grado IP protege la electrónica contra el clima, la certificación IK (norma EN 62262) mide la resistencia mecánica del chasis y la cúpula frente a golpes intencionados o accidentales. Un grado IK10 significa que la cámara soporta el impacto de una masa de 5 kg cayendo desde 40 cm (20 julios de energía), equivalente a un golpe fuerte con un objeto contundente.",
+        "Encontrarás protección IK10 principalmente en cámaras tipo domo antivandálico para portales, garajes comunitarios o locales comerciales a pie de calle, mientras que las cámaras domésticas de jardín suelen quedarse en IP65 o IP66. Puedes ver qué grado monta cada modelo popular en nuestra comparativa de las <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>."
+      ],
+      "table": {
+        "caption": "Equivalencia técnica de grados de protección en cámaras de vigilancia",
+        "headers": [
+          "Certificación",
+          "Protección contra sólidos",
+          "Protección contra agua / golpes",
+          "Dónde instalarla"
+        ],
+        "rows": [
+          [
+            "IP65",
+            "Hermético al polvo (Nivel 6)",
+            "Chorros de agua suaves (12,5 l/min)",
+            "Bajo aleros, porches y fachadas protegidas"
+          ],
+          [
+            "IP66",
+            "Hermético al polvo (Nivel 6)",
+            "Chorros potentes a presión (100 l/min)",
+            "Paredes expuestas a lluvia y viento fuerte"
+          ],
+          [
+            "IP67",
+            "Hermético al polvo (Nivel 6)",
+            "Inmersión 30 min a 1 m de profundidad",
+            "Postes abiertos, climas muy húmedos o costa"
+          ],
+          [
+            "IK10",
+            "No mide polvo (va junto a IP)",
+            "Impactos mecánicos de hasta 20 julios",
+            "Portales bajos, garajes y zonas públicas"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Una cámara IP67 no sirve para colocarla bajo una lluvia de agua a presión si no cumple también IP66, ni tampoco es una cámara subacuática permanente (para eso hace falta IP68). Además, sella siempre la unión del conector RJ45 o de 12V con su capuchón estanco."
+      }
+    },
+    {
+      "id": "puntos-debiles-reales-juntas-y-cables",
+      "heading": "El punto débil que las fichas técnicas ocultan: tapas microSD y conectores",
+      "level": 2,
+      "paragraphs": [
+        "El 80% de las averías por humedad en cámaras exteriores no se producen a través del cristal frontal, sino por una mala manipulación de las juntas de goma al instalarlas. En las cámaras Wi-Fi que graban en tarjeta microSD, la ranura suele ir oculta tras una pequeña tapa de silicona o atornillada con una junta tórica. Si cierras esa tapa con un grano de arena o sin apretar bien los dos tornillos, la condensación nocturna acabará sulfatando la placa.",
+        "Lo mismo ocurre con el latiguillo de cables que sale de la cámara: la carcasa principal puede ser IP66 o IP67, pero el conector del adaptador de corriente de 12V o el puerto Ethernet RJ45 quedan expuestos si no los metes dentro de una caja de derivación estanca o utilizas el prensaestopas impermeable incluido en la caja."
+      ]
+    },
+    {
+      "id": "condensacion-insectos-y-mantenimiento",
+      "heading": "Condensación en la lente, telas de araña y falsas alarmas",
+      "level": 2,
+      "paragraphs": [
+        "En zonas con cambios bruscos de temperatura entre el día y la noche, el aire húmedo atrapado dentro de una cámara mal sellada puede empañar el interior del cristal frontal. Si instalas una cámara con cúpula transparente (domo IK10) en exteriores, verifica que incluya su bolsita de gel de sílice interior y no la abras en días de lluvia.",
+        "También debes recordar que el grado IP protege la electrónica frente a la lluvia, pero no evita que los insectos atraídos por la luz nocturna provoquen alertas continuas. Te explicamos cómo mitigar este problema en <a href=\"/evitar-falsas-alarmas-lluvia-insectos-telas-arana/\">cómo evitar falsas alarmas por lluvia, insectos y telas de araña</a>, y qué tipo de iluminación nocturna atrae menos bichos en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>."
+      ]
+    },
+    {
+      "id": "eleccion-segun-clima-y-disuasion",
+      "heading": "Qué grado elegir según tu clima y tipo de cámara",
+      "level": 2,
+      "paragraphs": [
+        "Para la mayoría de chalets y pisos en climas templados, una cámara IP65 instalada bajo un pequeño voladizo o una IP66 en pared abierta funcionará durante años sin problemas. Si vives en el norte peninsular, zonas de montaña o primera línea de playa con salitre, prioriza carcasas IP66/IP67 de aluminio o policarbonato de alta densidad, y revisa nuestras recomendaciones de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>.",
+        "Por último, si la cámara graba localmente en microSD y esperas largas rachas de lluvia que disparen clips de movimiento, asegúrate de dimensionar bien tu tarjeta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a> para no perder grabaciones importantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una cámara IP65 directamente bajo la lluvia sin techo?",
+      "answer": "Sí aguanta lluvia normal sin problema, pero si la pared recibe vendavales fuertes y lluvia lateral intensa es más recomendable optar por certificación IP66 o IP67, o añadir una pequeña visera protectora encima del soporte para alargar la vida de las juntas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre IP66 e IP67 en una cámara de vigilancia?",
+      "answer": "IP66 certifica resistencia frente a chorros de agua potentes desde cualquier ángulo (ideal para lluvia con viento fuerte), mientras que IP67 garantiza que el equipo no sufre daños si se sumerge temporalmente hasta 1 metro durante 30 minutos. Muchas cámaras profesionales combinan ambos sellos (IP66/IP67)."
+    },
+    {
+      "question": "¿Cuándo merece la pena pagar por una cámara con certificación IK10?",
+      "answer": "Merece la pena cuando instalas la cámara a menos de 2,5 metros de altura en zonas accesibles desde la calle, portales comunitarios, ascensores o garajes donde alguien pueda intentar golpearla o romperla con un palo o piedra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "evitar-falsas-alarmas-lluvia-insectos-telas-arana"
+  ]
+}

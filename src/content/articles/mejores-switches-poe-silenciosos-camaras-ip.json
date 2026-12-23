@@ -1,0 +1,313 @@
+{
+  "id": 30,
+  "slug": "mejores-switches-poe-silenciosos-camaras-ip",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "energia-poe-accesorios",
+  "title": "Mejores Switches PoE Silenciosos para Cámaras IP en Casa",
+  "metaDescription": "Comparativa de switches Gigabit PoE+ sin ventiladores (fanless) de 5 a 8 puertos con modo Extend 250 m para alimentar cámaras Reolink, Hikvision y Tapo.",
+  "primaryKeyword": "mejores switches poe silenciosos camaras ip",
+  "secondaryKeywords": [
+    "mejores switches poe silenciosos camaras ip amazon",
+    "mejores switches poe silenciosos camaras ip espana",
+    "tp-link tl-sg1005p opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1005P",
+    "TP-Link TL-SG108PE",
+    "Reolink RLA-PS1",
+    "NETGEAR GS305P",
+    "Ubiquiti UniFi Lite 8 PoE"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Gigabit 10/100/1000 Mbps · 802.3af/at PoE+",
+    "storageSpec": "5 a 8 puertos · Fanless (0 dB reales)",
+    "connectivitySpec": "Presupuesto 52 W a 65 W · Chasis metálico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "10 min de lectura",
+  "wordCount": 1951,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores switches PoE silenciosos (sin ventiladores) para cámaras IP en casa son el TP-Link TL-SG1005P (4 puertos PoE+ con 65 W y autorecuperación) para instalaciones de hasta 4 cámaras, y el TP-Link TL-SG108PE o el Ubiquiti UniFi Lite 8 PoE para redes de 4 a 8 cámaras con gestión VLAN. Si buscas un switch económico con modo Extend de hasta 250 metros para tiradas largas en parcelas, el Reolink RLA-PS1 ofrece 8 puertos PoE+ en chasis metálico fanless.",
+  "comparisonTable": {
+    "caption": "Comparativa de switches PoE+ silenciosos (fanless) para videovigilancia",
+    "headers": [
+      "Modelo",
+      "Puertos PoE+",
+      "PoE Budget",
+      "Ruido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG1005P",
+        "4 PoE+ (+1 uplink)",
+        "65 W",
+        "0 dB (Fanless)",
+        "Mejor calidad-precio para 2–4 cámaras"
+      ],
+      [
+        "TP-Link TL-SG108PE",
+        "4 PoE+ (+4 normales)",
+        "64 W",
+        "0 dB (Fanless)",
+        "Separar cámaras en VLAN y 4 puertos extra"
+      ],
+      [
+        "Reolink RLA-PS1",
+        "8 PoE+ (+2 uplink)",
+        "120 W",
+        "0 dB (Fanless)",
+        "Hasta 8 cámaras + modo Extend 250 m"
+      ],
+      [
+        "NETGEAR GS305P",
+        "4 PoE+ (+1 uplink)",
+        "63 W",
+        "0 dB (Fanless)",
+        "Diseño compacto plug-and-play robusto"
+      ],
+      [
+        "Ubiquiti UniFi Lite 8 PoE",
+        "4 PoE+ (+4 normales)",
+        "52 W",
+        "0 dB (Fanless)",
+        "Ecosistemas UniFi con control avanzado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P",
+      "badge": "🏆 Mejor Para 2–4 Cámaras",
+      "bestFor": "Instalaciones domésticas de hasta 4 cámaras PoE en salón o despacho",
+      "resolutionSpec": "5 puertos Gigabit (4 PoE+ 802.3af/at + 1 uplink)",
+      "storageSpec": "Presupuesto PoE total de 65 W (hasta 30 W por puerto)",
+      "connectivitySpec": "Fanless 0 dB · Chasis metálico · PoE Auto Recovery",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "Diseño sin ventiladores totalmente silencioso para muebles o estanterías",
+        "65 W de potencia PoE: alimenta sin problemas 4 cámaras PTZ o con focos LED",
+        "Función PoE Auto Recovery: reinicia automáticamente una cámara colgada",
+        "Plug & Play sin configuración compleja"
+      ],
+      "pros": [
+        "Silencio absoluto y tamaño muy compacto",
+        "Sobra potencia incluso con cámaras de doble lente o focos nocturnos",
+        "La autorecuperación PoE evita tener que desenchufar cables si una cámara se bloquea"
+      ],
+      "cons": [
+        "No permite crear VLANs para aislar las cámaras de la red doméstica",
+        "Solo tiene 1 puerto sin PoE para conectar al router o NVR"
+      ],
+      "analysis": "El TP-Link TL-SG1005P es el estándar de facto para conectar hasta cuatro cámaras PoE (Reolink, Hikvision, Dahua o Uniview) sin soportar el zumbido de un NVR con ventilador junto al televisor. Su chasis de acero disipa el calor de forma pasiva y entrega hasta 65 W combinados según el estándar IEEE 802.3af/at. Teniendo en cuenta que una cámara fija 4K consume entre 5 W y 9 W de noche con infrarrojos, va sobrado incluso si añades modelos motorizados PTZ o con focos blancos. Además, su función de PoE Auto Recovery detecta si una cámara deja de responder a paquetes y corta y restablece la corriente de ese puerto concreto automáticamente.",
+      "queryES": "TP-Link TL-SG1005P amazon",
+      "queryUS": "TP-Link TL-SG1005P 5-port Gigabit PoE"
+    },
+    {
+      "name": "TP-Link TL-SG108PE",
+      "badge": "🔒 Mejor con VLAN y 8 Puertos",
+      "bestFor": "Usuarios que quieren aislar cámaras IP en VLAN y conectar más equipos",
+      "resolutionSpec": "8 puertos Gigabit (4 PoE+ 802.3af/at + 4 Gigabit estándar)",
+      "storageSpec": "Presupuesto PoE de 64 W · Easy Smart Managed",
+      "connectivitySpec": "Fanless 0 dB · Gestión web y VLAN 802.1Q",
+      "priceRange": "55–68 € / $",
+      "keySpecs": [
+        "4 puertos PoE+ para cámaras + 4 puertos normales para NVR, NAS, router y PC",
+        "Soporte de VLAN por puerto/etiqueta para aislar cámaras de internet",
+        "QoS para priorizar tráfico de vídeo en directo",
+        "Chasis metálico sin ventiladores"
+      ],
+      "pros": [
+        "Permite aislar las cámaras en una subred segura sin acceso a tus ordenadores",
+        "Incluye 4 puertos no-PoE para centralizar también el NVR y el router",
+        "Muy silencioso y fiable 24/7"
+      ],
+      "cons": [
+        "Solo 4 de sus 8 puertos entregan alimentación PoE",
+        "La interfaz web es básica comparada con UniFi o Omada"
+      ],
+      "analysis": "El TP-Link TL-SG108PE combina lo mejor de un switch doméstico de 8 puertos con 4 bocas PoE+ de 64 W totales y funciones de gestión ligera (Easy Smart). Eso resulta especialmente útil en videovigilancia porque puedes asignar los 4 puertos de cámaras a una VLAN aislada sin salida a internet, conectando el NVR o servidor Home Assistant a otro puerto para grabar localmente con total privacidad. Al carecer de ventilador, se mantiene completamente mudo incluso en el salón.",
+      "queryES": "TP-Link TL-SG108PE amazon",
+      "queryUS": "TP-Link TL-SG108PE 8-port PoE"
+    },
+    {
+      "name": "Reolink RLA-PS1",
+      "badge": "🔌 8 Puertos PoE+ y 120W",
+      "bestFor": "Redes de 5 a 8 cámaras PoE o cables largos de más de 100 metros",
+      "resolutionSpec": "10 puertos (8 PoE+ 10/100/1000 o 100M + 2 Gigabit Uplink)",
+      "storageSpec": "120 W de presupuesto PoE · Modo Extend hasta 250 m",
+      "connectivitySpec": "Fanless 0 dB · Protección contra sobretensiones 4 kV",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "8 puertos PoE+ reales con 120 W totales (15 W medios por cámara)",
+        "Interruptor físico para modo Extend (hasta 250 metros a 10 Mbps)",
+        "Modo aislamiento VLAN con un solo clic físico",
+        "Sin ventilador y montaje en escritorio o pared"
+      ],
+      "pros": [
+        "Alimenta hasta 8 cámaras a la vez sin ruido de ventiladores",
+        "Botón físico para ampliar tiradas de cable Cat6 hasta 250 metros",
+        "Protección eléctrica de 4 kV ideal para cámaras exteriores"
+      ],
+      "cons": [
+        "Fuente de alimentación externa voluminosa",
+        "En modo Extend la velocidad de enlace baja a 10 Mbps por puerto (suficiente para 1 cámara)"
+      ],
+      "analysis": "Cuando pasas de 4 cámaras y quieres evitar los ruidosos switches de rack con turbinas, el Reolink RLA-PS1 ofrece 8 puertos PoE+ reales en un chasis fanless de 120 W. Aunque lleva la marca Reolink, cumple el estándar IEEE 802.3af/at y funciona con cualquier cámara PoE del mercado (Hikvision, Dahua, Tapo, Axis). Su interruptor frontal permite activar el modo Extend para llevar alimentación y vídeo por cable Ethernet hasta 250 metros hacia una caseta o portón lejano sin instalar repetidores intermedios.",
+      "queryES": "Reolink RLA-PS1 switch poe amazon",
+      "queryUS": "Reolink RLA-PS1 8-port PoE switch"
+    },
+    {
+      "name": "NETGEAR GS305P",
+      "badge": "🧱 Compacto y Robusto",
+      "bestFor": "Instalaciones plug-and-play en cajas de telecomunicaciones estrechas",
+      "resolutionSpec": "5 puertos Gigabit (4 PoE+ 802.3at + 1 uplink)",
+      "storageSpec": "63 W de presupuesto PoE",
+      "connectivitySpec": "Fanless 0 dB · Chasis metálico",
+      "priceRange": "48–58 € / $",
+      "keySpecs": [
+        "Tamaño muy reducido (158 x 101 mm) para registros de entrada",
+        "Priorización automática de potencia en puertos si se supera el límite",
+        "63 W totales suficientes para 4 cámaras 4K",
+        "Sin configuración necesaria"
+      ],
+      "pros": [
+        "Construcción metálica muy sólida y excelente control térmico",
+        "Cabe en cajas de registro RITI/PAU domésticas sin problemas",
+        "3 años de garantía hardware"
+      ],
+      "cons": [
+        "Ligeramente más caro que el TP-Link TL-SG1005P sin aportar Auto Recovery",
+        "Sin gestión VLAN"
+      ],
+      "analysis": "El NETGEAR GS305P es la alternativa directa al TP-Link TL-SG1005P cuando el espacio físico dentro del armario de comunicaciones es mínimo. Entrega 63 W entre sus cuatro puertos PoE+ Gigabit en silencio absoluto y cuenta con una electrónica muy estable ante microcortes eléctricos. Es conectar los latiguillos Ethernet y olvidarse durante años.",
+      "queryES": "NETGEAR GS305P switch poe amazon",
+      "queryUS": "NETGEAR GS305P 5-port PoE"
+    },
+    {
+      "name": "Ubiquiti UniFi Lite 8 PoE",
+      "badge": "🌐 Ecosistema UniFi",
+      "bestFor": "Hogares con red UniFi que quieren telemetría de consumo por puerto",
+      "resolutionSpec": "8 puertos Gigabit (4 PoE+ 802.3at + 4 estándar)",
+      "storageSpec": "52 W de presupuesto PoE",
+      "connectivitySpec": "Fanless 0 dB · Gestión UniFi Network",
+      "priceRange": "110–130 € / $",
+      "keySpecs": [
+        "Control total desde la interfaz UniFi (reinicio remoto de cada cámara)",
+        "Monitorización en tiempo real del consumo en vatios de cada cámara",
+        "Soporte completo de VLANs, perfiles de puerto y estadísticas de tráfico",
+        "Totalmente silencioso"
+      ],
+      "pros": [
+        "La mejor interfaz de gestión y diagnóstico remoto del mercado",
+        "Permite reiniciar una cámara concreta desde el móvil con un clic",
+        "Diseño limpio y silencioso"
+      ],
+      "cons": [
+        "Presupuesto PoE algo justo (52 W) si conectas 4 cámaras de alto consumo con focos",
+        "Precio más del doble que TP-Link"
+      ],
+      "analysis": "Si ya utilizas un router o puntos de acceso Ubiquiti UniFi en casa, el UniFi Lite 8 PoE integra tus cámaras IP en el mismo panel de control. Su punto fuerte es poder ver exactamente cuántos vatios consume cada cámara y apagar o reiniciar un puerto PoE a distancia desde la app móvil si una cámara se queda congelada. Eso sí, vigila que sus 52 W totales no se queden justos si usas cámaras PTZ potentes.",
+      "queryES": "Ubiquiti UniFi Lite 8 PoE amazon",
+      "queryUS": "Ubiquiti UniFi Lite 8 PoE switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-switch-fanless",
+      "heading": "Por qué usar un switch PoE silencioso en lugar de conectar cámaras al NVR",
+      "level": 2,
+      "paragraphs": [
+        "Muchos kits NVR incluyen puertos PoE integrados en la parte trasera, pero esos grabadores suelen montar ventiladores pequeños de 40 mm que giran a altas revoluciones y generan un zumbido agudo imposible de soportar en un salón o estudio. Al separar la alimentación usando un switch PoE fanless (sin ventiladores) cerca del router, puedes esconder el grabador NVR en un trastero, garaje o altillo conectado por un único cable de red.",
+        "Además, los switches PoE permiten alimentar cámaras que graban directamente en tarjeta microSD o hacia un NAS Synology sin necesidad de comprar un grabador NVR propietario. Si quieres conocer a fondo cómo se reparte la potencia entre puertos, consulta nuestra guía de <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs. 802.3at y cálculo de PoE Budget</a>."
+      ],
+      "bullets": [
+        "<strong>Disipación pasiva real:</strong> el chasis metálico actúa como disipador; déjale al menos 3–5 cm libres por encima para que circule el aire.",
+        "<strong>Cableado limpio:</strong> un solo cable Cat6 lleva datos Gigabit y hasta 30 W de electricidad a cada cámara."
+      ]
+    },
+    {
+      "id": "calculo-poe-budget-camaras",
+      "heading": "Cómo calcular el PoE Budget necesario para tus cámaras IP",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un switch PoE es fijarse solo en el número de puertos e ignorar el 'PoE Budget' (potencia máxima total que entrega la fuente). Una cámara fija 4K estándar consume entre 4 y 6 W de día, pero al caer la noche y encender sus LED infrarrojos o focos blancos sube a 8–12 W. Si además es una cámara motorizada PTZ con zoom óptico, los picos alcanzan 15–22 W.",
+        "La tabla inferior muestra el consumo combinado típico para que nunca apagues una cámara al anochecer por falta de vatios. Y si además quieres proteger el switch y el grabador frente a cortes de luz, revisa cómo dimensionar la batería en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, switch y NVR</a>."
+      ],
+      "table": {
+        "caption": "Potencia PoE necesaria según tipo y número de cámaras",
+        "headers": [
+          "Escenario de cámaras",
+          "Consumo pico nocturno",
+          "PoE Budget mínimo recomendado"
+        ],
+        "rows": [
+          [
+            "4 cámaras fijas 2K/4K con IR",
+            "32–40 W",
+            "55–65 W (ej. TL-SG1005P)"
+          ],
+          [
+            "4 cámaras con focos LED / PTZ",
+            "48–60 W",
+            "65 W o superior"
+          ],
+          [
+            "8 cámaras fijas 2K/4K con IR",
+            "65–85 W",
+            "110–120 W (ej. Reolink RLA-PS1)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "respaldo-electrico-sai-switch",
+      "heading": "Protege tu switch PoE frente a cortes eléctricos con un SAI",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja arquitectónica de alimentar todas tus cámaras desde un único switch PoE centralizado es que basta con enchufar ese switch (y el router/NVR) a un único SAI (UPS) para que todas las cámaras exteriores sigan grabando aunque salte el diferencial o corten la luz de la calle.",
+        "Un switch fanless de 4 cámaras consumiendo 30 W junto a un NVR de 15 W apenas suma 45 W reales, por lo que un SAI doméstico económico aguanta más de una hora de autonomía. Descubre los modelos más recomendados en nuestra comparativa de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS y switches PoE para cámaras sin luz</a> y revisa nuestro análisis del <a href=\"/tp-link-tl-sg1005p-switch-poe-analisis/\">TP-Link TL-SG1005P</a> si buscas un modelo concreto de 5 puertos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Utiliza siempre cable de red Cat5e o Cat6 de cobre puro (100 % cobre, evita cables CCA de aluminio cobreado). El cable CCA tiene mayor resistencia eléctrica, calienta el cable y provoca caídas de tensión PoE en cámaras nocturnas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué switch PoE silencioso comprar según tu número de cámaras",
+    "paragraphs": [
+      "Si vas a instalar entre 2 y 4 cámaras IP en una vivienda unifamiliar o piso, el TP-Link TL-SG1005P es la opción más equilibrada: cuesta alrededor de 45 euros, es completamente silencioso, entrega 65 W reales para no quedarse corto de noche y reinicia automáticamente cualquier cámara que pierda respuesta. Si además quieres conectar el grabador NVR, el ordenador o aislar las cámaras en una VLAN privada para que no tengan acceso a internet, sube al TP-Link TL-SG108PE manteniendo el silencio total.",
+      "Cuando el proyecto crece a 5, 6 u 8 cámaras IP, evita encadenar dos switches pequeños o comprar modelos de rack con ventiladores ruidosos si el equipo va dentro de casa: el Reolink RLA-PS1 ofrece 8 puertos PoE+ reales con 120 W en formato fanless y modo Extend de hasta 250 metros para cámaras en el perímetro del jardín. Recuerda comprobar también cuántos gigabytes diarios generará tu red de cámaras con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los switches PoE silenciosos se calientan mucho sin ventilador?",
+      "answer": "Es normal que la carcasa metálica se note templada al tacto (entre 38 °C y 48 °C), ya que todo el chasis actúa como disipador pasivo. Mientras no lo encierres en un hueco sin ventilación ni apiles otros aparatos encima, funciona sin problemas 24/7."
+    },
+    {
+      "question": "¿Puedo conectar un ordenador o un router a un puerto PoE?",
+      "answer": "Sí. Los switches PoE activos con estándar IEEE 802.3af/at negocian primero la compatibilidad antes de enviar voltaje. Si conectas un PC, televisor o router normal, el puerto funciona como un puerto de red Gigabit convencional sin enviar electricidad."
+    },
+    {
+      "question": "¿Cuántas cámaras soporta un switch de 65 W como el TL-SG1005P?",
+      "answer": "Soporta 4 cámaras PoE+ simultáneas sin problema, incluso modelos con focos LED nocturnos o cámaras motorizadas PTZ de hasta 15 W cada una."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "tp-link-tl-sg1005p-switch-poe-analisis"
+  ]
+}

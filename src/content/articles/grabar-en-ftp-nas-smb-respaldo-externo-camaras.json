@@ -1,0 +1,138 @@
+{
+  "id": 162,
+  "slug": "grabar-en-ftp-nas-smb-respaldo-externo-camaras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Cómo Configurar Copias Automáticas por FTP o SMB en Cámaras IP",
+  "metaDescription": "Añade una segunda capa de respaldo enviando clips de movimiento fuera de la cámara a tu servidor local o NAS sin pagar cuotas.",
+  "primaryKeyword": "configurar ftp smb respaldo externo camaras ip",
+  "secondaryKeywords": [
+    "configurar ftp smb respaldo externo camaras ip guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Respaldo redundante FTP / SFTP / SMB",
+    "storageSpec": "Clips externos en NAS o PC local",
+    "connectivitySpec": "Red local LAN · Cero cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar copias por FTP o SMB en tus cámaras IP permite enviar automáticamente cada clip de movimiento (o fotos cada pocos segundos) a un servidor NAS, una Raspberry Pi o un PC dentro de casa sin pagar suscripciones. Aunque un intruso arranque la cámara y se lleve su microSD, la prueba del delito ya estará guardada en tu red local o incluso en un servidor FTP remoto.",
+  "sections": [
+    {
+      "id": "por-que-usar-ftp-smb-en-camaras",
+      "heading": "Por qué el respaldo por FTP o SMB salva tus pruebas ante robo o sabotaje",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas una cámara Wi-Fi o PoE autónoma con tarjeta microSD en una fachada accesible, existe un riesgo obvio: si alguien la arranca de un golpe o corta el cable de red tras acercarse, se lleva la tarjeta microSD con el vídeo de su rostro. La forma tradicional de evitarlo es montar un grabador dedicado, como explicamos en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>.",
+        "Sin embargo, si solo tienes una o dos cámaras sueltas y no quieres comprar un NVR ni pagar nubes mensuales, la mayoría de cámaras IP de marcas como Reolink, Hikvision, Dahua o Imou integran de serie un cliente FTP (File Transfer Protocol) o SMB (carpeta compartida de Windows/NAS) en su menú web. Cada vez que detectan una persona, suben al instante el vídeo MP4 o una ráfaga de imágenes JPG fuera de la cámara."
+      ],
+      "bullets": [
+        "<strong>FTP / FTPS:</strong> Protocolo estándar muy ligero soportado por prácticamente cualquier cámara PoE y NAS.",
+        "<strong>SMB / CIFS:</strong> Permite guardar directamente en una carpeta compartida de Windows, macOS o un servidor Linux sin instalar servidor FTP."
+      ]
+    },
+    {
+      "id": "requisitos-previos-en-red-local",
+      "heading": "Qué necesitas preparar en tu NAS, ordenador o Raspberry Pi",
+      "level": 2,
+      "paragraphs": [
+        "Antes de entrar en la configuración de la cámara, debes habilitar el destino donde caerán los vídeos. Si dispones de un servidor NAS (Synology, QNAP o TrueNAS), crea un usuario exclusivo llamado por ejemplo \"camaras\" con permisos de lectura y escritura únicamente sobre una carpeta compartida llamada \"Vigilancia\", y asigna una IP local fija al NAS en tu router.",
+        "Si prefieres usar un ordenador encendido o una Raspberry Pi con disco USB, habilita un servidor FTP ligero (como FileZilla Server en Windows o vsftpd en Linux) o comparte una carpeta por SMB v2/v3. Recuerda comprobar previamente que tu cámara soporta FTP o FTPS en su ficha técnica; los modelos cableados analizados en <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE 4K con NVR</a> suelen incluirlo de fábrica."
+      ]
+    },
+    {
+      "id": "pasos-configurar-ftp-en-camara",
+      "heading": "Configuración paso a paso en la interfaz web de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "El ajuste por FTP suele estar oculto en la versión web de escritorio (accediendo por la IP de la cámara en el navegador) o en el cliente de PC del fabricante, más que en la aplicación móvil simplificada. Entra en el apartado Red / Avanzado / FTP y rellena estos parámetros clave:",
+        "Introduce la IP local del NAS o servidor (por ejemplo 192.168.1.50), el puerto (21 para FTP estándar o 990 para FTPS cifrado), el usuario y contraseña que creaste, y el directorio remoto. Activa el modo pasivo (PASV) para evitar bloqueos de firewall y pulsa el botón \"Test\" para confirmar que la cámara escribe un archivo de prueba correctamente."
+      ],
+      "table": {
+        "caption": "Comparativa entre FTP, FTPS/SFTP y SMB para respaldo de cámaras IP",
+        "headers": [
+          "Protocolo",
+          "Compatibilidad en cámaras",
+          "Seguridad / Cifrado",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "FTP estándar (Puerto 21)",
+            "Muy alta (90% cámaras PoE)",
+            "Sin cifrar (solo red LAN)",
+            "Red doméstica aislada hacia NAS local"
+          ],
+          [
+            "FTPS / SFTP",
+            "Media (gama media/pro)",
+            "Cifrado TLS / SSH",
+            "Enviar copias fuera de casa por Internet"
+          ],
+          [
+            "SMB / CIFS (Puerto 445)",
+            "Baja/Media (Hikvision, Dahua)",
+            "Cifrado según versión SMB",
+            "Carpetas compartidas de Windows o NAS"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Configura la subida FTP en modo \"Solo Eventos de Persona/Vehículo\" (o clips cortos de 30 segundos) en lugar de flujo continuo: así los archivos pequeños se transfieren en menos de dos segundos antes de que un intruso pueda cortar el cable."
+      }
+    },
+    {
+      "id": "gestion-espacio-y-sobrescritura",
+      "heading": "Cómo evitar que el disco del NAS o servidor se llene por completo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una tarjeta microSD o un grabador NVR que sobrescriben automáticamente los vídeos antiguos en bucle, un servidor FTP o una carpeta SMB recibe archivos sin borrar nada por sí solo. Si dejas cuatro cámaras subiendo clips durante meses sin control, llenarás el disco duro del NAS al 100%.",
+        "Para evitarlo, aplica una cuota de espacio máxima al usuario FTP dentro de tu NAS (por ejemplo 200 GB) o programa una tarea automática semanal que elimine archivos con más de 30 días de antigüedad. Puedes calcular cuántos gigabytes generarán tus clips diarios en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ]
+    },
+    {
+      "id": "diferencia-con-nvr-y-poe",
+      "heading": "FTP/SMB frente a grabación continua por NVR o RTSP",
+      "level": 2,
+      "paragraphs": [
+        "El respaldo por FTP o SMB es una solución excelente como segunda copia ligera de eventos importantes, pero no sustituye a la fluidez de una línea temporal continua en un NVR dedicado. En FTP revisas archivos sueltos por carpetas de fecha y hora, mientras que un NVR indexa las 24 horas para avanzar a cámara rápida desde el móvil.",
+        "Si estás planificando una instalación cableada desde cero, repasa <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR: qué sistema elegir</a> para decidir si te basta con FTP en un NAS o prefieres un grabador específico.",
+        "Por último, recuerda verificar periódicamente una vez al mes que la carpeta compartida del NAS sigue recibiendo clips nuevos. Un cambio automático de contraseña en el servidor o una actualización de firmware en el router que modifique la IP local del NAS puede interrumpir las copias en silencio si no activaste las alertas de fallo FTP."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar FTP para enviar grabaciones a un servidor fuera de mi casa por Internet?",
+      "answer": "Sí, pero nunca utilices FTP estándar sin cifrar a través de Internet porque la contraseña y los vídeos viajarían en texto plano. Si vas a subir clips a un servidor externo o a otro domicilio, utiliza obligatoriamente FTPS (FTP sobre TLS) o SFTP, o bien conecta ambas casas mediante una VPN segura como WireGuard."
+    },
+    {
+      "question": "¿Las cámaras TP-Link Tapo o EZVIZ económicas permiten grabar por FTP o SMB?",
+      "answer": "La mayoría de modelos económicos puramente domésticos de Tapo y EZVIZ no incluyen cliente FTP ni SMB en su firmware, aunque muchos modelos Tapo sí ofrecen RTSP/ONVIF para ser grabados desde un NAS o software externo. En cambio, Reolink, Hikvision, Dahua y Amcrest suelen incluir FTP completo."
+    },
+    {
+      "question": "¿Qué es mejor subir por FTP: vídeo MP4 o capturas de fotos JPG?",
+      "answer": "Lo ideal si tu cámara lo permite es subir vídeo MP4 para tener el movimiento completo, o bien activar ambos: una ráfaga de fotos JPG en el instante cero de la detección (que tarda milisegundos en subirse aunque corten el cable acto seguido) y el clip MP4 al finalizar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

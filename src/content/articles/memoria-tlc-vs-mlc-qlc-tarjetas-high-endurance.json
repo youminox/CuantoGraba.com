@@ -1,0 +1,147 @@
+{
+  "id": 120,
+  "slug": "memoria-tlc-vs-mlc-qlc-tarjetas-high-endurance",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "NAND MLC vs TLC vs QLC: El Secreto de las Tarjetas High Endurance",
+  "metaDescription": "Entiende qué hay dentro de una Samsung PRO Endurance o SanDisk MAX Endurance y por qué toleran 20 veces más reescrituras que una microSD barata.",
+  "primaryKeyword": "memoria nand tlc mlc qlc tarjetas high endurance",
+  "secondaryKeywords": [
+    "memoria nand tlc mlc qlc tarjetas high endurance guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Celdas NAND: MLC (2 bits) · TLC (3) · QLC (4)",
+    "storageSpec": "TBW: Hasta 140.000 h en 256 GB",
+    "connectivitySpec": "Grabación cíclica 24/7 sin fallos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tarjetas microSD High Endurance y MAX Endurance toleran hasta 20 veces más ciclos de grabación continua porque utilizan memoria NAND MLC (2 bits por celda) o TLC de grado industrial con gran sobreaprovisionamiento y algoritmos de nivelación de desgaste, mientras que las microSD baratas usan memoria TLC económica o QLC (4 bits por celda) que se degrada en pocos meses bajo escritura 24/7.",
+  "sections": [
+    {
+      "id": "por-que-mueren-tarjetas-normales-en-camaras",
+      "heading": "Por qué una cámara de seguridad destruye una microSD normal en pocos meses",
+      "level": 2,
+      "paragraphs": [
+        "Una tarjeta microSD pensada para una cámara de fotos o un teléfono móvil pasa el 95 % de su vida útil leyendo datos o en reposo. En cambio, una cámara de seguridad IP grabando 24/7 realiza escritura secuencial ininterrumpida día y noche, llenando la tarjeta por completo y volviendo a sobrescribir los sectores más antiguos una y otra vez.",
+        "Cada vez que una celda de memoria flash NAND se borra y se vuelve a programar (ciclo P/E o Program/Erase), la finísima capa aislante de óxido que retiene los electrones sufre un desgaste físico microscópico. Cuando esa capa se degrada, la celda deja de retener carga con fiabilidad: la cámara empieza a registrar archivos corruptos, se congela o bloquea la tarjeta en modo «solo lectura», un problema muy habitual que analizamos en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué una cámara da error de tarjeta SD y cómo solucionarlo</a>."
+      ],
+      "bullets": [
+        "<strong>Ciclos P/E en videovigilancia:</strong> una microSD de 64 GB grabando en 2K continuo se llena cada 3 días, acumulando más de 120 ciclos completos de sobrescritura al año.",
+        "<strong>Garantía anulada:</strong> la mayoría de tarjetas estándar pierden su garantía oficial si el fabricante detecta que se han usado en cámaras de seguridad o dashcams."
+      ]
+    },
+    {
+      "id": "diferencia-fisica-entre-slc-mlc-tlc-y-qlc",
+      "heading": "MLC vs TLC vs QLC: cuántos bits caben en cada celda y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre una tarjeta barata de supermercado y una memoria de alta resistencia está en cuántos bits de información se almacenan dentro de cada celda microscópica de silicio. Cuantos más bits se meten en una misma celda, más niveles de voltaje distintos hay que distinguir con precisión, y menor es la tolerancia al desgaste.",
+        "En una celda <strong>MLC (Multi-Level Cell)</strong> se guardan 2 bits (4 niveles de voltaje posibles), lo que le otorga una resistencia enorme de entre 3.000 y 10.000 ciclos P/E. En una celda <strong>TLC (Triple-Level Cell)</strong> se guardan 3 bits (8 niveles), bajando a 1.000–3.000 ciclos en chips de buena calidad. Por último, la memoria <strong>QLC (Quad-Level Cell)</strong> apila 4 bits por celda (16 niveles de voltaje), reduciendo drásticamente su resistencia a apenas 300–500 ciclos antes de empezar a fallar bajo escritura continua."
+      ],
+      "table": {
+        "caption": "Comparativa de tipos de memoria NAND flash en tarjetas microSD",
+        "headers": [
+          "Tipo de NAND",
+          "Bits por celda",
+          "Ciclos P/E aproximados",
+          "Uso recomendado en videovigilancia"
+        ],
+        "rows": [
+          [
+            "SLC (Single-Level)",
+            "1 bit",
+            "50.000 – 100.000 ciclos",
+            "Industrial extremo / caché interna de controladores"
+          ],
+          [
+            "MLC (Multi-Level)",
+            "2 bits",
+            "3.000 – 10.000 ciclos",
+            "Ideal: gama MAX Endurance (ej. SanDisk MAX Endurance)"
+          ],
+          [
+            "TLC (Triple-Level) Alta Calidad",
+            "3 bits",
+            "1.500 – 3.000 ciclos",
+            "Muy buena: gama High/PRO Endurance con sobreaprovisionamiento"
+          ],
+          [
+            "QLC (Quad-Level)",
+            "4 bits",
+            "300 – 600 ciclos",
+            "No apta: solo lectura o almacenamiento ocasional barato"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-llevan-dentro-samsung-pro-endurance-y-sandisk-max",
+      "heading": "Qué esconden las Samsung PRO Endurance y SanDisk MAX Endurance",
+      "level": 2,
+      "paragraphs": [
+        "Si abrimos la hoja técnica de las dos referencias líderes del mercado —la Samsung PRO Endurance y la SanDisk MAX Endurance— vemos cómo resuelven el desgaste de forma inteligente. La SanDisk MAX Endurance apuesta por memoria NAND de grado MLC (o TLC configurada en modo de alta resistencia según capacidad) capaz de certificar hasta 120.000 horas de grabación continua en su versión de 256 GB.",
+        "Por su parte, la Samsung PRO Endurance emplea memoria V-NAND empresarial optimizada para escritura sostenida y alcanza hasta 140.160 horas (casi 16 años) en 256 GB. Ambas sacrifican intencionadamente las velocidades máximas de ráfaga fotográfica (no buscan ser las más rápidas copiando fotos RAW) para priorizar una escritura constante estable sin caídas térmicas ni picos de latencia, motivo por el cual lideran nuestra comparativa de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Una tarjeta de 256 GB dura físicamente el doble de tiempo que una de 128 GB del mismo modelo, aunque solo necesites guardar 5 días de vídeo. Al tener el doble de celdas NAND entre las que repartir la escritura (wear leveling), cada celda sufre la mitad de ciclos de borrado."
+      }
+    },
+    {
+      "id": "sobreaprovisionamiento-y-wear-leveling",
+      "heading": "Sobreaprovisionamiento y Wear Leveling: la magia del controlador",
+      "level": 2,
+      "paragraphs": [
+        "Además del tipo de celda NAND, las tarjetas High Endurance incorporan un controlador más avanzado con dos tecnologías invisibles para el usuario: el <strong>Wear Leveling</strong> (nivelación de desgaste) y el <strong>Over-provisioning</strong> (sobreaprovisionamiento).",
+        "El Wear Leveling garantiza que el controlador reparta las grabaciones equitativamente por todos los bloques físicos de la tarjeta, evitando quemar siempre los primeros sectores donde se guarda la tabla de archivos. El sobreaprovisionamiento reserva un porcentaje oculto de memoria flash extra (por ejemplo, un 10 % adicional no visible para el usuario) para sustituir automáticamente cualquier celda que empiece a flaquear sin que la cámara pierda fotogramas ni note una reducción de capacidad."
+      ],
+      "bullets": [
+        "<strong>Resistencia térmica y eléctrica:</strong> las tarjetas de vigilancia soportan rangos de -25 °C a 85 °C (clave en cámaras exteriores bajo el sol) y resisten apagones repentinos sin corromper la tabla de particiones.",
+        "<strong>Compatibilidad por marcas:</strong> si usas cámaras domésticas populares, revisa también las pruebas de estabilidad en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD compatibles con cámaras TP-Link Tapo</a>."
+      ]
+    },
+    {
+      "id": "como-calcular-duracion-y-capacidad-ideal",
+      "heading": "Cómo calcular la capacidad ideal para alargar la vida útil de la tarjeta",
+      "level": 2,
+      "paragraphs": [
+        "Invertir unos euros más en una tarjeta High Endurance de 128 GB o 256 GB en lugar de una tarjeta estándar de 32 GB no solo te da más días de historial para revisar incidentes pasados, sino que multiplica la longevidad física del chip al espaciar los ciclos de reescritura completa.",
+        "Para elegir exactamente qué tamaño comprar según la resolución (1080p, 2K o 4K) y el códec de tu cámara, consulta nuestra guía detallada sobre <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a> o introduce tus datos en la <a href=\"/calculadora/\">calculadora de días de grabación</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las tarjetas High Endurance suelen ser más lentas (U1/U3) que otras más caras?",
+      "answer": "Las cámaras IP graban a entre 1 y 10 Mbps (apenas 0,2 a 1,3 MB/s). Una tarjeta U1 (mínimo 10 MB/s) o U3 (30 MB/s) sobra de largo para varias cámaras a la vez; los fabricantes priorizan la durabilidad de la celda NAND sobre las velocidades de 170 MB/s que solo sirven para ráfagas de fotografía."
+    },
+    {
+      "question": "¿Cuánto dura físicamente una tarjeta High Endurance en una cámara 24/7?",
+      "answer": "Depende de la capacidad y el bitrate, pero en una cámara 2K H.265 estándar, una tarjeta High Endurance de 128 GB suele superar sin problemas los 3 a 5 años de grabación continua 24/7 antes de acercarse a su límite de horas garantizadas."
+    },
+    {
+      "question": "¿Sirve una tarjeta microSD normal A1 o A2 de móvil para grabar solo por movimiento?",
+      "answer": "Si la cámara está en un interior tranquilo y apenas graba 10 o 15 minutos de eventos al día, una tarjeta estándar de marca fiable puede durar años. En cambio, si graba de forma continua 24/7 o está en una calle con mucho paso, acabará fallando prematuramente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

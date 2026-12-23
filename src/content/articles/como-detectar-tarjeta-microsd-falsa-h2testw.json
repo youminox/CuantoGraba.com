@@ -1,0 +1,151 @@
+{
+  "id": 60,
+  "slug": "como-detectar-tarjeta-microsd-falsa-h2testw",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Detectar Tarjetas MicroSD Falsas Antes de Usarlas en tu Cámara",
+  "metaDescription": "Prueba paso a paso con H2testw / F3 para desenmascarar memorias con capacidad inflada que corrompen tus grabaciones de seguridad.",
+  "primaryKeyword": "detectar tarjeta microsd falsa capacidad trucada",
+  "secondaryKeywords": [
+    "detectar tarjeta microsd falsa capacidad trucada guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Verificación de integridad NAND",
+    "storageSpec": "Pruebas H2testw (Windows) / F3 (Mac/Linux)",
+    "connectivitySpec": "Lector USB 3.0 · Test completo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar si una tarjeta microSD es falsa o tiene capacidad trucada antes de ponerla en tu cámara de seguridad, pasa el programa gratuito H2testw en Windows o F3 en Mac/Linux. Estas herramientas llenan toda la tarjeta con bloques de datos reales y luego los leen para verificarlos: si la memoria es un chip de 8 GB reprogramado para aparentar 256 GB, la prueba fallará justo al superar su capacidad física real.",
+  "sections": [
+    {
+      "id": "como-funcionan-tarjetas-microsd-falsas",
+      "heading": "Cómo funcionan las tarjetas microSD con capacidad trucada y por qué arruinan tu seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El fraude de las tarjetas de memoria falsificadas es uno de los problemas más habituales al comprar almacenamiento barato en marketplaces con vendedores externos o tiendas poco fiables. Los estafadores toman chips NAND descartados de muy baja capacidad —normalmente de 4 GB, 8 GB o 16 GB— y modifican el controlador interno (firmware de la propia microSD) para que informe al ordenador, al móvil o a la cámara de seguridad de que dispone de 128 GB, 256 GB o incluso 1 TB.",
+        "Cuando introduces esa tarjeta falsa en tu cámara IP, la aplicación muestra felizmente «238 GB disponibles» y empieza a grabar con normalidad. El desastre ocurre silenciosamente horas o días después: en cuanto las grabaciones superan los 8 GB u 16 GB reales del chip físico, el controlador empieza a sobrescribir los primeros sectores o a descartar los datos nuevos en la nada. Si sufres un robo y acudes a revisar los clips, descubrirás archivos corruptos, vídeos congelados o huecos enteros sin grabación, un fallo clásico que también abordamos en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara da error de tarjeta SD</a>."
+      ],
+      "bullets": [
+        "<strong>Velocidad errática:</strong> muchas tarjetas falsificadas caen por debajo de 4–8 MB/s en escritura secuencial, insuficientes para flujos 2K o 4K.",
+        "<strong>Muerte súbita:</strong> al usar memoria reciclada de baja calidad, los bloques defectuosos aparecen en cuestión de semanas.",
+        "<strong>Falsa sensación de autonomía:</strong> crees que tienes 14 días de historial cuando en realidad apenas conservas unas horas."
+      ]
+    },
+    {
+      "id": "senales-fisicas-antes-de-abrir-blister",
+      "heading": "Señales de alerta antes incluso de conectar la tarjeta al ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la única prueba infalible es escribir y leer toda la superficie de la memoria, existen indicios visuales y comerciales que delatan a una falsificación antes de perder el tiempo. El precio suele ser el primer indicador: una tarjeta auténtica diseñada para videovigilancia continua tiene un coste de fabricación concreto, y encontrar supuestas ofertas de 512 GB High Endurance a mitad de precio de mercado casi siempre es sinónimo de fraude.",
+        "Además, las marcas líderes como SanDisk, Samsung o Kingston utilizan empaquetados con detalles de seguridad difíciles de imitar con precisión. Si compras para equipos exigentes como los que repasamos en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD para cámaras TP-Link Tapo</a>, revisa estos puntos nada más recibir el paquete:"
+      ],
+      "table": {
+        "caption": "Indicadores visuales y técnicos entre una microSD original y una falsificada",
+        "headers": [
+          "Aspecto a revisar",
+          "Tarjeta original auténtica",
+          "Tarjeta falsa o clonada"
+        ],
+        "rows": [
+          [
+            "Precio frente al PVP oficial",
+            "Acorde al mercado (descuentos puntuales del 15–25 %)",
+            "Demasiado barato (60–80 % por debajo del precio normal)"
+          ],
+          [
+            "Impresión del blíster y serigrafía",
+            "Tipografía nítida, colores exactos y número de serie láser",
+            "Letras ligeramente borrosas, sin código trasero o pegatina"
+          ],
+          [
+            "Bordes de la tarjeta microSD",
+            "Corte limpio; en Samsung suele verse borde blanco",
+            "Plástico rugoso o rebabas en el lateral"
+          ],
+          [
+            "Resultado en H2testw / F3",
+            "0 errores tras escribir el 100 % de la capacidad",
+            "Errores masivos de lectura/verificación tras los primeros GB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-h2testw-en-windows",
+      "heading": "Cómo usar H2testw paso a paso en Windows",
+      "level": 2,
+      "paragraphs": [
+        "H2testw es el estándar de la industria desarrollado por la revista alemana c't (Heise) para verificar memorias flash. No se trata de un simple test de velocidad que escribe un archivo de 1 GB: H2testw llena por completo todo el espacio libre de la tarjeta con archivos de datos aleatorios numerados (`1.h2w`, `2.h2w`, etc.) y, a continuación, vuelve a leer cada byte para comprobar que la información devuelta coincide exactamente con la escrita.",
+        "Antes de empezar, asegúrate de que la tarjeta esté vacía (formateada rápidamente en exFAT o FAT32) y conéctala a un lector USB 3.0 directo al PC para no eternizar la prueba. En una tarjeta real de 128 GB a 30 MB/s de escritura y 80 MB/s de lectura, el proceso tardará alrededor de 90 minutos."
+      ],
+      "bullets": [
+        "<strong>1. Descarga y ejecuta:</strong> abre H2testw (puedes cambiar el idioma de alemán a inglés en la esquina superior izquierda).",
+        "<strong>2. Selecciona el destino:</strong> pulsa «Select target» y elige la letra de unidad de tu microSD.",
+        "<strong>3. Elige el volumen:</strong> deja marcada la opción «all available space» para auditar hasta el último megabyte.",
+        "<strong>4. Inicia la prueba:</strong> haz clic en «Write + Verify» y espera a que termine sin desconectar el lector.",
+        "<strong>5. Interpreta el informe:</strong> si aparece «Test finished without errors», tu tarjeta es 100 % auténtica. Si muestra «The media is likely to be defective» con bloques perdidos (data lost), la tarjeta es falsa o está dañada."
+      ],
+      "callout": {
+        "label": "Truco para ahorrar tiempo en tarjetas grandes",
+        "text": "Si estás probando una microSD de 256 GB o 512 GB y solo quieres descartar rápidamente si es un clon de 16 GB, observa la velocidad de escritura durante los primeros minutos. Si tras superar los 16 o 32 GB la verificación falla o ves que la escritura cae de golpe a 0 MB/s, puedes detener el test y solicitar la devolución."
+      }
+    },
+    {
+      "id": "alternativa-f3-mac-y-linux",
+      "heading": "F3 (Fight Flash Fraud): la alternativa exacta para macOS y Linux",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con Mac o Linux, no necesitas instalar una máquina virtual de Windows para auditar tus tarjetas de videovigilancia. La herramienta de código abierto F3 (Fight Flash Fraud) funciona exactamente bajo el mismo principio que H2testw, pero desde la terminal (o mediante interfaces gráficas como F3XSwift en macOS).",
+        "En macOS, puedes instalar F3 en segundos si usas Homebrew ejecutando `brew install f3`. Una vez instalada, el flujo consta de dos comandos muy sencillos que escriben los archivos de prueba en la ruta donde esté montada tu tarjeta (por ejemplo, `/Volumes/MICROSD`) y posteriormente verifican su integridad:"
+      ],
+      "bullets": [
+        "<strong>Escritura:</strong> ejecuta `f3write /Volumes/NOMBRE_TARJETA` para llenar todo el espacio libre con ficheros `.h2w` secuenciales.",
+        "<strong>Verificación:</strong> una vez completado el paso anterior, ejecuta `f3read /Volumes/NOMBRE_TARJETA` para comprobar cuántos sectores se leen intactos y cuántos están corruptos o sobrescritos.",
+        "<strong>Diagnóstico rápido (Linux):</strong> `f3probe` permite realizar pruebas destructivas mucho más rápidas sobre el dispositivo de bloque completo sin llenar cada gigabyte secuencialmente."
+      ]
+    },
+    {
+      "id": "que-hacer-despues-de-verificar-la-tarjeta",
+      "heading": "Qué hacer tras confirmar que tu microSD es auténtica",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que H2testw o F3 confirmen cero errores, recuerda borrar manualmente los archivos temporales `.h2w` o formatear la tarjeta directamente desde la aplicación de tu cámara IP antes de empezar a grabar. Así te aseguras de que el sistema de archivos quede limpio y optimizado para la grabación cíclica.",
+        "Ten en cuenta también que una tarjeta auténtica pero estándar (pensada para uso ocasional) se desgastará rápido bajo vigilancia 24/7. Para instalaciones serias, elige modelos específicos de nuestra guía de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> y estima con precisión tu retención en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD según su capacidad</a> o usando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El test de H2testw o F3 desgasta mucho la tarjeta microSD?",
+      "answer": "Realizar una prueba completa equivale a un único ciclo de escritura en toda la memoria. Teniendo en cuenta que una tarjeta High Endurance soporta cientos o miles de ciclos completos de escritura, pasar H2testw una vez al comprarla supone un desgaste despreciable (menos del 0,1 % de su vida útil)."
+    },
+    {
+      "question": "¿Sirve un test rápido de velocidad como CrystalDiskMark para saber si es falsa?",
+      "answer": "No. CrystalDiskMark solo escribe un archivo pequeño (por ejemplo, de 1 GB) para medir MB/s. Una tarjeta falsa de 256 GB hecha con un chip real de 16 GB pasará CrystalDiskMark sin problemas porque 1 GB cabe perfectamente en su memoria real; solo H2testw o F3 llenando toda la capacidad detectan el fraude."
+    },
+    {
+      "question": "¿Qué hago si H2testw detecta errores en una tarjeta nueva recién comprada?",
+      "answer": "No la utilices en ninguna cámara ni guardes datos importantes en ella. Haz una captura de pantalla del informe final de H2testw mostrando los sectores defectuosos o perdidos y úsala como prueba para tramitar la devolución o garantía en la tienda donde la adquiriste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

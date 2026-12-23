@@ -1,0 +1,139 @@
+{
+  "id": 316,
+  "slug": "errores-frecuentes-comprar-microsd-amazon-vendedores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Comprar MicroSD Originales en Amazon y Evitar Copias",
+  "metaDescription": "Guía rápida para revisar vendedor oficial, empaque sellado, números de serie y pasar test rápido de escritura nada más recibir el paquete.",
+  "primaryKeyword": "como comprar microsd original amazon evitar copias",
+  "secondaryKeywords": [
+    "como comprar microsd original amazon evitar copias guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Verificación física + H2testw",
+    "storageSpec": "Evita tarjetas falsificadas de 8 GB",
+    "connectivitySpec": "Compra segura en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 984,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar tarjetas microSD falsificadas en Amazon al comprar modelos para cámaras de seguridad, verifica siempre que en la ficha figure \"Vendido y enviado por Amazon\" (o la tienda oficial de SanDisk/Samsung), desconfía de gangas un 40% por debajo del precio habitual, revisa el blíster sellado y pasa el test gratuito H2testw o F3 en tu ordenador antes de insertarla en la cámara.",
+  "sections": [
+    {
+      "id": "como-funcionan-copias-falsas-microsd",
+      "heading": "El engaño de las tarjetas falsas: dicen tener 256 GB pero solo tienen 8 GB",
+      "level": 2,
+      "paragraphs": [
+        "Las tarjetas microSD son uno de los productos más falsificados en plataformas online. En una cámara de seguridad el problema es doblemente grave: compras una supuesta tarjeta High Endurance de 256 GB, la metes en el ordenador y Windows marca felizmente \"238 GB libres\", por lo que piensas que es auténtica.",
+        "Lo que hacen los falsificadores es reprogramar el chip controlador de una memoria barata y vieja de 8 GB o 16 GB para que mienta sobre su tamaño real. Cuando tu cámara empieza a grabar vídeo, en cuanto supera los primeros 8 GB reales la tarjeta empieza a sobrescribir los índices internos o devuelve errores corruptos justo cuando necesitas revisar una grabación. Te explicamos ese síntoma en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>."
+      ],
+      "bullets": [
+        "<strong>Fallo silencioso:</strong> La cámara parece grabar con normalidad durante las primeras horas hasta que rebasa la capacidad física real.",
+        "<strong>Desgaste instantáneo:</strong> Además de falsa capacidad, usan memoria basura sin tolerancia a escritura continua."
+      ]
+    },
+    {
+      "id": "tres-filtros-antes-de-pagar-amazon",
+      "heading": "Tres comprobaciones obligatorias antes de pulsar Comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El primer filtro está justo debajo del botón amarillo \"Comprar ya\": revisa las líneas \"Enviado desde\" y \"Vendido por\". Asegúrate de que ponga **Amazon** (Amazon EU S.à r.l.) o la tienda oficial directa del fabricante (SanDisk, Samsung, Kingston). Si ves un vendedor externo con nombre extraño y envío lento desde fuera del país, busca otra oferta dentro de la misma ficha.",
+        "El segundo filtro es el precio de referencia. Una tarjeta auténtica de vigilancia como las de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> de 128 GB ronda entre 16 € y 26 €, y la de 256 GB entre 28 € y 45 €. Si ves una supuesta 512 GB High Endurance por 12 €, es una estafa segura. El tercer filtro es mirar las reseñas recientes de 1 estrella filtrando por \"compra verificada\" para detectar lotes problemáticos."
+      ],
+      "table": {
+        "caption": "Señales de alerta al comprar e inspeccionar una tarjeta microSD para cámaras",
+        "headers": [
+          "Elemento a revisar",
+          "Tarjeta Original",
+          "Posible Falsificación"
+        ],
+        "rows": [
+          [
+            "Vendedor en Amazon",
+            "Vendido y enviado por Amazon / Oficial",
+            "Vendedor tercero desconocido con precio ganga"
+          ],
+          [
+            "Impresión del blíster",
+            "Cartón nítido, corte preciso y número de lote",
+            "Colores apagados, texto borroso o faltas de ortografía"
+          ],
+          [
+            "Serigrafía en la tarjeta",
+            "Grabado limpio (ej. borde blanco o dorado fino)",
+            "Tinta corrida, bordes irregulares o plástico blando"
+          ],
+          [
+            "Test H2testw / F3",
+            "100% capacidad verificada sin errores a >30 MB/s",
+            "Errores de escritura tras superar 8–32 GB o velocidad <5 MB/s"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "test-rapido-al-recibir-paquete",
+      "heading": "Cómo comprobar la capacidad real en 10 minutos nada más recibirla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de subirte a una escalera para instalar la tarjeta en una cámara exterior, pásale una verificación real en tu ordenador usando un lector USB 3.0. En Windows, la herramienta gratuita de referencia mundial es **H2testw** (en macOS o Linux, **F3 - Fight Flash Fraud**).",
+        "Este programa llena la tarjeta de archivos de prueba numerados y luego los lee uno a uno para comprobar que cada gigabyte existe físicamente y mantiene la velocidad prometida (30–40 MB/s en tarjetas U3/V30). Si detecta un solo sector falso o corrupto, detienes la prueba y tramitas la devolución gratuita en Amazon el mismo día. En tarjetas de 128 GB o 256 GB, el test completo con un lector USB 3.0 suele tardar entre diez y veinte minutos mientras haces otras tareas en el ordenador."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si quieres ahorrar tiempo en tarjetas de 256 GB o 512 GB, puedes usar la herramienta gratuita ValiDrive en Windows: realiza un muestreo aleatorio rápido por toda la memoria en menos de dos minutos para cazar capacidades falsas al instante."
+      }
+    },
+    {
+      "id": "elegir-capacidad-adecuada",
+      "heading": "Qué capacidad y gama elegir según tu cámara IP",
+      "level": 2,
+      "paragraphs": [
+        "Una vez sabes comprar sobre seguro, elige siempre gamas preparadas para escritura en bucle (High Endurance, MAX Endurance o PRO Endurance) y nunca tarjetas normales de móvil. Si utilizas cámaras populares de TP-Link, consulta <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>.",
+        "Para calcular exactamente si necesitas 64 GB, 128 GB o 256 GB según tu resolución y días objetivo, revisa <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a> o prueba la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "que-hacer-si-detectas-copia-falsa",
+      "heading": "Qué hacer si el test falla: devolución y bloqueo de desgaste en la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Si al pasar H2testw, F3 o ValiDrive el programa arroja errores de verificación a partir de los 8 GB, 16 GB o 32 GB, guarda una captura de pantalla del resultado como prueba técnica. Entra inmediatamente en tus pedidos de Amazon, selecciona \"Devolver producto\" indicando que se trata de un artículo defectuoso o no auténtico y adjunta el informe si te lo solicitan. Al haber comprado dentro del plazo de desistimiento, el reembolso suele procesarse en cuanto entregas el paquete en el punto de recogida.",
+        "Nunca intentes \"aprovechar\" una tarjeta falsificada aunque solo sea para pruebas temporales en una cámara de interior: su controlador manipulado corrompe las tablas FAT32 y exFAT de forma aleatoria, provocando reinicios constantes del firmware de la cámara e incluso bloqueando la aplicación móvil al intentar reproducir la línea temporal. Invertir cinco minutos en verificar cada tarjeta nueva antes de montarla en fachada te ahorrará horas de diagnóstico y falsas sensaciones de seguridad.",
+        "Por último, recuerda guardar siempre el embalaje original durante las dos primeras semanas de uso continuo en tu cámara y activar en la aplicación móvil las alertas de error de tarjeta SD. Si una unidad original presentase algún defecto de fábrica temprano, contar con el blíster y el número de pedido de Amazon te permitirá tramitar el reemplazo o hacer valer la garantía oficial de SanDisk o Samsung (de 5 a 15 años según gama) sin ninguna traba burocrática y sin perder tiempo en gestiones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pueden mezclarse tarjetas falsas incluso cuando pone \"Enviado desde Amazon\"?",
+      "answer": "En ocasiones muy puntuales, cuando varios vendedores comparten inventario mezclado en almacén, ha habido reportes aislados. Por eso la combinación más segura es \"Vendido Y enviado por Amazon\" y pasar siempre el test rápido H2testw o ValiDrive al abrir el paquete."
+    },
+    {
+      "question": "¿Tienen número de serie las tarjetas SanDisk y Samsung originales?",
+      "answer": "Sí. En el reverso de la tarjeta microSD (debajo de los contactos dorados o junto al borde inferior) llevan grabado por láser un código alfanumérico diminuto junto al país de fabricación (habitualmente Taiwán, Malasia o China según lote), además de un número de serie en el cartón del blíster."
+    },
+    {
+      "question": "¿Daña la tarjeta pasar el test completo de escritura H2testw?",
+      "answer": "No. Escribir y leer una sola vez toda la tarjeta consume exactamente un único ciclo de escritura de los miles de ciclos que soporta una memoria High Endurance, y te da la certeza total de que no te han estafado antes de confiarle la seguridad de tu casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

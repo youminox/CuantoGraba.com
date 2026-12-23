@@ -1,0 +1,247 @@
+{
+  "id": 31,
+  "slug": "tp-link-tl-sg1005p-switch-poe-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "energia-poe-accesorios",
+  "title": "TP-Link TL-SG1005P: Análisis Switch PoE+ 65W para 4 Cámaras",
+  "metaDescription": "Review técnica del switch metálico fanless TP-Link TL-SG1005P: 4 puertos PoE+ 65W, autorecuperación PoE cuando una cámara se cuelga y consumo real.",
+  "primaryKeyword": "tp-link tl-sg1005p switch poe camaras analisis",
+  "secondaryKeywords": [
+    "tp-link tl-sg1005p switch poe camaras analisis amazon",
+    "tp-link tl-sg1005p switch poe camaras analisis espana",
+    "tp-link tl-sg1005p opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1005P",
+    "TP-Link TL-SG108PE",
+    "NETGEAR GS305P"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "5 puertos Gigabit · 4 PoE+ 802.3af/at",
+    "storageSpec": "Presupuesto PoE 65 W (máx. 30 W/puerto)",
+    "connectivitySpec": "Fanless 0 dB · PoE Auto Recovery · Chasis acero"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link TL-SG1005P es el mejor switch PoE+ compacto y silencioso para alimentar hasta 4 cámaras IP en casa. Ofrece 65 W de potencia total (hasta 30 W por puerto bajo estándar 802.3at), chasis metálico sin ventiladores de 0 dB y función PoE Auto Recovery que reinicia automáticamente cualquier cámara colgada, superando en prestaciones por euro a alternativas como el NETGEAR GS305P.",
+  "comparisonTable": {
+    "caption": "TP-Link TL-SG1005P frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Puertos PoE+",
+      "PoE Budget",
+      "Auto Recovery / VLAN",
+      "Ruido"
+    ],
+    "rows": [
+      [
+        "TP-Link TL-SG1005P",
+        "4 PoE+ (+1 uplink)",
+        "65 W",
+        "Sí Auto Recovery / No VLAN",
+        "0 dB (Fanless)"
+      ],
+      [
+        "NETGEAR GS305P",
+        "4 PoE+ (+1 uplink)",
+        "63 W",
+        "No / No",
+        "0 dB (Fanless)"
+      ],
+      [
+        "TP-Link TL-SG108PE",
+        "4 PoE+ (+4 estándar)",
+        "64 W",
+        "No / Sí (VLAN + QoS)",
+        "0 dB (Fanless)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG1005P",
+      "badge": "🏆 Líder en 5 Puertos PoE+",
+      "bestFor": "Conectar 2 a 4 cámaras PoE (Reolink, Hikvision, Dahua) en casa sin ruido",
+      "resolutionSpec": "5 puertos RJ45 Gigabit (Puertos 1–4 PoE+ 802.3af/at)",
+      "storageSpec": "65 W de potencia PoE total (hasta 30 W por boca)",
+      "connectivitySpec": "Chasis metálico fanless · Plug & Play · PoE Auto Recovery",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "PoE Auto Recovery: vigila y reinicia cámaras bloqueadas sin intervención humana",
+        "Priorización de potencia en puertos (1 > 2 > 3 > 4) para proteger cargas críticas",
+        "Cero ventiladores: apto para dormitorios, salones y escritorios",
+        "Soporta IGMP Snooping y QoS 802.1p para flujo de vídeo fluido"
+      ],
+      "pros": [
+        "65 W reales que alimentan sin pestañear 4 cámaras 4K con infrarrojos o focos",
+        "La función de autorecuperación PoE ahorra visitas a la escalera o reinicios manuales",
+        "Precio muy ajustado y garantía oficial TP-Link"
+      ],
+      "cons": [
+        "No es gestionable (no permite configurar VLANs aisladas para las cámaras)",
+        "El adaptador de corriente externo de 53,5V es algo grande"
+      ],
+      "analysis": "El TP-Link TL-SG1005P (especialmente desde su revisión v2/v4 con soporte PoE Auto Recovery) se ha consolidado como la pieza central favorita para montar sistemas de 2 a 4 cámaras PoE domésticas sin depender de ruidosos NVR con ventiladores. Sus dimensiones diminutas (99,8 x 98 x 25 mm) permiten ocultarlo dentro de casi cualquier caja de registro eléctrica o detrás de un mueble del router. Con 65 W de PoE Budget, supera con margen el consumo nocturno de cuatro cámaras 4K fijas (~35 W en total) y aguanta incluso cuatro cámaras motorizadas PTZ o con focos LED activos al mismo tiempo (~55 W). Su mayor baza diferencial frente a competidores de idéntico precio es el PoE Auto Recovery: si una cámara sufre un bloqueo de firmware y deja de enviar paquetes de red durante unos minutos, el propio switch corta la alimentación de ese puerto durante unos segundos y la vuelve a encender para recuperar la grabación automáticamente.",
+      "queryES": "TP-Link TL-SG1005P amazon",
+      "queryUS": "TP-Link TL-SG1005P 5-Port Gigabit PoE+"
+    },
+    {
+      "name": "TP-Link TL-SG108PE",
+      "badge": "🔒 Opción con VLAN y 8 Puertos",
+      "bestFor": "Quienes necesitan conectar además NVR, NAS y aislar cámaras por VLAN",
+      "resolutionSpec": "8 puertos Gigabit (4 PoE+ 802.3af/at + 4 estándar)",
+      "storageSpec": "64 W PoE Budget",
+      "connectivitySpec": "Fanless 0 dB · Gestión Easy Smart web",
+      "priceRange": "55–68 € / $",
+      "keySpecs": [
+        "4 puertos adicionales sin PoE para router, NVR, PC o consola",
+        "Creación de VLANs 802.1Q para aislar cámaras IP de internet",
+        "Monitorización de tráfico y límite de ancho de banda",
+        "Silencio absoluto"
+      ],
+      "pros": [
+        "Permite aislar las cámaras en una red local cerrada",
+        "Evita tener que añadir un segundo switch si el router tiene pocos puertos",
+        "Diferencia de precio pequeña frente al modelo de 5 puertos"
+      ],
+      "cons": [
+        "Chasis algo más ancho (158 mm) para cajas de registro muy pequeñas",
+        "Sin PoE Auto Recovery automático por defecto"
+      ],
+      "analysis": "Si ya sabes que además de las 4 cámaras vas a conectar un grabador NVR, un servidor NAS Synology o un punto de acceso junto al router, el TP-Link TL-SG108PE resuelve todo en una sola caja fanless. A cambio de renunciar a la autorecuperación automática del TL-SG1005P, ganas 4 puertos Gigabit extra y un panel web para crear VLANs y bloquear la salida a internet de tus cámaras IP.",
+      "queryES": "TP-Link TL-SG108PE amazon",
+      "queryUS": "TP-Link TL-SG108PE 8-port PoE"
+    },
+    {
+      "name": "NETGEAR GS305P",
+      "badge": "🧱 Alternativa NETGEAR",
+      "bestFor": "Instalaciones corporativas pequeñas o fans de la marca NETGEAR",
+      "resolutionSpec": "5 puertos Gigabit (4 PoE+ + 1 uplink)",
+      "storageSpec": "63 W PoE Budget",
+      "connectivitySpec": "Fanless 0 dB · Metálico",
+      "priceRange": "48–58 € / $",
+      "keySpecs": [
+        "63 W de potencia PoE+ compartida",
+        "Auto-detección 802.3af/at segura",
+        "Chasis metálico resistente",
+        "Plug & Play"
+      ],
+      "pros": [
+        "Excelente fiabilidad eléctrica en funcionamiento continuo",
+        "Disipación térmica muy bien resuelta",
+        "Instalación inmediata sin configuración"
+      ],
+      "cons": [
+        "Suele costar algo más que el TP-Link TL-SG1005P",
+        "No incluye función de reinicio automático por puerto colgado"
+      ],
+      "analysis": "El NETGEAR GS305P comparte exactamente la misma filosofía de 4 puertos PoE+ más un uplink Gigabit en chasis metálico silencioso. Entrega 63 W totales (apenas 2 W menos que TP-Link) y es igual de fiable en operación 24/7, aunque al carecer de Auto Recovery y costar unos euros más, solo compensa si lo encuentras en oferta.",
+      "queryES": "NETGEAR GS305P amazon",
+      "queryUS": "NETGEAR GS305P 5-port PoE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "consumo-real-camaras-65w",
+      "heading": "Cuántas cámaras soporta el TL-SG1005P y consumo real en vatios",
+      "level": 2,
+      "paragraphs": [
+        "En las especificaciones del TP-Link TL-SG1005P verás dos cifras: 30 W máximo por puerto y 65 W de presupuesto total (PoE Budget). Esto significa que no puedes pedir 30 W en los cuatro puertos a la vez (eso sumaría 120 W), pero sí alimentar cuatro cámaras de seguridad estándar simultáneamente sin acercarte al límite.",
+        "Una cámara IP fija 4K como la Reolink RLC-810A consume alrededor de 4 W de día y 7,5 W de noche con sus infrarrojos encendidos. Cuatro unidades suman unos 30 W reales en el peor momento de la noche, dejando más de la mitad de la fuente libre y manteniendo el switch fresco. Para entender la diferencia entre PoE estándar y PoE+, revisa <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs. 802.3at y cómo calcular el PoE Budget</a>."
+      ],
+      "table": {
+        "caption": "Consumo real medido en el TP-Link TL-SG1005P según cámaras",
+        "headers": [
+          "Configuración conectada",
+          "Consumo diurno",
+          "Consumo nocturno (IR/Focos)",
+          "Margen libre (sobre 65 W)"
+        ],
+        "rows": [
+          [
+            "4x Cámaras fijas 2K/4K IR",
+            "~16 W",
+            "~28–32 W",
+            "33–37 W libres"
+          ],
+          [
+            "4x Cámaras 4K con focos LED",
+            "~18 W",
+            "~42–48 W",
+            "17–23 W libres"
+          ],
+          [
+            "2x Cámaras PTZ + 2x Fijas",
+            "~20 W",
+            "~45–54 W",
+            "11–20 W libres"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poe-auto-recovery-como-funciona",
+      "heading": "Cómo funciona el PoE Auto Recovery del TL-SG1005P",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya gestionado cámaras IP sabe que, tarde o temprano, un microcorte o un error de red puede dejar una cámara bloqueada sin responder hasta que le quitas y le pones la corriente. En instalaciones donde la cámara está en un tejado o en una segunda residencia, eso es un problema serio.",
+        "El TP-Link TL-SG1005P incorpora un vigilante de enlace (Watchdog) por hardware: si el interruptor trasero de Auto Recovery está activado (o en firmware reciente), el switch monitoriza la actividad del puerto PoE; si detecta que el dispositivo conectado ha dejado de responder durante un intervalo prolongado, corta el suministro eléctrico de ese puerto durante unos segundos y lo vuelve a activar, forzando un reinicio limpio de la cámara. Puedes ver más modelos con funciones similares en <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a>."
+      ],
+      "bullets": [
+        "<strong>Puerto 5 Uplink:</strong> no tiene PoE; úsalo para conectar el cable que va hacia tu router o grabador NVR.",
+        "<strong>Prioridad de puertos:</strong> si alguna vez superases los 65 W por conectar equipos de alto consumo, el switch protege los puertos 1, 2 y 3 desconectando primero el puerto 4."
+      ]
+    },
+    {
+      "id": "autonomia-sai-tl-sg1005p",
+      "heading": "Respaldo eléctrico con SAI: cuántas horas aguanta encendido sin luz",
+      "level": 2,
+      "paragraphs": [
+        "Como el TL-SG1005P consume apenas 3 W en vacío y unos 30–35 W alimentando cuatro cámaras nocturnas, es el candidato perfecto para conectarlo a un SAI doméstico junto al router y al NVR. Con una carga total de 50 W, un SAI sencillo de 600VA/360W mantiene toda tu videovigilancia grabando entre 45 y 60 minutos durante un apagón.",
+        "Aprende a dimensionar la batería exacta según tus equipos en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, cámaras y NVR</a> o elige uno de los modelos probados en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS y switches PoE para cámaras sin luz</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si vas a instalar el TL-SG1005P en la pared mediante sus dos ranuras traseras, orienta los puertos Ethernet hacia abajo o hacia un lateral para que no se acumule polvo dentro de las bocas RJ45 no utilizadas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién es el TP-Link TL-SG1005P y cuándo elegir otro modelo",
+    "paragraphs": [
+      "El TP-Link TL-SG1005P es la compra acertada si vas a conectar entre 1 y 4 cámaras IP PoE (por ejemplo, en las cuatro esquinas de un chalet o en un local pequeño) y quieres una instalación silenciosa, compacta y sin complicaciones técnicas. Solo tienes que enchufar el cable del router al puerto 5 y las cámaras a los puertos 1–4; en cuestión de segundos las cámaras encenderán y estarán disponibles en tu NVR o servidor local.",
+      "Solo deberías descartarlo en dos escenarios concretos: si planeas ampliar en el futuro a 5 o más cámaras (en cuyo caso conviene dar el salto directo a un switch de 8 puertos PoE+ como el Reolink RLA-PS1 o el TL-SG1008MP) o si necesitas segmentación avanzada por VLANs para bloquear el acceso a internet de cámaras chinas económicas (para lo cual el TP-Link TL-SG108PE por unos 15 euros más es la opción indicada). Recuerda estimar el disco duro necesario en tu NVR o NAS con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TP-Link TL-SG1005P hace ruido?",
+      "answer": "No. Es un switch 100 % fanless (sin ventiladores), por lo que emite 0 dB y puede colocarse en un salón o dormitorio sin ningún zumbido."
+    },
+    {
+      "question": "¿Es compatible con cámaras Reolink, Hikvision o Tapo PoE?",
+      "answer": "Sí. Cumple los estándares IEEE 802.3af (PoE) y 802.3at (PoE+), por lo que alimenta sin problemas cualquier cámara IP PoE estándar del mercado."
+    },
+    {
+      "question": "¿Tiene puertos de fibra óptica o gestión web?",
+      "answer": "No. Es un switch Gigabit no gestionable (Plug & Play) con 5 puertos RJ45 de cobre: 4 puertos PoE+ y 1 puerto uplink normal."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

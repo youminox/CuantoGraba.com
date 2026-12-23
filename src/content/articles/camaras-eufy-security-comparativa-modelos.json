@@ -1,0 +1,320 @@
+{
+  "id": 269,
+  "slug": "camaras-eufy-security-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cámaras Eufy Security: Guía de SoloCam, eufyCam y HomeBase",
+  "metaDescription": "Todo sobre el ecosistema Eufy de Anker sin cuotas: diferencias entre SoloCam S220/S340, eufyCam S330/S3 Pro, Indoor S350 y expansión de HomeBase 3.",
+  "primaryKeyword": "camaras eufy security comparativa modelos",
+  "secondaryKeywords": [
+    "camaras eufy security comparativa modelos amazon",
+    "camaras eufy security comparativa modelos espana",
+    "eufy solocam s340 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy SoloCam S340",
+    "Eufy SoloCam S220",
+    "eufyCam S330",
+    "eufyCam S3 Pro",
+    "Eufy HomeBase 3 S380",
+    "Eufy Indoor Cam S350"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K a 4K UHD · MaxColor / Doble lente",
+    "storageSpec": "8 GB eMMC / microSD / HomeBase 16 TB",
+    "connectivitySpec": "100% Sin cuotas · IA BionicMind"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "11 min de lectura",
+  "wordCount": 2203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema Eufy Security (Anker) destaca por ofrecer grabación local cifrada sin cuotas mensuales en todas sus gamas. Las SoloCam (S220 y S340) funcionan solas por Wi-Fi con 8 GB internos; los kits eufyCam (S330 y S3 Pro) guardan todo dentro de casa en la HomeBase 3 (ampliable hasta 16 TB); y la Indoor Cam S350 cubre interiores en 4K con doble lente.",
+  "comparisonTable": {
+    "caption": "Mapa completo de modelos Eufy Security y cómo graban sin suscripción",
+    "headers": [
+      "Modelo Eufy",
+      "Tipo / Resolución",
+      "Almacenamiento local",
+      "¿Requiere HomeBase?",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Eufy SoloCam S340",
+        "Solar PTZ 360° · 3K + 2K (Zoom 8x)",
+        "8 GB eMMC (o HomeBase 3)",
+        "No (opcional)",
+        "Jardines y entradas sin cables"
+      ],
+      [
+        "Eufy SoloCam S220",
+        "Solar fija compacta · 2K",
+        "8 GB eMMC (o HomeBase 3)",
+        "No (opcional)",
+        "Terrazas soleadas discretas"
+      ],
+      [
+        "eufyCam S330 (eufyCam 3)",
+        "Kit solar fijo · 4K UHD",
+        "16 GB HomeBase 3 (hasta 16 TB)",
+        "Sí (incluida en kit)",
+        "Chalets con varias cámaras 4K"
+      ],
+      [
+        "eufyCam S3 Pro",
+        "Kit solar MaxColor + Radar · 4K",
+        "16 GB HomeBase 3 (hasta 16 TB)",
+        "Sí (incluida en kit)",
+        "Color nocturno sin focos y cero falsas"
+      ],
+      [
+        "Eufy Indoor Cam S350",
+        "Interior enchufe PTZ · 4K + 2K",
+        "microSD hasta 128 GB (o HB3)",
+        "No (opcional)",
+        "Salones y mascotas con zoom 8x"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy SoloCam S340",
+      "badge": "🏆 Mejor Cámara Individual Solar",
+      "bestFor": "Quienes buscan una sola cámara solar 360° autónoma con doble lente y zoom 8x sin comprar hub",
+      "resolutionSpec": "3K gran angular + 2K teleobjetivo · Zoom 8x",
+      "storageSpec": "8 GB eMMC internos (2–3 meses) + HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Panel solar desmontable 2.2 W",
+      "priceRange": "135–169 € / $",
+      "keySpecs": [
+        "Giro motorizado 360° con seguimiento automático de personas y vehículos",
+        "Panel solar extraíble para colocar la cámara en sombra y el panel al sol",
+        "No necesita microSD ni HomeBase 3 para empezar a grabar desde el minuto uno",
+        "Detección local sin cuotas y resistente IP65"
+      ],
+      "pros": [
+        "Doble lente 3K + 2K permite identificar detalles lejanos con claridad",
+        "Versatilidad del panel desmontable para porches cubiertos",
+        "Cero gastos adicionales en tarjetas o suscripciones"
+      ],
+      "cons": [
+        "Solo opera en Wi-Fi 2.4 GHz",
+        "Los 8 GB internos no son ampliables sin añadir una HomeBase 3"
+      ],
+      "analysis": "La Eufy SoloCam S340 es la puerta de entrada más recomendable al catálogo exterior de Eufy porque funciona de forma 100% autónoma conectada directamente a tu router Wi-Fi. Al integrar 8 GB de memoria flash cifrada y un cabezal motorizado con doble óptica (gran angular 3K + teleobjetivo 2K con zoom híbrido 8x), cubre un jardín entero eliminando puntos ciegos. Además, si en el futuro amplías tu sistema comprando una HomeBase 3, puedes vincular la S340 para volcar sus vídeos dentro de casa.",
+      "queryES": "Eufy SoloCam S340 amazon",
+      "queryUS": "Eufy SoloCam S340 solar camera"
+    },
+    {
+      "name": "Eufy SoloCam S220",
+      "badge": "📦 Mejor Solar Compacta Económica",
+      "bestFor": "Presupuestos ajustados y fachadas soleadas donde buscas discreción sin cables",
+      "resolutionSpec": "2K (2304×1296) · 135° diagonal",
+      "storageSpec": "8 GB eMMC internos + HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Panel solar integrado · IP67",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Panel solar de 0.9 W integrado en la parte superior del cuerpo",
+        "Tamaño reducido con certificación IP67",
+        "8 GB de almacenamiento local cifrado sin cuotas",
+        "Detección humana por IA integrada"
+      ],
+      "pros": [
+        "Instalación ultracompacta con cero cables visibles",
+        "Resistencia IP67 superior frente a lluvia intensa",
+        "Precio muy atractivo para equipar varios accesos"
+      ],
+      "cons": [
+        "Exige sol directo sobre la cámara (no sirve bajo tejadillo con sombra)",
+        "Sin motorización ni zoom óptico"
+      ],
+      "analysis": "La Eufy SoloCam S220 simplifica al máximo la vigilancia exterior solar. Es pequeña, resistente al agua (IP67) y no necesita ni cables hacia un panel externo ni tarjetas microSD. Basta con atornillarla en una pared soleada para olvidarte de recargarla. Es la opción ideal para balcones, terrazas o puertas secundarias que reciben luz solar directa.",
+      "queryES": "Eufy SoloCam S220 amazon",
+      "queryUS": "Eufy SoloCam S220 solar camera"
+    },
+    {
+      "name": "eufyCam S330",
+      "badge": "🏡 Mejor Kit Multicámara 4K",
+      "bestFor": "Viviendas que necesitan 2, 3 o 4 cámaras 4K guardando los vídeos dentro de casa en la HomeBase 3",
+      "resolutionSpec": "4K UHD (3840×2160) · H.265",
+      "storageSpec": "16 GB en HomeBase 3 (ampliable 16 TB HDD/SSD)",
+      "connectivitySpec": "Enlace propio con HomeBase 3 · Panel integrado",
+      "priceRange": "320–399 € / $ (Kit 2 cámaras + Base)",
+      "keySpecs": [
+        "Incluye la centralita HomeBase 3 con IA BionicMind de reconocimiento facial",
+        "Las grabaciones viajan cifradas al interior de casa (inmunes al robo de la cámara)",
+        "Panel solar integrado en cada cámara con autonomía de hasta 365 días por carga",
+        "Foco integrado para visión nocturna en color"
+      ],
+      "pros": [
+        "Seguridad máxima: si arrancan la cámara de la pared, el vídeo sigue dentro de tu salón",
+        "Admite un disco duro o SSD de hasta 16 TB dentro de la HomeBase 3",
+        "Nitidez 4K muy sólida de día"
+      ],
+      "cons": [
+        "Panel solar fijo en el techo de la cámara (necesita sol directo)",
+        "Inversión inicial más alta al incluir la HomeBase 3"
+      ],
+      "analysis": "El kit eufyCam S330 (conocido también como eufyCam 3) es el pilar del ecosistema multicámara de Anker. Frente a las SoloCam que guardan el vídeo dentro de la propia carcasa en el exterior, las S330 transmiten todo de forma inalámbrica y cifrada hacia la HomeBase 3 ubicada junto a tu router. Eso te permite instalar un disco duro o SSD de 2,5\" dentro de la base para almacenar años de clips 4K sin pagar ni un euro en cuotas.",
+      "queryES": "eufyCam S330 kit 2 camaras amazon",
+      "queryUS": "eufyCam S330 4K solar kit"
+    },
+    {
+      "name": "eufyCam S3 Pro",
+      "badge": "🌙 Máxima Gama Nocturna + Radar",
+      "bestFor": "Quienes buscan visión nocturna MaxColor en color sin focos y detección dual Radar + PIR",
+      "resolutionSpec": "4K UHD · MaxColor Vision · Radar + PIR",
+      "storageSpec": "16 GB en HomeBase 3 (ampliable 16 TB)",
+      "connectivitySpec": "HomeBase 3 · Panel SolarPlus 2.0 + Apple HomeKit",
+      "priceRange": "460–549 € / $ (Kit 2 cámaras + Base)",
+      "keySpecs": [
+        "Sensor MaxColor Vision que captura escenas nocturnas en color real sin encender focos",
+        "Doble sensor Radar + PIR que reduce prácticamente a cero las falsas alarmas",
+        "Compatible con Apple HomeKit además de Alexa y Google Home",
+        "Incluye panel solar integrado mejorado y puerto para panel externo opcional"
+      ],
+      "pros": [
+        "Visión nocturna en color asombrosa con luz mínima y sin delatar la cámara",
+        "El radar filtra ramas y sombras con mucha mayor precisión que el PIR simple",
+        "Soporte oficial de Apple HomeKit (ausente en la S330)"
+      ],
+      "cons": [
+        "Precio premium elevado",
+        "Requiere obligatoriamente la HomeBase 3"
+      ],
+      "analysis": "La eufyCam S3 Pro representa el tope de gama actual de Eufy. Resuelve los dos puntos mejorables de la S330: añade visión nocturna MaxColor (capaz de ver en color en noches muy oscuras sin encender focos blancos llamativos), incorpora un radar de ondas milimétricas junto al sensor PIR para distinguir personas reales con precisión quirúrgica y recupera la compatibilidad con Apple HomeKit.",
+      "queryES": "eufyCam S3 Pro kit amazon",
+      "queryUS": "eufyCam S3 Pro 4K solar kit"
+    },
+    {
+      "name": "Eufy HomeBase 3 S380",
+      "badge": "🧠 Cerebro Central + IA BionicMind",
+      "bestFor": "Ampliar memoria hasta 16 TB y unificar cámaras SoloCam, Indoor y eufyCam bajo IA facial",
+      "resolutionSpec": "Centralita local · IA BionicMind",
+      "storageSpec": "16 GB eMMC + Bahía SATA 2.5\" (hasta 16 TB)",
+      "connectivitySpec": "Ethernet Gigabit al router + Wi-Fi dedicado",
+      "priceRange": "130–160 € / $ (suelta)",
+      "keySpecs": [
+        "Bahía superior sin herramientas para montar un HDD o SSD SATA de 2,5\" hasta 16 TB",
+        "Motor de IA BionicMind con reconocimiento facial (distingue familia de extraños)",
+        "Sirena integrada de 100 dB dentro de casa vinculada a las cámaras",
+        "Centraliza cámaras SoloCam, eufyCam, timbres y sensores Eufy"
+      ],
+      "pros": [
+        "Convierte cámaras independientes como la S340 o S220 en un sistema centralizado seguro",
+        "Reconocimiento facial local muy preciso sin suscripciones en la nube",
+        "Instalación del disco duro en 30 segundos con un destornillador"
+      ],
+      "cons": [
+        "Admite discos SATA de 2,5 pulgadas (no de 3,5\" de sobremesa)",
+        "No permite grabación continua 24/7 en cámaras de batería (solo en cámaras de enchufe compatibles)"
+      ],
+      "analysis": "La Eufy HomeBase 3 (modelo S380) es el corazón que da sentido al ecosistema Eufy frente a competidores como Ring o Arlo. Por el coste de un año de suscripción en otras marcas, te llevas un servidor doméstico silencioso con 16 GB iniciales y una bahía libre para meter un SSD o HDD de 2,5 pulgadas de hasta 16 TB. Además de guardar las grabaciones a salvo dentro de casa, procesa reconocimiento facial local para avisarte si quien entra por el jardín es un familiar o un desconocido.",
+      "queryES": "Eufy HomeBase 3 S380 amazon",
+      "queryUS": "Eufy HomeBase 3 S380"
+    },
+    {
+      "name": "Eufy Indoor Cam S350",
+      "badge": "🏠 Mejor Cámara Interior 4K Dual",
+      "bestFor": "Salones amplios, vigilancia de mascotas y hogares que quieren zoom 8x en interior",
+      "resolutionSpec": "Doble lente 4K + 2K · Zoom híbrido 8x",
+      "storageSpec": "microSD hasta 128 GB + HomeBase 3",
+      "connectivitySpec": "Wi-Fi Dual Band 2.4/5 GHz · Enchufe USB-C",
+      "priceRange": "95–125 € / $",
+      "keySpecs": [
+        "Doble lente interior: 4K gran angular (130°) + 2K teleobjetivo con giro 360°",
+        "Seguimiento automático inteligente de personas y mascotas",
+        "Modo privacidad físico que gira la lente hacia la pared trasera",
+        "Wi-Fi de doble banda 2.4 y 5 GHz con grabación continua 24/7 en microSD"
+      ],
+      "pros": [
+        "Nitidez 4K excepcional en interiores con zoom 8x real para vigilar a tu perro o entradas",
+        "Graba de forma continua 24/7 en microSD (y también es compatible con HomeBase 3)",
+        "Wi-Fi 5 GHz muy fluido al reproducir vídeos"
+      ],
+      "cons": [
+        "Precio notablemente superior a cámaras 2K económicas como la Tapo C210",
+        "Límite de microSD de 128 GB si no usas HomeBase 3"
+      ],
+      "analysis": "La Eufy Indoor Cam S350 traslada la arquitectura de doble lente de la SoloCam S340 al interior del hogar, elevando el sensor principal a 4K UHD y añadiendo Wi-Fi de 5 GHz. Al ir enchufada por USB-C, permite grabación continua 24/7 en tarjeta microSD de hasta 128 GB (o volcado hacia HomeBase 3), convirtiéndose en la cámara interior más nítida de Eufy para salones grandes.",
+      "queryES": "Eufy Indoor Cam S350 4K amazon",
+      "queryUS": "Eufy Indoor Cam S350 4K"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-dentro-del-ecosistema-eufy",
+      "heading": "SoloCam vs eufyCam: qué línea elegir según tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más habitual al buscar cámaras Eufy en Amazon es no distinguir entre la serie SoloCam y la serie eufyCam. La regla es sencilla: las SoloCam (S220, S340) llevan el módulo Wi-Fi y su propia memoria de 8 GB dentro, por lo que funcionan solas con tu router sin comprar nada más. Las eufyCam (S330, S3 Pro) no se conectan directamente a tu router: necesitan obligatoriamente la centralita HomeBase 3 para operar.",
+        "Si solo quieres vigilar un punto concreto (la entrada del garaje o el patio), una SoloCam S340 es más barata y directa. En cambio, si vas a instalar 3 o 4 cámaras alrededor de un chalet y te preocupa la seguridad de las grabaciones ante robos, un kit eufyCam con HomeBase 3 sale más seguro y rentable a medio plazo. Puedes ampliar detalles en nuestras guías de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar en invierno</a>."
+      ],
+      "bullets": [
+        "<strong>¿Tiene Eufy cámaras 4G LTE?</strong> Sí tiene modelos puntuales, pero si buscas vigilancia rural con tarjeta SIM pura conviene revisar también las alternativas de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>.",
+        "<strong>Sin cuotas reales:</strong> Todas las alertas, detección de personas, vehículos, mascotas y reconocimiento facial BionicMind son gratuitos."
+      ]
+    },
+    {
+      "id": "almacenamiento-en-homebase-3-y-bateria",
+      "heading": "Expansión de memoria en HomeBase 3 y autonomía solar real",
+      "level": 2,
+      "paragraphs": [
+        "Si añades un disco duro SSD o HDD de 2,5 pulgadas (de 1 TB o 2 TB) a la HomeBase 3, el sistema almacena literalmente años de eventos solares sin sobrescribir nada. En cambio, si usas cámaras autónomas con sus 8 GB internos o la Indoor S350 con microSD en grabación continua 24/7, puedes calcular exactamente cuántos días caben en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>.",
+        "Por último, recuerda que la autonomía de cualquier cámara solar Eufy depende del número de detecciones diarias; consulta <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara de seguridad realmente</a> para ajustar bien las zonas de actividad."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si compras una HomeBase 3 suelta para ampliar capacidad, ponle un SSD SATA de 2,5 pulgadas de 1 TB (cuesta unos 55–65 €): es 100% silencioso, no vibra en el mueble del salón y carga los clips en el móvil mucho más rápido que un disco duro mecánico."
+      }
+    },
+    {
+      "id": "autonomia-solar-y-dias-reales-eufy",
+      "heading": "Autonomía solar en invierno y cálculo real de almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos inalámbricos de Eufy con energía solar integrada (como SoloCam S220 o eufyCam S330), el rendimiento en los meses fríos depende de la orientación y del ángulo del panel. Con dos horas de sol directo al día mantienen la batería por encima del 90 %, pero si la cámara queda bajo un alero sombreado o sufre decenas de falsas activaciones diarias por ramas movidas por el viento, la autonomía caerá con rapidez. Puedes optimizar la colocación siguiendo nuestra guía sobre <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar un panel solar en invierno</a> y comprobar los factores que afectan a la celda en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a>.",
+        "Respecto al almacenamiento, las cámaras a batería graban clips por eventos (unos 200 a 500 MB diarios por cámara en 2K/4K), mientras que las enchufadas como la Indoor Cam E220 o Floodlight E340 permiten grabación continua 24/7. Para dimensionar exactamente cuántos días guardará tu microSD o tu SSD en HomeBase 3, introduce tus cámaras y horas de actividad en la <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a>."
+      ],
+      "bullets": [
+        "<strong>Cámaras a batería (eventos):</strong> 8–16 GB internos suelen durar entre 1 y 3 meses con 2 cámaras.",
+        "<strong>Cámaras enchufadas 24/7:</strong> 128 GB retienen entre 5 y 10 días continuos en 2K H.265."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinación recomendada de Eufy Security para tu hogar",
+    "paragraphs": [
+      "Para la mayoría de casas unifamiliares que quieren empezar poco a poco sin gastar 400 euros de golpe, la mejor estrategia es comprar primero una Eufy SoloCam S340 (para la entrada principal) o una SoloCam S220 (para una terraza soleada). Funcionan al instante sin HomeBase y sin cuotas.",
+      "Si desde el primer día sabes que vas a proteger todo el perímetro con 2, 3 o 4 cámaras y quieres la tranquilidad de guardar todo cifrado dentro de casa con IA facial, ve directo a un kit eufyCam S330 (mejor calidad-precio en 4K) o eufyCam S3 Pro (si buscas color nocturno sin focos, radar antirfalsas alarmas y Apple HomeKit)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Realmente Eufy no cobra ninguna cuota mensual por usar sus cámaras?",
+      "answer": "Cero cuotas. Todas las cámaras Eufy graban localmente (en sus 8 GB eMMC internos, en tarjeta microSD en modelos de enchufe o en la HomeBase 3) con todas las funciones de IA y notificaciones incluidas gratis. Solo cobran si contratas opcionalmente su copia externa en la nube."
+    },
+    {
+      "question": "¿Puedo conectar una Eufy SoloCam S340 o S220 a la HomeBase 3 más adelante?",
+      "answer": "Sí. Tanto la SoloCam S340 como la SoloCam S220 y la Indoor Cam S350 son compatibles con HomeBase 3 mediante actualización de firmware, permitiéndote centralizar sus vídeos dentro de casa cuando quieras ampliar."
+    },
+    {
+      "question": "¿Qué disco duro necesito para ampliar la Eufy HomeBase 3?",
+      "answer": "Necesitas un disco duro HDD o SSD interno SATA de 2,5 pulgadas (tamaño portátil) con un grosor máximo de 9,5 mm y capacidad de hasta 16 TB. No caben discos grandes de 3,5 pulgadas de ordenador de sobremesa."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 145,
+  "slug": "ezviz-c6n-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-interior",
+  "title": "EZVIZ C6N: Análisis Cámara Motorizada 360° y Opiniones",
+  "metaDescription": "Todo sobre la EZVIZ C6N (1080p y 2K 4MP): Smart IR sin reflejos, puerto Ethernet trasero, grabación local en microSD y comparativa frente a Imou y Tapo.",
+  "primaryKeyword": "ezviz c6n analisis opiniones",
+  "secondaryKeywords": [
+    "ezviz c6n analisis opiniones amazon",
+    "ezviz c6n analisis opiniones espana",
+    "ezviz c6n opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "EZVIZ C6N",
+    "Imou Ranger 2",
+    "TP-Link Tapo C200"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1080p Full HD / 2K 4MP · Smart IR",
+    "storageSpec": "microSD hasta 256 GB · 20–45 días",
+    "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto RJ45 Ethernet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "10 min de lectura",
+  "wordCount": 1847,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La EZVIZ C6N sigue siendo una de las cámaras motorizadas de interior 360° más completas por debajo de 30 € gracias a su puerto Ethernet RJ45 trasero (ausente en la mayoría de rivales económicos) y a la tecnología Smart IR, que evita rostros quemados de noche. Admite microSD de hasta 256 GB para grabar entre 20 y 45 días sin cuotas, aunque su seguimiento automático básico sin IA humana en la versión 1080p queda por detrás de modelos 2K más recientes.",
+  "comparisonTable": {
+    "caption": "Comparativa de la EZVIZ C6N frente a sus rivales directos de interior 360°",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Puerto Ethernet",
+      "MicroSD máx.",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EZVIZ C6N (1080p / 2K)",
+        "2 MP o 4 MP",
+        "Sí (RJ45)",
+        "256 GB",
+        "Salones con Wi-Fi justo donde ayuda el cable RJ45"
+      ],
+      [
+        "Imou Ranger 2",
+        "2 MP / 4 MP / 5 MP",
+        "Sí (RJ45)",
+        "256 GB / 512 GB",
+        "Detección humana rápida y sirena integrada"
+      ],
+      [
+        "TP-Link Tapo C200 / C210",
+        "2 MP / 3 MP",
+        "No (solo Wi-Fi)",
+        "512 GB",
+        "Mejor app doméstica y mayor soporte microSD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EZVIZ C6N",
+      "badge": "🏆 Mejor con Puerto Ethernet",
+      "bestFor": "Interiores domésticos que buscan grabación local fiable, Smart IR y opción de cable de red",
+      "resolutionSpec": "1080p Full HD (versión estándar) o 2K 4MP (C6N 4MP)",
+      "storageSpec": "microSD hasta 256 GB · 20–45 días en H.265/H.264",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "24–35 € / $",
+      "keySpecs": [
+        "Giro motorizado horizontal 340° e inclinación vertical 55°",
+        "Smart IR de hasta 10 metros que ajusta intensidad infrarroja automáticamente",
+        "Puerto RJ45 trasero para conexión estable por cable al router",
+        "Modo privacidad físico ocultando el objetivo dentro de la carcasa"
+      ],
+      "pros": [
+        "Incluye puerto Ethernet RJ45, muy raro en cámaras de 25 euros",
+        "Smart IR equilibra bien la exposición nocturna sin sobreexponer objetos cercanos",
+        "Modo privacidad real que gira la lente hacia el interior de la cúpula"
+      ],
+      "cons": [
+        "La versión base 1080p usa detección de movimiento clásica (sin filtrado de personas por IA)",
+        "Tope oficial de microSD de 256 GB frente a los 512 GB de rivales actuales"
+      ],
+      "analysis": "La EZVIZ C6N se ha consolidado como un superventas por una razón práctica: resuelve con solvencia el día a día de una cámara de interior sin inflar el precio. Su mayor ventaja frente a competidoras directas como la Tapo C200 es el puerto Ethernet RJ45 oculto en la parte trasera de la base; si la instalas en una habitación alejada del router donde el Wi-Fi de 2,4 GHz flaquea, puedes conectarla por cable de red y olvidarte de desconexiones. En visión nocturna, el sistema Smart IR regula dinámicamente la potencia de los LED infrarrojos cuando una persona o mascota se acerca a menos de dos metros, evitando el típico efecto de cara blanca quemada. A nivel de almacenamiento local, admite tarjetas microSD de hasta 256 GB: en la versión 1080p (alrededor de 1,5 Mbps) eso equivale a unos 14–16 días de grabación continua 24/7 o más de un mes grabando por eventos. Si el presupuesto te lo permite, merece la pena optar por la variante C6N 4MP (2K) o su hermana C6N Pro, que añaden mayor nitidez facial y detección de silueta humana.",
+      "queryES": "EZVIZ C6N camara interior",
+      "queryUS": "EZVIZ C6N indoor camera"
+    },
+    {
+      "name": "Imou Ranger 2",
+      "badge": "💡 Alternativa con Sirena y Detección Humana",
+      "bestFor": "Quienes buscan detección de personas y sirena disuasoria en un formato casi idéntico",
+      "resolutionSpec": "1080p / 2K / 3K según versión · H.265",
+      "storageSpec": "microSD hasta 256 GB (512 GB en versiones 3K)",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto RJ45",
+      "priceRange": "25–39 € / $",
+      "keySpecs": [
+        "Detección de silueta humana integrada desde modelos básicos",
+        "Sirena integrada de 80 dB y detección de sonidos anómalos",
+        "Puerto Ethernet RJ45 y compatibilidad ONVIF",
+        "Máscara de privacidad motorizada que oculta la lente"
+      ],
+      "pros": [
+        "Filtra mejor las falsas alarmas por mascotas o cambios de luz que la C6N 1080p",
+        "Incluye detección de llanto o ruidos fuertes, útil como vigilabebés",
+        "Mantiene puerto RJ45 y soporte ONVIF para NVR"
+      ],
+      "cons": [
+        "La app Imou Life tiene avisos comerciales frecuentes para su nube",
+        "El altavoz para audio bidireccional es algo metálico al volumen máximo"
+      ],
+      "analysis": "La Imou Ranger 2 (marca de consumo de Dahua) es la rival más directa de la EZVIZ C6N, compartiendo diseño esférico motorizado, puerto Ethernet trasero y obturador físico de privacidad. Donde la Imou toma ventaja es en el apartado inteligente: incluso sus versiones más económicas integran detección de forma humana por software y alerta de sonidos anormales (como llantos de bebé o rotura de cristales), reduciendo las notificaciones inútiles cuando cambia la luz del salón. Además, su códec H.265 comprime con mucha eficiencia el vídeo local, permitiendo exprimir tarjetas de 128 GB o 256 GB durante semanas sin necesidad de pagar almacenamiento en la nube.",
+      "queryES": "Imou Ranger 2 camara interior",
+      "queryUS": "Imou Ranger 2 indoor camera"
+    },
+    {
+      "name": "TP-Link Tapo C200",
+      "badge": "📱 Mejor App y Soporte MicroSD",
+      "bestFor": "Usuarios que priorizan una app muy intuitiva y tarjetas de hasta 512 GB",
+      "resolutionSpec": "1080p Full HD (o 2K en Tapo C210/C220)",
+      "storageSpec": "microSD hasta 512 GB · 30–60 días",
+      "connectivitySpec": "Wi-Fi 2.4 GHz (sin puerto RJ45)",
+      "priceRange": "22–29 € / $",
+      "keySpecs": [
+        "Ranura microSD compatible con tarjetas de hasta 512 GB",
+        "App Tapo muy limpia y fácil de configurar en dos minutos",
+        "Rotación horizontal 360° y vertical 114°",
+        "Compatible con protocolo RTSP / ONVIF para grabadores locales"
+      ],
+      "pros": [
+        "Admite tarjetas de hasta 512 GB incluso en la gama económica",
+        "Aplicación móvil más fluida y menos intrusiva con la suscripción cloud",
+        "Soporte RTSP estable para integrarla en Home Assistant o NVR"
+      ],
+      "cons": [
+        "Carece de puerto Ethernet RJ45 (depende al 100 % del Wi-Fi)",
+        "No tiene obturador motorizado oculto (la privacidad apaga la cámara o gira a la pared)"
+      ],
+      "analysis": "La TP-Link Tapo C200 (junto a su evolución 2K, la Tapo C210) es la referencia habitual frente a la EZVIZ C6N si no necesitas cable Ethernet. Su mayor punto fuerte es la experiencia de software: la aplicación Tapo permite consultar la línea de tiempo en la tarjeta microSD con gran rapidez y sin presiones constantes para contratar planes en la nube. Al admitir tarjetas de hasta 512 GB en sus revisiones actuales, multiplica por dos el límite de la C6N, permitiendo conservar más de un mes de grabación continua 24/7 en 1080p. Es una opción excelente para vigilar mascotas o habitaciones con buena cobertura Wi-Fi.",
+      "queryES": "TP-Link Tapo C200 camara",
+      "queryUS": "TP-Link Tapo C200 camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-imagen-y-smart-ir",
+      "heading": "Calidad de imagen diurna y rendimiento Smart IR por la noche",
+      "level": 2,
+      "paragraphs": [
+        "En la versión estándar de 1080p, la EZVIZ C6N ofrece una nitidez correcta para habitaciones pequeñas o medianas de hasta 5 o 6 metros de fondo, permitiendo identificar sin problemas personas y movimientos de mascotas. Si la vas a colocar en un salón amplio o quieres distinguir detalles finos, conviene dar el salto a la variante C6N 4MP (2K), que duplica la resolución vertical y mejora el zoom digital.",
+        "Donde la C6N destaca especialmente frente a cámaras baratas sin marca es en la visión nocturna. El modo Smart IR ajusta automáticamente la intensidad de los LED infrarrojos de 850 nm cuando detecta un objeto cercano, evitando el clásico destello blanco que deja irreconocible un rostro a un metro de la lente. Eso sí, si piensas colocarla mirando a través de una ventana, ten en cuenta las recomendaciones de nuestra guía sobre <a href=\"/camara-seguridad-detras-cristal-reflejos-noche/\">cámaras detrás de cristal y reflejos nocturnos</a> para desactivar los infrarrojos."
+      ],
+      "bullets": [
+        "<strong>Ángulo de visión:</strong> 75° horizontales y 85° diagonales; al girar 340° cubre toda la estancia.",
+        "<strong>Alcance nocturno:</strong> hasta 10 metros reales en oscuridad total.",
+        "<strong>Modo privacidad:</strong> gira el globo ocular hacia arriba ocultando físicamente la lente."
+      ]
+    },
+    {
+      "id": "almacenamiento-microsd-y-dias-grabacion",
+      "heading": "Almacenamiento local en microSD: cuántos días graba sin cuotas",
+      "level": 2,
+      "paragraphs": [
+        "La ranura para tarjetas microSD se encuentra oculta bajo la propia lente cuando la inclinas hacia arriba manualmente o desde la app. Admite tarjetas de hasta 256 GB en formato FAT32 o exFAT (recomendamos clase U1/V10 o U3/V30). No es obligatorio pagar EZVIZ CloudPlay: puedes grabar clips por movimiento o grabación continua 24/7 directamente en la tarjeta.",
+        "En grabación continua 24/7, la C6N 1080p consume alrededor de 14 a 18 GB diarios, lo que se traduce en unos 7 días con una tarjeta de 128 GB y unos 14 días con una de 256 GB. Si activas la grabación solo por detección de movimiento en una casa con actividad normal, una tarjeta de 128 GB puede superar fácilmente los 40 días. Puedes ajustar el cálculo exacto según tus horas de movimiento en la <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a>."
+      ],
+      "callout": {
+        "label": "Truco técnico EZVIZ",
+        "text": "Si decides grabar 24/7 en la C6N, desactiva el seguimiento automático nocturno salvo que sea necesario; el giro continuo del motor persiguiendo sombras o insectos acelera el desgaste mecánico de los engranajes."
+      }
+    },
+    {
+      "id": "puerto-ethernet-y-conectividad",
+      "heading": "La ventaja oculta: puerto Ethernet RJ45 y compatibilidad RTSP",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras motorizadas de menos de 30 euros han eliminado el conector de red por cable para ahorrar costes. La EZVIZ C6N lo conserva en la parte trasera junto al conector micro-USB de alimentación. Poder conectarla por cable Ethernet a un router o a un PLC resulta decisivo en pisos con muros gruesos donde el Wi-Fi de 2,4 GHz sufre microcortes.",
+        "Además, EZVIZ permite habilitar el flujo RTSP local (introduciendo la contraseña de verificación impresa en la etiqueta inferior de la cámara), lo que te abre la puerta a grabar el vídeo simultáneamente en un grabador NVR compatible o en un NAS doméstico como respaldo adicional ante un posible robo físico de la cámara."
+      ]
+    },
+    {
+      "id": "instalacion-y-ubicacion-sin-puntos-ciegos",
+      "heading": "Instalación en techo o estantería para cubrir toda la habitación",
+      "level": 2,
+      "paragraphs": [
+        "La caja incluye una base atornillable de giro rápido que permite fijar la EZVIZ C6N boca abajo en el techo (con opción de invertir la imagen 180° desde la aplicación) o apoyarla directamente sobre un mueble. Para aprovechar sus 340° de giro horizontal sin desperdiciar campo visual, conviene leer nuestra guía sobre <a href=\"/como-colocar-camara-interior-sin-puntos-ciegos/\">cómo colocar una cámara interior sin puntos ciegos</a>.",
+        "Si buscas alternativas para comparar en otras estancias del hogar o vigilar a niños pequeños, echa un vistazo a nuestra comparativa general de <a href=\"/mejores-camaras-seguridad-wifi-interior/\">mejores cámaras Wi-Fi de interior</a> y la selección específica de <a href=\"/mejores-camaras-vigilar-mascotas-bebes-movil/\">cámaras para vigilar mascotas y bebés desde el móvil</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre EZVIZ C6N, Imou Ranger 2 y Tapo C200",
+    "paragraphs": [
+      "La elección entre estos tres modelos de interior se resume en tres criterios técnicos claros. Elige la EZVIZ C6N si necesitas conectar la cámara por cable Ethernet RJ45, valoras un buen control de reflejos nocturnos con Smart IR y quieres un obturador físico real que esconda la lente cuando estás en casa. Si vas a comprarla hoy, busca preferiblemente la versión C6N 4MP (2K) frente a la 1080p clásica por la pequeña diferencia de precio.",
+      "Opta por la Imou Ranger 2 si priorizas reducir falsas alarmas gracias a la detección de silueta humana desde el modelo base o si necesitas alerta por sonido de llanto y sirena integrada. Por último, quédate con la TP-Link Tapo C200 o C210 si tienes buena cobertura Wi-Fi, quieres la aplicación más limpia del mercado sin avisos insistentes de nube y buscas aprovechar tarjetas microSD de 512 GB para retener un mes entero de vídeo continuo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La EZVIZ C6N funciona sin pagar suscripción mensual?",
+      "answer": "Sí. Solo necesitas insertar una tarjeta microSD (hasta 256 GB) y formatearla desde la app EZVIZ. Tendrás grabación continua o por eventos, notificaciones en el móvil y visualización en directo totalmente gratis sin contratar CloudPlay."
+    },
+    {
+      "question": "¿Es compatible con Wi-Fi 5 GHz?",
+      "answer": "No, la EZVIZ C6N trabaja únicamente en la banda de 2,4 GHz (que tiene mayor alcance a través de paredes) o mediante cable de red conectado a su puerto Ethernet RJ45 trasero."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la EZVIZ C6N 1080p y la versión 4MP (2K)?",
+      "answer": "Además de duplicar la resolución de 2 MP a 4 MP para hacer zoom con mayor nitidez, la versión C6N 4MP utiliza compresión H.265 más eficiente y suele incorporar detección de forma humana mejorada frente al modelo 1080p clásico."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colocar-camara-interior-sin-puntos-ciegos",
+    "camara-seguridad-detras-cristal-reflejos-noche",
+    "mejores-camaras-seguridad-wifi-interior",
+    "mejores-camaras-vigilar-mascotas-bebes-movil"
+  ]
+}

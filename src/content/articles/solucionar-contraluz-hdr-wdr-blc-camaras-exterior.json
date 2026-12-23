@@ -1,0 +1,143 @@
+{
+  "id": 158,
+  "slug": "solucionar-contraluz-hdr-wdr-blc-camaras-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cómo Solucionar el Contraluz en Entradas Usando WDR, HDR y BLC",
+  "metaDescription": "Evita siluetas negras cuando una persona entra con el sol de espaldas ajustando correctamente el rango dinámico amplio (WDR real vs DWDR).",
+  "primaryKeyword": "configurar hdr wdr blc contraluz camaras seguridad",
+  "secondaryKeywords": [
+    "configurar hdr wdr blc contraluz camaras seguridad guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "True WDR (120 dB) · HDR · BLC",
+    "storageSpec": "Mismo consumo de espacio · Mejor detalle",
+    "connectivitySpec": "Cámaras exteriores · Entradas y portales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para solucionar el contraluz en entradas donde la persona aparece como una silueta negra frente al sol exterior debes activar el modo WDR (Wide Dynamic Range) o HDR en los ajustes de imagen de la cámara. Si el contraluz ocurre en un punto fijo como el marco de la puerta, activar BLC (Compensación de Contraluz) prioriza la exposición del rostro aunque queme el fondo exterior.",
+  "sections": [
+    {
+      "id": "por-que-salen-siluetas-negras-en-entradas",
+      "heading": "El problema del contraluz: por qué ves el jardín brillante pero la cara negra",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano es capaz de distinguir detalles dentro de un portal en sombra mientras mira hacia una calle soleada a mediodía. Un sensor CMOS de cámara de seguridad tiene un rango dinámico mucho más limitado: si apunta desde un porche cubierto hacia el exterior luminoso, el exposímetro automático mide la enorme cantidad de luz del cielo o del patio y cierra la exposición para no quemar el fondo.",
+        "El resultado es desastroso para la seguridad: el césped y la acera se ven perfectos, pero cualquier persona que entre bajo el techo del porche o en el umbral de la puerta aparece como una silueta completamente negra e irreconocible."
+      ],
+      "bullets": [
+        "<strong>Pasa también de noche con faros:</strong> Cuando un coche entra en el garaje con las luces largas encendidas, el contraste extremo ciega la lectura de la matrícula si no hay compensación.",
+        "<strong>Solución física previa:</strong> Siempre que puedas, orienta la cámara de lado o desde el exterior hacia la puerta, evitando apuntar directamente hacia el este/oeste al amanecer o atardecer."
+      ]
+    },
+    {
+      "id": "diferencia-entre-wdr-hdr-blc-y-hlc",
+      "heading": "WDR real vs DWDR, HDR, BLC y HLC: qué hace cada ajuste",
+      "level": 2,
+      "paragraphs": [
+        "En los menús avanzados de cámaras Reolink, Hikvision, Dahua o Tapo aparecen varias siglas que suelen confundirse. Elegir la incorrecta puede empeorar la imagen o generar artefactos fantasma en sujetos que caminan rápido.",
+        "Para saber qué cámaras exteriores integran mejores sensores con rango dinámico amplio y visión nocturna equilibrada, puedes consultar nuestras guías de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre las tecnologías anticontraluz en videovigilancia",
+        "headers": [
+          "Tecnología / Sigla",
+          "Cómo funciona",
+          "Calidad de resultado",
+          "Cuándo activarla"
+        ],
+        "rows": [
+          [
+            "True WDR (120 dB) / HDR",
+            "Combina 2 exposiciones (corta + larga) en el sensor",
+            "Muy alta (equilibra interior y exterior)",
+            "Portales, garajes y porches mirando al sol"
+          ],
+          [
+            "DWDR (Digital WDR)",
+            "Ajuste digital por software de brillo/gamma",
+            "Media (aclara sombras añadiendo ruido)",
+            "Cámaras económicas sin True WDR"
+          ],
+          [
+            "BLC (Backlight Comp.)",
+            "Sube la exposición global centrada en el sujeto",
+            "Cara nítida, pero el fondo exterior sale blanco",
+            "Solo interesa identificar a quien está en la puerta"
+          ],
+          [
+            "HLC (Highlight Comp.)",
+            "Enmascara y oscurece focos puntuales intensos",
+            "Elimina deslumbramientos de faros/linternas",
+            "Entradas de garaje para leer matrículas de noche"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si activas True WDR o HDR, evita subir la intensidad al 100% si no es necesario. Un nivel medio (40–60%) suele aclarar las caras en sombra sin lavar los colores ni dejar un aspecto artificial apagado."
+      }
+    },
+    {
+      "id": "como-ajustar-wdr-y-blc-paso-a-paso",
+      "heading": "Cómo ajustar WDR y BLC sin estropear la imagen nocturna",
+      "level": 2,
+      "paragraphs": [
+        "En aplicaciones como Reolink o clientes web de cámaras PoE, entra en Configuración > Pantalla > Avanzado (o Luz de fondo / Backlight). Si tu cámara tiene interruptor HDR o WDR, actívalo en modo 'Auto' o 'Encendido' y prueba poniéndote tú mismo en el umbral de la puerta a mediodía mientras miras el móvil. Comprueba si puedes distinguir con claridad las facciones de la cara sin que la piel salga empastada ni el patio exterior se funda en una mancha blanca.",
+        "Ten precaución con un detalle: el WDR agresivo durante la noche puede aumentar el ruido digital (grano) y provocar un ligero efecto estela en personas que caminan rápido. Muchas cámaras permiten programar el perfil Día/Noche para tener WDR o BLC activo solo durante las horas de sol y desactivarlo automáticamente al anochecer, o bien limitar el tiempo de exposición máximo (shutter) a 1/50s para que las siluetas en movimiento no salgan movidas."
+      ]
+    },
+    {
+      "id": "colocacion-fisica-y-proteccion-exterior",
+      "heading": "Truco físico: cambia el ángulo y aprovecha las viseras",
+      "level": 2,
+      "paragraphs": [
+        "Ningún algoritmo de software hace milagros si el sol directo entra dentro de la lente como un foco. Antes de confiarlo todo al HDR, inclina la cámara ligeramente más hacia abajo para reducir la porción de cielo blanco en el tercio superior del encuadre: con solo quitar un 20% de cielo brillante del plano, el exposímetro automático aclarará el suelo y los rostros de inmediato.",
+        "Recuerda también proteger el equipo adecuadamente si queda expuesto al sol y la lluvia revisando <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>, y valorar cámaras con iluminación frontal equilibrada en <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>. Añadir una pequeña visera metálica o instalar la cámara justo debajo del dintel superior de la puerta también bloquea los rayos solares cenitales del mediodía sin restar campo de visión."
+      ]
+    },
+    {
+      "id": "afecta-el-wdr-al-almacenamiento",
+      "heading": "¿Consume más microSD o disco duro activar WDR/HDR?",
+      "level": 2,
+      "paragraphs": [
+        "Activar True WDR o HDR en sí mismo no aumenta la resolución ni los FPS, por lo que el tamaño de tus grabaciones se mantiene prácticamente idéntico. Sin embargo, un DWDR digital llevado al extremo en zonas oscuras añade grano/ruido visual que el códec H.264/H.265 interpreta como movimiento constante, pudiendo elevar ligeramente el bitrate variable.",
+        "Para calcular con exactitud cuánto grabará tu tarjeta o NVR con tu configuración final, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre WDR y HDR en una cámara de seguridad?",
+      "answer": "En la práctica cumplen la misma función anticontraluz: combinar distintas exposiciones para ver bien tanto las zonas en sombra como las zonas muy iluminadas. En videovigilancia profesional suele llamarse True WDR (medido en decibelios, ej. 120 dB) y en cámaras de consumo o timbres suele llamarse HDR."
+    },
+    {
+      "question": "¿Por qué mi cámara económica dice WDR pero sigue viendo las caras negras?",
+      "answer": "Porque muchas cámaras baratas solo incluyen DWDR (Digital WDR), que es un simple ajuste de brillo por software incapaz de recuperar detalles cuando el sensor ya se ha saturado por el contraste real entre un interior oscuro y el sol exterior."
+    },
+    {
+      "question": "¿Debo activar BLC y WDR a la vez?",
+      "answer": "No. Son modos excluyentes en casi todas las cámaras: WDR intenta equilibrar toda la escena (rostro y fondo), mientras que BLC sacrifica el fondo quemándolo en blanco para priorizar únicamente el primer plano en sombra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

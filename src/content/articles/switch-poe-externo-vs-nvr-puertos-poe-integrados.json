@@ -1,0 +1,219 @@
+{
+  "id": 239,
+  "slug": "switch-poe-externo-vs-nvr-puertos-poe-integrados",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "energia-poe-accesorios",
+  "title": "Switch PoE Externo vs NVR con PoE Integrado: Qué Conviene",
+  "metaDescription": "Ventajas e inconvenientes de conectar tus cámaras IP a un switch PoE independiente en tu red local frente a enchufarlas directo a los puertos del NVR.",
+  "primaryKeyword": "switch poe externo vs nvr puertos poe integrados",
+  "secondaryKeywords": [
+    "switch poe externo vs nvr puertos poe integrados amazon",
+    "switch poe externo vs nvr puertos poe integrados espana",
+    "tp-link tl-sg1008mp opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link TL-SG1008MP",
+    "Reolink RLN8-410",
+    "Reolink RLN36"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Arquitectura distribuida vs Plug & Play directo",
+    "storageSpec": "NVR en red local LAN vs Red aislada PoE",
+    "connectivitySpec": "IEEE 802.3af/at · Gigabit / Fast Ethernet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1708,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un NVR con puertos PoE integrados (como el Reolink RLN8-410) es más rápido de instalar y aísla las cámaras en una subred privada Plug & Play, pero obliga a llevar todos los cables hasta el grabador. Usar un switch PoE externo (como el TP-Link TL-SG1008MP) permite centralizar cámaras alejadas con un único cable troncal hasta el router/NVR, acceder directamente a cada cámara y usar grabadores sin PoE como el RLN36.",
+  "comparisonTable": {
+    "caption": "Comparativa de arquitectura: Switch PoE Externo vs NVR con PoE Integrado",
+    "headers": [
+      "Factor clave",
+      "Switch PoE Externo + NVR en LAN",
+      "NVR con Puertos PoE Integrados"
+    ],
+    "rows": [
+      [
+        "Cableado en casas grandes / 2 plantas",
+        "Mucho más limpio (1 cable troncal entre plantas)",
+        "Exige tirar 4–8 cables largos hasta el NVR"
+      ],
+      [
+        "Facilidad de configuración",
+        "Media (requiere añadir IP de cámara al NVR)",
+        "Plug & Play total en menos de 1 minuto"
+      ],
+      [
+        "Acceso individual y Home Assistant",
+        "Directo (cada cámara tiene IP en tu LAN)",
+        "Limitado (subred oculta tras el NVR)"
+      ],
+      [
+        "Nivel de ruido",
+        "Permite elegir switch fanless 0 dB + NVR lejos",
+        "Ventilador de fuente PoE dentro del propio NVR"
+      ],
+      [
+        "Aislamiento de seguridad",
+        "Requiere VLAN si quieres aislar cámaras",
+        "Aislamiento físico automático detrás del NVR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link TL-SG1008MP",
+      "badge": "🔌 Switch PoE Externo Recomendado",
+      "bestFor": "Instalaciones con cámaras repartidas en garaje, jardín o buhardilla donde quieres un solo cable hasta el router y gran potencia PoE+",
+      "resolutionSpec": "8 puertos Gigabit RJ45 (todos PoE+ IEEE 802.3af/at)",
+      "storageSpec": "Enlace Gigabit 1000 Mbps sin cuello de botella hacia NVR o NAS",
+      "connectivitySpec": "Presupuesto total de 153W PoE+ (hasta 30W por puerto)",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "8 puertos Gigabit completos con PoE+ (802.3at) de hasta 30W cada uno",
+        "153W de PoE Budget total: sobrado incluso para 8 cámaras PTZ con focos",
+        "Carcasa metálica robusta de sobremesa o montaje en rack 19 pulgadas",
+        "No requiere configuración (unmanaged): enchufar y funcionar"
+      ],
+      "pros": [
+        "Simplifica muchísimo el cableado si las cámaras están lejos del grabador",
+        "Permite acceder directamente a la microSD, RTSP y app de cada cámara sin pasar por el NVR",
+        "Potencia PoE+ de sobra para cámaras exigentes de doble lente o foco potente"
+      ],
+      "cons": [
+        "Incluye ventilador interno audible (si lo quieres en dormitorio busca versión fanless de menos vatios)",
+        "Las cámaras quedan visibles en tu red local salvo que configures una VLAN"
+      ],
+      "analysis": "El TP-Link TL-SG1008MP es el switch PoE externo ideal cuando un grabador con puertos integrados te obliga a cruzar media casa con ocho cables Ethernet gruesos. Colocas este switch en el garaje, buhardilla o caja de telecomunicaciones cercana a las cámaras, conectas hasta siete cámaras a sus puertos PoE+ y tiras un único cable Gigabit hasta el router o el NVR situado en otra habitación. Su presupuesto de 153W reales garantiza que ni siquiera ocho cámaras motorizadas encendiendo infrarrojos a la vez sufrirán caídas de tensión. Además, al estar las cámaras en tu red local, puedes integrarlas directamente en Home Assistant, Synology o acceder a sus tarjetas microSD de respaldo si el NVR se apaga.",
+      "queryES": "TP-Link TL-SG1008MP switch PoE amazon",
+      "queryUS": "TP-Link TL-SG1008MP 8 port Gigabit PoE switch"
+    },
+    {
+      "name": "Reolink RLN8-410",
+      "badge": "🏆 NVR con PoE Integrado Plug & Play",
+      "bestFor": "Viviendas donde todos los cables llegan al mismo punto y buscas enchufar 4–8 cámaras sin configurar IPs",
+      "resolutionSpec": "8 canales PoE integrados · Soporta hasta 12MP / 4K · H.265",
+      "storageSpec": "Disco de 2 TB incluido (ampliable a 6 TB + 6 TB eSATA)",
+      "connectivitySpec": "8x PoE 802.3af/at + LAN Gigabit + HDMI/VGA",
+      "priceRange": "220–260 € / $",
+      "keySpecs": [
+        "Todo en uno: grabador, disco de 2 TB e inyector PoE de 8 puertos",
+        "Cero configuración de red: detecta y graba cámaras Reolink al instante",
+        "Aísla físicamente las cámaras PoE de tu red doméstica principal",
+        "Admite además añadir cámaras desde un switch externo por el puerto LAN"
+      ],
+      "pros": [
+        "Instalación más sencilla posible para usuarios sin conocimientos de redes",
+        "Ahorra espacio y enchufes al no necesitar un switch PoE adicional",
+        "Híbrido: también puede grabar cámaras conectadas a un switch externo en la LAN"
+      ],
+      "cons": [
+        "Lleva todos los cables hasta un único aparato ruidoso por su ventilador",
+        "Las cámaras conectadas detrás no se ven directamente como IPs individuales en tu red"
+      ],
+      "analysis": "El Reolink RLN8-410 representa la comodidad absoluta del NVR con PoE integrado. Si estás reformando una casa o tienes un cuarto técnico al que confluyen todos los tubos corrugados de las cámaras, enchufar los cables directamente a su parte trasera elimina un aparato intermedio, ahorra un enchufe en el SAI y crea una red cerrada segura donde las cámaras no están expuestas directamente a tu Wi-Fi. Lo más interesante es que el RLN8-410 no es excluyente: si seis cámaras van directo al NVR y otras dos están en un cobertizo alejado, puedes conectar esas dos a un pequeño switch PoE en el cobertizo y el RLN8-410 las grabará igualmente a través de su puerto LAN.",
+      "queryES": "Reolink RLN8-410 NVR amazon",
+      "queryUS": "Reolink RLN8-410 8 channel PoE NVR"
+    },
+    {
+      "name": "Reolink RLN36",
+      "badge": "💾 NVR Sin PoE para Arquitectura Modular",
+      "bestFor": "Instalaciones medianas/grandes con switches PoE externos que buscan hasta 48 TB de almacenamiento",
+      "resolutionSpec": "Hasta 36 canales 12MP / 4K · H.265",
+      "storageSpec": "Sin disco incluido · 3 bahías SATA hasta 48 TB totales",
+      "connectivitySpec": "4x puertos RJ45 LAN (sin PoE integrado) + E/S alarma",
+      "priceRange": "170–210 € / $ (sin discos)",
+      "keySpecs": [
+        "Diseñado expresamente para trabajar con switches PoE externos",
+        "Tres bahías internas de 3,5 pulgadas para máxima retención 24/7",
+        "Puertos traseros para conectar varios switches directamente sin saturar el router",
+        "Más compacto y fácil de esconder en un armario que un rack de 16 canales"
+      ],
+      "pros": [
+        "Capacidad masiva de almacenamiento para semanas o meses en 4K",
+        "Puedes ubicar el NVR en un sitio seguro escondido y los switches PoE cerca de las cámaras"
+      ],
+      "cons": [
+        "Exige comprar aparte tanto el switch PoE como el disco duro de vigilancia",
+        "Requiere un paso extra de emparejamiento de cámaras en el menú inicial"
+      ],
+      "analysis": "El Reolink RLN36 es el compañero natural del switch PoE externo. Al prescindir de la circuitería PoE, dedica todo su chasis a alojar hasta tres discos duros de 16 TB y cuatro puertos Gigabit LAN. Esto permite una estrategia de seguridad física excelente: colocas switches PoE económicos y silenciosos en las zonas de paso donde convergen los cables, y escondes el RLN36 en un altillo, despacho cerrado o armario bajo llave conectado con un único cable Ethernet. Si un intruso corta un cable en el garaje, el resto de cámaras y todo el historial grabado en el RLN36 permanecen a salvo.",
+      "queryES": "Reolink RLN36 NVR amazon",
+      "queryUS": "Reolink RLN36 NVR"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-cableado-cascada-vs-estrella",
+      "heading": "Topología de cableado: estrella directa al NVR vs distribución con switch PoE",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre un switch PoE externo y un NVR con puertos integrados suele resolverse mirando los planos o los tubos de tu vivienda. Con un NVR PoE tradicional, la topología es en estrella pura: si tienes cuatro cámaras en la fachada norte y cuatro en el garaje del sótano, los ocho cables Ethernet tienen que viajar obligatoriamente hasta el lugar exacto donde está el grabador.",
+        "Con un switch PoE externo, pasas a una arquitectura distribuida mucho más limpia: pones un switch compacto de 4 u 8 puertos en el sótano recogiendo esas cámaras y subes un único cable de red Gigabit hasta el router o el grabador NVR. Además, te da total flexibilidad para ampliar canales en el futuro sin cambiar de grabador. Si quieres profundizar en cómo elegir el switch adecuado sin ruidos, consulta <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a> y revisa las diferencias de potencia en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE Budget</a>."
+      ],
+      "bullets": [
+        "<strong>Distancia máxima Ethernet:</strong> recuerda que tanto el switch como el NVR PoE tienen un límite estándar de 100 metros por tramo de cable Cat5e/Cat6.",
+        "<strong>Ancho de banda del enlace troncal:</strong> un único cable Gigabit (1.000 Mbps) soporta sin despeinarse más de veinte cámaras 4K simultáneas (20 x 8 Mbps = 160 Mbps)."
+      ]
+    },
+    {
+      "id": "proteccion-electrica-sai-ups-en-ambos-casos",
+      "heading": "Respaldo ante cortes de luz (SAI/UPS) y redundancia en microSD",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista de la continuidad eléctrica ante apagones o sabotajes, el NVR con PoE integrado tiene una ventaja práctica clara: al estar todas las cámaras alimentadas desde el propio grabador, basta con conectar ese único NVR a un SAI/UPS para mantener vivas todas las cámaras a la vez.",
+        "Si utilizas switches PoE externos repartidos por el garaje o el jardín, tendrás que poner un pequeño SAI en cada switch o asegurar que la línea eléctrica que alimenta el switch esté respaldada. Puedes calcular el tamaño exacto de batería que necesitas en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">calcular autonomía de SAI/UPS para router y NVR</a> y comparar modelos en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS para cámaras sin luz</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Una ventaja poco conocida de usar un switch PoE externo es que el NVR no deja de grabar si reinicias el switch, y viceversa: si tienes que apagar el NVR para cambiar el disco duro, las cámaras siguen alimentadas grabando en sus tarjetas microSD internas de respaldo."
+      }
+    },
+    {
+      "id": "tabla-combinacion-hibrida-domestica",
+      "heading": "El truco híbrido: combinar puertos PoE del NVR y un switch externo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios no saben que no están obligados a elegir blanco o negro. Los grabadores modernos con PoE integrado (como el Reolink RLN8-410 o modelos de Hikvision y Dahua) permiten conectar varias cámaras directamente a sus puertos traseros y, al mismo tiempo, añadir cámaras extra conectadas a un switch PoE externo en otro punto de la red local a través del puerto LAN del grabador.",
+        "De este modo aprovechas el Plug & Play para las cámaras cercanas al grabador y usas un pequeño switch PoE externo únicamente para cruzar al garaje o a la caseta de la piscina con un solo cable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué configuración elegir según tu vivienda y conocimientos",
+    "paragraphs": [
+      "Compra un NVR con puertos PoE integrados (como el Reolink RLN8-410) si vas a instalar entre 2 y 8 cámaras en una vivienda estándar donde puedes llevar todos los cables hasta el mismo armario o trastero. Es la opción más rápida, económica, silenciosa en conjunto y fácil de respaldar con un único SAI.",
+      "Elige un switch PoE externo (como el TP-Link TL-SG1008MP o un modelo fanless de 5 puertos si va en una habitación) combinado con un NVR en red (o un RLN36) si tienes dos plantas o anexos separados, si quieres integrar las cámaras directamente en domótica como Home Assistant/Frigate, o si prefieres esconder el grabador en un lugar secreto alejado de donde convergen los cables de fachada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si conecto las cámaras a un switch PoE externo, el NVR las sigue grabando 24/7 sin cortes?",
+      "answer": "Sí, exactamente igual. Mientras el switch PoE y el NVR estén conectados a la misma red local (idealmente mediante cable Gigabit a través del router o directo al puerto LAN del NVR), la grabación continua 24/7 es idéntica."
+    },
+    {
+      "question": "¿Puedo usar cualquier marca de switch PoE con un NVR Reolink o Hikvision?",
+      "answer": "Sí. El estándar PoE (IEEE 802.3af/at) es universal. Cualquier switch Gigabit PoE no gestionable de TP-Link, Netgear o Ubiquiti alimentará sin problemas cámaras Reolink, Hikvision, Dahua o Tapo PoE."
+    },
+    {
+      "question": "¿El switch PoE externo consume mucha electricidad adicional?",
+      "answer": "Un switch PoE de 8 puertos apenas añade entre 2 y 4 vatios de consumo propio sobre lo que ya demandan las cámaras, lo que supone menos de 0,50 € al mes en la factura eléctrica."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

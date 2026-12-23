@@ -1,0 +1,243 @@
+{
+  "id": 183,
+  "slug": "eufy-homebase-3-s380-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Eufy HomeBase 3 (S380): Análisis Centralita 16 TB y BionicMind",
+  "metaDescription": "Análisis completo de la Eufy HomeBase S380: cámaras compatibles, qué disco SATA 2.5\" montar (HDD vs SSD), reconocimiento facial local y cifrado.",
+  "primaryKeyword": "eufy homebase 3 s380 analisis opiniones",
+  "secondaryKeywords": [
+    "eufy homebase 3 s380 analisis opiniones amazon",
+    "eufy homebase 3 s380 analisis opiniones espana",
+    "eufy homebase 3 s380 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy HomeBase 3 S380",
+    "TP-Link Tapo H200",
+    "Reolink Home Hub Pro"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Centralita IA BionicMind · Hasta 16 cámaras Eufy",
+    "storageSpec": "16 GB eMMC internos + Bahía 2,5\" hasta 16 TB",
+    "connectivitySpec": "Ethernet Gigabit + Wi-Fi puente · Cifrado AES-128"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eufy HomeBase 3 (S380) es la mejor centralita doméstica sin cuotas para unificar cámaras a batería, timbres y sensores Eufy, ampliando el almacenamiento local hasta 16 TB mediante un disco duro o SSD SATA de 2,5 pulgadas y añadiendo reconocimiento facial local (BionicMind). Si tu prioridad es conectar cámaras cableadas PoE estándar de cualquier marca ONVIF/RTSP para grabación 24/7, un NVR dedicado o el Reolink Home Hub Pro son opciones más abiertas.",
+  "comparisonTable": {
+    "caption": "Eufy HomeBase 3 (S380) frente a Reolink Home Hub Pro y TP-Link Tapo H200",
+    "headers": [
+      "Modelo",
+      "Almacenamiento Máx.",
+      "IA Local",
+      "Cámaras Compatibles",
+      "Cuotas"
+    ],
+    "rows": [
+      [
+        "Eufy HomeBase 3 (S380)",
+        "16 GB + SATA 2,5\" (16 TB)",
+        "Reconocimiento facial BionicMind",
+        "Ecosistema Eufy (hasta 16)",
+        "0 €/mes"
+      ],
+      [
+        "Reolink Home Hub Pro",
+        "HDD 2 TB incl. (hasta 16 TB)",
+        "Detección local en cámara",
+        "Cámaras Reolink Wi-Fi / PoE (24)",
+        "0 €/mes"
+      ],
+      [
+        "TP-Link Tapo H200",
+        "microSD hasta 512 GB",
+        "En cámara (personas/paquetes)",
+        "Tapo batería / Sub-1G (hasta 4)",
+        "0 €/mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy HomeBase 3 (S380)",
+      "badge": "🏆 Mejor Hub Con IA y 16 TB",
+      "bestFor": "Hogares con cámaras Eufy (EufyCam, SoloCam, E340) que buscan 0 cuotas e IA local",
+      "resolutionSpec": "Procesador IA BionicMind · Sirena integrada 100 dB",
+      "storageSpec": "16 GB eMMC de serie + Bahía SATA 2,5\" (HDD o SSD hasta 16 TB)",
+      "connectivitySpec": "Ethernet RJ45 al router + Wi-Fi propietario Sub-1G/2.4 GHz hacia cámaras",
+      "priceRange": "145–180 € / $",
+      "keySpecs": [
+        "Almacenamiento cifrado AES-128 dentro de casa (a salvo si roban la cámara)",
+        "Reconocimiento facial local BionicMind: distingue familiares de desconocidos",
+        "Soporta hasta 16 cámaras Eufy y 34 sensores de puerta/movimiento",
+        "Amplía el alcance inalámbrico de las cámaras Eufy respecto al router normal"
+      ],
+      "pros": [
+        "Elimina cualquier suscripción mensual y protege los vídeos dentro de tu vivienda",
+        "Acepta SSD SATA de 2,5\" (Samsung 870 EVO, WD Blue) para silencio total",
+        "Permite grabación continua 24/7 en cámaras Eufy cableadas compatibles (Indoor Cam / Floodlight)"
+      ],
+      "cons": [
+        "Ecosistema cerrado: no admite cámaras de otras marcas vía ONVIF ni RTSP",
+        "Requiere estar conectada por cable Ethernet al router (salvo configuración Multi-Bridge Wi-Fi)"
+      ],
+      "analysis": "La Eufy HomeBase 3 (modelo S380) convierte cámaras dispersas de Eufy en un sistema centralizado de videovigilancia local. Su mayor virtud es doble: por un lado, traslada el almacenamiento desde las cámaras exteriores hasta la bahía SATA de 2,5 pulgadas dentro de tu salón (con 16 GB integrados de arranque y soporte hasta 16 TB), evitando que un intruso se lleve las grabaciones si arranca una cámara de la fachada. Por otro lado, su chip BionicMind procesa en local el reconocimiento facial y de siluetas, aprendiendo a identificar a tu familia para reducir alertas innecesarias sin enviar biometría a la nube. Para sacarle el máximo partido sin ruidos nocturnos, recomendamos montar un SSD SATA de 2,5 pulgadas de 1 TB o 2 TB: no vibra, consume apenas 2 vatios y soporta décadas de eventos Eufy.",
+      "queryES": "Eufy HomeBase 3 S380 amazon",
+      "queryUS": "Eufy Security HomeBase S380 3"
+    },
+    {
+      "name": "Reolink Home Hub Pro",
+      "badge": "🎥 Mejor Para 24/7 Multi-Cámara",
+      "bestFor": "Quienes quieren grabación continua 24/7 con cámaras Reolink Wi-Fi o PoE",
+      "resolutionSpec": "Soporta hasta 24 cámaras Reolink (hasta 12/16 MP)",
+      "storageSpec": "Incluye disco duro 2 TB de fábrica (ampliable hasta 16 TB)",
+      "connectivitySpec": "Ethernet + Wi-Fi 6 doble banda integrado",
+      "priceRange": "210–245 € / $",
+      "keySpecs": [
+        "Incluye disco duro de 2 TB preinstalado listo para grabar desde el minuto uno",
+        "Soporta cámaras Reolink PoE (en red local) y Wi-Fi sin cuotas",
+        "Salida HDMI para conectar a un monitor o televisor",
+        "Cifrado de grabaciones y sirena de alarma"
+      ],
+      "pros": [
+        "Viene ya con 2 TB incluidos en el precio",
+        "Pensado nativamente para grabación continua 24/7 de varias cámaras 4K",
+        "Compatible con cámaras PoE cableadas conectadas al mismo router o switch"
+      ],
+      "cons": [
+        "No realiza reconocimiento facial local como BionicMind",
+        "Más grande físicamente que la HomeBase 3"
+      ],
+      "analysis": "El Reolink Home Hub Pro es el competidor directo de la HomeBase 3 para quienes prefieren el catálogo de Reolink y necesitan grabación continua 24/7 real en múltiples cámaras 4K. Incluye un disco duro de 2 TB de serie y añade salida HDMI, aunque carece del reconocimiento facial local de Eufy.",
+      "queryES": "Reolink Home Hub Pro amazon",
+      "queryUS": "Reolink Home Hub Pro"
+    },
+    {
+      "name": "TP-Link Tapo H200",
+      "badge": "💸 Hub Económico microSD",
+      "bestFor": "Instalaciones pequeñas Tapo con hasta 4 cámaras de batería o timbre D230S1",
+      "resolutionSpec": "Enlace Sub-1G de ultra bajo consumo + Sirena 90 dB",
+      "storageSpec": "Ranura microSD hasta 512 GB",
+      "connectivitySpec": "Ethernet al router",
+      "priceRange": "30–40 € / $",
+      "keySpecs": [
+        "Precio muy económico para centralizar timbres y cámaras de batería Tapo",
+        "Guarda los clips en microSD de hasta 512 GB dentro de casa",
+        "Funciona como timbre interior (Chime) y sirena de alarma",
+        "Consumo eléctrico mínimo"
+      ],
+      "pros": [
+        "Cuesta una cuarta parte que la HomeBase 3",
+        "Muy fácil de configurar y mantener",
+        "Protege la microSD dentro de la vivienda"
+      ],
+      "cons": [
+        "Limitado a 4 cámaras Tapo de batería/timbre y 512 GB máximos",
+        "Sin bahía SATA ni IA de reconocimiento facial"
+      ],
+      "analysis": "Si solo tienes dos o tres cámaras a batería Tapo y no quieres gastar 160 euros en una centralita, el Tapo H200 cumple la misma función básica de guardar las grabaciones en el interior mediante una microSD de hasta 512 GB por unos 35 euros.",
+      "queryES": "TP-Link Tapo H200 amazon",
+      "queryUS": "TP-Link Tapo H200 Smart Hub"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-camaras-eufy-son-compatibles",
+      "heading": "Cámaras Eufy compatibles con HomeBase 3 y qué aporta BionicMind",
+      "level": 2,
+      "paragraphs": [
+        "La HomeBase 3 (S380) es compatible con prácticamente todo el catálogo moderno de Eufy: EufyCam 3 (S330), EufyCam 3C, EufyCam 2/2C/2 Pro, timbres Video Doorbell E340 / Dual / S330, cámaras solares SoloCam S340/E30 y las gamas Indoor Cam y Floodlight Cam actualizadas. Al enlazarlas con la S380, cámaras antiguas que antes solo tenían detección de movimiento básica heredan la IA BionicMind para distinguir personas conocidas, vehículos y mascotas.",
+        "Ten en cuenta que la HomeBase 3 no admite cámaras de terceros mediante ONVIF o RTSP. Si buscas un sistema abierto multimarca con cámaras cableadas por Ethernet, revisa nuestra comparativa de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> y <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "bullets": [
+        "<strong>Límite de dispositivos:</strong> hasta 16 cámaras y 34 sensores Eufy simultáneos por cada HomeBase 3.",
+        "<strong>Grabación 24/7:</strong> solo disponible en cámaras Eufy con alimentación eléctrica continua (como Indoor Cam 2K o SoloCam E30 cableada), nunca en cámaras a batería."
+      ]
+    },
+    {
+      "id": "que-disco-montar-hdd-vs-ssd",
+      "heading": "Qué disco SATA de 2,5\" montar en la HomeBase 3 (HDD vs. SSD)",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, la HomeBase 3 incluye 16 GB de memoria flash eMMC interna que se llenan rápido si tienes varias cámaras activas. Para ampliarla, levanta la tapa superior imantada, extrae la bandeja metálica e instala cualquier disco duro o SSD SATA de 2,5 pulgadas (7 mm o 9,5 mm de grosor; evita discos de 3,5\" porque no caben).",
+        "Para un entorno doméstico de salón o despacho, instalar un SSD SATA de 1 TB o 2 TB (como el Samsung 870 EVO o WD Blue SA510) es muy superior a un disco duro mecánico giratorio: emite cero decibelios, no vibra, genera menos calor en la caja compacta y responde al instante al abrir la línea temporal en el móvil. Para sistemas mixtos, consulta también las diferencias de arquitectura en <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ],
+      "table": {
+        "caption": "Días de grabación estimados en Eufy HomeBase 3 según almacenamiento",
+        "headers": [
+          "Unidad instalada",
+          "4 cámaras batería (eventos)",
+          "2 batería + 2 cableadas 24/7 (2K)"
+        ],
+        "rows": [
+          [
+            "16 GB eMMC (de fábrica)",
+            "~40–60 días",
+            "~16–24 horas"
+          ],
+          [
+            "SSD 1 TB (~930 GB útiles)",
+            "Más de 5 años",
+            "~35–45 días"
+          ],
+          [
+            "SSD / HDD 2 TB (~1,86 TB útiles)",
+            "Más de 10 años",
+            "~70–90 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cifrado-seguridad-y-respaldo-usb",
+      "heading": "Cifrado AES-128, copia por USB y cuándo elegir un NVR PoE",
+      "level": 2,
+      "paragraphs": [
+        "Todos los vídeos guardados en la HomeBase 3 quedan cifrados con clave AES-128 vinculada a tu cuenta y hardware: si alguien roba la centralita o saca el disco SATA para conectarlo a un ordenador, no podrá reproducir los clips. Además, incluye dos puertos USB traseros para conectar un pendrive o disco USB y exportar copias de seguridad de periodos concretos en MP4 descifrado.",
+        "Puedes calcular el espacio exacto según tu número de cámaras y bitrate en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Y si prefieres evitar la dependencia inalámbrica en chalets grandes con muros gruesos, recuerda revisar cómo funciona el cableado en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Desenchufa siempre el cable de corriente de la HomeBase 3 antes de insertar o retirar el disco SATA de 2,5 pulgadas. Al volver a encenderla, abre la app Eufy Security y formatea el disco desde Configuración > Almacenamiento."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Eufy HomeBase 3 (S380) es para ti",
+    "paragraphs": [
+      "La Eufy HomeBase 3 es la pieza central ideal si ya utilizas cámaras Eufy (o estás montando un ecosistema inalámbrico con EufyCam solares y timbre E340) y quieres cero cuotas mensuales, almacenamiento protegido dentro de casa y reconocimiento facial local sin depender de servidores externos. Muchos kits de EufyCam 3 ya la incluyen en la caja, saliendo más rentable que comprarla suelta.",
+      "Por el contrario, no compres la HomeBase 3 si tienes cámaras TP-Link Tapo, Reolink o Hikvision, ya que no son compatibles entre sí. Y si tu objetivo es vigilar un perímetro con 6 u 8 cámaras cableadas grabando 24/7 en 4K a máxima fiabilidad sin Wi-Fi, un kit NVR PoE tradicional con disco WD Purple de 4 TB sigue siendo una solución más robusta y escalable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo conectar la Eufy HomeBase 3 por Wi-Fi sin cable Ethernet?",
+      "answer": "La configuración inicial requiere conectarla por cable Ethernet al router, pero una vez actualizada permite activar la conexión puente Wi-Fi (Multi-Bridge) para reubicarla donde tengas mejor señal con tus cámaras."
+    },
+    {
+      "question": "¿Qué tamaño de disco duro cabe en la Eufy HomeBase 3?",
+      "answer": "Admite únicamente discos duros o SSD SATA de 2,5 pulgadas (hasta 16 TB y grosor recomendado de 7 mm o 9,5 mm). Los discos grandes de 3,5 pulgadas no caben."
+    },
+    {
+      "question": "¿Puedo usar la HomeBase 3 con cámaras de otras marcas como Reolink o Tapo?",
+      "answer": "No. La Eufy HomeBase 3 funciona exclusivamente dentro del ecosistema Eufy Security y no soporta protocolos universales como ONVIF o RTSP."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

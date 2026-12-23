@@ -1,0 +1,137 @@
+{
+  "id": 292,
+  "slug": "proteger-panel-solar-granizo-polvo-limpieza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cómo Mantener el Panel Solar de tus Cámaras para No Perder Carga",
+  "metaDescription": "Cómo el polvo, polen o excrementos de aves reducen hasta un 40% la potencia del panel y cada cuánto limpiarlo de forma segura.",
+  "primaryKeyword": "limpiar mantener panel solar camara vigilancia",
+  "secondaryKeywords": [
+    "limpiar mantener panel solar camara vigilancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Mantenimiento Solar",
+    "storageSpec": "Recupera hasta 40% carga",
+    "connectivitySpec": "ETFE vs Vidrio · Granizo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 963,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una fina capa de polvo, polen primaveral o un excremento de ave sobre el panel solar puede reducir entre un 25% y un 40% la energía generada al día. Límpialo cada 3 o 4 meses con agua tibia, jabón neutro muy diluido y un paño suave de microfibra (nunca productos abrasivos ni estropajos que rayen el recubrimiento ETFE) y revisa la inclinación.",
+  "sections": [
+    {
+      "id": "impacto-suciedad-en-vatios",
+      "heading": "Por qué una mancha pequeña hunde la carga de toda la placa solar",
+      "level": 2,
+      "paragraphs": [
+        "Los paneles solares de 3W a 8W que acompañan a las cámaras de vigilancia tienen sus células fotovoltaicas conectadas en serie. Esto provoca un efecto cuello de botella: si un excremento de pájaro o una hoja seca tapa apenas el 15% de la superficie del panel, la corriente de toda la placa cae drásticamente, a menudo por debajo del umbral necesario para despertar el circuito de carga de la cámara.",
+        "De forma similar, el polvo en suspensión mezclado con rocío nocturno o lluvia ligera de barro forma una costra opaca que bloquea entre un 25% y un 40% de la radiación útil. Si notas que tu cámara empieza a bajar del 80% de batería tras varios días despejados, la causa suele estar arriba en la placa, no en la batería."
+      ]
+    },
+    {
+      "id": "frecuencia-y-materiales-limpieza",
+      "heading": "Cada cuánto limpiar el panel y qué materiales son seguros",
+      "level": 2,
+      "paragraphs": [
+        "La frecuencia ideal depende del entorno: en zonas urbanas o chalets con poco polvo basta con revisarlo al inicio de la primavera (tras el polen) y en otoño (tras el verano seco). En fincas rurales, caminos de tierra o zonas costeras con salitre conviene repasarlo cada 2 o 3 meses."
+      ],
+      "table": {
+        "caption": "Guía de limpieza y mantenimiento según la suciedad del panel solar",
+        "headers": [
+          "Tipo de suciedad",
+          "Pérdida estimada de potencia",
+          "Método de limpieza seguro",
+          "Producto prohibido"
+        ],
+        "rows": [
+          [
+            "Polvo seco y polen",
+            "15% – 25%",
+            "Agua limpia + paño microfibra húmedo",
+            "Trapo seco (raya la capa ETFE)"
+          ],
+          [
+            "Lluvia de barro / calima",
+            "30% – 40%",
+            "Remojar primero con agua + jabón neutro",
+            "Estropajo o cepillo duro"
+          ],
+          [
+            "Excrementos de aves",
+            "35% – 60% (efecto sombra)",
+            "Dejar paño húmedo 5 min y retirar suave",
+            "Espátula metálica o alcohol/disolvente"
+          ],
+          [
+            "Salitre o resina de pino",
+            "20% – 35%",
+            "Agua tibia con gotas de lavavajillas neutro",
+            "Limpiacristales con amoníaco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-frente-a-granizo",
+      "heading": "Paneles ETFE frente a vidrio templado y protección contra el granizo",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos acabados en paneles solares de cámaras: los económicos recubiertos de resina epoxi/PET (que se amarillean y cuartean tras dos veranos al sol) y los paneles modernos de vidrio templado o polímero ETFE rugoso. El vidrio templado resiste mejor los arañazos y es fácil de limpiar, mientras el ETFE absorbe impactos leves de granizo menudo sin romperse.",
+        "Si vives en una zona de tormentas frecuentes de granizo grueso, instala el panel con una inclinación de 35° a 45° en lugar de plano horizontal (así las piedras rebotan de refilón en lugar de golpear a 90°) y evita montarlo justo debajo de un canalón o teja rota donde caigan chorros de agua concentrados."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Limpia siempre el panel solar a primera hora de la mañana o al atardecer cuando esté frío. Echar agua fría sobre un panel que lleva horas a 60 °C bajo el sol del mediodía puede agrietar el vidrio templado o despegar el sellado de resina por choque térmico."
+      }
+    },
+    {
+      "id": "orientacion-estacional-y-consumo",
+      "heading": "Ajuste de inclinación y revisión del cableado en otoño",
+      "level": 2,
+      "paragraphs": [
+        "Aprovecha la limpieza de otoño para comprobar dos detalles clave: el estado de la goma estanca USB-C en la cámara (asegurando que no haya entrado humedad) y el ángulo vertical de la placa. En invierno el sol va mucho más bajo en el horizonte; inclinar el panel unos grados más hacia la vertical no solo capta más luz en diciembre, sino que además evita que se acumule agua sucia o nieve encima.",
+        "Puedes consultar los ángulos exactos por latitud en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de tu cámara en invierno</a> y revisar cuánto rinde la carga real en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura la batería de una cámara realmente</a>. Si estás ampliando tu sistema sin cables, revisa <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras 4G con SIM</a>."
+      ]
+    },
+    {
+      "id": "ahorro-bateria-y-almacenamiento",
+      "heading": "Relación entre limpieza del panel, falsas alertas y microSD",
+      "level": 2,
+      "paragraphs": [
+        "Un panel limpio garantiza que la batería se mantenga por encima del 80% todo el año, evitando que la cámara entre en modo de ahorro extremo o pierda eventos importantes. Recuerda además podar las ramas cercanas que puedan proyectar sombras móviles sobre la placa o disparar falsas grabaciones en la microSD; puedes dimensionar la capacidad de tu tarjeta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> y revisar cada otoño que el soporte articulado siga bien apretado frente a rachas de viento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La lluvia limpia suficiente el panel solar de la cámara o hay que subir a limpiarlo?",
+      "answer": "La lluvia fuerte ayuda a quitar el polvo suelto, pero no elimina el polen pegado, la calima seca ni los excrementos de aves. Conviene limpiarlo a mano al menos dos o tres veces al año para mantener el 100% de rendimiento."
+    },
+    {
+      "question": "¿Qué hago si el panel solar antiguo se ha vuelto blanco o opaco por el sol?",
+      "answer": "Ocurre en paneles baratos con recubrimiento PET/epoxi tras varios años de rayos UV. Si la opacidad es interna en la resina ya no se puede limpiar y pierde más de la mitad de potencia; conviene sustituirlo por un panel nuevo de vidrio templado o ETFE."
+    },
+    {
+      "question": "¿Puedo usar limpiacristales de casa en un panel solar de vidrio?",
+      "answer": "Es preferible evitar limpiacristales con amoníaco o alcohol porque atacan las juntas de silicona del marco del panel y las capas antirreflejos. Usa simplemente agua tibia con unas gotas de jabón neutro y aclara bien."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

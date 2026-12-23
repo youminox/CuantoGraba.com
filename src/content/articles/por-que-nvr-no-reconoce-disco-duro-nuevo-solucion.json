@@ -1,0 +1,129 @@
+{
+  "id": 246,
+  "slug": "por-que-nvr-no-reconoce-disco-duro-nuevo-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Por Qué tu Grabador NVR No Reconoce el Disco Duro Nuevo (y Solución)",
+  "metaDescription": "Causas habituales: capacidad máxima por bahía superada, cable de alimentación SATA suelto, fuente de poder corta o disco sin inicializar.",
+  "primaryKeyword": "grabador nvr no reconoce disco duro nuevo solucion",
+  "secondaryKeywords": [
+    "grabador nvr no reconoce disco duro nuevo solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "HDD SATA 3,5\" · CMR Videovigilancia",
+    "storageSpec": "Límite 4 TB / 6 TB / 10 TB por bahía",
+    "connectivitySpec": "Fuente 12V 2A-5A · Datos + Energía SATA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1116,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu grabador NVR o DVR no reconoce un disco duro nuevo (o pita de forma intermitente al encender), suele deberse a cuatro causas: no has conectado ambos cables SATA (datos y alimentación), el disco supera la capacidad máxima por bahía del grabador (común al poner 8 TB en NVRs antiguos limitados a 4-6 TB), la fuente de alimentación de 12V no entrega suficiente amperaje en el arranque o el disco viene sin inicializar/formatear desde el menú de Almacenamiento del NVR.",
+  "sections": [
+    {
+      "id": "comprobacion-cables-sata-y-fuente-12v",
+      "heading": "1. Cables SATA flojos y fuente de alimentación de 12V insuficiente",
+      "level": 2,
+      "paragraphs": [
+        "El error más simple —y más frecuente de lo que parece— ocurre al montar el disco duro dentro del chasis del NVR: un disco SATA de 3,5 pulgadas requiere obligatoriamente dos conectores enchufados (el cable plano estrecho de datos SATA y el conector ancho de alimentación eléctrica de 15 pines). Si el disco no vibra ni gira en absoluto al poner la mano encima tras encender el NVR, el cable de alimentación no está haciendo buen contacto o está invertido/suelto en la placa base.",
+        "El segundo fallo eléctrico afecta sobre todo a grabadores que utilizan un adaptador de corriente externo de 12V y 2A. Un disco duro mecánico de 3,5 pulgadas exige un pico de arranque de casi 2 amperios durante los primeros 5 segundos para hacer girar los platos. Si la fuente de 12V está desgastada o es de bajo amperaje, el disco intenta arrancar, hace un 'clic', se apaga y entra en bucle sin llegar a aparecer en el menú."
+      ],
+      "bullets": [
+        "<strong>Prueba de sonido:</strong> acerca el oído al chasis al encender. Si oyes un 'clic-clic' repetitivo cada 3 segundos, la fuente de alimentación no puede levantar el motor del disco duro.",
+        "<strong>Cambio de fuente:</strong> sustituye el alimentador de 12V 2A por uno de 12V 3A o 12V 5A de calidad respetando la polaridad."
+      ]
+    },
+    {
+      "id": "limite-capacidad-maxima-bahia-nvr",
+      "heading": "2. Has superado la capacidad máxima por bahía del grabador",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un disco duro de 8 TB o 10 TB aprovechando una oferta para maximizar los días de grabación, pero olvidan comprobar el límite físico de la controladora SATA de su NVR. Los grabadores económicos o fabricados hace más de 4 años suelen tener un tope estricto de 4 TB o 6 TB por bahía (en parte por limitaciones de tabla de particiones MBR/GPT en firmwares antiguos).",
+        "Si instalas un disco de 8 TB en un NVR limitado a 6 TB, el sistema directamente mostrará 'Sin HDD' o 'Capacidad 0 GB'. Antes de devolver el disco, comprueba la hoja técnica de tu modelo y verifica si existe una actualización de firmware oficial que amplíe el soporte, o consulta nuestra guía de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para NVR y DVR</a> y la tabla de <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1 TB a 8 TB</a>."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el síntoma en la pantalla o pitidos del NVR",
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "El disco no gira ni vibra",
+            "Cable de alimentación SATA suelto o invertido",
+            "Reconectar ambos cables SATA con el NVR desenchufado"
+          ],
+          [
+            "Pitido largo/continuo + 'No HDD'",
+            "Disco sin inicializar o sin formato del NVR",
+            "Entrar en Menú > Almacenamiento > Inicializar/Formatear"
+          ],
+          [
+            "El disco hace 'clic' y se reinicia",
+            "Fuente de alimentación 12V con poco amperaje",
+            "Probar fuente de 12V 3A-5A o desconectar cámaras temporalmente"
+          ],
+          [
+            "Aparece 'Capacidad 0' o no detecta 8TB+",
+            "Límite máximo por bahía superado o firmware antiguo",
+            "Actualizar firmware del NVR o usar disco de 4 TB / 6 TB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inicializar-formatear-disco-en-nvr",
+      "heading": "3. El disco aparece en la lista pero dice 'Sin formato' o 'No inicializado'",
+      "level": 2,
+      "paragraphs": [
+        "Los discos duros nuevos salen de fábrica completamente vírgenes, sin tabla de particiones ni sistema de archivos. A diferencia de un PC con Windows que te pide asignar una letra de unidad, muchos NVR de Hikvision, Dahua, Reolink o ANNKE muestran el estado 'No inicializado' o 'Anormal' hasta que ejecutas el formateo interno.",
+        "Entra en el menú del grabador (normalmente Menú Principal > Almacenamiento / HDD > Gestión de HDD), marca la casilla junto al disco detectado y pulsa 'Inicializar' o 'Formatear'. Este proceso tarda entre 1 y 3 minutos y crea el sistema de archivos propietario de vídeo secuencial. Si antes habías usado ese disco en un ordenador con particiones NTFS o ext4, borrar todas las particiones en el NVR es obligatorio."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si el NVR sigue sin detectar el disco tras formatear o falla al cabo de unas horas de escritura intensa, comprueba si compraste por error un disco de escritorio SMR en lugar de un disco CMR específico de vigilancia. Consulta nuestra guía sobre tecnología CMR vs SMR."
+      }
+    },
+    {
+      "id": "incompatibilidad-hdd-2-5-vs-3-5-y-smr",
+      "heading": "4. Uso de discos de PC reciclados, tecnología SMR o errores de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "Otra situación común es intentar aprovechar un disco duro viejo de ordenador o portátil (2,5 pulgadas) que ya acumula sectores reasignados en su registro SMART. Los grabadores NVR modernos leen el estado SMART del disco al arrancar: si detectan errores críticos de lectura/escritura o temperatura anormal, bloquean la unidad por seguridad para evitar que pierdas grabaciones sin darte cuenta.",
+        "Asegúrate de montar siempre un disco diseñado para operación 24/7 como los analizados en nuestra <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">comparativa WD Purple vs Seagate SkyHawk</a>, evitando unidades de consumo general con <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología SMR agresiva</a>. Si tras probar el disco en un ordenador mediante un adaptador USB-SATA tampoco aparece en el Administrador de discos de Windows/Mac, la unidad ha llegado defectuosa de transporte (DOA) y debes tramitar el cambio en Amazon. Para verificar su estado físico en el PC, puedes pasar una lectura rápida de parámetros SMART con CrystalDiskInfo y confirmar que no existen sectores pendientes ni reasignados antes de volver a montarlo en el grabador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que formatear el disco duro nuevo en un PC antes de meterlo en el NVR?",
+      "answer": "No hace falta y no sirve de nada, porque el grabador NVR utiliza un sistema de archivos propio optimizado para vídeo secuencial. Basta con instalarlo físicamente y formatearlo desde el propio menú del NVR."
+    },
+    {
+      "question": "¿Por qué pita mi grabador NVR nada más encenderlo con un disco nuevo?",
+      "answer": "La mayoría de NVR traen activada por defecto la alarma sonora de 'Error de HDD' o 'Sin HDD'. Pitará hasta que entres en el menú de Almacenamiento y pulses en Inicializar o Formatear el disco duro nuevo."
+    },
+    {
+      "question": "¿Puedo conectar un disco duro externo por USB al puerto trasero del NVR para grabar 24/7?",
+      "answer": "No. Los puertos USB de los grabadores NVR están pensados únicamente para conectar el ratón o un pendrive para exportar copias de seguridad de clips puntuales, nunca para grabación continua 24/7."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

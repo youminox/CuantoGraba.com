@@ -1,0 +1,144 @@
+{
+  "id": 78,
+  "slug": "distancia-focal-2-8mm-4mm-6mm-dori-matriculas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Lentes 2.8 mm, 4 mm o 6 mm y Estándar DORI en Cámaras IP",
+  "metaDescription": "Aprende a interpretar el estándar DORI (Detectar, Observar, Reconocer, Identificar) para elegir el ángulo de apertura correcto para tu fachada o garaje.",
+  "primaryKeyword": "distancia focal 2.8mm 4mm 6mm dori camaras",
+  "secondaryKeywords": [
+    "distancia focal 2.8mm 4mm 6mm dori camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "2.8 mm (105°) vs 4 mm (87°) vs 6 mm (55°)",
+    "storageSpec": "Mismo bitrate · Mejor densidad píxeles",
+    "connectivitySpec": "Estándar IEC 62676-4 (DORI)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1135,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lente de 2,8 mm ofrece gran angular (~105°) para patios y porches cercanos, pero pierde detalle más allá de 6–8 metros. La lente de 4 mm (~87°) es el estándar más equilibrado para fachadas, mientras que 6 mm o más concentra los píxeles en un pasillo estrecho (~55°) permitiendo identificar rostros y matrículas a 12–18 metros según el estándar DORI.",
+  "sections": [
+    {
+      "id": "que-es-distancia-focal-camaras",
+      "heading": "Qué cambia físicamente entre una lente de 2,8 mm, 4 mm y 6 mm",
+      "level": 2,
+      "paragraphs": [
+        "En las especificaciones de cámaras IP verás casi siempre un número en milímetros (2,8 mm, 3,6 mm, 4 mm o 6 mm). Esa cifra indica la distancia focal del objetivo: cuanto menor es el número, más amplio es el ángulo de visión (gran angular), pero más pequeños y lejanos aparecen los objetos en pantalla.",
+        "El error más común al comprar una cámara exterior es pensar que \"más ángulo siempre es mejor\". Si compras una cámara 4K con lente muy abierta de 2,8 mm para vigilar un portón situado a 20 metros, los 8 megapíxeles se reparten por todo el jardín, la calle y las vallas laterales; al hacer zoom sobre el portón, el rostro del intruso apenas ocupará un puñado de píxeles borrosos."
+      ],
+      "bullets": [
+        "<strong>2,8 mm (~100°–110° H):</strong> Ideal para porches pequeños, garajes interiores y terrazas de menos de 7 metros.",
+        "<strong>4 mm (~80°–88° H):</strong> El todoterreno para fachadas, entradas principales y perímetros de 8 a 14 metros.",
+        "<strong>6 mm (~50°–55° H):</strong> Pasillos laterales estrechos, accesos de vehículos y puntos de estrangulamiento lejanos."
+      ]
+    },
+    {
+      "id": "que-significa-estandar-dori",
+      "heading": "Cómo leer el estándar DORI (Detectar, Observar, Reconocer, Identificar)",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar promesas vacías, la normativa internacional IEC 62676-4 definió el estándar DORI, que mide a cuántos metros reales una cámara cumple cuatro niveles de detalle según los píxeles por metro (PPM) proyectados sobre el objetivo.",
+        "No basta con que la cámara \"vea\" a alguien a 30 metros; lo que determina si una grabación sirve como prueba policial es la distancia de Identificación (I), que exige al menos 250 píxeles por metro para distinguir sin dudas las facciones de un desconocido o los caracteres de una matrícula."
+      ],
+      "table": {
+        "caption": "Distancias orientativas DORI en cámara 4K (8 MP) según distancia focal",
+        "headers": [
+          "Nivel DORI (PPM requeridos)",
+          "Lente 2,8 mm (~105°)",
+          "Lente 4,0 mm (~87°)",
+          "Lente 6,0 mm (~54°)"
+        ],
+        "rows": [
+          [
+            "D - Detectar (25 PPM): saber que hay alguien",
+            "Hasta ~64 m",
+            "Hasta ~85 m",
+            "Hasta ~128 m"
+          ],
+          [
+            "O - Observar (62 PPM): ver ropa y dirección",
+            "Hasta ~25 m",
+            "Hasta ~34 m",
+            "Hasta ~51 m"
+          ],
+          [
+            "R - Reconocer (125 PPM): saber si lo conoces",
+            "Hasta ~12 m",
+            "Hasta ~17 m",
+            "Hasta ~25 m"
+          ],
+          [
+            "I - Identificar (250 PPM): prueba facial/matrícula",
+            "Hasta ~6,4 m",
+            "Hasta ~8,5 m",
+            "Hasta ~12,8 m"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "matriculas-y-zoom-optico",
+      "heading": "Por qué las lentes de 4 mm a 12 mm son clave para leer matrículas",
+      "level": 2,
+      "paragraphs": [
+        "Leer la matrícula de un coche en movimiento exige mucha densidad de píxeles sobre la placa (idealmente más de 250–300 PPM) y una escena bien acotada. Con una cámara de 2,8 mm situada en la fachada a 12 metros de la entrada de vehículos, la matrícula ocupará menos de 40 píxeles de ancho y será ilegible en cuanto el coche se mueva.",
+        "Por eso, cuando el objetivo está lejos o quieres versatilidad, conviene elegir cámaras de 4 mm o modelos con zoom óptico varifocal (2,8–12 mm o 5x óptico) que permiten cerrar el ángulo sin perder resolución. Puedes ver opciones concretas en <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exteriores con foco LED y sirena</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Recuerda que el estándar DORI se calcula con buena luz diurna. De noche, el ruido digital y los infrarrojos reducen la distancia real de identificación entre un 30% y un 40%, como explicamos en nuestra guía de visión nocturna."
+      }
+    },
+    {
+      "id": "relacion-con-vision-nocturna-y-proteccion",
+      "heading": "Influencia de la lente en la visión nocturna y el almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja poco conocida de usar una lente de 4 mm o 6 mm frente a una de 2,8 mm en pasillos estrechos es el rendimiento nocturno. Al cerrar el ángulo horizontal, la cámara deja de iluminar las paredes laterales cercanas (que suelen rebotar los infrarrojos y oscurecer el centro de la imagen) y concentra la luz en el fondo del pasillo.",
+        "Si te interesa combinar la focal adecuada con el sensor nocturno idóneo, revisa <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR vs Starlight vs ColorX F1.0</a> y comprueba la resistencia de la carcasa en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>. En cuanto al disco duro o microSD, cambiar de 2,8 mm a 4 mm o 6 mm no aumenta el consumo de GB, aunque si recortas zonas con tráfico ajeno gastarás menos bitrate; compruébalo en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "como-elegir-en-amazon",
+      "heading": "Cómo verificar la distancia focal antes de comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fabricantes de consumo general no destacan la distancia focal en el título del producto y prefieren anunciar \"gran angular de 130°\". Si tu prioridad es cubrir una puerta cercana o un jardín ancho desde una esquina, ese ángulo amplio de 2,8 mm te dará buena cobertura general.",
+        "En cambio, si necesitas identificar rostros a 10–15 metros o vigilar un acceso largo desde la casa, busca expresamente lentes de 4 mm (en torno a 85°–90°) o cámaras varifocales con zoom óptico real (nunca zoom digital, que solo recorta la imagen perdiendo nitidez). Comprobar previamente la distancia exacta con una cinta métrica o sobre el plano de la parcela te evitará instalar la óptica equivocada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El zoom digital de 8x o 16x de una cámara de 2,8 mm equivale a una lente de 6 mm?",
+      "answer": "No. El zoom digital simplemente amplía los mismos píxeles capturados por la lente de 2,8 mm, haciendo la imagen más grande pero igual de pixelada. Solo una lente física de 4 mm / 6 mm o un zoom óptico varifocal concentra realmente la óptica sobre el objetivo lejano manteniendo toda la resolución."
+    },
+    {
+      "question": "¿Por qué algunas cámaras de 2 MP con lente de 6 mm identifican mejor de lejos que una 4K de 2,8 mm?",
+      "answer": "Porque la densidad de píxeles (PPM) depende tanto de la resolución como del ancho del campo de visión. Al concentrar 2 millones de píxeles en un ángulo estrecho de 50°, una cámara 1080p de 6 mm puede proyectar más píxeles por metro sobre una matrícula a 15 metros que una 4K abierta a 110°."
+    },
+    {
+      "question": "¿Qué distancia focal traen la mayoría de kits PoE como los de Reolink?",
+      "answer": "La mayoría de cámaras bala y domo 4K estándar de Reolink (como la serie 810A o 820A) montan una lente fija de 4 mm con unos 87° de ángulo horizontal, elegida precisamente porque ofrece el mejor compromiso entre amplitud de fachada e identificación de rostros a media distancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": 314,
+  "slug": "formatear-disco-duro-nvr-sistema-archivos-propietario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Por Qué Windows No Lee el Disco Duro de tu NVR al Conectarlo al PC",
+  "metaDescription": "Sistemas de archivos optimizados para escritura lineal en CCTV y cómo extraer clips correctamente sin formatear por accidente.",
+  "primaryKeyword": "sistema archivos disco duro nvr leer en pc",
+  "secondaryKeywords": [
+    "sistema archivos disco duro nvr leer en pc guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Sistemas ext4 / Propietarios CCTV",
+    "storageSpec": "Escritura lineal sin fragmentación",
+    "connectivitySpec": "Exportación USB / Red sin formatear"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1032,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Windows no lee el disco duro de un NVR o DVR porque los grabadores usan sistemas de archivos Linux (ext4) o formatos propietarios de escritura lineal en bloque que NTFS no reconoce. Si conectas el disco al PC y Windows te muestra la ventana de \"Formatear disco antes de usarlo\", pulsa CANCELAR de inmediato o borrarás todas tus grabaciones; debes exportar los vídeos desde el propio NVR por USB o red.",
+  "sections": [
+    {
+      "id": "peligro-ventana-formatear-windows",
+      "heading": "La trampa mortal: nunca pulses \"Formatear disco\" en Windows",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las situaciones más tensas en videovigilancia: ocurre un robo o un accidente, sacas el disco duro del grabador NVR o DVR para revisarlo rápido en tu ordenador Windows mediante una carcasa USB, y en cuanto lo enchufas aparece una ventana emergente diciendo: \"Necesita formatear el disco en la unidad E: antes de poder usarlo\".",
+        "Tu disco duro NO está roto ni vacío. Simplemente Windows solo entiende de forma nativa sus propios sistemas de archivos (NTFS, FAT32 y exFAT), y cuando encuentra una tabla de particiones distinta asume que el disco está virgen o dañado. Si haces clic en Formatear, destruirás el índice de grabaciones. Pulsa siempre Cancelar y desconecta el disco con seguridad."
+      ],
+      "bullets": [
+        "<strong>Windows:</strong> No lee particiones ext4 de Linux ni formatos raw propietarios de Hikvision/Dahua.",
+        "<strong>Solución segura:</strong> Vuelve a montar el disco en el grabador original y exporta los clips en MP4 a un pendrive USB."
+      ]
+    },
+    {
+      "id": "por-que-nvr-usa-formato-propietario",
+      "heading": "Por qué los grabadores CCTV evitan NTFS y usan escritura lineal en bloque",
+      "level": 2,
+      "paragraphs": [
+        "Los sistemas de archivos de ordenador como NTFS están pensados para miles de archivos pequeños que se crean, editan y borran aleatoriamente. En un grabador de videovigilancia que escribe flujos de 4, 8 o 16 cámaras las 24 horas del día y sobrescribe en bucle, NTFS sufriría una fragmentación brutal que haría saltar los cabezales del disco sin parar y provocaría pérdida de fotogramas.",
+        "Para evitarlo, fabricantes como Hikvision, Dahua, Reolink o ANNKE ejecutan Linux embebido y formatean el disco en ext4 modificado o directamente en bloques secuenciales continuos (pre-asignando archivos de tamaño fijo de 256 MB o 1 GB desde el primer minuto). Esto alarga la vida útil de los discos duros CMR como los analizados en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a> y <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ],
+      "table": {
+        "caption": "Sistemas de archivos habituales en grabadores NVR/DVR y cómo leerlos",
+        "headers": [
+          "Fabricante / Tipo de NVR",
+          "Formato interno típico",
+          "¿Legible directo en Windows?",
+          "Cómo extraer vídeos de forma segura"
+        ],
+        "rows": [
+          [
+            "Reolink NVR (RLN8 / RLN16 / RLN36)",
+            "Formato propietario / ext4",
+            "No directamente",
+            "App móvil, Reolink Client PC o USB en el NVR"
+          ],
+          [
+            "Hikvision / HiWatch / ANNKE",
+            "Propietario Hikvision (Raw blocks)",
+            "No directamente",
+            "Pendrive USB en NVR, iVMS-4200 o herramienta LocalPlayback"
+          ],
+          [
+            "Dahua / Imou NVR",
+            "DHFS propietario",
+            "No directamente",
+            "Pendrive USB en NVR o SmartPSS en PC"
+          ],
+          [
+            "Synology Surveillance Station",
+            "Btrfs / ext4 (Linux RAID)",
+            "No directo por USB (sí por red SMB)",
+            "Navegador web, app DS Cam o carpeta compartida SMB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-extraer-clips-sin-riesgo",
+      "heading": "Tres formas seguras de sacar grabaciones de un NVR hacia tu PC",
+      "level": 2,
+      "paragraphs": [
+        "La vía más rápida y compatible con cualquier juzgado o aseguradora es dejar el disco dentro del NVR y enchufar un pendrive USB formateado en FAT32 o exFAT en el puerto USB frontal o trasero del grabador. Desde el menú HDMI con el ratón, entra en Buscar / Exportar, selecciona la cámara, la fecha y la franja horaria exacta y pulsa Exportar en formato MP4 o AVI estándar.",
+        "La segunda opción es usar el software oficial de escritorio del fabricante (Reolink Client, Hikvision iVMS-4200 o Dahua SmartPSS) desde tu ordenador conectado al mismo router, descargando el tramo de vídeo por red local sin tocar cables ni tornillos. La tercera —útil únicamente si el NVR se quemó pero el disco duro sigue sano— consiste en usar software específico de lectura CCTV como DiskInternals Linux Reader (si es ext4) o los reproductores forenses oficiales del fabricante conectando el disco como secundario en el PC."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si el disco duro de tu NVR estaba lleno de grabaciones y quieres reutilizarlo en un ordenador Windows, entra en el Administrador de discos de Windows, elimina las particiones desconocidas y crea un nuevo volumen NTFS limpio."
+      }
+    },
+    {
+      "id": "capacidad-cmr-y-planificacion",
+      "heading": "Pre-asignación del espacio y cálculo real de días de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se sorprenden al conectar un disco duro nuevo de 4 TB a su NVR, formatearlo desde el menú del grabador y ver que a las dos horas aparece ocupado al 99% aunque casi no haya vídeos. Esto es completamente normal en sistemas con pre-asignación de bloques: el NVR crea toda la estructura de contenedores vacíos de golpe para asegurar escritura lineal sin fragmentación.",
+        "Recuerda utilizar siempre discos CMR y nunca SMR para que esa escritura lineal en bucle funcione sin bloqueos, como explicamos en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros</a>. Puedes consultar cuántos días reales caben en 1 TB a 8 TB en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro en NVR</a> o usar la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo copiar los archivos directamente desde un disco NVR conectado por USB al PC?",
+      "answer": "Porque la mayoría de grabadores CCTV no guardan vídeos sueltos en carpetas como un móvil, sino bloques binarios continuos indexados por una base de datos interna que Windows no sabe interpretar. Además, muchas marcas cifran los bloques para evitar manipulaciones."
+    },
+    {
+      "question": "¿Qué pasa si formateo por error el disco del NVR en Windows?",
+      "answer": "Si realizaste un formateo rápido en Windows, NO escribas ningún archivo nuevo encima del disco. Conecta el disco de nuevo únicamente en modo lectura y utiliza herramientas especializadas de recuperación forense para CCTV (como DVR Examiner o ReclaimMe Pro) para intentar rescatar los flujos de vídeo."
+    },
+    {
+      "question": "¿Un ordenador Mac o Linux puede leer el disco duro de un NVR?",
+      "answer": "macOS tampoco lee formatos ext4 ni sistemas propietarios CCTV de forma nativa. Un PC con Ubuntu Linux puede montar particiones ext4 estándar si el fabricante las usa (como algunos grabadores antiguos), pero en formatos propietarios como DHFS de Dahua o Hikvision tampoco los abrirá directamente sin software específico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

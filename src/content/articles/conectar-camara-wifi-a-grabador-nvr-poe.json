@@ -1,0 +1,143 @@
+{
+  "id": 282,
+  "slug": "conectar-camara-wifi-a-grabador-nvr-poe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Cómo Conectar Cámaras Wi-Fi a un Grabador NVR PoE en la Misma Red",
+  "metaDescription": "Descubre cómo aprovechar los canales libres de tu NVR para grabar cámaras Wi-Fi de interior donde no puedes tirar cable Ethernet.",
+  "primaryKeyword": "conectar camara wifi a grabador nvr poe",
+  "secondaryKeywords": [
+    "conectar camara wifi a grabador nvr poe guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Cámaras Wi-Fi ONVIF/RTSP + NVR PoE en LAN",
+    "storageSpec": "Grabación centralizada en disco CMR 24/7",
+    "connectivitySpec": "IP fija en cámara Wi-Fi · Protocolo ONVIF"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes conectar cámaras Wi-Fi a un grabador NVR PoE siempre que el NVR esté enlazado a tu router doméstico mediante su puerto LAN (Uplink) y la cámara Wi-Fi soporte el estándar ONVIF o pertenezca al mismo fabricante (como Reolink o Hikvision). No necesitas enchufar la cámara a los puertos PoE traseros del NVR: el grabador la detectará por su dirección IP en la red local.",
+  "sections": [
+    {
+      "id": "arquitectura-red-nvr-mas-wifi",
+      "heading": "Cómo viaja el vídeo de una cámara Wi-Fi hasta el grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un kit de 4 cámaras PoE con un NVR de 8 canales y, meses después, quieren vigilar una habitación interior o un pasillo donde resulta imposible pasar cable Ethernet. La buena noticia es que los canales libres del NVR no están bloqueados exclusivamente para cámaras físicas PoE: son canales de red IP.",
+        "Cuando conectas el puerto LAN/Uplink del NVR a tu router doméstico, el grabador puede comunicarse con cualquier cámara Wi-Fi conectada a ese mismo router. En sistemas de <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">kits de cámaras PoE con NVR 24/7</a> de marcas como Reolink, basta con que el NVR y la cámara Wi-Fi compartan la misma subred (por ejemplo, `192.168.1.x`). Para entender mejor cómo se separan ambos tipos de enlace, revisa <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ],
+      "bullets": [
+        "<strong>No uses los puertos PoE para red externa:</strong> los puertos PoE traseros de un NVR suelen crear una subred interna aislada (`172.16.x.x` o `10.1.x.x`); el cable hacia tu router debe ir siempre al puerto marcado como LAN o Uplink.",
+        "<strong>Evita cámaras cerradas:</strong> cámaras sin ONVIF/RTSP (como Blink, Eufy a batería o Ring) nunca podrán añadirse a un NVR."
+      ]
+    },
+    {
+      "id": "requisitos-compatibilidad-onvif-marca",
+      "heading": "Requisitos obligatorios en la cámara Wi-Fi (ONVIF, corriente continua y IP fija)",
+      "level": 2,
+      "paragraphs": [
+        "Para que la integración funcione de forma estable las 24 horas del día, la cámara Wi-Fi debe cumplir tres requisitos técnicos: estar enchufada a la corriente eléctrica (las cámaras a batería duermen y cortan el flujo RTSP), soportar protocolo ONVIF/RTSP (o ser de la misma marca que el NVR) y tener una dirección IP estática.",
+        "Si dejas que el router asigne una IP dinámica por DHCP a la cámara Wi-Fi, tras un corte de luz la IP cambiará y el canal del NVR aparecerá en negro con 'Fallo de conexión'. Entra en tu router y crea una reserva DHCP vinculada a la dirección MAC de la cámara. Puedes consultar qué grabadores facilitan más esta mezcla híbrida en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a>."
+      ],
+      "table": {
+        "caption": "Compatibilidad habitual al mezclar cámaras Wi-Fi con NVR PoE",
+        "headers": [
+          "Combinación Cámara Wi-Fi + NVR",
+          "¿Compatible?",
+          "Protocolo usado",
+          "Funciones mantenidas"
+        ],
+        "rows": [
+          [
+            "Cámara Reolink Wi-Fi + NVR Reolink",
+            "Sí (100 % nativa)",
+            "Propietario Reolink",
+            "Grabación 24/7, IA y control PTZ"
+          ],
+          [
+            "TP-Link Tapo (C210/C320WS) + NVR ONVIF",
+            "Sí (con cuenta cámara)",
+            "ONVIF / RTSP",
+            "Grabación 24/7 (detección según NVR)"
+          ],
+          [
+            "Hikvision / Ezviz Wi-Fi + NVR Hikvision",
+            "Sí (activando ONVIF)",
+            "ONVIF / Hikvision",
+            "Grabación 24/7 y movimiento básico"
+          ],
+          [
+            "Cámaras a batería (Eufy, Blink, Tapo C425)",
+            "No",
+            "Propietario cerrado",
+            "Incompatible con NVR continuo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-anadir-camara-wifi-nvr",
+      "heading": "Pasos para añadir la cámara Wi-Fi en el menú del grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "Primero, configura la cámara Wi-Fi en su aplicación móvil, conéctala a tu red de 2,4 GHz o 5 GHz y verifica si requiere activar manualmente el acceso RTSP/ONVIF (en TP-Link Tapo debes crear un 'Usuario y contraseña de cuenta de cámara' en Ajustes avanzados; en Reolink activa los puertos ONVIF y RTSP en Ajustes de red > Avanzado).",
+        "A continuación, siéntate frente al monitor del NVR (o entra por su interfaz web), ve al menú 'Canales' o 'Gestión de cámaras IP' y pulsa 'Buscar en red'. El NVR listará la IP de tu cámara Wi-Fi. Selecciónala, introduce el usuario y contraseña de cámara que acabas de crear, elige el protocolo (ONVIF o propietario) y guarda. En unos segundos aparecerá la imagen en directo y empezará a grabar en el disco duro del NVR."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si añades una cámara Tapo Wi-Fi a un NVR de otra marca vía ONVIF, las notificaciones de 'persona o mascota' de la app Tapo no suelen viajar al NVR: configura el NVR para grabar ese canal de forma continua 24/7 y usa la app Tapo para alertas puntuales."
+      }
+    },
+    {
+      "id": "impacto-en-red-wifi-y-almacenamiento",
+      "heading": "Ancho de banda Wi-Fi y espacio adicional en el disco del NVR",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cámara PoE cuyo tráfico va aislado por cable directo al NVR, una cámara Wi-Fi grabando 24/7 envía un flujo constante de entre 3 y 6 Mbps a través de tu router inalámbrico durante todo el día. Con una o dos cámaras Wi-Fi en 2K no notarás lentitud en una red moderna, pero si conectas cuatro cámaras Wi-Fi 4K en 2,4 GHz puedes saturar el aire.",
+        "Respecto al disco duro del grabador, recuerda que cada canal añadido consume gigabytes diarios adicionales: sumar dos cámaras 2K continuas añade unos 60–70 GB al día. Calcula el impacto total en días de retención con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisa <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ]
+    },
+    {
+      "id": "doble-grabacion-microsd-mas-nvr",
+      "heading": "Ventaja extra: redundancia simultánea en microSD + NVR",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja poco conocida de añadir una cámara Wi-Fi (como una Reolink E1 Zoom o Tapo C210) a un NVR es que puedes dejar una tarjeta microSD dentro de la cámara mientras el NVR graba una copia en paralelo.",
+        "De ese modo, si alguien apaga el router Wi-Fi en un momento dado, la cámara Wi-Fi sigue guardando el vídeo en su microSD local; y si alguien rompe la cámara física dentro de la habitación, tú conservas el historial hasta ese instante en el disco duro CMR del NVR."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar una cámara TP-Link Tapo a un NVR Reolink o Hikvision?",
+      "answer": "Sí, en la mayoría de modelos Tapo enchufados (C200, C210, C310, C320WS, C520WS) creando una cuenta de cámara en Ajustes Avanzados de la app Tapo y añadiéndola en el NVR por protocolo ONVIF."
+    },
+    {
+      "question": "¿Necesito un cable especial para que el NVR vea cámaras Wi-Fi?",
+      "answer": "No. Solo necesitas un cable Ethernet normal que una el puerto LAN/Uplink del grabador NVR con uno de los puertos libres de tu router Wi-Fi doméstico."
+    },
+    {
+      "question": "¿Por qué el NVR no encuentra mi cámara Wi-Fi al darle a buscar?",
+      "answer": "Las dos causas más habituales son que la cámara esté conectada a una red Wi-Fi de invitados aislada (Client Isolation) o que la cámara pertenezca a una marca cerrada sin soporte ONVIF/RTSP."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

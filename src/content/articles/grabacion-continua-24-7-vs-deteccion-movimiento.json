@@ -1,0 +1,142 @@
+{
+  "id": 86,
+  "slug": "grabacion-continua-24-7-vs-deteccion-movimiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Grabación Continua 24/7 vs Detección de Movimiento: Qué Conviene",
+  "metaDescription": "Comparativa de seguridad real, desgaste del disco duro y arquitectura mixta (grabar 24/7 con marcadores de eventos IA en línea de tiempo).",
+  "primaryKeyword": "grabacion continua 24 7 vs deteccion movimiento",
+  "secondaryKeywords": [
+    "grabacion continua 24 7 vs deteccion movimiento guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "24/7 + Marcadores IA en NVR",
+    "storageSpec": "HDD CMR · 1 TB a 16 TB",
+    "connectivitySpec": "Sistemas PoE / NVR / DVR / microSD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La grabación continua 24/7 es siempre superior en seguridad real porque garantiza que nunca perderás el inicio de un incidente ni dependerás de que el algoritmo de detección acierte a tiempo, mientras que la grabación solo por movimiento ahorra espacio a costa de posibles huecos ciegos. La solución óptima en cualquier NVR actual es la arquitectura mixta: grabar 24/7 en disco duro CMR con marcadores de eventos IA en la línea de tiempo.",
+  "sections": [
+    {
+      "id": "riesgo-oculto-grabar-solo-por-movimiento",
+      "heading": "El riesgo oculto de grabar únicamente por detección de movimiento",
+      "level": 2,
+      "paragraphs": [
+        "Configurar una cámara enchufada o un NVR para que grabe exclusivamente cuando detecta movimiento parece una gran idea para ahorrar espacio en el disco duro, pero introduce un punto de fallo crítico en seguridad. Todo sistema de detección —ya sea por análisis de píxeles o por sensor térmico— necesita unos instantes para confirmar el evento y arrancar la escritura, o puede fallar si el intruso lleva ropa oscura de noche, camina rápido por el borde del encuadre o se mueve bajo lluvia intensa.",
+        "Cuando revisas un incidente ocurrido en un patio o comercio y solo grababas por eventos, es habitual encontrarte con que falta la parte previa: no sabes por dónde saltó la valla esa persona, qué coche la dejó en la esquina dos minutos antes ni qué ocurrió entre dos clips separados. En cambio, la grabación continua 24/7 registra cada segundo sin excepciones, permitiéndote reconstruir la secuencia completa."
+      ],
+      "bullets": [
+        "<strong>Cero dependencia del umbral de sensibilidad:</strong> si bajas la sensibilidad para evitar falsas alarmas por viento, corres el riesgo de no grabar a una persona lejana.",
+        "<strong>Contexto previo y posterior garantizado:</strong> ves exactamente qué pasó antes y después de la intrusión."
+      ]
+    },
+    {
+      "id": "desgaste-real-disco-duro-cmr-vs-microsd",
+      "heading": "Desgaste del disco duro: por qué el 24/7 no daña un HDD CMR",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que grabar 24 horas al día quema rápidamente el disco duro de un NVR. En realidad, los discos duros específicos de videovigilancia (como los analizados en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR/DVR</a> y <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">comparativa WD Purple vs Seagate SkyHawk</a>) están diseñados mecánicamente para girar y escribir flujos continuos durante años, soportando cargas de trabajo de 180 TB a 550 TB anuales.",
+        "De hecho, en discos duros mecánicos suele ser más perjudicial el arranque y parada constante de cabezales y platos en grabaciones intermitentes mal configuradas que una escritura secuencial continua y estable. Eso sí, es imprescindible utilizar tecnología CMR y nunca discos SMR baratos de escritorio, como detallamos en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros</a>."
+      ],
+      "table": {
+        "caption": "Comparativa práctica: Grabación Continua 24/7 vs Solo Movimiento vs Mixta",
+        "headers": [
+          "Criterio",
+          "Continua 24/7 pura",
+          "Solo por movimiento",
+          "Mixta (24/7 + Marcadores IA)"
+        ],
+        "rows": [
+          [
+            "Seguridad probatoria",
+            "Máxima (sin huecos)",
+            "Media (posibles cortes)",
+            "Máxima (sin huecos)"
+          ],
+          [
+            "Espacio ocupado en HDD",
+            "Alto (constante)",
+            "Bajo (solo eventos)",
+            "Alto (constante)"
+          ],
+          [
+            "Rapidez para buscar un hecho",
+            "Lenta (revisar horas)",
+            "Rápida (lista de clips)",
+            "Instantánea (saltos por color IA)"
+          ],
+          [
+            "Uso recomendado",
+            "NVR con HDD pequeño",
+            "Cámaras a batería / microSD pequeña",
+            "Estándar recomendado en NVR y microSD 256+ GB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arquitectura-mixta-24-7-marcadores-ia",
+      "heading": "La arquitectura ideal: grabación 24/7 con marcadores de eventos IA",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de grabadores NVR modernos (Reolink, Hikvision, Dahua, Uniview) y cámaras Wi-Fi actuales (TP-Link Tapo, Imou) permiten combinar lo mejor de ambos mundos mediante la grabación mixta. El sistema graba vídeo continuo las 24 horas en el disco duro o tarjeta microSD, y simultáneamente marca con barras de colores sobre la línea de tiempo los instantes exactos en los que la IA detectó una persona, un vehículo o una mascota.",
+        "De este modo, en la app del móvil tardas cinco segundos en saltar directamente a las 03:14 de la madrugada cuando alguien se acercó a la puerta, pero si necesitas retroceder dos minutos antes para ver de qué calle venía, el vídeo completo está ahí intacto."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas grabación continua 24/7 en disco duro NVR, calcula exactamente cuántos terabytes necesitas para cubrir entre 15 y 30 días según tu número de cámaras y resolución en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR</a> o directamente en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      }
+    },
+    {
+      "id": "cuando-si-conviene-grabar-solo-eventos",
+      "heading": "Cuándo sí es obligatorio o sensato grabar solo por movimiento",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la grabación continua 24/7 es el estándar recomendable en cámaras cableadas, hay tres situaciones donde grabar solo por eventos tiene todo el sentido: en cámaras a batería o solares (donde grabar 24/7 agotaría la pila en un día), en cámaras con almacenamiento interno muy pequeño no ampliable (como 8 GB o 32 GB eMMC) y en tarjetas microSD pequeñas de 32 GB o 64 GB donde el bucle continuo se sobrescribiría cada 48 horas."
+      ]
+    },
+    {
+      "id": "truco-reducir-espacio-24-7-bitrate-vbr",
+      "heading": "Cómo ahorrar un 40 % de disco duro sin renunciar al 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres grabar 24/7 pero necesitas estirar los días de retención de tu disco duro, activa la compresión H.265 en lugar de H.264, configura la tasa de bits en modo variable (VBR) en lugar de constante (CBR) para que las horas nocturnas sin movimiento consuman la mitad de megas, y ajusta la tasa de fotogramas a 15–20 fps en lugar de 30 fps.",
+        "Esta combinación de H.265 con bitrate variable y 15 fps mantiene una fluidez más que suficiente para identificar personas y matrículas en entornos domésticos, al tiempo que duplica prácticamente los días disponibles en discos duros de 2 TB o 4 TB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Gasta más electricidad un NVR grabando 24/7 que solo por movimiento?",
+      "answer": "Prácticamente lo mismo. Un grabador NVR y su disco duro permanecen encendidos y girando de forma continua en ambos modos; la diferencia de consumo eléctrico entre escribir vídeo constante o estar en reposo es inferior a 2–3 vatios."
+    },
+    {
+      "question": "¿Puedo grabar 24/7 en una tarjeta microSD?",
+      "answer": "Sí, en cualquier cámara enchufada o PoE que lo soporte, siempre que utilices tarjetas microSD High Endurance de 128 GB, 256 GB o 512 GB diseñadas para escritura continua."
+    },
+    {
+      "question": "¿Qué hago si necesito guardar 30 días continuos de 4 cámaras 4K?",
+      "answer": "En H.265 a 15–20 fps, cuatro cámaras 4K en grabación 24/7 consumen entre 120 y 160 GB al día, por lo que necesitarás un disco duro CMR de 4 TB o 6 TB para cubrir un mes completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

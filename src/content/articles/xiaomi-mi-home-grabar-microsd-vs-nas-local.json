@@ -1,0 +1,138 @@
+{
+  "id": 310,
+  "slug": "xiaomi-mi-home-grabar-microsd-vs-nas-local",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cómo Respaldar la MicroSD de Cámaras Xiaomi en un NAS Doméstico",
+  "metaDescription": "Paso a paso para activar la copia automática SMB en cámaras Xiaomi C300/C400/C500 Pro y multiplicar tus días de histórico gratis.",
+  "primaryKeyword": "configurar copia nas local camaras xiaomi mi home",
+  "secondaryKeywords": [
+    "configurar copia nas local camaras xiaomi mi home guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "MicroSD + Copia NAS (SMB)",
+    "storageSpec": "Meses de histórico sin cuotas",
+    "connectivitySpec": "Synology / QNAP / Router USB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para respaldar la tarjeta microSD de tus cámaras Xiaomi (C300, C400, C500 Pro o CW400) en un NAS doméstico gratis, entra en Xiaomi Home > Ajustes de la cámara > Gestión de almacenamiento > Almacenamiento en red NAS. Necesitas tener una microSD insertada en la cámara como búfer previo y una carpeta compartida en tu NAS (Synology, QNAP o disco conectado al router) con protocolo SMBv1 o SMBv2 activado y usuario/contraseña propios.",
+  "sections": [
+    {
+      "id": "requisitos-previos-para-copia-nas-xiaomi",
+      "heading": "Requisitos previos: por qué necesitas microSD y qué protocolo SMB pide Xiaomi",
+      "level": 2,
+      "paragraphs": [
+        "Una de las funciones más infravaloradas de las cámaras Xiaomi Smart Camera (como la C300, C400, C500 Pro y CW400) es su capacidad nativa para copiar automáticamente las grabaciones hacia un servidor NAS local sin pagar suscripción en la nube. Sin embargo, muchos usuarios se frustran al intentar activarlo porque el menú aparece en gris o da error de conexión.",
+        "El primer requisito obligatorio es tener una tarjeta microSD insertada y formateada dentro de la cámara: Xiaomi no graba «en directo» hacia el NAS como haría un NVR por RTSP, sino que graba primero en la microSD y luego sube copias de los archivos completados al NAS por red Wi-Fi. El segundo requisito es el protocolo: las cámaras Xiaomi más antiguas exigían SMBv1 en el NAS, mientras que las gamas C300/C400 actualizadas ya admiten SMBv2. Si tu NAS solo tiene SMBv3 activado por seguridad, Xiaomi Home no lo detectará."
+      ],
+      "bullets": [
+        "<strong>Tarjeta microSD obligatoria:</strong> Usa una de nuestra selección de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance</a> (64 GB o 128 GB bastan como búfer).",
+        "<strong>Misma red local (LAN):</strong> La cámara y el NAS deben estar en la misma subred Wi-Fi/Ethernet.",
+        "<strong>Usuario dedicado:</strong> Crea un usuario exclusivo (ej. `camara_xiaomi`) con permisos de lectura y escritura únicamente en la carpeta de vigilancia."
+      ]
+    },
+    {
+      "id": "paso-a-paso-synology-qnap-y-router",
+      "heading": "Configuración paso a paso en Xiaomi Home y Synology / QNAP / Router",
+      "level": 2,
+      "paragraphs": [
+        "Primero prepara el servidor NAS o el disco USB conectado a tu router: crea una carpeta compartida llamada por ejemplo `Camaras_Xiaomi` y asegúrate de activar el servicio de archivos Windows (SMB) permitiendo protocolo mínimo SMB2 (o SMB1 si tienes una cámara Xiaomi antigua como la Mi 360 1080p) y protocolo máximo SMB3.",
+        "A continuación, abre la app Xiaomi Home en tu móvil, selecciona la cámara y entra en los tres puntos superiores > Ajustes > Gestión de almacenamiento > Almacenamiento en red NAS. La cámara escaneará tu red local automáticamente y mostrará el nombre de tu NAS. Toca sobre él, introduce el usuario y contraseña que creaste, elige la carpeta compartida y define la frecuencia de transferencia (cada hora o cada día) y el tiempo máximo de retención en el NAS (por ejemplo, 30 días o 90 días)."
+      ],
+      "table": {
+        "caption": "Parámetros clave para que Xiaomi Home encuentre tu NAS sin errores",
+        "headers": [
+          "Ajuste en el NAS / Router",
+          "Valor recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Protocolo mínimo SMB",
+            "SMBv2 (o SMBv1 en modelos antiguos)",
+            "Xiaomi Home no negocia si el mínimo es SMBv3"
+          ],
+          [
+            "Carpeta compartida",
+            "Nombre corto sin espacios ni tildes",
+            "Evita errores de montaje en Linux embebido"
+          ],
+          [
+            "Frecuencia de copia",
+            "Cada 1 hora (tiempo real casi seguro)",
+            "Si roban la cámara, pierdes como máximo la última hora"
+          ],
+          [
+            "Periodo de almacenamiento NAS",
+            "30 días o 90 días",
+            "El NAS borra automáticamente copias antiguas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-de-errores-frecuentes",
+      "heading": "Errores comunes: «No se encuentra el NAS» o «Error de usuario»",
+      "level": 2,
+      "paragraphs": [
+        "Si Xiaomi Home no lista tu NAS durante el escaneo, comprueba tres puntos: primero, que el aislamiento de clientes (AP Isolation) esté desactivado en tu router Wi-Fi; segundo, que el cortafuegos del NAS no esté bloqueando los puertos TCP 139 y 445 en la red local; y tercero, que el nombre del grupo de trabajo (Workgroup) sea el estándar `WORKGROUP`.",
+        "Si tras meses funcionando notas que dejan de subirse vídeos nuevos y la app marca fallo de tarjeta, revisa <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a>, ya que si la microSD interna entra en solo lectura tampoco podrá copiar al NAS."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Configura el intervalo de transferencia a «Cada 1 hora» en lugar de «Una vez al día». De este modo, si ocurre una intrusión y desconectan la cámara, lo más probable es que el vídeo de las horas previas ya esté a salvo en tu NAS dentro de otro cuarto."
+      }
+    },
+    {
+      "id": "cuanto-espacio-ocupa-en-el-nas",
+      "heading": "Cuántos días y gigabytes necesitas en el NAS",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras Xiaomi modernas (C300, C400, CW400) graban en códec H.265, consumiendo entre 8 GB y 14 GB al día por cámara en grabación continua 24/7. Eso significa que con apenas 500 GB libres en tu NAS puedes guardar más de un mes completo de dos cámaras 2K grabando sin parar. Calcula tu cifra exacta en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisa <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32 GB a 512 GB</a>.",
+        "Si además tienes cámaras TP-Link en casa, recuerda que funcionan de forma distinta (vía RTSP en lugar de SMB); puedes ver qué tarjetas usar en ellas en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ]
+    },
+    {
+      "id": "ventaja-frente-a-solo-microsd",
+      "heading": "Por qué merece la pena activar la copia en NAS aunque ya tengas microSD de 128 GB",
+      "level": 2,
+      "paragraphs": [
+        "Activar la copia en NAS te aporta dos beneficios gratuitos: multiplicas el historial de 14 días a varios meses sin comprar tarjetas más caras, y creas una copia de seguridad física en otro lugar de la vivienda. Si alguien entra y arranca la cámara de la estantería llevándose la microSD, las grabaciones previas permanecerán intactas en tu disco duro de red."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un disco duro USB enchufado a mi router como NAS para Xiaomi?",
+      "answer": "Sí. Muchos routers de fibra (Asus, Fritz!Box, TP-Link o ciertos routers de operadoras) permiten compartir un pendrive o disco USB en red local mediante Samba (SMB). Solo tienes que activar SMBv2 en los ajustes del router."
+    },
+    {
+      "question": "¿Funciona la copia en NAS con todas las cámaras Xiaomi?",
+      "answer": "Funciona en la mayoría de cámaras cableadas interiores y exteriores de Xiaomi (C200, C300, C400, C500 Pro, CW400), pero no está disponible en modelos a batería ni en cámaras de marcas secundarias sin soporte SMB en Mi Home."
+    },
+    {
+      "question": "¿Se borran los vídeos de la microSD cuando se copian al NAS?",
+      "answer": "No. La cámara mantiene su ciclo normal de grabación en bucle sobre la microSD y envía una copia duplicada al NAS. Así tienes las imágenes disponibles tanto desde la línea temporal rápida de la SD como en el archivo histórico del NAS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

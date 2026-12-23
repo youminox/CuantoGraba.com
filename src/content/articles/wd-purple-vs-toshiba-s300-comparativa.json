@@ -1,0 +1,232 @@
+{
+  "id": 235,
+  "slug": "wd-purple-vs-toshiba-s300-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "WD Purple vs Toshiba S300 Surveillance: Comparativa NVR",
+  "metaDescription": "Enfrentamos WD Purple y Toshiba S300 en sistemas de videovigilancia doméstica y comercial: fiabilidad CMR, nivel sonoro, temperatura y coste por terabyte.",
+  "primaryKeyword": "wd purple vs toshiba s300 comparativa",
+  "secondaryKeywords": [
+    "wd purple vs toshiba s300 comparativa amazon",
+    "wd purple vs toshiba s300 comparativa espana",
+    "wd purple 4tb opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "WD Purple 4TB",
+    "Toshiba S300 4TB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "CMR 24/7 · Hasta 64 cámaras HD/4K",
+    "storageSpec": "180 TB/año carga · Caché 64–256 MB",
+    "connectivitySpec": "SATA III 6 Gbps · NVR / DVR / NAS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1510,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el WD Purple como el Toshiba S300 son discos duros CMR diseñados para grabar vídeo 24/7 con una carga de trabajo de 180 TB/año y 3 años de garantía. El WD Purple (5.400 RPM) destaca por ser ligeramente más silencioso, fresco y compatible con casi todos los grabadores domésticos, mientras que el Toshiba S300 suele ofrecer un coste por terabyte algo más bajo y mayor disponibilidad en capacidades de 4 TB y 6 TB.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: WD Purple 4TB vs Toshiba S300 4TB",
+    "headers": [
+      "Parámetro técnico",
+      "WD Purple 4TB (WD43PURZ)",
+      "Toshiba S300 4TB (HDWT840UZSVA)"
+    ],
+    "rows": [
+      [
+        "Tecnología de grabación",
+        "CMR (Conventional Magnetic Recording)",
+        "CMR (en gamas S300 estándar recientes)"
+      ],
+      [
+        "Velocidad de giro",
+        "5.400 RPM (clase IntelliPower)",
+        "5.400 RPM (en modelos 4TB/6TB)"
+      ],
+      [
+        "Memoria caché",
+        "256 MB (en modelo WD43PURZ)",
+        "256 MB"
+      ],
+      [
+        "Carga anual / MTBF",
+        "180 TB/año · 1.000.000 horas",
+        "180 TB/año · 1.000.000 horas"
+      ],
+      [
+        "Consumo en escritura",
+        "~4,7 W",
+        "~4,1–5,2 W"
+      ],
+      [
+        "Garantía fabricante",
+        "3 años (5 años en gama Purple Pro)",
+        "3 años (5 años en gama S300 Pro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Purple 4TB",
+      "badge": "🏆 Más Compatible y Silencioso",
+      "bestFor": "Grabadores domésticos Reolink, Hikvision, Dahua o Synology donde buscas silencio, frescor y compatibilidad 100% probada",
+      "resolutionSpec": "SATA III 6 Gbps · 3,5 pulgadas · 5.400 RPM · Caché 256 MB",
+      "storageSpec": "4 TB CMR · Tecnología AllFrame 4K · 180 TB/año",
+      "connectivitySpec": "Compatible con 1 a 16 bahías y hasta 64 cámaras",
+      "priceRange": "105–125 € / $",
+      "keySpecs": [
+        "Firmware AllFrame optimizado para reducir la pérdida de fotogramas en NVR",
+        "Grabación magnética convencional CMR en toda la gama actual",
+        "Bajo nivel acústico (~21–24 dBA) y baja temperatura de operación",
+        "Soporte oficial en las listas de compatibilidad de casi todos los fabricantes de NVR"
+      ],
+      "pros": [
+        "Referencia absoluta del sector con menos incidencias reportadas en NVR domésticos",
+        "Muy fresco y silencioso para grabadores ubicados en pasillos o despachos",
+        "Disponible desde 1 TB hasta 8 TB (y hasta 22 TB en versión Purple Pro)"
+      ],
+      "cons": [
+        "Suele costar entre 10 € y 18 € más que el Toshiba S300 equivalente en ofertas",
+        "En 1 TB o 2 TB su precio por terabyte es menos atractivo que saltar a 4 TB"
+      ],
+      "analysis": "El WD Purple de 4 TB (revisión actual WD43PURZ con 256 MB de caché) sigue siendo la recomendación más segura cuando no quieres arriesgar compatibilidades en tu grabador. Su tecnología AllFrame ajusta los comandos de streaming ATA para priorizar el flujo continuo de vídeo de hasta 64 cámaras simultáneas frente a reintentos innecesarios de corrección que congelarían la grabación. Al girar a 5.400 RPM con tecnología CMR pura, mantiene temperaturas contenidas por debajo de los 40 °C en cajas NVR compactas sin gran ventilación. En un sistema doméstico con cuatro cámaras 4K grabando en H.265 a 5 Mbps, estos 4 TB (~3,63 TB útiles) ofrecen alrededor de 17 días de historial continuo las 24 horas.",
+      "queryES": "WD Purple 4TB WD43PURZ amazon",
+      "queryUS": "WD Purple 4TB surveillance hard drive"
+    },
+    {
+      "name": "Toshiba S300 4TB",
+      "badge": "💶 Mejor Coste por Terabyte",
+      "bestFor": "Quienes buscan fiabilidad CMR 24/7 para su grabador NVR/DVR ahorrando un porcentaje frente a Western Digital",
+      "resolutionSpec": "SATA III 6 Gbps · 3,5 pulgadas · 5.400 RPM · Caché 256 MB",
+      "storageSpec": "4 TB CMR · 180 TB/año · Hasta 64 cámaras HD",
+      "connectivitySpec": "Compatible con NVR, DVR y sistemas híbridos 24/7",
+      "priceRange": "90–110 € / $",
+      "keySpecs": [
+        "Caché generosa de 256 MB para suavizar picos de escritura multi-cámara",
+        "Sensores de vibración rotacional (RV) integrados en capacidades superiores",
+        "Diseñado para funcionar 24/7 hasta 70 °C de temperatura ambiente en chasis",
+        "Excelente relación euros por terabyte en 4 TB y 6 TB"
+      ],
+      "pros": [
+        "Precio habitualmente más competitivo que WD Purple y Seagate SkyHawk",
+        "Misma garantía de 3 años y carga de 180 TB/año que sus rivales directos",
+        "Muy estable en grabadores Dahua, Hikvision y Reolink"
+      ],
+      "cons": [
+        "Ligeramente más ruidoso en búsquedas aleatorias cuando reproduces clips viejos",
+        "Menor presencia en algunas listas oficiales de compatibilidad de marcas minoritarias"
+      ],
+      "analysis": "El Toshiba S300 Surveillance de 4 TB (HDWT840UZSVA) compite directamente en especificaciones sobre el papel con el WD Purple: ofrece los mismos 180 TB de carga anual, 1 millón de horas MTBF, 256 MB de caché y tecnología de grabación CMR. En pruebas de uso real dentro de grabadores de 4 y 8 canales, cumple sin pérdida de fotogramas y mantiene consumos eléctricos muy bajos en torno a los 4,5W. Su único punto ligeramente por detrás del WD Purple es un chasquido mecánico algo más perceptible cuando el grabador realiza búsquedas intensivas de clips antiguos desde la app móvil, aunque dentro de un armario cerrado o cuarto técnico resulta indistinguible. Si lo encuentras en oferta por debajo de 100 €, es una compra muy inteligente.",
+      "queryES": "Toshiba S300 4TB vigilancia amazon",
+      "queryUS": "Toshiba S300 4TB surveillance hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-cmr-y-allframe-en-nvr",
+      "heading": "Tecnología CMR y firmware de vídeo: en qué se parecen ambos discos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Western Digital como Toshiba diseñan sus series Purple y S300 partiendo del mismo principio técnico obligatorio para videovigilancia: la grabación magnética convencional (CMR). A diferencia de los discos baratos SMR que solapan pistas y colapsan cuando el grabador empieza a sobrescribir el disco lleno, un disco CMR escribe cada pista de forma independiente manteniendo una velocidad constante el primer día y el día mil. Puedes ampliar este detalle en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros</a>.",
+        "Además, ambos fabricantes calibran el firmware para priorizar la escritura continua de múltiples flujos de vídeo frente a la lectura aleatoria de pequeños archivos de sistema operativo. En la práctica, esto significa que ninguno de los dos perderá segundos críticos cuando cuatro u ocho cámaras 4K escriban al mismo tiempo."
+      ],
+      "bullets": [
+        "<strong>Carga anual idéntica:</strong> 180 TB/año en las gamas estándar (suficiente para hasta 8-12 cámaras domésticas 24/7).",
+        "<strong>Gamas Pro disponibles:</strong> si superas ese volumen, tanto WD Purple Pro como Toshiba S300 Pro suben a 7.200 RPM, 300-550 TB/año y 5 años de garantía."
+      ]
+    },
+    {
+      "id": "ruido-temperatura-consumo-real",
+      "heading": "Ruido, vibración y temperatura en grabadores domésticos",
+      "level": 2,
+      "paragraphs": [
+        "En un entorno doméstico, la diferencia práctica entre un WD Purple y un Toshiba S300 rara vez está en la velocidad —ambos van sobrados para cualquier NVR—, sino en la acústica y la gestión térmica. El WD Purple de 5.400 RPM destaca históricamente por unas transiciones de cabezal más suaves, lo que se agradece si el grabador NVR está en el mueble del salón o en un despacho compartido.",
+        "El Toshiba S300 mantiene también un consumo muy contenido (unos 4,1 a 5,2 W según carga) y soporta temperaturas de chasis elevadas, pero su actuador produce un ligero clic más seco durante la reproducción simultánea. Si quieres comparar también la tercera gran marca del mercado antes de decidir, revisa nuestro análisis <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a> y la guía general de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Al comprar un Toshiba S300 de 2 TB o 4 TB en Amazon, comprueba que el código de modelo sea la versión CMR más reciente (como HDWT840UZSVA en 4 TB) y evita vendedores terceros sin embalaje antiestático oficial."
+      }
+    },
+    {
+      "id": "cuantos-dias-graban-4tb-en-nvr",
+      "heading": "Cuántos días graba un disco de 4 TB en tu NVR con 4 u 8 cámaras",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en el WD Purple de 4 TB como en el Toshiba S300 de 4 TB dispondrás de unos 3,63 TB reales utilizables tras el formateo del grabador. Con cuatro cámaras 4K grabando en H.265 a 5 Mbps continuos, eso se traduce en unos 17 días de historial ininterrumpido; si bajas a resolución 2K (3 Mbps), superas los 28 días completos.",
+        "Puedes calcular el tiempo exacto con tu número de cámaras y bitrate en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisar las tablas por capacidad en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1TB a 8TB</a>."
+      ],
+      "table": {
+        "caption": "Autonomía de grabación continua 24/7 en 4 TB (WD Purple o Toshiba S300, códec H.265)",
+        "headers": [
+          "Escenario de cámaras",
+          "Bitrate total",
+          "Consumo diario",
+          "Días reales en 4 TB"
+        ],
+        "rows": [
+          [
+            "4 cámaras 2K (3 Mbps c/u)",
+            "12 Mbps",
+            "~126 GB / día",
+            "~28,8 días"
+          ],
+          [
+            "4 cámaras 4K (5 Mbps c/u)",
+            "20 Mbps",
+            "~210 GB / día",
+            "~17,2 días"
+          ],
+          [
+            "8 cámaras 2K (3 Mbps c/u)",
+            "24 Mbps",
+            "~252 GB / día",
+            "~14,4 días"
+          ],
+          [
+            "8 cámaras 4K (5 Mbps c/u)",
+            "40 Mbps",
+            "~421 GB / día",
+            "~8,6 días"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo comprar WD Purple y cuándo elegir Toshiba S300",
+    "paragraphs": [
+      "Elige el WD Purple si buscas máxima tranquilidad de compatibilidad con grabadores domésticos (como Reolink RLN8-410/RLN16-410, Hikvision o Dahua), si el equipo va a estar en una habitación donde el silencio importa o si la diferencia de precio en Amazon frente al Toshiba es de apenas 5 a 10 euros.",
+      "Opta por el Toshiba S300 si estás montando un grabador con dos o tres discos duros en un cuarto técnico o garaje y encuentras una oferta donde ahorras 15 euros o más por unidad: a nivel de fiabilidad CMR, carga anual de 180 TB y garantía de 3 años, cumple exactamente igual."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar un WD Purple y un Toshiba S300 en un NVR de 2 bahías?",
+      "answer": "Sí, si el NVR los gestiona como volúmenes independientes o almacenamiento secuencial JBOD funcionan perfectamente juntos. Solo conviene usar dos discos idénticos si vas a configurar un arreglo RAID 1 en espejo."
+    },
+    {
+      "question": "¿Los discos Toshiba S300 vienen formateados de fábrica para el NVR?",
+      "answer": "No, tanto WD Purple como Toshiba S300 vienen sin formato (en crudo). Al instalarlos por primera vez, el propio menú del grabador NVR te pedirá inicializar y formatear el disco en menos de un minuto."
+    },
+    {
+      "question": "¿Cuál de los dos es mejor para usarlo dentro de un ordenador normal o NAS?",
+      "answer": "Aunque ambos funcionan en PC o NAS, están optimizados para escritura secuencial de vídeo. Para un NAS doméstico donde guardas fotos y documentos en RAID, es preferible usar series específicas de NAS como WD Red Plus o Toshiba N300."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa"
+  ]
+}

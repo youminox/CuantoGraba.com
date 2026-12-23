@@ -1,0 +1,143 @@
+{
+  "id": 98,
+  "slug": "velocidad-subida-internet-ver-camaras-fuera-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Cuánta Velocidad de Subida Necesitas para Ver Cámaras Remoto",
+  "metaDescription": "Cálculo exacto en Mbps según bitrate de Main Stream y Sub Stream para reproducir grabaciones a distancia sin cortes ni buffering.",
+  "primaryKeyword": "velocidad subida internet ver camaras remoto",
+  "secondaryKeywords": [
+    "velocidad subida internet ver camaras remoto guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Sub: 0,5 Mbps · Main: 2–6 Mbps",
+    "storageSpec": "No afecta a la grabación local",
+    "connectivitySpec": "Fibra simétrica vs 4G / ADSL"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver tus cámaras desde fuera de casa sin cortes necesitas entre 2 y 4 Mbps de velocidad de subida real en tu router si usas la vista múltiple en Sub Stream (4 a 8 cámaras a la vez), o entre 5 y 8 Mbps de subida por cada cámara 4K que quieras abrir en máxima calidad (Main Stream). Si tienes fibra óptica simétrica vas sobrado, pero en conexiones 4G rurales o ADSL conviene limitar el bitrate remoto para evitar el buffering.",
+  "sections": [
+    {
+      "id": "por-que-importa-la-subida-y-no-la-bajada",
+      "heading": "Por qué importa la velocidad de subida de casa (y no la de descarga)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estás en el trabajo o de viaje y abres la aplicación de tu grabador NVR para ver las cámaras en directo o reproducir una grabación guardada en el disco duro, el vídeo tiene que salir desde el router de tu casa hacia internet. Por eso el parámetro determinante en tu vivienda es la velocidad de subida (Upload), mientras que en tu teléfono móvil lo que cuenta es la velocidad de bajada (Download) de tu tarifa 4G/5G.",
+        "Un aspecto tranquilizador es que la velocidad de internet de tu casa no afecta en absoluto a la grabación local: aunque te quedes sin internet o tengas 1 Mbps de subida, tus cámaras cableadas a uno de los <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">grabadores NVR y centralitas locales</a> seguirán grabando en el disco duro o microSD con máxima calidad sin perder un solo segundo."
+      ],
+      "bullets": [
+        "<strong>Fibra óptica simétrica (300–1000 Mbps):</strong> Puede enviar decenas de flujos 4K simultáneos sin despeinarse.",
+        "<strong>Routers 4G/5G en fincas o naves:</strong> Suelen ofrecer entre 10 y 30 Mbps de subida reales, suficientes con ajustes correctos.",
+        "<strong>ADSL o satélite antiguo (1–3 Mbps de subida):</strong> Obliga a usar únicamente el Sub Stream para visualización remota."
+      ]
+    },
+    {
+      "id": "calculo-en-mbps-main-stream-vs-sub-stream",
+      "heading": "Cuántos Mbps consume cada cámara según Main Stream o Sub Stream",
+      "level": 2,
+      "paragraphs": [
+        "Cada cámara IP o grabador NVR genera dos flujos paralelos: el flujo principal en alta definición (Main Stream) y el flujo secundario ligero (Sub Stream). Al abrir una cuadrícula de 4 u 8 cámaras a la vez en el móvil, el sistema transmite los flujos secundarios, que apenas consumen entre 256 y 512 kbps (0,25 a 0,5 Mbps) por cámara.",
+        "En cambio, cuando pulsas sobre una cámara concreta para ampliarla en calidad HD/4K o al reproducir un clip grabado desde el disco duro, el NVR envía el Main Stream completo (entre 2 y 6 Mbps en H.265). Multiplica esa cifra por el número de personas que puedan conectarse a la vez y deja siempre un 25 % de margen libre para que la red no se sature."
+      ],
+      "table": {
+        "caption": "Velocidad de subida recomendada en el router según escenario remoto",
+        "headers": [
+          "Escenario de visualización remota",
+          "Bitrate por cámara (H.265)",
+          "Subida mínima recomendada"
+        ],
+        "rows": [
+          [
+            "4 cámaras en vista múltiple (Sub Stream)",
+            "0,4 Mbps (400 kbps)",
+            "2,5 Mbps de subida"
+          ],
+          [
+            "8 cámaras en vista múltiple (Sub Stream)",
+            "0,4 Mbps (400 kbps)",
+            "4,5 Mbps de subida"
+          ],
+          [
+            "1 cámara 2K en alta calidad (Main Stream)",
+            "2,0 – 3,0 Mbps",
+            "4 Mbps de subida"
+          ],
+          [
+            "1 cámara 4K en alta calidad (Main Stream)",
+            "4,0 – 6,0 Mbps",
+            "8 Mbps de subida"
+          ],
+          [
+            "4 cámaras 4K en alta calidad simultáneas",
+            "4,0 – 6,0 Mbps",
+            "25 – 30 Mbps de subida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucionar-cortes-y-buffering-en-conexiones-lentas",
+      "heading": "Cómo evitar cortes y buffering si tu subida es limitada",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que la imagen se congela o tarda más de cinco segundos en cargar al conectarte desde fuera, el cuello de botella suele estar en el bitrate configurado en el NVR o en una subida de datos inestable. Reduce el bitrate del Sub Stream a 256–384 kbps y baja los fotogramas por segundo de 25 fps a 12 fps en ese flujo secundario: la fluidez de la vista múltiple mejorará de inmediato sin afectar a la calidad de grabación del Main Stream.",
+        "También conviene activar el códec H.265 en lugar de H.264, ya que reduce a la mitad el ancho de banda necesario para transmitir la misma resolución. Si estás dimensionando la red para varios puntos cableados, revisa cómo funciona la distribución en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a> y elige entre los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu conexión de subida en una segunda residencia es de apenas 3 Mbps (como un router 4G básico) y quieres descargar un clip largo sin cortes, exporta o reproduce tramos cortos de 2 a 5 minutos y mantén el Main Stream en 2048 kbps en códec H.265."
+      }
+    },
+    {
+      "id": "consumo-datos-y-relacion-con-almacenamiento",
+      "heading": "Relación entre el bitrate de subida y los días de grabación en disco duro",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar el bitrate de tus cámaras tiene un doble beneficio: por un lado suaviza la reproducción remota cuando estás fuera de casa, y por otro determina cuántos días caben en tu disco duro o microSD. Un flujo de 2048 kbps (2 Mbps) equivale a unos 22 GB al día por cámara en grabación 24/7, mientras que subirlo a 6144 kbps triplica el espacio ocupado.",
+        "Puedes calcular al segundo cuánto ancho de banda y cuánto almacenamiento diario exige tu sistema en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>. Y si aún estás comparando arquitecturas de grabación, consulta <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a>."
+      ]
+    },
+    {
+      "id": "checklist-para-diagnostico-rapido",
+      "heading": "Comprobación rápida si tienes fibra simétrica y aun así va lento",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes fibra óptica de 600 Mbps simétricos en casa pero las cámaras siguen cargando lento en el móvil, el problema no es tu ancho de banda de subida. Revisa estos tres culpables habituales: primero, cobertura 4G pobre en el teléfono donde estás consultando la app; segundo, saturación temporal en los servidores P2P gratuitos del fabricante económico; y tercero, cableado defectuoso entre el NVR y el router (verifica que el puerto Ethernet negocie a 100/1000 Mbps sin pérdida de paquetes)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo ver mis cámaras fuera de casa con un ADSL de 1 Mbps de subida?",
+      "answer": "Sí, pero únicamente utilizando el Sub Stream (calidad Fluida a 360p/480p y 256–512 kbps) y abriendo una o dos cámaras a la vez. Si intentas cargar el flujo 4K completo con 1 Mbps de subida, el vídeo se congelará constantemente."
+    },
+    {
+      "question": "¿Cuántos datos consume mi tarifa móvil al ver una cámara 5 minutos?",
+      "answer": "En calidad Fluida (Sub Stream a 400 kbps), 5 minutos de visualización consumen apenas unos 15 MB de tu tarifa móvil. En máxima calidad 4K (Main Stream a 4 Mbps), esos mismos 5 minutos consumen alrededor de 150 MB."
+    },
+    {
+      "question": "¿Necesito abrir puertos en el router para ver el NVR desde fuera?",
+      "answer": "No en equipos actuales. La práctica totalidad de marcas (Reolink, Hikvision, Dahua, TP-Link Tapo, EZVIZ) utilizan conexión P2P cifrada mediante código QR sin abrir puertos, lo cual es mucho más seguro frente a ataques."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": 202,
+  "slug": "compatibilidad-paneles-solares-voltaje-usb-c",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Compatibilidad de Paneles Solares en Cámaras: Voltaje, Watios y Sellado",
+  "metaDescription": "Por qué no cualquier panel solar genérico sirve para cualquier cámara y cómo evitar filtraciones de agua en el conector USB-C.",
+  "primaryKeyword": "compatibilidad panel solar 5v usb-c camaras",
+  "secondaryKeywords": [
+    "compatibilidad panel solar 5v usb-c camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "5V DC vs 6V/12V · USB-C",
+    "storageSpec": "Potencia 3W a 10W reales",
+    "connectivitySpec": "Sellado IP65 · Juntas estancas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un panel solar sea compatible con una cámara a batería, debe entregar exactamente 5V DC regulados por USB-C o Micro-USB (o el voltaje específico si usa barril propietario de 6V–12V) y una potencia mínima de 3W a 6W en cámaras Wi-Fi o 6W a 10W en cámaras 4G. Además, el conector debe incluir capuchón de goma estanco adaptado al chasis de la cámara.",
+  "sections": [
+    {
+      "id": "por-que-no-sirve-cualquier-panel",
+      "heading": "Por qué un panel solar genérico puede no cargar o dañar tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran un panel solar universal de Amazon pensando que, por tener conector USB-C o Micro-USB, funcionará en cualquier cámara a batería. Sin embargo, existen dos problemas habituales: el voltaje en circuito abierto sin regulador y el protocolo de negociación de carga.",
+        "Un panel solar pequeño sin regulador interno puede subir a 6.5V o 7V a pleno sol de mediodía, haciendo que el chip de carga de la cámara bloquee la entrada por sobrevoltaje. Por el contrario, si conectas un panel de 5V y apenas 2W de potencia a una cámara 4G motorizada en invierno, la batería se descargará más rápido de lo que el panel logra reponer."
+      ],
+      "bullets": [
+        "<strong>Regulación a 5V:</strong> Imprescindible en cámaras Tapo, Eufy, Reolink, EZVIZ y Xiaomi USB-C.",
+        "<strong>Conectores propietarios:</strong> Arlo (magnético) y algunos modelos Ring antiguos (barril DC 3.5 mm) exigen adaptadores específicos o su panel oficial."
+      ]
+    },
+    {
+      "id": "tabla-voltaje-potencia-marcas",
+      "heading": "Requisitos de voltaje, conector y vatios según tipo de cámara",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un panel solar suelto o de repuesto, revisa en la tabla inferior la potencia mínima recomendada según la conectividad y el consumo de la cámara."
+      ],
+      "table": {
+        "caption": "Guía de compatibilidad de paneles solares para cámaras de seguridad",
+        "headers": [
+          "Tipo de cámara",
+          "Voltaje y Conector",
+          "Potencia mínima recomendada",
+          "Notas de compatibilidad"
+        ],
+        "rows": [
+          [
+            "Cámara Wi-Fi fija a batería",
+            "5V DC · USB-C o Micro-USB",
+            "3W – 5W",
+            "Tapo C420/C425, Eufy SoloCam, EZVIZ BC1c"
+          ],
+          [
+            "Cámara Wi-Fi PTZ motorizada",
+            "5V DC · USB-C",
+            "5W – 6W",
+            "Reolink Argus PT, Eufy S340 (panel incluido)"
+          ],
+          [
+            "Cámara 4G LTE con SIM a batería",
+            "5V DC · USB-C",
+            "6W – 10W",
+            "El módem 4G consume más en espera y necesita más sol"
+          ],
+          [
+            "Cámara 12V continua (sin batería)",
+            "12V DC + Batería AGM/LiFePO4",
+            "30W – 50W + Regulador MPPT",
+            "Para cámaras PoE/12V 24/7 con splitter PoE"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-peligro-del-sellado-usb-c",
+      "heading": "El fallo número uno: filtración de agua por el conector USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el voltaje y los vatios coinciden, un panel solar genérico suele fallar al primer invierno por culpa del agua. Las cámaras exteriores traen un tapón de goma ajustado al milímetro alrededor de su puerto USB-C. Los paneles oficiales (como el Reolink Solar Panel 2 o el Tapo A200) incluyen un capuchón de silicona moldeado que sella exactamente ese hueco.",
+        "Si enchufas un cable USB-C genérico plano sin goma de sellado, la lluvia resbalará por el cable hasta entrar en el puerto, oxidando los pines de cobre y provocando cortocircuitos que inutilizan la placa de carga de la cámara en pocas semanas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Deja siempre una curva hacia abajo (bucle de goteo) en el cable justo antes de entrar en la cámara para que el agua de lluvia caiga al suelo por gravedad y nunca entre por el conector USB-C."
+      }
+    },
+    {
+      "id": "panel-solar-en-camaras-24-7-poe",
+      "heading": "¿Puedo alimentar una cámara Wi-Fi normal de enchufe con un panel de 5W?",
+      "level": 2,
+      "paragraphs": [
+        "No. Es una confusión muy frecuente intentar conectar una cámara interior/exterior diseñada para grabación continua 24/7 (sin batería interna) directamente a un panel solar USB de 5W o 6W. En cuanto pase una nube o llegue la noche, el panel dejará de entregar corriente y la cámara se apagará.",
+        "Para alimentar cámaras continuas de 12V o equipos con <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">alimentación PoE 802.3af/at</a> en una finca aislada hace falta un kit solar de 12V con batería externa, regulador solar y respaldo energético, tal como calculamos en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de respaldo energético</a>. Si buscas soluciones ya integradas para el router o switches interiores, consulta <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y UPS para cámaras sin luz</a> y <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a>."
+      ]
+    },
+    {
+      "id": "temperatura-bajo-cero-carga",
+      "heading": "Por qué el panel solar deja de cargar la cámara por debajo de 0 °C",
+      "level": 2,
+      "paragraphs": [
+        "Todas las cámaras a batería modernas integran celdas de ion-litio que incorporan protección térmica por software: cuando la temperatura ambiente baja de 0 °C, la cámara corta deliberadamente la carga procedente del panel solar para evitar daños permanentes en la batería.",
+        "En zonas de montaña o inviernos helados, la cámara seguirá funcionando con la energía acumulada hasta que suba el sol de mediodía y la carcasa recupere los 2–5 °C positivos; en ese momento reanudará la carga automática desde el panel. Si vives en regiones con heladas frecuentes, conviene elegir modelos con batería de gran capacidad (10,000 mAh o superior) para aguantar varias jornadas seguidas sin recarga solar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un panel solar de 6W o 10W en una cámara que traía uno de 3W?",
+      "answer": "Sí, siempre que el voltaje de salida sea el mismo (5V DC regulados). La cámara solo tomará los amperios que necesite su circuito de carga, y un panel de mayor potencia cargará mucho más rápido en días nublados o de invierno."
+    },
+    {
+      "question": "¿Qué longitud máxima puede tener el cable entre el panel solar y la cámara?",
+      "answer": "Los paneles de 5V suelen incluir cables de 3 a 4 metros. No conviene alargarlos más de 5 o 6 metros porque a 5V la caída de tensión es muy acusada y la cámara apenas recibirá energía suficiente para iniciar la carga."
+    },
+    {
+      "question": "¿Cómo sello un conector USB-C si he comprado un panel genérico?",
+      "answer": "Si la goma del panel no encaja en el chasis de tu cámara, rodea la unión con cinta vulcanizable autoadhesiva (no cinta aislante común) dejando el bucle de goteo hacia abajo para impedir cualquier entrada de humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

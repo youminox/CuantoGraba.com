@@ -1,0 +1,148 @@
+{
+  "id": 54,
+  "slug": "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Tecnología CMR vs SMR en Discos Duros: Por Qué un SMR Falla en NVR",
+  "metaDescription": "Explicación clara de las pistas solapadas SMR, por qué provocan caídas de escritura y fotogramas perdidos al sobrescribir en bucle 24/7.",
+  "primaryKeyword": "cmr vs smr discos duros videovigilancia nvr",
+  "secondaryKeywords": [
+    "cmr vs smr discos duros videovigilancia nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "CMR vs SMR · NVR y DVR",
+    "storageSpec": "Escritura continua 24/7",
+    "connectivitySpec": "SATA 3.5\" · Cero pérdida frames"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los discos duros CMR escriben cada pista magnética por separado y mantienen una velocidad constante al sobrescribir vídeo 24/7. En cambio, los discos SMR solapan las pistas como tejas de un tejado: cuando el NVR empieza a sobrescribir grabaciones antiguas, el disco debe leer, reordenar y reescribir bloques enteros, provocando caídas de velocidad, cortes en la línea temporal y errores SMART.",
+  "sections": [
+    {
+      "id": "diferencia-fisica-cmr-smr",
+      "heading": "Cómo graban los datos un disco CMR y un disco SMR",
+      "level": 2,
+      "paragraphs": [
+        "En un disco duro mecánico tradicional con grabación magnética convencional (CMR, Conventional Magnetic Recording), las pistas concéntricas donde el cabezal guarda los datos están separadas entre sí. Si el grabador necesita borrar un bloque de vídeo de hace diez días y escribir encima una grabación nueva, el cabezal va directamente a esa pista y la sobrescribe al instante sin tocar las pistas vecinas.",
+        "La grabación magnética escalonada (SMR, Shingled Magnetic Recording) nació para abaratar costes metiendo más terabytes en los mismos platos físicos. Para lograrlo, el cabezal escribe pistas más estrechas que se solapan parcialmente unas sobre otras. Funciona bien para archivar fotos o películas una sola vez, pero se vuelve un problema grave en cuanto hay que sobrescribir datos de forma continua."
+      ],
+      "bullets": [
+        "<strong>CMR (Conventional Magnetic Recording):</strong> Pistas independientes, escritura directa y rendimiento predecible durante toda la vida del disco.",
+        "<strong>SMR (Shingled Magnetic Recording):</strong> Pistas superpuestas que obligan a reescribir zonas completas (bandas de decenas de megabytes) cada vez que se modifica un dato antiguo."
+      ]
+    },
+    {
+      "id": "que-pasa-en-nvr-cuando-se-llena",
+      "heading": "Qué ocurre exactamente cuando un disco SMR se llena en un grabador NVR",
+      "level": 2,
+      "paragraphs": [
+        "El engaño habitual de los discos SMR en videovigilancia es que durante la primera o segunda semana todo parece ir perfecto. Mientras el disco está vacío, la caché interna de escritura y los bloques libres permiten guardar los flujos de las cámaras sin esfuerzo. Sin embargo, el escenario cambia por completo el día que el disco alcanza el 100% y el NVR activa la sobrescritura en bucle.",
+        "A partir de ese momento, cada vez que 4, 8 o 16 cámaras intentan escribir vídeo nuevo sobre sectores antiguos, el disco SMR entra en ciclos internos de lectura-modificación-reescritura para no corromper las pistas adyacentes. La velocidad sostenida se desploma desde más de 120 MB/s a cifras inferiores a 5 o 10 MB/s durante varios segundos, saturando la memoria RAM del NVR."
+      ],
+      "table": {
+        "caption": "Comparativa de comportamiento entre discos CMR y SMR en videovigilancia 24/7",
+        "headers": [
+          "Parámetro técnico",
+          "Disco CMR (WD Purple / SkyHawk)",
+          "Disco SMR (Sobremesa barato)"
+        ],
+        "rows": [
+          [
+            "Estructura de pistas",
+            "Paralelas sin solapamiento",
+            "Solapadas por zonas (shingled)"
+          ],
+          [
+            "Velocidad al sobrescribir",
+            "Estable (110–180 MB/s sostenidos)",
+            "Inestable (caídas bruscas bajo carga)"
+          ],
+          [
+            "Fotogramas perdidos (24/7)",
+            "Prácticamente nulos",
+            "Frecuentes al llenarse el disco"
+          ],
+          [
+            "Carga de trabajo anual",
+            "180 TB/año o superior",
+            "55 TB/año típicos"
+          ],
+          [
+            "Apto para RAID / NVR multibahía",
+            "Sí (con control de vibración)",
+            "No (riesgo de expulsión del RAID)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sintomas-disco-smr-nvr",
+      "heading": "Síntomas reales de haber instalado un disco SMR en tu grabador",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un usuario instala por error un disco de PC doméstico SMR en un grabador Hikvision, Dahua, Reolink o Uniview, los fallos rara vez aparecen el primer día. Suelen manifestarse justo cuando el disco lleva dos o tres semanas funcionando y ha completado su primer ciclo de capacidad.",
+        "Si notas huecos en blanco de varios minutos en la línea temporal justo cuando hubo movimiento, alertas sonoras de 'Error de disco duro' o 'Pérdida de grabación', o el grabador se reinicia solo al intentar reproducir clips mientras sigue grabando, es muy probable que la unidad esté ahogada por su gestión SMR o por superar su límite térmico de trabajo continuo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si ya tienes un disco SMR instalado en un NVR de 4 cámaras y no puedes cambiarlo todavía, reduce la tasa de bits con compresión eficiente y revisa nuestra guía sobre cuánto disco duro ahorra H.265+ vs H.265 para aliviar la carga de escritura."
+      }
+    },
+    {
+      "id": "como-identificar-discos-cmr",
+      "heading": "Cómo saber si un disco duro es CMR antes de comprarlo",
+      "level": 2,
+      "paragraphs": [
+        "Durante años varios fabricantes mezclaron modelos CMR y SMR bajo nombres comerciales muy parecidos, lo que generó mucha confusión al comprar online. Hoy las fichas técnicas oficiales especifican el método de grabación, y en videovigilancia existe una regla muy clara: todas las gamas dedicadas a CCTV como Western Digital Purple, Seagate SkyHawk y Toshiba S300 utilizan tecnología CMR en sus modelos de vigilancia.",
+        "Para elegir la capacidad correcta antes de comprar tu unidad CMR, calcula primero tu retención en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisa <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco de 1 TB a 8 TB</a>. Si buscas modelos concretos listos para instalar, consulta la lista de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para NVR y DVR</a> y la comparativa <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ],
+      "bullets": [
+        "<strong>WD Purple / WD Purple Pro:</strong> 100% CMR en toda la gama, con firmware AllFrame para priorizar flujos de vídeo.",
+        "<strong>Seagate SkyHawk / SkyHawk AI:</strong> 100% CMR, optimizados con firmware ImagePerfect para hasta 64 cámaras HD.",
+        "<strong>Gamas a evitar en NVR:</strong> WD Blue (varios modelos de 2 TB y 6 TB son SMR) y Seagate BarraCuda de sobremesa (mayoría SMR en 2–8 TB)."
+      ]
+    },
+    {
+      "id": "mantenimiento-smart-y-temperatura",
+      "heading": "Control SMART, temperatura y carga de trabajo anual en el NVR",
+      "level": 2,
+      "paragraphs": [
+        "Además de elegir tecnología CMR, conviene vigilar dos parámetros dentro del menú de mantenimiento del grabador: la temperatura de trabajo y los atributos S.M.A.R.T. Un disco de videovigilancia está certificado para operar de forma continua entre 0 °C y 65 °C, pero lo ideal en un armario rack o mueble cerrado es mantenerlo por debajo de los 45 °C para evitar degradación prematura de los platos y del motor.",
+        "Activa en tu NVR las notificaciones de aviso ante sectores reasignados (ID 05) o sectores pendientes (ID C5). Si estos contadores empiezan a subir en un disco antiguo, programa su sustitución preventiva antes de que falle el volumen entero y pierdas el historial de grabación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los discos WD Purple y Seagate SkyHawk son CMR?",
+      "answer": "Sí. Tanto la serie Western Digital Purple como la serie Seagate SkyHawk están fabricadas con grabación magnética convencional (CMR) precisamente para soportar escritura continua 24/7 y sobrescritura constante sin caídas de velocidad."
+    },
+    {
+      "question": "¿Puedo usar un disco duro SMR si solo tengo una o dos cámaras grabando por movimiento?",
+      "answer": "Aunque con una o dos cámaras grabando pocos minutos al día la carga de escritura es muy baja y tardará más en fallar, sigue sin ser recomendable porque no están diseñados para funcionar encendidos 24/7 en carcasas cerradas con poca ventilación."
+    },
+    {
+      "question": "¿Un disco SSD SATA evita los problemas de CMR vs SMR en un NVR?",
+      "answer": "Los SSD no usan pistas magnéticas y no sufren el problema SMR, pero los modelos de consumo tienen un límite de terabytes escritos (TBW) que se agota rápido grabando 24/7 varias cámaras 2K o 4K. Para NVR domésticos, un HDD CMR de vigilancia sigue siendo mucho más rentable y duradero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "h265-plus-vs-h265-vs-h264-ahorro-almacenamiento"
+  ]
+}

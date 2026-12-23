@@ -1,0 +1,226 @@
+{
+  "id": 89,
+  "slug": "ring-video-doorbell-pro-2-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "timbres-video-mirillas",
+  "title": "Ring Video Doorbell Pro 2: Análisis Cableado HDR y Radar 3D",
+  "metaDescription": "Evaluamos el timbre cableado tope de gama Ring Video Doorbell Pro 2: radar 3D con vista aérea, vídeo 1536p HDR, pre-roll a color y alimentación por transformador.",
+  "primaryKeyword": "ring video doorbell pro 2 analisis opiniones",
+  "secondaryKeywords": [
+    "ring video doorbell pro 2 analisis opiniones amazon",
+    "ring video doorbell pro 2 analisis opiniones espana",
+    "ring video doorbell pro 2 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Ring Video Doorbell Pro 2",
+    "Reolink Video Doorbell PoE",
+    "Ring Battery Doorbell Plus"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "1536p HD+ (1:1) · HDR",
+    "storageSpec": "Nube Ring Protect (requiere cuota)",
+    "connectivitySpec": "Cableado 16–24V CA · Wi-Fi Dual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1691,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ring Video Doorbell Pro 2 destaca por su sensor radar 3D con vista aérea, vídeo cuadrado 1536p HDR de cuerpo entero y Pre-Roll en color de hasta 6 segundos antes de la alerta. Su gran contra frente a rivales como el Reolink Video Doorbell PoE es que no admite microSD ni NVR y exige suscripción Ring Protect para guardar grabaciones.",
+  "comparisonTable": {
+    "caption": "Ring Video Doorbell Pro 2 frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ring Video Doorbell Pro 2",
+        "1536×1536 (1:1) · HDR · H.264",
+        "Solo nube Ring Protect (hasta 180 días)",
+        "No (requiere cuota para historial)",
+        "Ecosistema Alexa, radar 3D y cableado existente"
+      ],
+      [
+        "Reolink Video Doorbell PoE",
+        "2K+ (5MP, 2560×1920) · H.264",
+        "microSD hasta 256 GB + NVR/RTSP",
+        "Sí (100% local sin cuotas)",
+        "Grabación continua 24/7 sin pagar nube"
+      ],
+      [
+        "Ring Battery Doorbell Plus",
+        "1536×1536 (1:1) · Sin Pre-Roll",
+        "Solo nube Ring Protect",
+        "No (requiere cuota para historial)",
+        "Puertas sin cableado ni transformador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ring Video Doorbell Pro 2",
+      "badge": "📡 Mejor Radar 3D y Pre-Roll",
+      "bestFor": "Viviendas unifamiliares con ecosistema Alexa que aceptan pagar nube a cambio de detección por radar",
+      "resolutionSpec": "1536×1536 px (formato 1:1) · HDR · 30 fps",
+      "storageSpec": "Nube Ring Protect (sin ranura microSD)",
+      "connectivitySpec": "Cableado 16–24 V CA (10–40 VA) · Wi-Fi 2.4/5 GHz",
+      "priceRange": "200–250 € / $",
+      "keySpecs": [
+        "Sensor radar 3D para medir distancia real hasta 9 metros",
+        "Vista aérea (Bird's Eye View) sobre mapa satelital",
+        "Pre-Roll en color: graba los 6 segundos previos al evento",
+        "Incluye transformador DIN de 24 V en versión europea"
+      ],
+      "pros": [
+        "Formato 1:1 que muestra desde el rostro del visitante hasta los paquetes en el suelo",
+        "El radar 3D reduce drásticamente las falsas alertas por sombras o árboles",
+        "Wi-Fi de doble banda 5 GHz que abre el vídeo en directo más rápido que modelos a batería"
+      ],
+      "cons": [
+        "No tiene ranura microSD ni soporte RTSP/ONVIF para grabar en NVR",
+        "Sin suscripción Ring Protect solo ves el directo, sin historial ni clips guardados"
+      ],
+      "analysis": "El Ring Video Doorbell Pro 2 es el timbre cableado más avanzado dentro del catálogo de Amazon si buscas inteligencia de detección y compatibilidad nativa con pantallas Echo Show. A diferencia de los timbres convencionales que dependen únicamente de cambios de píxeles para disparar una alerta, su módulo radar 3D calcula la distancia exacta a la que se encuentra una persona en el jardín o porche, permitiéndote dibujar zonas de detección reales en metros y visualizar su trayectoria en la vista aérea. Además, al ir alimentado por transformador de 16 a 24 V CA de forma continua, mantiene activo un búfer constante que añade hasta 6 segundos previos en color (Pre-Roll) a cada clip, evitando perder el momento en que el repartidor llega a la puerta. Su punto débil es el almacenamiento: carece por completo de ranura microSD y de protocolos locales. Cada clip en 1536p HDR se sube cifrado a la nube de Amazon con un consumo de subida de unos 2 a 2.5 Mbps durante el evento, obligando a contratar el plan Ring Protect si deseas revisar grabaciones pasadas.",
+      "queryES": "Ring Video Doorbell Pro 2 cableado amazon",
+      "queryUS": "Ring Video Doorbell Pro 2 wired"
+    },
+    {
+      "name": "Reolink Video Doorbell PoE",
+      "badge": "💾 Mejor Sin Cuotas 24/7",
+      "bestFor": "Usuarios que quieren cero suscripciones, grabación continua en microSD/NVR y cable de red estable",
+      "resolutionSpec": "2K+ 5MP (2560×1920) · 20 fps · H.264",
+      "storageSpec": "microSD hasta 256 GB + NVR/FTP/RTSP",
+      "connectivitySpec": "PoE 802.3af (Ethernet) · Carillón incluido",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Resolución 5MP con ángulo amplio de 180° en diagonal",
+        "Pre-grabación de 6 segundos en local sin pagar nube",
+        "Compatible con ONVIF, RTSP, Synology y Frigate",
+        "Incluye timbre interior inalámbrico (chime) en la caja"
+      ],
+      "pros": [
+        "Cero cuotas mensuales: admite microSD de 256 GB (hasta 7-9 días 24/7)",
+        "Conexión por cable Ethernet PoE inmune a inhibidores Wi-Fi o cortes",
+        "Cuesta menos de la mitad que el Ring Pro 2"
+      ],
+      "cons": [
+        "Requiere pasar un cable de red Cat5e/Cat6 hasta la puerta",
+        "Integración con Alexa más lenta y básica que la nativa de Ring"
+      ],
+      "analysis": "El Reolink Video Doorbell PoE es el antídoto directo al modelo de suscripción de Ring. Por menos de la mitad de precio ofrece un sensor de 5 megapíxeles, carillón interior incluido y grabación continua 24/7 en tarjeta microSD de hasta 256 GB o en un grabador NVR por ONVIF. Gracias al códec H.264 a unos 3 Mbps, una tarjeta High Endurance de 128 GB retiene alrededor de 3.5 días continuos las 24 horas (o más de un mes grabando solo detección de personas y llamadas), incluyendo 6 segundos de pre-grabación local en memoria RAM antes de cada evento.",
+      "queryES": "Reolink Video Doorbell PoE camara timbre amazon",
+      "queryUS": "Reolink Video Doorbell PoE"
+    },
+    {
+      "name": "Ring Battery Doorbell Plus",
+      "badge": "🔋 Alternativa Sin Cables",
+      "bestFor": "Puertas de pisos o chalets donde es imposible pasar cableado eléctrico hasta el marco",
+      "resolutionSpec": "1536×1536 px (1:1) · H.264",
+      "storageSpec": "Solo nube Ring Protect",
+      "connectivitySpec": "Batería extraíble · Wi-Fi 2.4 GHz",
+      "priceRange": "130–160 € / $",
+      "keySpecs": [
+        "Misma lente cuadrada 1536p de cuerpo entero que el Pro 2",
+        "Batería recargable de liberación rápida",
+        "Detección de paquetes y personas con Ring Protect",
+        "Instalación en 10 minutos sin electricista"
+      ],
+      "pros": [
+        "No necesita transformador ni obra eléctrica en la fachada",
+        "Mismo campo visual vertical completo para ver el suelo",
+        "Más económico que el Pro 2"
+      ],
+      "cons": [
+        "Sin radar 3D ni Pre-Roll en color de 6 segundos",
+        "Mayor retraso al despertar el vídeo desde modo reposo"
+      ],
+      "analysis": "Si te atrae el formato cuadrado 1536p y la integración con Alexa pero tu puerta no tiene cables de timbre antiguo ni posibilidad de pasar un transformador, el Ring Battery Doorbell Plus replica la óptica vertical del Pro 2 funcionando con batería recargable. A cambio de esa comodidad de instalación pierdes el radar 3D, el Wi-Fi de 5 GHz y la pre-grabación continua, y tardarás un par de segundos más en abrir el directo cuando alguien pulse el botón.",
+      "queryES": "Ring Battery Doorbell Plus amazon",
+      "queryUS": "Ring Battery Doorbell Plus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "radar-3d-y-preroll",
+      "heading": "Cómo funcionan el radar 3D, la vista aérea y el Pre-Roll en color",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia real entre el Ring Video Doorbell Pro 2 y un timbre Wi-Fi convencional está en su hardware de detección. Mientras la mayoría de timbres analizan la imagen de vídeo buscando píxeles que cambian (lo que dispara avisos con faros de coches o ramas movidas por el viento), el Pro 2 emite ondas de radar para medir a qué distancia real en metros se acerca un cuerpo hacia tu puerta.",
+        "Esto habilita dos funciones muy prácticas: las Zonas de distancia 3D (por ejemplo, ignorar la acera pública más allá de los 4 metros) y la Vista Aérea, que dibuja puntos sobre el mapa de tu parcela indicando el recorrido exacto del visitante. Además, al contar con alimentación continua por cable, graba en bucle en su memoria interna los 6 segundos anteriores a que se active el aviso, algo imposible en timbres a batería sin alimentación permanente."
+      ],
+      "bullets": [
+        "<strong>Formato 1:1 (1536×1536):</strong> Cubre 150° tanto en horizontal como en vertical, eliminando el punto ciego del suelo donde dejan los paquetes.",
+        "<strong>Audio bidireccional con cancelación de eco:</strong> Conversación clara incluso con tráfico moderado en la calle."
+      ]
+    },
+    {
+      "id": "requisitos-electricos-transformador",
+      "heading": "Requisitos eléctricos y cableado: transformador de 16–24 V CA",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar el Ring Pro 2 es conectarlo directamente al transformador antiguo de 8 V CA de un timbre mecánico tradicional. Con 8 voltios o menos de 10 VA, el timbre se reiniciará cada vez que suene el carillón interior o cuando active los LED infrarrojos por la noche. Necesita obligatoriamente entre 16 y 24 V CA con un mínimo de 10 a 40 VA (en Europa la caja suele incluir un transformador de carril DIN de 24 V).",
+        "Si vas a reutilizar los dos hilos del pulsador existente, consulta nuestra guía paso a paso sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo conectar un timbre con vídeo al cableado antiguo</a>. Y si vives en un piso de comunidad de vecinos, revisa antes la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa AEPD sobre timbres con cámara en rellanos</a> para evitar conflictos legales."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu instalación usa un carillón mecánico antiguo en el pasillo, instala el Pro Power Kit incluido en la caja dentro de la campana para estabilizar la corriente y evitar zumbidos continuos."
+      }
+    },
+    {
+      "id": "almacenamiento-nube-vs-local",
+      "heading": "Almacenamiento en la nube Ring Protect frente a alternativas sin cuotas",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser completamente transparente: si no pagas la suscripción Ring Protect, el Pro 2 solo envía notificaciones y muestra vídeo en directo cuando abres la app en ese instante. No guarda ningún clip ni te permite ver quién llamó hace diez minutos. Con el plan básico (alrededor de 4–5 €/mes por cámara) obtienes historial de hasta 180 días en la nube, descarga de vídeos y alertas enriquecidas.",
+        "Si prefieres un sistema donde las grabaciones se queden en tu casa sin cuotas mensuales ni dependencia de servidores externos, puedes comparar otras opciones en nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a> o ver el análisis completo del <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE y Wi-Fi</a>."
+      ]
+    },
+    {
+      "id": "alcance-wifi-y-cuña-angular",
+      "heading": "Conectividad Wi-Fi Dual Band y cuñas de ángulo en la caja",
+      "level": 2,
+      "paragraphs": [
+        "El Ring Pro 2 incluye Wi-Fi de doble banda (2.4 y 5 GHz) y una cuña de esquina en la caja para inclinar el encuadre si la puerta queda perpendicular a la pared del porche. En puertas blindadas o fachadas gruesas, suele rendir mejor en 2.4 GHz por su mayor penetración de señal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo comprar el Ring Video Doorbell Pro 2 y cuándo evitarlo",
+    "paragraphs": [
+      "El Ring Video Doorbell Pro 2 es una compra sobresaliente si tienes un chalet o puerta exterior con acceso a cuadro eléctrico para montar su transformador de 24 V, utilizas dispositivos Alexa Echo Show para ver quién llama con la voz y buscas la mejor detección perimetral por radar del mercado para no recibir falsas alarmas de la calle.",
+      "Por el contrario, debes evitarlo si buscas grabación continua 24/7, si quieres guardar los vídeos en una tarjeta microSD o grabador NVR propio sin pagar cuotas anuales, o si vives en un piso donde el rellano es muy estrecho y el Wi-Fi de 5 GHz llega débil a través de la puerta blindada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ring Video Doorbell Pro 2 funciona sin pagar suscripción?",
+      "answer": "Funciona para recibir avisos cuando llaman al timbre, ver la cámara en directo y hablar por el altavoz bidireccional, pero no graba ni guarda ningún historial de vídeos. Para revisar clips pasados necesitas contratar Ring Protect."
+    },
+    {
+      "question": "¿Puedo grabar el Ring Pro 2 en un NAS o tarjeta microSD?",
+      "answer": "No. No dispone de ranura para tarjeta microSD ni ofrece flujo RTSP u ONVIF para conectarlo a un grabador NVR doméstico o servidor NAS."
+    },
+    {
+      "question": "¿Qué velocidad de subida de internet necesita el Ring Video Doorbell Pro 2?",
+      "answer": "Amazon recomienda al menos 2 Mbps de velocidad de subida estable en la puerta exterior para transmitir vídeo en 1536p HDR sin cortes ni retrasos al abrir la notificación."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

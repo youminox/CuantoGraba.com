@@ -1,0 +1,137 @@
+{
+  "id": 182,
+  "slug": "disco-duro-externo-usb-esata-ampliar-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Cómo Ampliar la Capacidad de un NVR Usando el Puerto eSATA o USB",
+  "metaDescription": "Diferencia entre usar un disco USB para exportar clips frente a una carcasa eSATA externa reconocida como bahía de grabación permanente.",
+  "primaryKeyword": "ampliar grabador nvr con disco externo esata usb",
+  "secondaryKeywords": [
+    "ampliar grabador nvr con disco externo esata usb guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Puerto eSATA (grabación directa) vs. USB (solo backup)",
+    "storageSpec": "Carcasa eSATA + Disco CMR WD Purple / SkyHawk",
+    "connectivitySpec": "Compatible con NVR Hikvision, Dahua y Reolink"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1043,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la inmensa mayoría de grabadores NVR y DVR no puedes ampliar la grabación continua conectando un disco duro externo por USB: el puerto USB sirve exclusivamente para conectar un ratón o exportar clips puntuales en formato MP4/AVI. Para grabar de forma permanente en una unidad externa necesitas que el grabador cuente con un puerto eSATA trasero (presente en muchos modelos Reolink, Hikvision y Dahua) y usar una carcasa eSATA con alimentación propia y un disco CMR.",
+  "sections": [
+    {
+      "id": "diferencia-puerto-usb-vs-esata-nvr",
+      "heading": "Por qué el puerto USB del NVR no graba 24/7 y el eSATA sí",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el disco interno de un grabador NVR de 1 bahía se queda pequeño tras añadir cámaras 4K, el impulso natural es enchufar un disco duro portátil USB 3.0 en la parte trasera. Sin embargo, el firmware embebido (Linux propietario) de prácticamente todos los grabadores domésticos y profesionales bloquea la escritura continua por USB por dos motivos: el ancho de banda compartido y la falta de estabilidad eléctrica ante desconexiones accidentales.",
+        "Por el contrario, el conector <strong>eSATA</strong> (External SATA) es literalmente una extensión directa del bus SATA interno de la placa base. El sistema operativo del NVR reconoce el disco conectado por eSATA exactamente igual que si estuviera atornillado dentro del chasis, permitiéndole formatearlo y grabar vídeo continuo 24/7. Para elegir la unidad interna adecuada para esa carcasa, consulta nuestra guía de <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>."
+      ],
+      "bullets": [
+        "<strong>Puerto USB en NVR:</strong> sirve para ratón, teclado, copia de seguridad manual (exportar clips de incidentes) y actualizaciones de firmware.",
+        "<strong>Puerto eSATA en NVR:</strong> actúa como segunda bahía permanente de grabación o espejo (en modelos Reolink RLN8-410, Hikvision y Dahua compatibles)."
+      ]
+    },
+    {
+      "id": "requisitos-carcasa-esata-disco-cmr",
+      "heading": "Qué carcasa eSATA y qué disco duro necesitas para no tener errores",
+      "level": 2,
+      "paragraphs": [
+        "El conector eSATA estándar transmite únicamente datos, no electricidad (a diferencia de eSATAp). Por ello, debes adquirir una <strong>carcasa externa de 3,5 pulgadas con interfaz eSATA y fuente de alimentación propia</strong> de 12V enchufada a la pared. Evita adaptadores pasivos baratos de eSATA a USB, ya que no funcionarán en sentido inverso hacia el NVR.",
+        "Dentro de esa carcasa externa instala siempre un disco duro específico de videovigilancia con tecnología CMR (como un WD Purple o Seagate SkyHawk). Si montas un disco de escritorio SMR, el grabador sufrirá atascos al sobrescribir bucles antiguos; puedes ver por qué en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs. SMR en discos de videovigilancia</a> y comparar ambas marcas en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs. Seagate SkyHawk</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para ampliar almacenamiento en un NVR",
+        "headers": [
+          "Método de ampliación",
+          "¿Permite grabar 24/7?",
+          "Capacidad máxima típica",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Disco externo USB / Pendrive",
+            "No (solo exportar clips)",
+            "Según archivo",
+            "Solo para copias de seguridad puntuales"
+          ],
+          [
+            "Carcasa externa eSATA + Disco CMR",
+            "Sí (nativo en NVR con eSATA)",
+            "6 TB – 12 TB (según NVR)",
+            "Ideal si tu NVR tiene puerto eSATA libre"
+          ],
+          [
+            "Sustituir disco interno por mayor TB",
+            "Sí (máxima fiabilidad)",
+            "8 TB – 16 TB",
+            "La opción más limpia y protegida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-en-nvr-reolink-hikvision-dahua",
+      "heading": "Cómo inicializar el disco eSATA en el menú del grabador",
+      "level": 2,
+      "paragraphs": [
+        "Conecta el cable eSATA entre la carcasa externa y el NVR con ambos equipos apagados. Enciende primero la carcasa externa para que el disco coja revoluciones y, diez segundos después, enciende el grabador NVR.",
+        "Accede al menú local con el ratón (en Reolink: Configuración > Almacenamiento; en Hikvision/Dahua: Almacenamiento > Gestión de HDD). Verás el nuevo disco listado junto al interno. Selecciónalo y pulsa 'Formatear' o 'Inicializar' para que el grabador cree su sistema de archivos propietario y comience a repartir la grabación entre ambos discos o a continuar en el segundo cuando se llene el primero."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu NVR está protegido por un SAI (UPS), enchufa también la fuente de alimentación de la carcasa eSATA externa al mismo SAI. Si se va la luz y se apaga la carcasa externa mientras el NVR sigue encendido, perderás el volumen eSATA y el disco puede corromperse."
+      }
+    },
+    {
+      "id": "cuando-conviene-cambiar-disco-interno",
+      "heading": "Cuándo es mejor cambiar el disco interno en lugar de usar eSATA",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el puerto eSATA resuelve el problema sin abrir el NVR, dejar un disco girando fuera en una carcasa de plástico añade un cable extra, una fuente de 12V adicional y mayor exposición a golpes accidentales o polvo. Si actualmente tienes un disco interno pequeño (1 TB o 2 TB) y tu NVR admite hasta 6 TB u 8 TB por puerto SATA, suele ser más económico y limpio abrir la tapa del NVR y sustituir el disco interno por un WD Purple de 4 TB u 8 TB.",
+        "Calcula primero cuántos días reales necesitas conservar según tus cámaras y códec H.265 utilizando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> y revisa nuestra tabla de <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro de 1TB, 2TB, 4TB y 8TB</a>."
+      ]
+    },
+    {
+      "id": "alternativa-nas-red-local",
+      "heading": "Ampliación por red local hacia un NAS (NFS / SMB / FTP)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu grabador NVR no tiene puerto eSATA y ya has alcanzado el límite máximo de terabytes en su bahía interna, algunos modelos profesionales de Hikvision y Dahua permiten añadir almacenamiento en red (NetHDD) apuntando a una carpeta compartida NFS o SMB de un servidor NAS en la misma red local.",
+        "No obstante, para la mayoría de hogares basta con ajustar la grabación continua a una mezcla inteligente (sub-stream continuo + main-stream solo en detección de movimiento) o actualizar el disco duro interno a una capacidad superior CMR."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un disco duro USB 3.0 a mi NVR Reolink o Hikvision para grabar más días?",
+      "answer": "No. En la gran mayoría de NVR domésticos y profesionales, el puerto USB únicamente sirve para el ratón y para exportar copias de seguridad manuales de clips concretos, nunca para grabación continua 24/7."
+    },
+    {
+      "question": "¿Qué capacidad máxima admite el puerto eSATA de un NVR?",
+      "answer": "Depende del modelo exacto del grabador, pero suele coincidir con el límite de su puerto SATA interno (habitualmente 6 TB u 8 TB en modelos recientes como el Reolink RLN8-410)."
+    },
+    {
+      "question": "¿Pierdo las grabaciones antiguas del disco interno al conectar un disco eSATA?",
+      "answer": "No. Al inicializar y formatear el nuevo disco eSATA desde el menú del NVR, únicamente se formatea la unidad nueva; el disco interno conserva sus grabaciones intactas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": 222,
+  "slug": "diferencia-camara-bullet-domo-turret-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cámara Bullet vs Domo vs Turret: Cuál Elegir para Exterior",
+  "metaDescription": "Comparativa técnica de efecto disuasorio, reflejos infrarrojos en cúpula, mantenimiento de telarañas y resistencia antivandálica de cada formato.",
+  "primaryKeyword": "diferencia camara bullet domo turret exterior",
+  "secondaryKeywords": [
+    "diferencia camara bullet domo turret exterior guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Formatos Bullet, Domo y Turret",
+    "storageSpec": "Mismo consumo GB/día por sensor",
+    "connectivitySpec": "Wi-Fi / PoE · IP66–IP67 · IK10"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El formato físico de una cámara exterior no cambia su consumo de almacenamiento, pero sí su rendimiento nocturno y resistencia. Las cámaras Bullet ofrecen máximo efecto disuasorio y alcance infrarrojo largo, aunque atraen telarañas y son más fáciles de golpear. Las Domo resisten impactos (IK10) pero sufren reflejos IR si la cúpula se ensucia. Las Turret combinan lo mejor de ambas: óptica sin cúpula libre de reflejos nocturnos y montaje compacto.",
+  "sections": [
+    {
+      "id": "camara-bullet-ventajas-e-inconvenientes",
+      "heading": "Cámaras Bullet (tipo tubo): disuasión visible y largo alcance",
+      "level": 2,
+      "paragraphs": [
+        "La cámara Bullet es el formato clásico alargado con visera superior que sobresale de la fachada mediante un brazo articulado. Su principal ventaja es psicológica: cualquiera que se acerque a una propiedad identifica al instante hacia dónde apunta la cámara, lo que multiplica el efecto disuasorio frente a intrusos.",
+        "A nivel óptico, su cuerpo alargado permite alojar lentes varifocales grandes y matrices de LED infrarrojos potentes capaces de iluminar a 30 o 50 metros de distancia. Sin embargo, presentan dos puntos débiles claros en exterior: la visera y el brazo actúan como soporte ideal para que las arañas tejan telas justo delante de los LED infrarrojos (generando falsas alarmas constantes de noche), y si se instalan a menos de 2,5 metros de altura es relativamente fácil golpearlas o desviarlas con un palo."
+      ],
+      "bullets": [
+        "<strong>Ideal para:</strong> fachadas altas, entradas de fincas, perímetros largos y zonas donde quieras que la cámara se vea claramente.",
+        "<strong>Mantenimiento:</strong> requiere limpiar telarañas cada pocos meses si hay mucha vegetación cerca."
+      ]
+    },
+    {
+      "id": "camara-domo-antivandalica-y-reflejos-ir",
+      "heading": "Cámaras Domo (cúpula): protección antivandálica IK10 y el problema del IR",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras Domo encierran el objetivo y los LED infrarrojos dentro de una semiesfera transparente de policarbonato fijada al techo o pared. Su gran fortaleza es la resistencia mecánica: los modelos con certificación IK10 soportan impactos directos sin romperse ni permitir que alguien gire la lente con la mano, motivo por el cual son el estándar en portales, ascensores, garajes comunitarios y comercios a pie de calle.",
+        "No obstante, en exterior puro tienen un inconveniente técnico importante: la cúpula de plástico. Con el paso de los años el sol vuelve opaco el policarbonato, y si se acumula polvo, gotas de lluvia o arañazos sobre la burbuja, la luz infrarroja de los LED rebota dentro de la propia cúpula creando un velo blanco lechoso (IR glare) que arruina la visión nocturna. Para entender qué niveles de sellado y resistencia necesitas, consulta los <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ]
+    },
+    {
+      "id": "camara-turret-el-estandar-actual",
+      "heading": "Cámaras Turret (torreta): por qué son las favoritas de los instaladores",
+      "level": 2,
+      "paragraphs": [
+        "La cámara Turret (también llamada eyeball o torreta) parece a simple vista una semiesfera compacta similar al domo, pero con una diferencia decisiva: no tiene cúpula de plástico cubriendo la lente. El objetivo y el cristal plano frontal asoman al exterior dentro de una rótula giratoria fijada a la base.",
+        "Al eliminar la burbuja de policarbonato, desaparecen por completo los reflejos infrarrojos nocturnos y el deterioro por rayos UV. Además, su diseño redondo pegado al techo o a la pared no ofrece salientes donde un intruso pueda hacer palanca fácilmente, y resulta mucho menos atractivo para pájaros y telarañas que una Bullet. Por eso, dentro de las <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi para exterior</a> y gamas PoE actuales, el formato Turret suele ofrecer la imagen nocturna más limpia."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre formatos Bullet, Domo y Turret en exterior",
+        "headers": [
+          "Característica",
+          "Bullet (Tubo)",
+          "Domo (Cúpula)",
+          "Turret (Torreta)"
+        ],
+        "rows": [
+          [
+            "Efecto disuasorio visual",
+            "Muy alto (muy visible)",
+            "Bajo / Discreto",
+            "Medio-bajo (estética limpia)"
+          ],
+          [
+            "Reflejos nocturnos IR",
+            "Nulos (cristal plano)",
+            "Altos si la cúpula se ensucia",
+            "Nulos (cristal plano separado)"
+          ],
+          [
+            "Resistencia antivandálica",
+            "Media-baja (brazo palanca)",
+            "Máxima (IK10 real)",
+            "Alta (sin brazo articulado)"
+          ],
+          [
+            "Atracción de telarañas",
+            "Alta (visera frontal)",
+            "Media",
+            "Baja"
+          ],
+          [
+            "Facilidad de ajuste manual",
+            "Muy fácil (rótula exterior)",
+            "Requiere desmontar cúpula",
+            "Fácil (giro en base)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-afecta-el-formato-a-la-grabacion",
+      "heading": "Cómo influyen las telarañas y reflejos en el consumo de almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Aunque dos cámaras Bullet y Turret con el mismo sensor de 4 MP y códec H.265 consumen exactamente los mismos gigabytes en condiciones ideales, el formato físico sí altera el almacenamiento real cuando grabas por detección de movimiento o bitrate variable (VBR).",
+        "En una Bullet invadida por telarañas iluminadas por los infrarrojos, la cámara detectará movimiento falso toda la noche, llenando la tarjeta microSD de clips inútiles. De igual modo, una Domo con reflejos nocturnos obliga al codificador a procesar mucho ruido digital, disparando el bitrate nocturno. Si instalas iluminación nocturna dedicada, revisa nuestra guía sobre <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a> y compara las <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras exteriores con foco LED y sirena</a>. Para estimar los días de historial de tu instalación, utiliza la <a href=\"/calculadora/\">calculadora de almacenamiento CuantoGraba</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si instalas cámaras en techos de porches o aleros a menos de 3 metros, elige formato Turret. Si las colocas en fachada a más de 3,5 metros para vigilar un jardín largo, elige Bullet. Reserva el formato Domo IK10 exclusivamente para zonas al alcance de la mano donde puedan golpearlas."
+      }
+    },
+    {
+      "id": "recomendaciones-practicas-de-montaje",
+      "heading": "Altura de montaje y sellado de cables según el formato",
+      "level": 2,
+      "paragraphs": [
+        "En cualquiera de los tres formatos, la altura recomendada para exteriores residenciales se sitúa entre 2,5 y 3,2 metros: lo suficientemente alta para dificultar el sabotaje manual sin perder el ángulo horizontal necesario para reconocer rostros (si la pones a 5 metros de altura solo verás coronillas). En modelos Turret y Domo instalados en pared vertical, asegúrate de que la rótula permite girar el horizonte 90 grados para que la imagen no quede torcida.",
+        "Por último, recuerda que las cámaras Bullet suelen dejar el latiguillo de red y corriente colgando por detrás del brazo, mientras que las Domo y Turret facilitan ocultar las conexiones dentro de su propia base o sobre una caja estanca circular directamente en la pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Graba mejor de noche una cámara Bullet o una Turret?",
+      "answer": "Con el mismo sensor interno graban prácticamente igual, aunque la Turret suele mantener la lente más limpia de telarañas e insectos que las Bullet con visera. Ambas superan claramente a las Domo de cúpula en claridad nocturna sin reflejos."
+    },
+    {
+      "question": "¿Por qué las cámaras Domo se ponen amarillas o borrosas con el tiempo?",
+      "answer": "La cúpula protectora de plástico policarbonato se degrada con la radiación ultravioleta del sol directo y con microarañazos al limpiarla en seco. Por eso no conviene montar cámaras Domo a pleno sol sin un techo que las proteja."
+    },
+    {
+      "question": "¿Qué formato es mejor si quiero ocultar los cables en la fachada?",
+      "answer": "Las cámaras Turret y Domo permiten pasar el cable directamente por el centro de la base hacia el interior del muro o hacia una caja estanca del mismo diámetro, quedando un acabado mucho más limpio que en las Bullet."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

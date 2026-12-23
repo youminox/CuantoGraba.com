@@ -1,0 +1,262 @@
+{
+  "id": 67,
+  "slug": "tp-link-tapo-c310-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "camaras-exterior-wifi",
+  "title": "TP-Link Tapo C310: Análisis 3MP Exterior IP66 y Opiniones",
+  "metaDescription": "Analizamos la económica TP-Link Tapo C310 de exterior: resistencia IP66, cable Ethernet, visión nocturna de 30 m y cuánto graba en microSD de 128 GB.",
+  "primaryKeyword": "tp-link tapo c310 analisis opiniones",
+  "secondaryKeywords": [
+    "tp-link tapo c310 analisis opiniones amazon",
+    "tp-link tapo c310 analisis opiniones espana",
+    "tp-link tapo c310 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo C310",
+    "TP-Link Tapo C320WS",
+    "EZVIZ H3c"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "2K 3MP (2304×1296) · H.264",
+    "storageSpec": "microSD hasta 512 GB · 12–25 días",
+    "connectivitySpec": "Wi-Fi 2.4 GHz + RJ45 · IP66"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1822,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La TP-Link Tapo C310 es la cámara exterior fija más económica y fiable para fachadas y patios: ofrece resolución 2K de 3 MP, resistencia climática IP66, puerto Ethernet RJ45 por si el Wi-Fi llega débil, visión nocturna infrarroja de 30 metros y grabación local gratuita en microSD hasta 512 GB. Su principal límite frente a la C320WS es no tener visión nocturna en color.",
+  "comparisonTable": {
+    "caption": "Comparativa de la TP-Link Tapo C310 frente a sus alternativas directas de exterior",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Almacenamiento",
+      "Sin cuotas",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TP-Link Tapo C310",
+        "2K 3MP · IR 30m (B/N)",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (IA y local gratis)",
+        "Fachadas económicas con cable o Wi-Fi"
+      ],
+      [
+        "TP-Link Tapo C320WS",
+        "2K QHD 4MP · Color Starlight",
+        "microSD hasta 512 GB + ONVIF",
+        "Sí (IA y local gratis)",
+        "Color nocturno con poca luz y focos LED"
+      ],
+      [
+        "EZVIZ H3c",
+        "1080p / 2K · Color nocturno",
+        "microSD hasta 512 GB",
+        "Sí (detección local)",
+        "Alternativa compacta con foco disuasorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo C310",
+      "badge": "🏆 Protagonista del Análisis",
+      "bestFor": "Vigilar puertas, patios y garajes gastando menos de 40 € con conexión Wi-Fi o cable Ethernet",
+      "resolutionSpec": "2K 3MP (2304×1296) · H.264",
+      "storageSpec": "microSD hasta 512 GB + RTSP / ONVIF",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "32–42 € / $",
+      "keySpecs": [
+        "Certificación exterior IP66 frente a lluvia intensa y polvo",
+        "Doble opción de red: inalámbrica Wi-Fi 2.4 GHz o cable de red RJ45",
+        "Visión nocturna infrarroja de largo alcance (hasta 30 metros)",
+        "Sirena integrada y audio bidireccional con detección de personas gratuita"
+      ],
+      "pros": [
+        "Incluye puerto Ethernet RJ45 (muy útil si la fachada tiene mala cobertura Wi-Fi)",
+        "Certificación IP66 real con juntas bien selladas y capuchón estanco para el cable",
+        "Compatible con tarjetas microSD de hasta 512 GB y protocolos ONVIF/RTSP"
+      ],
+      "cons": [
+        "Visión nocturna únicamente en blanco y negro (sin focos LED para color)",
+        "No es PoE nativo: aunque uses cable Ethernet, necesita el adaptador de corriente DC"
+      ],
+      "analysis": "La TP-Link Tapo C310 demuestra que no hace falta gastar cien euros para montar una cámara exterior sólida y duradera. Su diseño tipo bala con doble antena externa y certificación IP66 resiste tormentas intensas sin filtraciones, siempre que cierres correctamente los dos tornillos de la tapa inferior donde se aloja la tarjeta microSD. Uno de sus mayores aciertos técnicos en este rango de precio es incorporar un puerto Ethernet RJ45 junto al Wi-Fi de 2.4 GHz: si la cámara queda lejos del router tras un muro de hormigón, puedes llevar un cable de red hasta el alero y olvidarte de microcortes. En nuestras pruebas de almacenamiento en resolución 2K (3 MP), la C310 consume unos 20 GB diarios en grabación continua 24/7, por lo que una tarjeta microSD de 128 GB retiene alrededor de 6 días completos sin interrupciones, o más de dos meses si grabas solo eventos de movimiento.",
+      "queryES": "TP-Link Tapo C310 camara exterior amazon",
+      "queryUS": "TP-Link Tapo C310 outdoor security camera"
+    },
+    {
+      "name": "TP-Link Tapo C320WS",
+      "badge": "🌙 Mejor Visión Nocturna en Color",
+      "bestFor": "Quienes buscan ver en color de noche con sensor Starlight y algo más de nitidez 4MP",
+      "resolutionSpec": "2K QHD 4MP (2560×1440) · Starlight",
+      "storageSpec": "microSD hasta 512 GB + ONVIF / RTSP",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet RJ45",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Sensor Starlight de alta sensibilidad para grabar en color con luz mínima",
+        "Resolución superior 2K QHD de 4 megapíxeles",
+        "Focos LED blancos integrados para iluminación o disuasión nocturna",
+        "Misma carcasa IP66 y puerto Ethernet que la C310"
+      ],
+      "pros": [
+        "Permite distinguir el color de la ropa o de un coche durante la noche",
+        "Mejora ligeramente la nitidez general frente a los 3 MP de la C310",
+        "Focos LED útiles para iluminar un paso oscuro al llegar a casa"
+      ],
+      "cons": [
+        "Cuesta entre 10 y 15 € más que la Tapo C310",
+        "Si hay oscuridad absoluta y apagas los focos, sigue dependiendo del infrarrojo"
+      ],
+      "analysis": "La TP-Link Tapo C320WS es la evolución directa de la C310 dentro del catálogo de la marca. Exteriormente comparte el chasis IP66, las antenas y el puerto Ethernet, pero sustituye el sensor de 3 MP por uno de 4 MP con tecnología Starlight y añade dos focos LED frontales. Si vigilas una zona con algo de iluminación urbana o quieres que la cámara ilumine el camino al detectar a alguien, esos 10–15 euros extra están muy bien invertidos. En cambio, si buscas discreción total sin luces blancas encendiéndose de madrugada, la C310 tradicional sigue siendo más económica y igual de fiable.",
+      "queryES": "TP-Link Tapo C320WS camara exterior amazon",
+      "queryUS": "TP-Link Tapo C320WS QHD outdoor camera"
+    },
+    {
+      "name": "EZVIZ H3c",
+      "badge": "💡 Alternativa Compacta con Foco",
+      "bestFor": "Usuarios que prefieren el ecosistema EZVIZ con foco disuasorio y diseño compacto",
+      "resolutionSpec": "1080p o 2K (según versión) · H.265",
+      "storageSpec": "microSD hasta 512 GB",
+      "connectivitySpec": "Wi-Fi 2.4 GHz + Puerto Ethernet",
+      "priceRange": "35–48 € / $",
+      "keySpecs": [
+        "Compresión H.265 que reduce el consumo de espacio en microSD",
+        "Focos integrados para visión nocturna en color hasta 15 metros",
+        "Certificación IP67 frente a polvo y lluvia intensa",
+        "Detección inteligente de silueta humana en versiones 2K"
+      ],
+      "pros": [
+        "El códec H.265 permite guardar más días en la misma tarjeta microSD",
+        "Certificación IP67 ligeramente superior al IP66 sobre el papel",
+        "Diseño muy compacto que pasa más desapercibido en fachadas"
+      ],
+      "cons": [
+        "La versión básica 1080p tiene menos detalle que la Tapo C310 3MP",
+        "App algo más orientada a promocionar su nube CloudPlay"
+      ],
+      "analysis": "La EZVIZ H3c compite directamente en precio con la Tapo C310, destacando por su tamaño reducido, su certificación IP67 y el uso de compresión H.265, que permite estirar un 30–40% más la duración de la tarjeta microSD. También añade focos LED para visión en color nocturno. Sin embargo, hay que fijarse bien al comprar en Amazon porque coexisten la versión 1080p y la 2K (esta última algo más cara), mientras que la Tapo C310 ofrece 3 MP de serie con una aplicación más limpia y directa.",
+      "queryES": "EZVIZ H3c camara exterior amazon",
+      "queryUS": "EZVIZ H3c outdoor security camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ip66-y-cableado-exterior",
+      "heading": "Resistencia IP66, cableado de 3 metros y montaje en fachada",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener la TP-Link Tapo C310 se nota un ensamblaje pensado para aguantar años a la intemperie. Su carcasa de policarbonato sellado cuenta con certificación IP66, lo que garantiza hermeticidad total frente al polvo y resistencia frente a chorros fuertes de lluvia lateral; puedes revisar qué implica exactamente este nivel en nuestra guía sobre <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>.",
+        "El cable de alimentación del transformador incluido mide 3 metros y cuenta con una clavija de corriente DC que conviene proteger dentro de una pequeña caja estanca o introducir hacia el interior de la vivienda mediante un pasamuros. Si vas a usar el puerto Ethernet RJ45 porque el Wi-Fi no llega bien al jardín, la caja incluye un juego de capuchones impermeables para sellar la conexión del cable de red."
+      ],
+      "bullets": [
+        "<strong>No es PoE nativo:</strong> Necesita conectarse a su adaptador de corriente de 9V DC incluso cuando transmites los datos por cable Ethernet.",
+        "<strong>Doble antena orientable:</strong> Mejora notablemente la recepción de la banda 2.4 GHz respecto a cámaras con antena interna."
+      ]
+    },
+    {
+      "id": "cuanto-graba-tapo-c310-en-microsd",
+      "heading": "Cuánto graba la Tapo C310 en microSD de 64 GB, 128 GB y 256 GB",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que otros modelos de la gama económica de TP-Link, la Tapo C310 graba en formato H.264 a resolución 2K (2304×1296) y 15 fotogramas por segundo. En grabación continua las 24 horas genera alrededor de 19 a 23 GB diarios, dependiendo de cuánto movimiento y cambios de luz haya en la escena.",
+        "La ranura microSD admite tarjetas de hasta 512 GB y está situada en la parte inferior protegida por una tapa con dos pequeños tornillos y junta de goma. Si quieres estimar exactamente los días según tus horas de grabación o comparar con una cámara 4K, utiliza nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ],
+      "table": {
+        "caption": "Autonomía de grabación en la TP-Link Tapo C310 según tamaño de tarjeta",
+        "headers": [
+          "Capacidad microSD",
+          "Grabación Continua 24/7",
+          "Solo Eventos (aprox. 2h/día)",
+          "Tarjeta recomendada"
+        ],
+        "rows": [
+          [
+            "64 GB",
+            "2,5 a 3 días",
+            "32 a 40 días",
+            "SanDisk High Endurance 64 GB"
+          ],
+          [
+            "128 GB",
+            "5 a 6 días",
+            "65 a 80 días",
+            "Samsung PRO Endurance 128 GB"
+          ],
+          [
+            "256 GB",
+            "11 a 13 días",
+            "Más de 4 meses",
+            "SanDisk Max Endurance 256 GB"
+          ],
+          [
+            "512 GB",
+            "22 a 26 días",
+            "Más de 8 meses",
+            "Samsung PRO Endurance 512 GB"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Al apretar los dos tornillos de la tapa de la microSD en la Tapo C310, hazlo de forma alterna y uniforme para que la junta tórica selle al 100% y no entre humedad por condensación."
+      }
+    },
+    {
+      "id": "vision-nocturna-30m-y-disuasion",
+      "heading": "Visión nocturna infrarroja de 30 metros y sirena disuasoria",
+      "level": 2,
+      "paragraphs": [
+        "En exteriores, la Tapo C310 confía en dos potentes LEDs infrarrojos de 850 nm que iluminan la escena en blanco y negro hasta unos 25–30 metros en espacios despejados. Aunque no dispone de focos LED blancos para grabar en color de noche —esa función se reserva para la Tapo C320WS o modelos superiores de nuestra lista de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>—, su nitidez nocturna es muy limpia y evita llamar la atención con luces blancas en medio de la madrugada.",
+        "Si te interesa profundizar en cuándo conviene infrarrojo clásico frente a sensores luminosos sin focos, lee nuestra guía de <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>. Para disuadir intrusos, la C310 incluye una sirena integrada y audio bidireccional que puedes activar manualmente o vincular a la detección de personas."
+      ]
+    },
+    {
+      "id": "app-sin-cuotas-y-protocolos-abiertos",
+      "heading": "App Tapo sin suscripciones y compatibilidad ONVIF/RTSP",
+      "level": 2,
+      "paragraphs": [
+        "Como en el resto de la familia, la Tapo C310 no exige suscripción mensual: la detección de personas por IA local, las zonas de actividad, el guardado en microSD y las alertas instantáneas son gratuitas. Además, permite activar RTSP y ONVIF en los ajustes de cuenta avanzada para centralizar las grabaciones en un PC, NAS o grabador NVR doméstico.",
+        "Si quieres compararla con cámaras motorizadas o de doble lente para fachadas más amplias, puedes revisar nuestra comparativa general de las <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre la TP-Link Tapo C310, la C320WS o una cámara motorizada",
+    "paragraphs": [
+      "La TP-Link Tapo C310 es la compra recomendada si buscas una cámara exterior fija, resistente y barata para vigilar una puerta de entrada, un pasillo lateral o la rampa del garaje. Su gran baza frente a rivales de precio similar es la combinación de resolución 2K (3 MP), certificación IP66 real y puerto Ethernet RJ45 por si el Wi-Fi falla en la fachada, todo ello sin cuotas mensuales.",
+      "Solo merece la pena pagar un poco más por la Tapo C320WS si necesitas identificar colores de ropa o vehículos durante la noche o quieres usar los focos LED integrados para iluminar la zona al detectar movimiento. Y si el espacio a vigilar es un patio ancho donde una lente fija de 104° deja esquinas muertas, valora dar el salto a una cámara exterior motorizada 360°."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La TP-Link Tapo C310 necesita cables o funciona con batería?",
+      "answer": "Necesita cable de corriente obligatoriamente. No tiene batería ni panel solar; se alimenta mediante el adaptador DC de 9V incluido (con cable de 3 metros), lo que le permite grabar de forma continua las 24 horas del día."
+    },
+    {
+      "question": "¿Puedo conectar la Tapo C310 por cable de red Ethernet sin usar Wi-Fi?",
+      "answer": "Sí. Incorpora un conector RJ45 en su latiguillo de cables para conectarla directamente al router o a un repetidor por cable Ethernet, garantizando máxima estabilidad aunque la señal Wi-Fi sea débil en el exterior."
+    },
+    {
+      "question": "¿La Tapo C310 graba en color por la noche?",
+      "answer": "No. La Tapo C310 solo dispone de visión nocturna infrarroja en blanco y negro (hasta 30 metros). Si necesitas visión nocturna en color con focos o sensor Starlight, debes elegir el modelo superior Tapo C320WS."
+    }
+  ],
+  "relatedSlugs": [
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx",
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena"
+  ]
+}

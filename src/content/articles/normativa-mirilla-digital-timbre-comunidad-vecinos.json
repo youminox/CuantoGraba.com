@@ -1,0 +1,144 @@
+{
+  "id": 49,
+  "slug": "normativa-mirilla-digital-timbre-comunidad-vecinos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Es Legal Poner una Mirilla Digital o Timbre con Cámara en un Piso",
+  "metaDescription": "Criterios actuales de la AEPD en rellanos comunitarios: cuándo se necesita permiso de la comunidad de propietarios y cómo evitar grabar puertas vecinas.",
+  "primaryKeyword": "es legal mirilla digital timbre camara comunidad vecinos",
+  "secondaryKeywords": [
+    "es legal mirilla digital timbre camara comunidad vecinos guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Uso doméstico vs Videovigilancia",
+    "storageSpec": "Retención máx. 30 días / Eventos",
+    "connectivitySpec": "RGPD · AEPD · Ley Propiedad Horizontal"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí es legal instalar una mirilla digital o un timbre con cámara en la puerta de tu piso sin pedir permiso a la comunidad siempre que funcione únicamente como mirilla activa (en directo al pulsar el timbre o mirar la pantalla, sin grabar ni almacenar imágenes de zonas comunes). En cambio, si el dispositivo graba el rellano por detección de movimiento o capta puertas de vecinos, se aplica la normativa de videovigilancia y necesitas acuerdo de la Junta de Propietarios (3/5 partes) además de cumplir el RGPD.",
+  "sections": [
+    {
+      "id": "diferencia-entre-mirilla-activa-y-videovigilancia",
+      "heading": "La línea roja legal: ver en directo vs grabar el rellano",
+      "level": 2,
+      "paragraphs": [
+        "En España, la Agencia Española de Protección de Datos (AEPD) y los tribunales distinguen claramente entre dos escenarios al colocar una cámara en la puerta de una vivienda dentro de un edificio. El primero es el uso puramente doméstico como sustituto de la mirilla óptica tradicional o del telefonillo: el dispositivo solo muestra la imagen en tiempo real cuando alguien llama al timbre o cuando tú pulsas el botón interior para ver quién hay fuera, sin almacenar vídeo ni fotografías en memoria.",
+        "El segundo escenario ocurre cuando instalas uno de los <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a> o una mirilla con tarjeta microSD y activas la grabación automática por detección de movimiento o grabación continua 24/7. Al captar y conservar imágenes de un espacio común (el rellano, el ascensor o el paso de los vecinos hacia sus pisos), el sistema deja de estar amparado por la excepción doméstica y pasa a considerarse videovigilancia en zona comunitaria."
+      ],
+      "bullets": [
+        "<strong>Sin grabación ni almacenamiento:</strong> Uso equivalente a un videoportero; no requiere permiso de la comunidad ni cartel de zona videovigilada.",
+        "<strong>Con grabación de movimiento o 24/7 en rellano:</strong> Requiere autorización de la comunidad de propietarios y cumplimiento íntegro del RGPD.",
+        "<strong>Audio en zonas comunes:</strong> Grabar conversaciones privadas de vecinos en el rellano de forma continua es desproporcionado y está prohibido."
+      ]
+    },
+    {
+      "id": "permiso-comunidad-de-propietarios",
+      "heading": "Cuándo necesitas permiso de la comunidad de propietarios (Ley de Propiedad Horizontal)",
+      "level": 2,
+      "paragraphs": [
+        "El rellano y la fachada exterior de tu puerta son elementos comunes del edificio. Si colocas un timbre con cámara atornillado a la pared del rellano o si el dispositivo graba imágenes de ese espacio común, el artículo 17.3 de la Ley de Propiedad Horizontal establece que la instalación de sistemas de vigilancia en zonas comunes requiere el voto favorable de las tres quintas partes (3/5) del total de propietarios que representen las 3/5 partes de las cuotas de participación.",
+        "Por el contrario, una mirilla digital empotrada en el orificio estándar de tu propia hoja de la puerta que no altera la estética exterior ni graba el rellano (solo muestra la imagen al pulsar o mirar) suele considerarse una mejora privativa permitida. No obstante, si vives en un edificio con estatutos muy estrictos sobre la estética de las puertas, conviene revisar dichos estatutos antes de perforar o cambiar herrajes."
+      ],
+      "table": {
+        "caption": "Requisitos legales según el tipo de dispositivo y configuración en un piso",
+        "headers": [
+          "Escenario de instalación",
+          "¿Permiso comunidad?",
+          "¿Cartel informativo?",
+          "Riesgo de sanción AEPD"
+        ],
+        "rows": [
+          [
+            "Mirilla digital sin grabación (solo pantalla en directo)",
+            "No (salvo estética en estatutos)",
+            "No",
+            "Nulo"
+          ],
+          [
+            "Timbre en puerta con grabación SOLO al pulsar y sin ver puertas vecinas",
+            "Recomendable si va en pared común",
+            "Recomendable si almacena clips",
+            "Bajo / Moderado"
+          ],
+          [
+            "Timbre o mirilla grabando 24/7 o por movimiento todo el rellano",
+            "Sí (mayoría 3/5 en Junta)",
+            "Obligatorio + Registro",
+            "Alto (multas de 300 a 3.000+ €)"
+          ],
+          [
+            "Cámara enfocando directamente la puerta de un vecino",
+            "Ilegal incluso con permiso",
+            "No subsanable",
+            "Muy alto (intimidad)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "principio-de-proporcionalidad-y-puertas-vecinas",
+      "heading": "Cómo evitar grabar la puerta de enfrente o el ascensor",
+      "level": 2,
+      "paragraphs": [
+        "El principio de minimización de datos del RGPD exige captar únicamente el espacio estrictamente necesario para la finalidad de seguridad. Si tienes la puerta de un vecino justo enfrente a dos metros, una cámara con gran angular de 160° captará cada entrada y salida de esa familia, vulnerando su derecho a la intimidad. La AEPD ha impuesto sanciones recurrentes por mirillas digitales que grababan el interior de la vivienda vecina cada vez que el vecino abría su puerta.",
+        "Para minimizar riesgos en caso de contar con permiso o usar funciones de videoportero, aplica medidas técnicas físicas y de software: utiliza una cuña angular para orientar la lente hacia el suelo o hacia un lateral ciego, habilita las «zonas de privacidad» (máscaras negras permanentes) que ofrecen modelos como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell</a> para tapar la puerta de enfrente, y desactiva la grabación continua 24/7."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu objetivo es vigilar quién llama pero evitar conflictos legales en un rellano compartido, desactiva la grabación automática por movimiento en la tarjeta microSD y configura el timbre para grabar únicamente un clip corto cuando alguien pulsa físicamente el botón de llamada, aplicando máscaras de privacidad sobre las puertas ajenas."
+      }
+    },
+    {
+      "id": "chalets-unifamiliares-vs-pisos",
+      "heading": "Diferencia clave si vives en un chalet o adosado con acceso a la calle",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una vivienda unifamiliar, no existe comunidad de vecinos que autorice tu puerta, pero sí entra en juego la prohibición de grabar la vía pública (la acera o la calzada). Un timbre instalado en la verja exterior de un chalet solo puede captar la franja mínima e imprescindible de acceso a tu propiedad, nunca la acera de enfrente ni el paso habitual de peatones.",
+        "En chalets donde la puerta está retranqueada dentro de tu propia parcela o jardín privado, puedes grabar las 24 horas en microSD o NVR con total tranquilidad amparado en el uso doméstico, siempre que el ángulo de visión quede contenido dentro de tus límites de propiedad."
+      ]
+    },
+    {
+      "id": "checklist-para-instalar-sin-problemas",
+      "heading": "Lista de comprobación antes de instalar tu timbre o mirilla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar e instalar tu equipo, confirma estos cuatro puntos: primero, decide si te basta con una mirilla sin grabación continua o si necesitas historial de eventos (en cuyo caso deberás llevar el tema a la próxima Junta). Segundo, comprueba si vas a aprovechar el cableado existente siguiendo nuestra guía de <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo conectar un timbre con vídeo al cableado antiguo</a> o si prefieres batería para no taladrar.",
+        "Tercero, configura las máscaras de privacidad y reduce el tiempo de retención de clips en la app a un máximo de 7 a 15 días (el límite legal máximo en España es de 30 días). Cuarto, informa con transparencia a tus vecinos cercanos si vas a instalar una mirilla digital que solo funciona al pulsar, ya que la mayoría de denuncias ante la AEPD nacen por desconocimiento o desconfianza en el rellano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden obligar a quitar una mirilla digital que no graba nada?",
+      "answer": "Si la mirilla sustituye a la mirilla óptica tradicional en el mismo agujero de tu puerta y únicamente muestra la imagen en directo cuando alguien llama o miras la pantalla interior sin almacenar vídeos ni fotos, no invade zonas comunes con tratamiento de datos y los tribunales suelen respaldar su instalación frente a quejas infundadas."
+    },
+    {
+      "question": "¿Puedo poner una mirilla que grabe solo si alguien intenta forzar mi cerradura?",
+      "answer": "Técnicamente muchos modelos graban al detectar movimiento muy cercano o vibración en la puerta. Sin embargo, para la AEPD cualquier grabación automática en un rellano comunitario requiere autorización previa de la comunidad de propietarios y cartel informativo, aunque sea por un evento de seguridad puntual."
+    },
+    {
+      "question": "¿Qué pasa si el timbre con cámara tiene ángulo hacia la calle en un bajo?",
+      "answer": "Los particulares tienen prohibido grabar la vía pública de forma general. Si tu puerta da directamente a la acera, debes usar una cuña angular o máscaras de privacidad para que la cámara capte únicamente a la persona situada justo frente a tu puerta y nunca la acera o coches que pasan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "timbre-video-bateria-vs-cableado-poe-diferencias"
+  ]
+}

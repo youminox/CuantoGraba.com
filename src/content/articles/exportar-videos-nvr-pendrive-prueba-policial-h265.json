@@ -1,0 +1,143 @@
+{
+  "id": 226,
+  "slug": "exportar-videos-nvr-pendrive-prueba-policial-h265",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Cómo Exportar Grabaciones de un NVR a MP4 para Entregar a la Policía",
+  "metaDescription": "Formato nativo frente a MP4 reproducible en cualquier ordenador, integridad de marca de agua temporal y errores comunes de formato FAT32.",
+  "primaryKeyword": "exportar video nvr pendrive mp4 prueba policial",
+  "secondaryKeywords": [
+    "exportar video nvr pendrive mp4 prueba policial guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "MP4 H.264/H.265 vs Formato Nativo (.dav)",
+    "storageSpec": "Pendrive USB 3.0 · FAT32 (<4 GB) o exFAT",
+    "connectivitySpec": "NVR HDMI local o Cliente Web/VMS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para entregar grabaciones de un NVR a la policía o al juzgado sin problemas de lectura, exporta el tramo horario en formato MP4 (si el grabador lo permite) junto con una copia en formato nativo (.dav, .mp4 propietario o .h264) y el reproductor oficial incluido. Formatea el pendrive en FAT32 para clips menores de 4 GB o en exFAT/NTFS si el archivo es mayor, y verifica siempre que la fecha y hora superpuestas sean exactas.",
+  "sections": [
+    {
+      "id": "formato-nativo-vs-mp4-estandar",
+      "heading": "Formato nativo (.dav / .h264) frente a MP4 reproducible en cualquier PC",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ocurre un robo o un incidente y un agente te pide una copia en memoria USB, el error más común es entregar archivos propietarios (como .dav en Dahua, .264 en grabadores genéricos o archivos sin extensión de Hikvision) que el ordenador estándar de la comisaría no puede abrir con Windows Media Player.",
+        "La buena práctica profesional es exportar el vídeo en dos formatos dentro de la misma carpeta del pendrive: primero, en formato MP4 estándar (la mayoría de NVR modernos de Reolink, Hikvision o Dahua permiten elegir MP4 directamente en el menú de Exportar / Backup); y segundo, una copia en formato nativo con la opción 'Incluir reproductor' marcada. El MP4 garantiza visualización inmediata en cualquier comisaría o móvil, mientras que el archivo nativo conserva la firma digital de integridad por si un perito judicial necesita verificar que no ha sido editado."
+      ],
+      "bullets": [
+        "<strong>MP4 (H.264 / H.265):</strong> reproducible al instante en VLC, Windows y macOS.",
+        "<strong>Formato nativo + Player:</strong> útil si el juzgado exige verificación forense o si el NVR antiguo no exporta en MP4.",
+        "<strong>Nunca edites el vídeo:</strong> no recortes ni re-codifiques el archivo en un editor doméstico; entrega el corte original salido del NVR."
+      ]
+    },
+    {
+      "id": "preparar-pendrive-fat32-vs-exfat",
+      "heading": "Preparar el pendrive: el fallo clásico del límite de 4 GB en FAT32",
+      "level": 2,
+      "paragraphs": [
+        "Muchos grabadores NVR tienen un menú de copia de seguridad muy estricto con el sistema de archivos de la memoria USB. Los modelos clásicos solo reconocen pendrives formateados en FAT32, un sistema antiguo que impide guardar archivos individuales mayores de 4 GB. Si intentas exportar 2 horas seguidas de una cámara 4K (que pueden pesar 6 GB) en un USB FAT32, la exportación fallará al llegar al 65 % o dará un error genérico de escritura.",
+        "Para evitarlo, divide la exportación en tramos de 15 o 30 minutos (que además agilizan la búsqueda del momento exacto del incidente), o comprueba si tu NVR admite pendrives en formato exFAT o NTFS. También conviene usar un pendrive USB 3.0 de marca fiable conectado directamente al puerto USB trasero o frontal del NVR (evitando alargadores USB). Si estás eligiendo equipo nuevo, revisa nuestros <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> y <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">kits de cámaras PoE con NVR</a>."
+      ],
+      "table": {
+        "caption": "Tamaño aproximado de exportación según duración y resolución de la cámara",
+        "headers": [
+          "Duración del clip",
+          "Cámara 1080p (2 Mbps)",
+          "Cámara 2K (4 Mbps)",
+          "Cámara 4K (8 Mbps)"
+        ],
+        "rows": [
+          [
+            "10 minutos",
+            "~150 MB",
+            "~300 MB",
+            "~600 MB"
+          ],
+          [
+            "30 minutos",
+            "~450 MB",
+            "~900 MB",
+            "~1,8 GB"
+          ],
+          [
+            "1 hora",
+            "~900 MB",
+            "~1,8 GB",
+            "~3,6 GB (casi límite FAT32)"
+          ],
+          [
+            "2 horas",
+            "~1,8 GB",
+            "~3,6 GB",
+            "~7,2 GB (requiere exFAT/NTFS o dividir)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-exportacion-nvr-y-vms",
+      "heading": "Paso a paso para exportar desde el NVR por HDMI o desde el PC",
+      "level": 2,
+      "paragraphs": [
+        "Tienes dos vías para extraer la prueba. La más directa es conectar un ratón y el pendrive al propio NVR con un monitor HDMI: entra en Menú Principal > Reproducción (o Exportar / Backup), selecciona la cámara o cámaras afectadas, marca la fecha, la hora de inicio y la hora de fin (añade siempre 5 minutos antes y 5 minutos después del hecho), pulsa Exportar y selecciona el formato MP4.",
+        "La segunda vía —a menudo mucho más rápida si tienes varias cámaras 4K— es acceder al NVR desde un ordenador en la misma red local usando su navegador web o el software oficial del fabricante (iVMS-4200 en Hikvision, SmartPSS en Dahua, Reolink Client en Reolink). Desde el PC puedes descargar los clips por cable Ethernet Gigabit en segundos y guardarlos directamente en tu disco duro y en el pendrive sin pelearte con la interfaz USB del grabador."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Antes de entregar el pendrive, pruébalo en un ordenador distinto reproduciendo el archivo MP4 con VLC Media Player para confirmar que se abre sin contraseña, que tiene audio (si la cámara graba sonido) y que la hora impresa en pantalla coincide con la hora real."
+      }
+    },
+    {
+      "id": "marca-de-agua-y-hora-del-sistema",
+      "heading": "Reloj del NVR desfasado y validez de la marca de agua temporal",
+      "level": 2,
+      "paragraphs": [
+        "Una incidencia frecuente en juicios o atestados ocurre cuando el reloj interno del NVR está adelantado o atrasado una hora (por no activar el cambio automático de horario de verano/invierno o el servidor NTP). Si notas un desfase horario respecto a la hora real en el momento de exportar, no cambies el reloj del NVR retroactivamente antes de sacar el vídeo; expórtalo tal cual y anota por escrito el desfase exacto en tu declaración para evitar dudas de manipulación.",
+        "Para evitar este problema a futuro, activa la sincronización automática NTP en tu grabador y asegúrate de entender la arquitectura de red revisando <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">la diferencia entre NVR y DVR</a> y <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">cómo funciona PoE en cámaras de seguridad</a>. Si quieres estimar cuántos días permanecen disponibles tus grabaciones antes de sobrescribirse, usa la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a>."
+      ]
+    },
+    {
+      "id": "problemas-reproduccion-h265-en-windows",
+      "heading": "Por qué un MP4 en H.265 a veces no se ve en Windows sin VLC",
+      "level": 2,
+      "paragraphs": [
+        "Aunque exportes en contenedor MP4, si la cámara graba con el códec moderno H.265 (HEVC), muchos ordenadores Windows antiguos o corporativos muestran la pantalla en negro y solo reproducen el audio porque no tienen instalada la extensión de pago HEVC de Microsoft. La solución inmediata es reproducirlo con VLC Media Player (gratuito y compatible con H.265 nativo) o comprobar si el software cliente del NVR permite transcodificar a H.264 al exportar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tengo para sacar el vídeo del NVR antes de que se borre?",
+      "answer": "Depende de la capacidad del disco duro y del número de cámaras (normalmente entre 7 y 30 días). En cuanto ocurra un incidente, exporta el vídeo de inmediato o bloquea/protege el archivo en el menú del NVR para que la grabación en bucle no lo sobrescriba."
+    },
+    {
+      "question": "¿Puedo grabar con el móvil la pantalla del monitor si tengo prisa?",
+      "answer": "Sirve como referencia rápida para enseñárselo a una patrulla en el momento, pero pierde muchísima nitidez, introduce reflejos y carece de metadatos originales. Entrega siempre el archivo MP4 o nativo exportado en pendrive para la denuncia formal."
+    },
+    {
+      "question": "¿Por qué el pendrive de 64 GB o 128 GB no me aparece en el NVR?",
+      "answer": "Muchos pendrives de 64 GB o más vienen de fábrica formateados en exFAT. Si tu NVR es antiguo y solo lee FAT32, formatéalo en FAT32 desde el propio menú del NVR o usa un pendrive de 16 GB o 32 GB en FAT32."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-grabadores-nvr-centralitas-locales",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

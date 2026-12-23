@@ -1,0 +1,144 @@
+{
+  "id": 42,
+  "slug": "como-orientar-panel-solar-camara-seguridad-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Cómo Orientar e Inclinar un Panel Solar para Cámaras en Invierno",
+  "metaDescription": "Azimut sur/norte según hemisferio, ángulo de inclinación óptimo y cuántas horas de sol directo al día necesita una cámara para mantenerse al 100%.",
+  "primaryKeyword": "orientar panel solar camara seguridad invierno",
+  "secondaryKeywords": [
+    "orientar panel solar camara seguridad invierno guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Inclinación óptima 45°–55°",
+    "storageSpec": "Sustenta grabación por eventos",
+    "connectivitySpec": "Paneles 3W a 6W USB-C/MicroUSB"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener cargada una cámara de seguridad en invierno, orienta el panel solar hacia el Sur verdadero en el hemisferio norte (España, México) o hacia el Norte verdadero en el hemisferio sur (Argentina, Chile), con una inclinación pronunciada de entre 45° y 55° respecto a la horizontal. Con esa posición y al menos 3 horas de sol directo sin sombras, un panel de 5W a 6W compensa el consumo diario.",
+  "sections": [
+    {
+      "id": "orientacion-azimut-segun-hemisferio",
+      "heading": "Orientación exacta (azimut) según tu país y hemisferio",
+      "level": 2,
+      "paragraphs": [
+        "En verano el sol sube casi hasta la vertical y cualquier orientación razonable genera suficiente energía. El verdadero reto llega entre noviembre y febrero: los días son cortos, la radiación es más débil y el sol describe un arco muy bajo sobre el horizonte.",
+        "Si instalas tu cámara en España, México o el resto del hemisferio norte, la regla es innegociable: el panel solar debe mirar hacia el Sur geográfico (180° en la brújula del móvil). Si estás en el hemisferio sur —como Chile, Argentina o Uruguay—, debes orientarlo exactamente hacia el Norte geográfico (0°). Una ligera desviación hacia el Este o el Oeste reduce la cosecha energética justo en las horas centrales del mediodía."
+      ],
+      "bullets": [
+        "<strong>Evita el norte en España/México:</strong> Un panel mirando al norte apenas recibe radiación directa en invierno y la batería acabará agotándose.",
+        "<strong>Usa el cable de 3 a 4 metros:</strong> Separa el panel solar de la cámara si esta queda bajo un porche o en una fachada sombría."
+      ]
+    },
+    {
+      "id": "angulo-inclinacion-invierno",
+      "heading": "Qué ángulo de inclinación elegir para capturar el sol bajo invernal",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo de inclinación respecto al suelo determina cuánta luz incide perpendicularmente sobre las células monocristalinas del panel. Como norma práctica, en invierno conviene sumar unos 15° a la latitud de tu ciudad. En la mayor parte de la península ibérica (latitud ~40°), el ángulo óptimo de invierno ronda los 50° a 55°.",
+        "Además de captar mejor el sol bajo de diciembre, una inclinación pronunciada de 45° a 55° aporta dos ventajas secundarias muy útiles: la lluvia limpia el polvo y el excremento de aves con mayor facilidad, y en zonas frías evita que la nieve se acumule tapando el panel."
+      ],
+      "table": {
+        "caption": "Orientación e inclinación recomendada para paneles solares de videovigilancia",
+        "headers": [
+          "Región / Latitud aproximada",
+          "Orientación (Azimut)",
+          "Inclinación anual fija",
+          "Inclinación óptima invierno"
+        ],
+        "rows": [
+          [
+            "España / Europa Sur (~36°–43° N)",
+            "Sur (180°)",
+            "35° – 40°",
+            "50° – 55°"
+          ],
+          [
+            "México / Centroamérica (~15°–25° N)",
+            "Sur (180°)",
+            "20° – 25°",
+            "30° – 38°"
+          ],
+          [
+            "Colombia / Ecuador (~0°–10° N)",
+            "Sur / Cenital",
+            "10° – 15°",
+            "15° – 20°"
+          ],
+          [
+            "Argentina / Chile (~30°–42° S)",
+            "Norte (0°)",
+            "30° – 38°",
+            "45° – 55°"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "horas-de-sol-y-potencia-panel",
+      "heading": "Cuántas horas de sol directo y cuántos vatios necesita tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "Los paneles pequeños de 2W o 3W que acompañan a kits antiguos suelen quedarse cortos en semanas nubladas de invierno. Hoy es recomendable elegir paneles de 5W o 6W (o modelos que ya los integran como los de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a> y <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras 4G con tarjeta SIM</a>).",
+        "Con un panel de 5W bien orientado y sin sombras, entre 2,5 y 3,5 horas de sol directo al día bastan para reponer entre el 8% y el 15% de batería, compensando perfectamente un tránsito normal de 20 a 30 eventos diarios. Si quieres entender por qué la autonomía cae en semanas sin sol, revisa <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara sin cables</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Una sola sombra estrecha de una antena, una rama o un canalón cruzando el panel solar puede reducir su potencia en más de un 60%. Observa el lugar elegido a las 11:00, 13:00 y 15:00 antes de atornillar el soporte."
+      }
+    },
+    {
+      "id": "frio-extremo-y-cuidado-de-carga",
+      "heading": "Por qué el panel no carga cuando hiela y cómo evitar sustos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque haga un día completamente despejado en enero, si la temperatura exterior está por debajo de 0 °C verás que el porcentaje de batería en la aplicación móvil no sube. No significa que el panel solar esté roto: el circuito de protección BMS interno de la cámara bloquea la entrada de corriente para evitar daños irreversibles en las celdas de litio.",
+        "Explicamos en detalle este mecanismo térmico en <a href=\"/baterias-litio-camaras-no-cargan-bajo-cero-invierno/\">baterías de litio en cámaras: por qué no cargan bajo cero</a>. También conviene comprobar que la toma USB del panel quede bien sellada con su junta de goma para que la humedad invernal no oxide los contactos, y dimensionar bien la microSD en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cables-largos",
+      "heading": "Mantenimiento estacional del panel y gestión del cable de conexión",
+      "level": 2,
+      "paragraphs": [
+        "Cada tres o cuatro meses pasa un paño húmedo por la superficie del panel solar para eliminar polvo en suspensión, polen o restos de cal de lluvia. Un cristal sucio pierde hasta un 20% de rendimiento sin que lo notes en la app hasta que llegan varios días nublados seguidos.",
+        "Si necesitas alargar el cable entre el panel y la cámara porque tu fachada da al norte y el tejado está a varios metros, utiliza exclusivamente alargadores oficiales del fabricante con junta estanca y nunca superes los 4 o 5 metros totales para evitar caídas de voltaje en el puerto USB.",
+        "Por último, revisa en la aplicación móvil el historial de carga diaria tras la primera semana de instalación. Si ves que el porcentaje sube con claridad entre las 11:30 y las 15:30 horas, el ángulo es correcto; si apenas recupera un 1% o 2% en días despejados, prueba a girar el soporte diez grados hacia el sur verdadero o inclinarlo un poco más para esquivar sombras bajas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Carga el panel solar de una cámara en días completamente nublados?",
+      "answer": "Sí, pero a una fracción mínima de su potencia (entre el 10% y el 25% de un día soleado). Un panel de 5W en un día muy cubierto apenas mantendrá el consumo en reposo de la cámara o frenará la descarga; cuando salga el sol de nuevo recuperará el porcentaje perdido."
+    },
+    {
+      "question": "¿Puedo usar cualquier panel solar USB-C genérico con mi cámara de batería?",
+      "answer": "En la mayoría de cámaras recientes de 5V USB-C sí funcionan paneles genéricos, pero hay que tener mucho cuidado con el sellado impermeable del conector. Los cables oficiales de cada marca traen un capuchón de goma a medida que impide que entre agua de lluvia en el puerto de la cámara."
+    },
+    {
+      "question": "¿A qué altura es mejor colocar el panel solar respecto a la cámara?",
+      "answer": "Coloca el panel siempre por encima de la cámara o en el borde del tejado para evitar sombras de paredes y aleros, dejando el cable enrollado con una pequeña curva hacia abajo (bucle de goteo) antes de entrar en la cámara para que el agua de lluvia no resbale hacia el conector."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "baterias-litio-camaras-no-cargan-bajo-cero-invierno"
+  ]
+}

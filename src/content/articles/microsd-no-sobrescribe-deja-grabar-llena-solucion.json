@@ -1,0 +1,139 @@
+{
+  "id": 200,
+  "slug": "microsd-no-sobrescribe-deja-grabar-llena-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Mi MicroSD se Llena y la Cámara Deja de Grabar: Solución",
+  "metaDescription": "Ajustes ocultos de grabación en bucle, comprobación de formato y cuándo una tarjeta degradada impide sobrescribir los clips más antiguos en tu cámara.",
+  "primaryKeyword": "microsd camara llena no sobrescribe solucion",
+  "secondaryKeywords": [
+    "microsd camara llena no sobrescribe solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Grabación en bucle (Loop Recording)",
+    "storageSpec": "Diagnóstico de bloqueo Read-Only",
+    "connectivitySpec": "Tapo / Reolink / EZVIZ / Hikvision"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una cámara deja de grabar al llenarse la tarjeta microSD, suele deberse a dos causas: o bien está desactivada la opción «Grabación en bucle / Sobrescritura» en los ajustes de almacenamiento de la app, o bien la tarjeta ha entrado en modo de protección de «solo lectura» por desgaste o capacidad falsa. Formatea la tarjeta desde la app y, si vuelve a bloquearse, sustitúyela por una High Endurance.",
+  "sections": [
+    {
+      "id": "ajuste-grabacion-en-bucle-en-la-app",
+      "heading": "Primera comprobación: el interruptor oculto de grabación en bucle (Loop Recording)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerta la tarjeta de memoria, entra en la configuración avanzada de almacenamiento de tu aplicación móvil. En muchas marcas (TP-Link Tapo, Reolink, EZVIZ o cámaras ONVIF genéricas), existe una casilla específica llamada <strong>«Grabación en bucle»</strong>, <strong>«Loop Recording»</strong> o <strong>«Sobrescribir cuando esté llena»</strong>.",
+        "En algunos modelos o tras una actualización de firmware, este ajuste viene desactivado por defecto o se desmarca al cambiar de tarjeta. Cuando está desactivado, la cámara graba perfectamente durante los primeros 5 o 10 días hasta alcanzar el 99–100 % de ocupación y, llegado ese punto, detiene la grabación por completo para «no borrar vídeos antiguos», dejando de registrar eventos nuevos hasta que la formateas a mano."
+      ],
+      "bullets": [
+        "<strong>En TP-Link Tapo:</strong> Ajustes de cámara > Almacenamiento y grabación > Grabación en bucle (asegúrate de que esté en ON).",
+        "<strong>En Reolink:</strong> Configuración > Almacenamiento > Sobrescritura automática (Overwrite).",
+        "<strong>Comprueba clips bloqueados:</strong> si protegiste manualmente muchos vídeos como «Favoritos» o por alarma crítica, pueden ocupar casi toda la tarjeta impidiendo que el sistema los borre."
+      ]
+    },
+    {
+      "id": "modo-solo-lectura-por-desgaste-nand",
+      "heading": "El bloqueo en «Solo lectura»: el mecanismo de autoprotección de las microSD",
+      "level": 2,
+      "paragraphs": [
+        "Si la grabación en bucle está activada pero al llegar al primer llenado la cámara se detiene o muestra errores intermitentes, es muy probable que la tarjeta haya entrado en estado de <strong>solo lectura (Read-Only)</strong>. Todas las tarjetas microSD modernas llevan un pequeño controlador interno que monitoriza la salud de sus celdas flash NAND.",
+        "Cuando una tarjeta barata no preparada para vigilancia 24/7 agota sus bloques de reserva por exceso de escrituras —o sufre un pico eléctrico durante un corte de luz—, el controlador bloquea permanentemente la escritura para evitar que los datos existentes se corrompan. En ese estado puedes seguir viendo los vídeos viejos de la semana pasada, pero la cámara no puede borrar los archivos antiguos ni escribir nuevos. Si intentas formatearla en Windows, aparecerá el mensaje «El disco está protegido contra escritura» y no podrás borrar nada."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido cuando la tarjeta microSD se llena y deja de grabar",
+        "headers": [
+          "Síntoma en la app o PC",
+          "Causa más probable",
+          "Solución definitiva"
+        ],
+        "rows": [
+          [
+            "La tarjeta marca 100 % llena y no da error, pero no hay clips nuevos",
+            "Opción «Grabación en bucle» desactivada",
+            "Activar Loop Recording / Sobrescritura en ajustes"
+          ],
+          [
+            "Al formatear desde la app vuelve a aparecer todo lo anterior",
+            "Tarjeta bloqueada en modo Solo Lectura por desgaste",
+            "Sustituir por una microSD High Endurance nueva"
+          ],
+          [
+            "La cámara graba por encima de clips corruptos o desaparece historial",
+            "Tarjeta falsificada con capacidad trucada",
+            "Auditar en PC con H2testw y reclamar devolución"
+          ],
+          [
+            "Se detiene al 90 % y pide formatear cada pocos días",
+            "Error de sistema de archivos (exFAT/FAT32)",
+            "Formatear desde la app de la cámara tras actualizar firmware"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tarjetas-falsas-y-errores-de-formato",
+      "heading": "Tarjetas con capacidad falsa y conflictos entre FAT32 y exFAT",
+      "level": 2,
+      "paragraphs": [
+        "Otra causa sorprendentemente común aparece justo al estrenar tarjetas de 128 GB o 256 GB compradas a vendedores no oficiales. Si la tarjeta tiene la capacidad trucada (por ejemplo, un chip real de 16 GB alterado para aparentar 256 GB), la cámara grabará bien los primeros 16 GB, pero en cuanto intente escribir más allá de ese límite real o intente borrar un archivo que nunca existió físicamente, el sistema de grabación colapsará.",
+        "También ocurre con tarjetas auténticas si la cámara es antigua y tiene problemas para gestionar particiones exFAT al intentar borrar bloques antiguos. En nuestro artículo sobre <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué una cámara da error de tarjeta SD y cómo solucionarlo</a> repasamos todos los códigos de fallo habituales."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Para comprobar al instante si una tarjeta que dejó de grabar está bloqueada en solo lectura, métela en un lector USB en tu ordenador, intenta copiar un archivo pequeño dentro y luego bórralo. Si al extraer y volver a meter la tarjeta el archivo sigue ahí o Windows da error de escritura, la tarjeta ha muerto y debes cambiarla."
+      }
+    },
+    {
+      "id": "por-que-elegir-high-endurance-y-capacidad-adecuada",
+      "heading": "Cómo evitar que vuelva a ocurrir: tarjetas High Endurance y capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Una vez descartado un fallo de configuración, la única forma de garantizar que la grabación cíclica funcione sin interrupciones durante años es usar memorias diseñadas específicamente para videovigilancia continua. Las tarjetas estándar A1/A2 de móvil no soportan la reescritura constante de flujos 2K o 4K.",
+        "Elige siempre modelos contrastados de nuestra comparativa de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> (y revisa la lista específica de compatibilidad en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas microSD para cámaras TP-Link Tapo</a> si usas esa marca). Además, comprar una capacidad mayor (128 GB o 256 GB en lugar de 32 GB) espacia los ciclos de borrado y alarga la vida útil de la tarjeta, como puedes comprobar en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD según su capacidad</a> y en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "pasos-finales-tras-cambiar-o-formatear",
+      "heading": "Protocolo de verificación tras formatear o sustituir la microSD",
+      "level": 2,
+      "paragraphs": [
+        "Después de activar la grabación en bucle o instalar una tarjeta High Endurance nueva, formatéala siempre desde la propia aplicación de la cámara para que cree sus carpetas de índice correctamente. Acto seguido, comprueba dos días después en la línea de tiempo que la barra de grabación avanza sin huecos.",
+        "Si además tu cámara permite programar reinicios automáticos semanales (por ejemplo, todos los domingos a las 4:00 de la madrugada), actívalo: ayuda a limpiar la memoria RAM de la cámara y mantiene el controlador de la microSD estable durante meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi tarjeta microSD dice estar llena pero no me deja formatearla ni en el PC?",
+      "answer": "Porque el controlador interno de la tarjeta ha detectado un desgaste crítico de las celdas de memoria o un fallo eléctrico y ha activado el bloqueo permanente de «solo lectura». Es irreversible por software y requiere sustituir la tarjeta."
+    },
+    {
+      "question": "¿Si activo la grabación en bucle se borrarán todos mis vídeos de golpe?",
+      "answer": "No. La grabación en bucle funciona bajo el principio FIFO (First In, First Out): cuando la tarjeta llega al 100 %, la cámara va borrando únicamente los clips más antiguos (por ejemplo, los de hace 14 días) minuto a minuto para dejar hueco a las grabaciones nuevas."
+    },
+    {
+      "question": "¿Cuánto suele tardar en llenarse una tarjeta de 128 GB en grabación continua?",
+      "answer": "En una cámara 2K con códec H.265 grabando 24/7, una microSD de 128 GB tarda entre 5 y 8 días en llenarse por primera vez y empezar a sobrescribir. Si graba solo por detección de movimiento, puede tardar entre 3 semanas y 2 meses según el tránsito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

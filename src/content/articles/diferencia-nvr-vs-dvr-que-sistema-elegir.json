@@ -1,0 +1,142 @@
+{
+  "id": 46,
+  "slug": "diferencia-nvr-vs-dvr-que-sistema-elegir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Diferencia Entre Grabador NVR y DVR: Cuál Elegir Hoy",
+  "metaDescription": "Comparativa técnica de cableado (Ethernet Cat6 vs coaxial BNC), calidad 4K, audio integrado, análisis IA y cuándo conviene aprovechar un DVR híbrido.",
+  "primaryKeyword": "diferencia nvr vs dvr videovigilancia",
+  "secondaryKeywords": [
+    "diferencia nvr vs dvr videovigilancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "NVR IP 4K–12MP vs DVR Coaxial",
+    "storageSpec": "HDD CMR 3.5\" · 1 TB a 16 TB",
+    "connectivitySpec": "Cat6 PoE vs Coaxial BNC"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1064,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre un NVR y un DVR está en cómo reciben y procesan el vídeo: el NVR (Network Video Recorder) trabaja con cámaras IP digitales conectadas por red Ethernet o Wi-Fi, mientras que el DVR (Digital Video Recorder) recibe señal analógica HD por cable coaxial BNC y la digitaliza dentro del grabador. Hoy conviene elegir NVR en instalaciones nuevas por su cableado PoE único, mejor calidad 4K, audio integrado y compatibilidad futura.",
+  "sections": [
+    {
+      "id": "arquitectura-tecnica-nvr-vs-dvr",
+      "heading": "Cómo procesan el vídeo: digital en origen frente a analógico BNC",
+      "level": 2,
+      "paragraphs": [
+        "En un sistema DVR tradicional (tecnologías TVI, CVI o AHD), la cámara capta la imagen y envía una señal de vídeo analógica continua a través de un cable coaxial terminado en conector BNC. Toda la tarea pesada —digitalizar esa señal, comprimirla en H.264/H.265 y detectar movimiento— recae sobre el procesador del grabador DVR. Además, el cable coaxial solo transporta vídeo (y en algunos sistemas modernos audio por el mismo hilo), por lo que requiere un segundo cable paralelo de alimentación a 12V DC.",
+        "En un sistema NVR, cada cámara IP ya es un pequeño ordenador independiente: digitaliza, comprime el vídeo en H.265 y ejecuta análisis de inteligencia artificial en su propio chip antes de enviarlo por red IP hacia el grabador. Si además utiliza alimentación por cable de red (como explicamos en <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y por qué es superior</a>), un único cable Cat6 lleva datos y energía hasta la cámara."
+      ],
+      "table": {
+        "caption": "Comparativa directa: Grabador NVR (IP) vs Grabador DVR (Coaxial)",
+        "headers": [
+          "Característica",
+          "NVR (Network Video Recorder)",
+          "DVR (Digital Video Recorder)"
+        ],
+        "rows": [
+          [
+            "Tipo de cámara",
+            "Cámaras IP (PoE o Wi-Fi)",
+            "Cámaras analógicas HD (TVI/CVI/AHD)"
+          ],
+          [
+            "Cableado necesario",
+            "1 cable Ethernet Cat5e/Cat6",
+            "Cable coaxial BNC + cable 12V DC"
+          ],
+          [
+            "Calidad máxima habitual",
+            "4K (8MP) a 12MP con 25–30 fps",
+            "2MP a 5MP (8MP limitado a 12–15 fps)"
+          ],
+          [
+            "Audio bidireccional",
+            "Nativo en el mismo cable de red",
+            "Limitado o requiere cable extra"
+          ],
+          [
+            "Flexibilidad de ubicación",
+            "Pueden estar en distintos puntos de la red",
+            "Todas deben llegar físicamente al DVR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-nvr-instalaciones-nuevas",
+      "heading": "Por qué el NVR domina las instalaciones nuevas de videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "Si empiezas desde cero en una casa, chalet o negocio, el NVR ofrece ventajas claras en calidad de imagen, escalabilidad y limpieza de montaje. Las cámaras IP 4K reales transmiten a 25 o 30 fotogramas por segundo con gran fluidez, mientras que muchos DVR económicos recortan la tasa a 12 o 15 fps cuando conectas cámaras de 5MP u 8MP para no saturar su chip de codificación.",
+        "Otra ventaja enorme es la topología de red: un DVR exige tirar cada cable coaxial desde la cámara hasta la caja del grabador. Con un NVR, si tienes un garaje o una caseta de jardín alejada conectada con un único cable de red o puente Wi-Fi, puedes poner un switch PoE allí y enchufar cuatro cámaras sin tener que llevar cuatro cables hasta la vivienda principal. Puedes ver modelos recomendados en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> y en <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "bullets": [
+        "<strong>Mezcla de marcas vía ONVIF:</strong> un NVR estándar puede gestionar cámaras PoE de techo y cámaras Wi-Fi de interior en la misma interfaz.",
+        "<strong>Funciones inteligentes avanzadas:</strong> foco disuasorio, sirena integrada, audio bidireccional y zoom óptico motorizado funcionan sin cables adicionales."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-aprovechar-dvr-hibrido",
+      "heading": "Cuándo sigue teniendo sentido comprar un DVR híbrido (XVR)",
+      "level": 2,
+      "paragraphs": [
+        "Pese a la superioridad técnica del NVR, existe un escenario muy concreto donde un DVR moderno (habitualmente llamados XVR o pentahíbridos) es la compra más inteligente: cuando heredas o ya tienes una preinstalación de cableado coaxial BNC empotrada dentro de paredes de hormigón o falsos techos inaccesibles.",
+        "Sustituir esos cables coaxiales por Ethernet Cat6 puede requerir obra o días de trabajo. Un grabador XVR actual aprovecha ese cableado antiguo para montar cámaras analógicas HD de 5MP u 8MP a precio muy bajo y, al mismo tiempo, permite añadir un par de canales IP adicionales a través de la red local."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Tanto si eliges NVR como DVR para grabar 24/7, monta siempre discos duros específicos de videovigilancia CMR (WD Purple, Seagate SkyHawk o Toshiba S300). Calcula cuántos terabytes necesitas según el número de cámaras en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      }
+    },
+    {
+      "id": "impacto-almacenamiento-compresion-nvr-dvr",
+      "heading": "Consumo de disco duro: ¿ocupa lo mismo un NVR que un DVR?",
+      "level": 2,
+      "paragraphs": [
+        "En términos de espacio en disco duro, ambos sistemas utilizan hoy compresión H.265 o variantes inteligentes (H.265+ / Smart Codec), por lo que a igualdad de resolución, fotogramas por segundo y tasa de bits (bitrate), el consumo diario de gigabytes es prácticamente idéntico. Una cámara de 4MP a 20 fps en H.265 ocupa alrededor de 20–25 GB diarios tanto en un NVR como en un DVR.",
+        "La diferencia está en el control fino: las cámaras IP conectadas a un NVR permiten ajustar parámetros por separado (por ejemplo, activar detección inteligente de personas solo en el jardín y mantener grabación continua 24/7 en el portal) y enviar flujos secundarios optimizados para el móvil sin sobrecargar el grabador."
+      ]
+    },
+    {
+      "id": "compatibilidad-marcas-ataduras",
+      "heading": "Compatibilidad y libertad para cambiar cámaras en el futuro",
+      "level": 2,
+      "paragraphs": [
+        "En el mundo DVR, aunque el estándar coaxial suele ser compatible entre marcas en vídeo básico, funciones como el audio por coaxial o el control de menús OSD suelen ser propietarias de cada fabricante (Hikvision TVI, Dahua CVI). En el entorno NVR, la existencia de protocolos estandarizados permite integrar cámaras de distintos fabricantes en un mismo grabador o software NAS, tal como explicamos en <a href=\"/que-es-onvif-rtsp-camaras-ip-compatibilidad/\">qué son ONVIF y RTSP en cámaras IP</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar cámaras IP a un grabador DVR antiguo?",
+      "answer": "En un DVR analógico puro de hace años no es posible. Solo los grabadores modernos etiquetados como híbridos o XVR (pentahíbridos) admiten cámaras analógicas BNC y además permiten añadir un número limitado de cámaras IP por red."
+    },
+    {
+      "question": "¿Se ven mejor las cámaras de un NVR que las de un DVR?",
+      "answer": "En resoluciones 4K (8MP) o superiores, sí. El NVR transmite señal digital nativa sin pérdidas de conversión analógica-digital, mantiene 25–30 fps reales y evita interferencias eléctricas habituales en tiradas largas de cable coaxial."
+    },
+    {
+      "question": "¿Qué pasa si quiero usar discos duros de ordenador normal en un NVR o DVR?",
+      "answer": "Funcionarán al principio, pero los discos de escritorio no están diseñados para escritura continua 24/7 ni soportan vibraciones constantes, por lo que suelen fallar prematuramente. Usa siempre discos CMR de videovigilancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "que-es-onvif-rtsp-camaras-ip-compatibilidad"
+  ]
+}

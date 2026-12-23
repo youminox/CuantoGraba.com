@@ -1,0 +1,142 @@
+{
+  "id": 280,
+  "slug": "router-4g-con-camaras-wifi-vs-camaras-4g-directas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Router 4G + Cámaras Wi-Fi vs Cámaras 4G con SIM Individual",
+  "metaDescription": "A partir de cuántas cámaras (normalmente 2 o más) te sale mucho más barato montar un router 4G con una sola SIM que pagar varias líneas.",
+  "primaryKeyword": "router 4g con camaras wifi vs camaras 4g sim",
+  "secondaryKeywords": [
+    "router 4g con camaras wifi vs camaras 4g sim guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "1 cámara = SIM directa · ≥2 cámaras = Router 4G",
+    "storageSpec": "Ahorro mensual en tarifas SIM + NVR local",
+    "connectivitySpec": "4G LTE · Cámaras Wi-Fi / PoE / Solares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1169,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si solo necesitas vigilar un punto aislado sin electricidad ni cobertura, conviene comprar una cámara 4G solar con tarjeta SIM directa. Pero a partir de 2 o más cámaras en la misma finca o nave, resulta mucho más económico y flexible instalar un router 4G con una única tarjeta SIM y conectar a él cámaras Wi-Fi solares o cámaras PoE, ahorrando duplicar tarifas móviles cada mes.",
+  "sections": [
+    {
+      "id": "punto-de-inflexion-economico-una-sim-vs-varias",
+      "heading": "El cálculo económico a 2 años: cuándo compensa un router 4G",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no llega la fibra óptica a una parcela, una caseta de aperos, un barco o una segunda residencia, la primera tentación es buscar cámaras con ranura para tarjeta SIM 4G. Para una sola cámara en mitad del campo sin electricidad, es la solución más simple y limpia: compras una cámara de nuestra guía de <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>, le pones una SIM barata de 5–8 €/mes y te olvidas.",
+        "El problema empieza cuando quieres vigilar dos, tres o cuatro ángulos distintos (por ejemplo, la cancela de entrada, la puerta de la nave y la zona de herramientas). Cada cámara 4G individual cuesta entre 40 y 80 euros más que su equivalente Wi-Fi, y además te obliga a mantener <strong>una línea móvil y una factura mensual por cada cámara</strong>. Con 3 cámaras 4G pagando 6 €/mes por SIM, gastarás 216 € al año solo en líneas de datos (432 € en dos años), cuando un buen router 4G LTE doméstico (como un TP-Link Archer MR200/MR600 o GL.iNet) cuesta entre 65 y 110 € una sola vez."
+      ],
+      "bullets": [
+        "<strong>1 cámara sola sin electricidad:</strong> gana la cámara 4G solar directa (cero equipos extra consumiendo batería).",
+        "<strong>2 o más cámaras (con o sin luz):</strong> gana el Router 4G centralizado con una única SIM compartida + cámaras Wi-Fi o PoE."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-y-costes-dos-arquitecturas",
+      "heading": "Comparativa completa: Router 4G + Cámaras Wi-Fi vs Cámaras 4G individuales",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del ahorro en tarjetas SIM, montar un router 4G crea una red local (LAN/Wi-Fi) completa en la finca. Esto desbloquea ventajas técnicas imposibles con cámaras 4G aisladas, como poder conectar un grabador NVR local para grabar 24/7 sin gastar datos móviles o usar cámaras solares Wi-Fi más baratas.",
+        "La siguiente tabla compara ambos escenarios para una instalación típica de 3 cámaras en una finca:"
+      ],
+      "table": {
+        "caption": "Comparativa para 3 cámaras: 3× Cámaras 4G SIM vs 1× Router 4G + 3× Cámaras Wi-Fi",
+        "headers": [
+          "Criterio de decisión",
+          "3× Cámaras 4G con SIM individual",
+          "1× Router 4G + 3× Cámaras Wi-Fi"
+        ],
+        "rows": [
+          [
+            "Coste de tarifas SIM (2 años a 6 €/mes)",
+            "432 € (3 líneas × 6 € × 24 meses)",
+            "144 € (1 única línea × 6 € × 24 meses)"
+          ],
+          [
+            "Variedad y precio de cámaras",
+            "Catálogo limitado y más caro",
+            "Acceso a cientos de cámaras Wi-Fi / PoE económicas"
+          ],
+          [
+            "Grabación continua 24/7 en NVR",
+            "Imposible (solo clips en microSD)",
+            "Sí, si hay electricidad o instalación solar 12V"
+          ],
+          [
+            "Cobertura de red en zonas difíciles",
+            "Cada cámara depende de su antena 4G",
+            "Puedes poner antena 4G exterior en el tejado para el router"
+          ],
+          [
+            "Autonomía sin electricidad 230V",
+            "Alta (cada cámara lleva su placa solar)",
+            "Requiere batería 12V + placa solar para el router (~6 W)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-alimentar-router-4g-si-no-hay-corriente",
+      "heading": "Qué hacer si quieres Router 4G pero no hay enchufes eléctricos en la finca",
+      "level": 2,
+      "paragraphs": [
+        "Si la parcela no tiene red eléctrica de 230 V pero quieres poner 3 o 4 cámaras, un router 4G convencional consume entre 5 W y 8 W continuos (unos 120–190 Wh al día). No puedes alimentarlo con una pequeña pila USB, pero sí es muy fácil montarlo con un kit solar autónomo sencillo: una batería de 12 V (por ejemplo, LiFePO4 de 30–50 Ah) y una placa solar de 50–100 W con regulador MPPT.",
+        "De hecho, como casi todos los routers 4G domésticos funcionan internamente a <strong>12 V DC</strong>, puedes conectar el router directamente a la batería de 12 V sin usar inversor de 230 V (evitando pérdidas de conversión), y combinarlo con cámaras de nuestra guía de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>. Recuerda revisar <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar los paneles solares en invierno</a> y los factores que afectan en <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si montas un router 4G en una nave o finca con varias cámaras Wi-Fi o PoE y un grabador NVR, configura las cámaras para que graben en local (NVR o microSD) y solo uses el 4G del router para recibir notificaciones y ver el directo desde el móvil. Así no agotarás los gigas de la tarifa SIM."
+      }
+    },
+    {
+      "id": "ventaja-antena-exterior-y-almacenamiento",
+      "heading": "Cobertura en muros gruesos y ahorro de gigas en almacenamiento",
+      "level": 2,
+      "paragraphs": [
+        "En naves metálicas o casas de piedra con muros de 50 cm, la señal 4G dentro del edificio suele ser pésima. Una cámara 4G individual sufre cortes constantes si la colocas bajo un porche metálico. Con un router 4G con conectores SMA desmontables, puedes sacar una antena 4G MIMO al tejado para captar señal al máximo y repartir Wi-Fi limpio o cable Ethernet por toda la propiedad.",
+        "Además, recuerda que el consumo de almacenamiento en tarjetas microSD o NVR es exactamente el mismo en ambos sistemas y no consume datos móviles mientras no accedas desde fuera. Puedes calcular cuántos gigabytes y días de historial necesitas para tus cámaras en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "resumen-decision-rapida",
+      "heading": "Regla práctica para decidir en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "La frontera es muy clara: si solo necesitas vigilar una puerta, una colmena o una obra temporal con <strong>una única cámara</strong> y sin electricidad, compra una cámara 4G solar directa y ahorra complicaciones. En cambio, si vas a instalar <strong>2 o más cámaras</strong>, si ya tienes electricidad (o un sistema solar de 12 V en la caseta) o si quieres usar sensores domóticos y grabadores NVR, monta un router 4G con una sola SIM y ahorra cientos de euros en cuotas móviles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gigas al mes necesito en la SIM de un router 4G con 3 cámaras?",
+      "answer": "Si las cámaras graban localmente en microSD o NVR y solo abres la app para ver notificaciones o directos puntuales (5–10 minutos al día en calidad fluida), un bono de 10 a 20 GB al mes sobra para las 3 cámaras juntas."
+    },
+    {
+      "question": "¿Puedo usar una tarjeta SIM MultiSIM de mi tarifa móvil principal en el router 4G?",
+      "answer": "Sí, si tu operador ofrece tarjetas MultiSIM o SIM adicional compartiendo los datos de tu tarifa principal por 3–5 € al mes, es una de las opciones más baratas tanto para routers 4G como para cámaras 4G directas."
+    },
+    {
+      "question": "¿Funciona un router 4G MiFi de bolsillo alimentado por enchufe las 24 horas?",
+      "answer": "No es recomendable para uso 24/7 en una finca: los MiFi portátiles de bolsillo tienen baterías internas que suelen hincharse si permanecen enchufados todo el año al sol o al calor, y su alcance Wi-Fi es muy corto. Usa siempre un router 4G fijo de sobremesa sin batería interna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

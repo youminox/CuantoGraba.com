@@ -1,0 +1,141 @@
+{
+  "id": 254,
+  "slug": "camara-exterior-cable-electrico-como-sacar-corriente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cómo Sacar Corriente para una Cámara Exterior Sin Enchufe Cerca",
+  "metaDescription": "Opciones seguras y limpias: adaptadores desde un aplique exterior, prolongadores DC de bajo voltaje, conversión mediante splitter PoE o paso a solar.",
+  "primaryKeyword": "como alimentar camara exterior sin enchufe cerca",
+  "secondaryKeywords": [
+    "como alimentar camara exterior sin enchufe cerca guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "DC 9V/12V · PoE Splitter · Solar",
+    "storageSpec": "Alimentación estable 24/7",
+    "connectivitySpec": "Sin obras complejas en fachada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si quieres instalar una cámara exterior sin un enchufe cerca, tienes cuatro soluciones seguras: pasar un cable fino de bajo voltaje DC (9V/12V) desde un enchufe interior perforando un agujero de 6–8 mm; sacar alimentación desde la caja de un aplique o farola exterior (siempre con fase continua, no cortada por interruptor); usar un cable Ethernet con inyector y splitter PoE; o instalar una cámara solar con batería.",
+  "sections": [
+    {
+      "id": "opcion-1-alargador-dc-bajo-voltaje-desde-interior",
+      "heading": "Opción 1: Prolongador DC de bajo voltaje desde un enchufe interior",
+      "level": 2,
+      "paragraphs": [
+        "La solución más sencilla y segura en chalets o pisos con balcón es aprovechar un enchufe dentro de casa (en el salón, cocina o garaje) y sacar hacia fuera únicamente el cable fino de baja tensión (5V, 9V o 12V DC) tras el transformador. Como por ese cable no circulan 220V peligrosos sino corriente continua segura, basta hacer un taladro discreto de apenas 8 mm en la pared o en el cajón de la persiana y sellarlo después con masilla o silicona neutra.",
+        "Si el cable de 3 metros que trae la cámara se queda corto, existen cables prolongadores DC de 5 o 10 metros (con conector estándar de 5,5×2,1 mm para Reolink/EZVIZ/Imou o 5,5×2,5 mm según modelo). Ten en cuenta la caída de tensión: para tiradas de más de 10 metros en 5V USB o 9V, utiliza cable grueso (18 AWG) o coloca el transformador más cerca para evitar que la cámara se reinicie de noche al encender los infrarrojos."
+      ],
+      "bullets": [
+        "<strong>No pases cables de 220V pelados sin tubo:</strong> sacar corriente continua DC tras el transformador es mucho más seguro y fácil de ocultar en rodapiés.",
+        "<strong>Sella el empalme exterior:</strong> si unes el cable original con el alargador DC en la calle, mételo en una caja estanca o envuélvelo con cinta autovulcanizable."
+      ]
+    },
+    {
+      "id": "opcion-2-aprovechar-aplique-o-caja-registro-exterior",
+      "heading": "Opción 2: Sacar corriente de un aplique de pared o caja de registro exterior",
+      "level": 2,
+      "paragraphs": [
+        "Muchas fachadas tienen un aplique de luz en el porche o una caja de derivación estanca para el motor de la puerta del garaje. Antes de empalmar nada, comprueba con un buscapolos o polímetro si ese punto tiene corriente las 24 horas o si depende del interruptor de la luz del pasillo. Si el aplique se apaga con un interruptor interior, cada vez que apagues la luz de cortesía dejarás la cámara muerta.",
+        "Si la caja de registro tiene fase y neutro permanentes, puedes alojar dentro una pequeña fuente de alimentación estanca IP67 de 12V DC (o instalar directamente una cámara proyector de 220V de nuestra guía de <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras exterior con foco LED y sirena</a>). Recuerda cortar siempre el magnetotérmico antes de tocar cables de 220V."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para alimentar una cámara exterior sin enchufe cercano",
+        "headers": [
+          "Método de alimentación",
+          "Dificultad de montaje",
+          "Permite grabar 24/7",
+          "Distancia máxima práctica"
+        ],
+        "rows": [
+          [
+            "Prolongador DC bajo voltaje (12V)",
+            "Baja (taladro fino 8 mm)",
+            "Sí",
+            "Hasta 10–15 m sin pérdidas"
+          ],
+          [
+            "Inyector PoE + Splitter PoE 12V",
+            "Media (1 cable Ethernet)",
+            "Sí (máxima estabilidad)",
+            "Hasta 100 m"
+          ],
+          [
+            "Desde caja de aplique/motor 220V",
+            "Media-Alta (electricidad)",
+            "Sí",
+            "Junto al punto de luz"
+          ],
+          [
+            "Cámara con batería + Panel solar",
+            "Muy baja (0 cables a casa)",
+            "No (solo por eventos PIR)",
+            "Ilimitada (requiere sol/Wi-Fi)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "opcion-3-inyector-y-splitter-poe-hasta-100m",
+      "heading": "Opción 3: Convertir cualquier cámara Wi-Fi en «PoE» con inyector y splitter",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes que llevar alimentación a 25 o 50 metros de distancia (por ejemplo, a la cancela de entrada o a una caseta de herramientas), un cable DC de 9V o 12V perderá demasiada tensión por el camino. El truco profesional más limpio es tirar un único cable Ethernet Cat6 exterior desde tu router hasta la cámara.",
+        "Junto al router colocas un inyector PoE de 48V (unos 15 €), y junto a la cámara (dentro de una caja estanca IP66) colocas un divisor o splitter PoE activo que separa los 48V en una salida estándar de 12V DC (o 5V USB-C) y datos Ethernet RJ45. Así alimentas cualquier cámara Wi-Fi/RJ45 de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> a decenas de metros con una sola línea."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas un splitter PoE para alimentar una cámara Wi-Fi exterior, verifica antes en la pegatina del transformador original si tu cámara funciona a 12V (como Reolink/EZVIZ) o a 9V (como TP-Link Tapo C520WS/C320WS), y compra el splitter con el voltaje exacto."
+      }
+    },
+    {
+      "id": "opcion-4-camaras-solares-sin-cables",
+      "heading": "Opción 4: Pasar directamente a una cámara solar autónoma (sin cables)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no es viable perforar muros ni tirar cables por la fachada (por ejemplo, en viviendas de alquiler o muros de piedra maciza), la alternativa más rápida es elegir una cámara a batería con placa solar externa de 5W–6W. Renunciarás a la grabación continua 24/7 (grabará por detección de movimiento PIR), pero evitarás cualquier obra eléctrica. Recuerda revisar la estanqueidad de la carcasa en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a> y el tipo de iluminación nocturna en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>. Además, puedes estimar el tamaño de microSD necesario en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ]
+    },
+    {
+      "id": "normativa-estetica-fachada-comunidad-vecinos",
+      "heading": "Acabado estético con canaleta exterior y respeto en comunidades",
+      "level": 2,
+      "paragraphs": [
+        "Si pasas un cable blanco o negro por la fachada de un chalet o terraza comunitaria, utiliza canaleta adhesiva de PVC pintable del mismo tono que la pared o grapas discretas cada 30 centímetros para que el viento no mueva el cable. Evita dejar bucles largos colgando al alcance de la mano, ya que cualquier tirón accidental desconectaría la cámara al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cortar el cable del transformador de la cámara y empalmarlo con cable eléctrico normal para alargarlo?",
+      "answer": "Es posible respetando la polaridad (+ y -), pero si cortas el cable pierdes la garantía del fabricante y en tiradas largas con cable fino tendrás caídas de tensión. Es mucho más limpio comprar un prolongador DC macho-hembra listo para enchufar."
+    },
+    {
+      "question": "¿Qué pasa si enchufo un transformador de 12V a una cámara Tapo que viene con uno de 9V?",
+      "answer": "No lo hagas: aunque algunas placas toleran cierto margen, meter 12V en un circuito regulado para 9V puede sobrecalentar o dañar la electrónica interna de la cámara y anular su garantía."
+    },
+    {
+      "question": "¿Un cable fino de 5V USB soporta alargadores de 10 metros?",
+      "answer": "A 5 voltios la caída de tensión es muy acusada en cables largos. Por encima de 5 metros con cámaras 5V USB-C es habitual que la cámara no arranque o pierda el Wi-Fi; en esas distancias usa siempre 12V o un splitter PoE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

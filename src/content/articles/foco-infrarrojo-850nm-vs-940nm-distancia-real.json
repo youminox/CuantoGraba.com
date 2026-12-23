@@ -1,0 +1,138 @@
+{
+  "id": 218,
+  "slug": "foco-infrarrojo-850nm-vs-940nm-distancia-real",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Iluminadores IR Externos de 850 nm vs 940 nm: Alcance y Visibilidad",
+  "metaDescription": "Cómo colocar un foco infrarrojo separado a 1 metro de la cámara para mejorar la noche y alejar polillas y mosquitos del objetivo.",
+  "primaryKeyword": "foco infrarrojo externo 850nm vs 940nm camaras",
+  "secondaryKeywords": [
+    "foco infrarrojo externo 850nm vs 940nm camaras guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "850 nm (Alcance) vs 940 nm (Invisible)",
+    "storageSpec": "Reduce falsas alarmas y ruido VBR",
+    "connectivitySpec": "12 V CC · PoE Splitter · Fotocélula"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un iluminador infrarrojo externo de 850 nm ofrece entre un 40 % y un 60 % más de alcance útil en metros (ideal para fincas de 30 a 60 m), aunque sus LEDs muestran un leve brillo rojo en la oscuridad. El de 940 nm es 100 % invisible al ojo humano, perfecto para pasar desapercibido a corta distancia, pero alcanza menos metros. Colocar el foco separado a 1 metro de la cámara mejora drásticamente la nitidez nocturna y evita que insectos y telarañas disparen falsas grabaciones.",
+  "sections": [
+    {
+      "id": "por-que-usar-un-foco-ir-externo",
+      "heading": "Por qué separar la luz infrarroja de la cámara resuelve tres problemas a la vez",
+      "level": 2,
+      "paragraphs": [
+        "Las cámaras de seguridad convencionales integran los LEDs infrarrojos en un anillo pegado alrededor de la lente. En exteriores rurales o jardines con vegetación, esa disposición tiene tres defectos molestos: atrae a cientos de polillas y mosquitos hacia el calor y la luz infrarroja (provocando cientos de clips falsos cada noche), favorece que las arañas tejan telas justo delante del cristal y genera un «efecto linterna» en el centro que quema los objetos cercanos mientras deja los bordes oscuros.",
+        "La solución profesional consiste en desactivar los LEDs infrarrojos internos de la cámara (desde su menú de ajustes, manteniendo el modo Día/Noche automático o forzado en blanco y negro) e instalar un foco iluminador IR externo independiente separado entre 1 y 2 metros del objetivo. Al instante, los insectos se agrupan alrededor del foco lejano dejando la lente limpia, desaparecen los reflejos en niebla o lluvia y la escena se ilumina de forma uniforme."
+      ],
+      "bullets": [
+        "<strong>Menos falsas alarmas:</strong> Evitas que cada polilla que cruza a 5 cm de la lente dispare alertas y llene la tarjeta microSD.",
+        "<strong>Menor consumo de espacio (VBR):</strong> Una escena bien iluminada tiene menos grano digital, reduciendo el bitrate nocturno.",
+        "<strong>Sin reflejos de lluvia o nieve:</strong> La luz entra en ángulo lateral y no rebota directamente en las gotas frente al objetivo."
+      ]
+    },
+    {
+      "id": "diferencia-real-850nm-vs-940nm",
+      "heading": "850 nm vs 940 nm: alcance real en metros y discreción",
+      "level": 2,
+      "paragraphs": [
+        "La longitud de onda del infrarrojo determina tanto la visibilidad del foco como la sensibilidad del sensor CMOS de la cámara. Los sensores de videovigilancia son mucho más sensibles a los 850 nm que a los 940 nm. Con la misma potencia eléctrica (por ejemplo, un foco de 10 W), un iluminador de 850 nm llega casi al doble de distancia efectiva que uno de 940 nm.",
+        "La única contrapartida de los 850 nm es que, si miras directamente al foco en plena noche, verás los diodos brillar con un tenue tono rojo carmesí. En cambio, un foco de 940 nm es completamente indetectable a simple vista, ideal para entradas cercanas (hasta 10–15 metros) donde no quieres delatar dónde está instalada la vigilancia."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre iluminadores IR externos de 850 nm y 940 nm",
+        "headers": [
+          "Parámetro",
+          "Foco IR 850 nm",
+          "Foco IR 940 nm"
+        ],
+        "rows": [
+          [
+            "Visibilidad del LED de noche",
+            "Leve brillo rojo visible si miras al foco",
+            "100 % invisible al ojo humano"
+          ],
+          [
+            "Alcance útil real (foco 10–15 W)",
+            "30 a 50 metros",
+            "12 a 20 metros"
+          ],
+          [
+            "Ángulo de apertura habitual",
+            "45° / 60° / 90° según óptica",
+            "60° / 90°"
+          ],
+          [
+            "Uso recomendado",
+            "Fincas, naves, perímetros largos",
+            "Porches, garajes discretos, interiores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-alimentar-el-foco-con-poe-y-sai",
+      "heading": "Cómo alimentar un foco IR externo (12 V CC, PoE Splitter y SAI)",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de iluminadores IR externos del mercado incorporan una fotocélula crepuscular automática (se encienden solos al anochecer) y funcionan a 12 V de corriente continua con un consumo de entre 6 W y 18 W según su tamaño. Puedes alimentarlos con su propio transformador de pared de 12 V / 2 A, o bien aprovechar tu red cableada usando un switch PoE+ y un splitter PoE a 12 V.",
+        "Si utilizas splitters PoE para alimentar cámaras o focos desde un switch central, recuerda sumar esos vatios adicionales al presupuesto de potencia del switch (PoE Budget) tal como explicamos en <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y cálculo de PoE budget</a>. Además, si proteges el switch con uno de los <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y switches PoE para grabar sin luz</a>, no olvides incluir el consumo del foco IR en el cálculo de <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">autonomía del SAI</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Comprueba siempre que tu cámara permite apagar sus infrarrojos internos dejando el filtro mecánico IR-Cut en modo nocturno (blanco y negro). En cámaras económicas muy cerradas que no dejan apagar el IR sin forzar el modo día, el foco externo no se aprovechará bien porque el filtro bloqueará la luz infrarroja."
+      }
+    },
+    {
+      "id": "angulo-de-apertura-y-colocacion-optima",
+      "heading": "Cómo elegir el ángulo del foco (45° vs 90°) y dónde apuntarlo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el ángulo correcto es tan importante como la potencia en vatios. Si compras un foco concentrado de 30° o 45° para una cámara gran angular de 100°, verás un círculo muy brillante en el centro y los laterales completamente negros. Por regla general, iguala la apertura del foco (60° o 90°) al campo de visión horizontal de tu cámara.",
+        "Coloca el foco a una distancia de entre 1 y 1,5 metros lateralmente respecto a la cámara, ligeramente por encima de su altura, y oriéntalo hacia el centro de la zona vigilada evitando apuntar directamente contra paredes blancas cercanas que puedan deslumbrar la exposición automática de la cámara. Y si usas un switch sin ventilador para tus cámaras cercanas, revisa <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a>."
+      ]
+    },
+    {
+      "id": "alternativa-moderna-sensores-colorx",
+      "heading": "Cuándo compensa un foco IR externo frente a cámaras ColorX F1.0",
+      "level": 2,
+      "paragraphs": [
+        "Si tu calle o jardín ya cuenta con alumbrado público o luz de cortesía, hoy en día una cámara con sensor grande y lente F1.0 (Starlight / ColorPro / ColorX) puede grabar en color sin necesidad de ningún iluminador infrarrojo adicional. En cambio, en parcelas rurales, naves oscuras o caminos sin farolas donde la oscuridad es absoluta y no quieres encender focos blancos visibles, un iluminador IR externo de 850 nm sigue siendo la herramienta más eficaz y discreta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona un foco infrarrojo externo con cualquier cámara de seguridad?",
+      "answer": "Funciona con cualquier cámara que tenga modo nocturno infrarrojo (filtro IR-Cut que se retira de noche). Sin embargo, NO funciona con cámaras modernas sin filtro IR como las ColorX / ColorPro F1.0 puras, ya que su sensor está calibrado solo para luz visible."
+    },
+    {
+      "question": "¿Consume electricidad durante el día el foco IR externo?",
+      "answer": "No. Todos los iluminadores IR exteriores incluyen un sensor crepuscular (fotocélula) que apaga los LEDs automáticamente al amanecer y los enciende al caer el sol, consumiendo menos de 0,5 W en espera diurna."
+    },
+    {
+      "question": "¿Puedo usar un foco IR de 940 nm en una cámara que trae LEDs de 850 nm?",
+      "answer": "Sí funcionará, pero con menor alcance que el que indica la caja del foco si el sensor de tu cámara no está optimizado para 940 nm. A distancias de hasta 8–12 metros suele dar buen resultado; para distancias largas elige siempre 850 nm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

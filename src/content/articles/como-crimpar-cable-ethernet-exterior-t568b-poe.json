@@ -1,0 +1,174 @@
+{
+  "id": 122,
+  "slug": "como-crimpar-cable-ethernet-exterior-t568b-poe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Crimpar Conectores RJ45 (Norma T568B) para Cámaras PoE Sin Fallos",
+  "metaDescription": "Guía visual de orden de pares, conectores pasantes (pass-through) para cable Cat6 grueso de exterior y comprobación con tester.",
+  "primaryKeyword": "como crimpar cable ethernet rj45 camaras poe t568b",
+  "secondaryKeywords": [
+    "como crimpar cable ethernet rj45 camaras poe t568b guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Norma TIA/EIA-568B · Gigabit + PoE",
+    "storageSpec": "Cable Cat5e/Cat6 100% cobre (23-24 AWG)",
+    "connectivitySpec": "PoE 802.3af/at hasta 100 metros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1239,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crimpar un cable Ethernet para cámaras PoE sigue siempre la norma T568B en ambos extremos (de izquierda a derecha con la pestaña hacia abajo): Blanco-Naranja, Naranja, Blanco-Verde, Azul, Blanco-Azul, Verde, Blanco-Marrón, Marrón. Utiliza conectores RJ45 pasantes (pass-through) compatibles con el grosor AWG de tu cable Cat6 exterior y verifica los 8 hilos con un tester antes de alimentar la cámara.",
+  "sections": [
+    {
+      "id": "orden-colores-norma-t568b",
+      "heading": "Orden exacto de colores según la norma T568B para PoE",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones de videovigilancia IP con alimentación PoE (Power over Ethernet), los 8 hilos del cable no solo transportan datos de vídeo, sino también corriente continua de hasta 48-57 voltios. Un único hilo mal crimpado o intercambiado puede provocar que la cámara no encienda, que negocie a 10 Mbps con cortes de imagen o que sufras caídas nocturnas cuando se activan los LEDs infrarrojos.",
+        "La norma estándar en Europa y América para cableado estructurado de cámaras es la T568B en ambos extremos (cable directo). Debes sujetar el conector RJ45 con los pines dorados mirando hacia ti y la pestaña de bloqueo mirando hacia atrás, contando los pines del 1 al 8 de izquierda a derecha."
+      ],
+      "table": {
+        "caption": "Código de colores de la norma T568B y función en PoE",
+        "headers": [
+          "Pin RJ45",
+          "Color del hilo (T568B)",
+          "Par trenzado",
+          "Uso en cámaras PoE (100/1000 Mbps)"
+        ],
+        "rows": [
+          [
+            "Pin 1",
+            "Blanco-Naranja",
+            "Par 2 (+)",
+            "Datos TX+ / Alimentación PoE Modo A"
+          ],
+          [
+            "Pin 2",
+            "Naranja",
+            "Par 2 (-)",
+            "Datos TX- / Alimentación PoE Modo A"
+          ],
+          [
+            "Pin 3",
+            "Blanco-Verde",
+            "Par 3 (+)",
+            "Datos RX+ / Alimentación PoE Modo A"
+          ],
+          [
+            "Pin 4",
+            "Azul",
+            "Par 1 (+)",
+            "Datos Gigabit / Alimentación PoE Modo B"
+          ],
+          [
+            "Pin 5",
+            "Blanco-Azul",
+            "Par 1 (-)",
+            "Datos Gigabit / Alimentación PoE Modo B"
+          ],
+          [
+            "Pin 6",
+            "Verde",
+            "Par 3 (-)",
+            "Datos RX- / Alimentación PoE Modo A"
+          ],
+          [
+            "Pin 7",
+            "Blanco-Marrón",
+            "Par 4 (+)",
+            "Datos Gigabit / Alimentación PoE Modo B"
+          ],
+          [
+            "Pin 8",
+            "Marrón",
+            "Par 4 (-)",
+            "Datos Gigabit / Alimentación PoE Modo B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "elegir-cable-conectores-exterior",
+      "heading": "Por qué fallan los conectores normales con cable Cat6 de exterior",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al instalar cámaras en fachada es comprar bobinas de cable Cat6 de exterior con cubierta PE negra y doble apantallamiento, e intentar meterlo en conectores RJ45 estándar diseñados para Cat5e. El cable Cat6 sólido suele tener conductores de calibre 23 AWG (más gruesos que los 24 AWG del Cat5e) y una cruceta plástica central que dificulta el alineado.",
+        "Para evitar falsos contactos, utiliza conectores RJ45 pasantes (pass-through) específicos para Cat6 (diámetro de orificio de 1,1 mm o superior). Este tipo de conector permite que los 8 hilos sobresalgan por la punta delantera para comprobar visualmente que el orden T568B es perfecto antes de apretar la crimpadora, que cortará el sobrante al ras."
+      ],
+      "bullets": [
+        "<strong>Huye del cable CCA:</strong> usa siempre cable 100% cobre puro (CU). El aluminio bañado en cobre (CCA) tiene mayor resistencia eléctrica y se calienta con PoE, provocando caídas de tensión a partir de 25 metros.",
+        "<strong>Apantallamiento FTP/STP:</strong> si el cable pasa junto a líneas eléctricas de 230V, usa conectores metálicos blindados para derivar las interferencias."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Deja siempre un bucle de servicio de 15 cm dentro de la caja estanca antes de entrar a la cámara y asegúrate de colocar el capuchón impermeable que trae la cámara ANTES de crimpar el conector RJ45."
+      }
+    },
+    {
+      "id": "pasos-crimpado-perfecto",
+      "heading": "Paso a paso para crimpar un conector RJ45 sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "Un crimpado limpio requiere paciencia en la preparación de los pares. Si destrenzas demasiado los cables, aumentas la diafonía (pérdida de señal) y dejas la cubierta exterior fuera de la mordaza de sujeción del conector, lo que hará que el cable se suelte con el tiempo por el peso o el viento.",
+        "Sigue este procedimiento ordenado para asegurar una conexión mecánica y eléctrica duradera tanto en el extremo del <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE</a> como en la roseta de la cámara:"
+      ],
+      "bullets": [
+        "<strong>1. Pela la cubierta:</strong> retira unos 3 cm de la funda exterior sin mellar el aislante de los hilos internos. Si el cable Cat6 lleva cruceta plástica central, córtala al ras de la funda.",
+        "<strong>2. Destrenza y alisa:</strong> separa los 4 pares, destrénzalos solo en el tramo pelado y alísalos entre el pulgar y el índice hasta que queden rectos y paralelos en el orden T568B.",
+        "<strong>3. Recorta en diagonal o recto:</strong> si usas conectores cerrados, corta las puntas rectas dejando 1,2 cm desde la funda. Si usas conectores pasantes, haz un corte limpio en diagonal para facilitar la entrada.",
+        "<strong>4. Introduce hasta el fondo:</strong> empuja los hilos dentro del conector comprobando que la cubierta exterior entre al menos 5 mm dentro de la parte trasera del RJ45 para que la pestaña de plástico la muerda al crimpar.",
+        "<strong>5. Crimpa con firmeza:</strong> introduce el conector en la crimpadora y presiona a fondo en un solo movimiento limpio."
+      ]
+    },
+    {
+      "id": "comprobacion-tester-poe",
+      "heading": "Comprobación con tester antes de conectar la cámara PoE",
+      "level": 2,
+      "paragraphs": [
+        "Nunca conectes un cable recién crimpado directamente a un puerto PoE activo sin haberlo comprobado antes con un tester de red RJ45. Un cortocircuito entre pares por una rebaba de cobre o un crimpado torcido puede activar la protección del switch o dañar la etapa de entrada de la cámara si usas inyectores PoE pasivos sin negociación inteligente.",
+        "Al conectar ambos extremos al tester, los LEDs del 1 al 8 deben encenderse de forma estrictamente secuencial (1-1, 2-2, 3-3... hasta 8-8) tanto en el emisor como en el receptor remoto. Si un LED salta de orden, hay un par cruzado; si un LED no enciende, uno de los pines dorados no ha perforado el aislante del hilo y debes cortar el conector y repetir el proceso."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-instalaciones-exteriores",
+      "heading": "Errores comunes en instalaciones PoE exteriores y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un crimpado perfecto, la humedad es el mayor enemigo de los conectores RJ45 en exteriores. El agua que entra por capilaridad oxida los pines dorados en cuestión de semanas, especialmente cuando circula corriente PoE (electrólisis), provocando que la cámara se desconecte de forma intermitente por las mañanas con el rocío.",
+        "Protege siempre la unión entre el conector macho crimpado y el latiguillo hembra de la cámara usando el prensaestopas impermeable suministrado con la cámara o alojando toda la conexión dentro de una caja estanca IP65/IP66. Si tu instalación incluye respaldo eléctrico, revisa cómo dimensionar la alimentación en nuestra guía sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE budget</a> o cómo proteger los equipos con <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">SAI/UPS para switches PoE</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar la norma T568A en lugar de la T568B para cámaras PoE?",
+      "answer": "Sí, eléctricamente funciona igual siempre que uses T568A en ambos extremos del cable. Sin embargo, T568B es el estándar más extendido en videovigilancia y evitará confusiones si en el futuro otro técnico o tú mismo tenéis que rehacer un extremo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre conectores RJ45 normales y pasantes (pass-through)?",
+      "answer": "En los conectores pasantes los hilos atraviesan todo el conector y salen por la punta, permitiéndote verificar el orden de colores antes de crimpar. Requieren una crimpadora específica con cuchilla de corte integrada, pero reducen los fallos de crimpado casi a cero."
+    },
+    {
+      "question": "¿Por qué mi cámara PoE enciende de día pero se apaga por la noche?",
+      "answer": "Suele ocurrir por usar cable CCA (aluminio bañado en cobre) demasiado largo o por un crimpado deficiente en los pines 4-5 o 7-8. Al caer la noche, los LEDs infrarrojos duplican el consumo eléctrico y la caída de tensión reinicia la cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

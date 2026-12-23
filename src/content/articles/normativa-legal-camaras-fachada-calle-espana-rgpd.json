@@ -1,0 +1,144 @@
+{
+  "id": 126,
+  "slug": "normativa-legal-camaras-fachada-calle-espana-rgpd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Normativa RGPD/AEPD para Poner Cámaras en Fachada, Jardín o Chalet",
+  "metaDescription": "Qué porción mínima de vía pública permite captar la AEPD en España, responsabilidades del propietario y sanciones por grabar aceras o vecinos.",
+  "primaryKeyword": "normativa legal camaras fachada calle espana aepd",
+  "secondaryKeywords": [
+    "normativa legal camaras fachada calle espana aepd guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Máscaras de privacidad · Enfoque al lindero",
+    "storageSpec": "Plazo máximo legal: 30 días naturales",
+    "connectivitySpec": "RGPD + LOPDGDD · Cartel informativo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1157,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, la AEPD prohíbe instalar cámaras privadas orientadas a grabar la vía pública (aceras, calzadas) o propiedades de vecinos. Solo se permite captar la franja mínima e imprescindible de fachada o acceso si es imposible evitarlo técnicamente para proteger la vivienda. Además, si la cámara capta cualquier espacio exterior compartido o de paso, es obligatorio colocar el cartel informativo homologado y borrar las imágenes en un máximo de 30 días.",
+  "sections": [
+    {
+      "id": "que-permite-aepd-fachada-chalet",
+      "heading": "Qué permite exactamente la AEPD en fachadas, jardines y chalets",
+      "level": 2,
+      "paragraphs": [
+        "La instalación de cámaras de videovigilancia por particulares está regulada en España por el Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD), bajo la supervisión de la Agencia Española de Protección de Datos (AEPD). Existe una diferencia jurídica radical entre grabar únicamente el interior de tu parcela privada (lo que entra dentro de la llamada 'exención doméstica') y captar aunque sea una esquina de la acera pública o la ventana de un vecino.",
+        "La regla de oro de la AEPD es el principio de proporcionalidad y minimización: las cámaras colocadas en la fachada de un chalet o vivienda unifamiliar deben orientarse hacia el interior de tu jardín, muro o puerta de acceso. Únicamente se tolera captar una porción mínima de la vía pública cuando resulte técnicamente imposible vigilar la puerta o fachada sin incluir unos centímetros de acera."
+      ],
+      "bullets": [
+        "<strong>Prohibido vigilar la calle:</strong> nunca orientes una cámara para ver quién aparca delante de tu casa, controlar la acera opuesta o grabar el tránsito general de peatones.",
+        "<strong>Prohibido grabar a vecinos:</strong> las lentes no pueden captar patios colindantes, terrazas, piscinas o ventanas de viviendas cercanas.",
+        "<strong>Cámaras falsas:</strong> aunque no graben, si simulan estar operativas apuntando a la calle pueden generar conflictos y requerimientos vecinales."
+      ]
+    },
+    {
+      "id": "exencion-domestica-vs-obligaciones-rgpd",
+      "heading": "Cuándo se aplica la exención doméstica y cuándo debes cumplir el RGPD",
+      "level": 2,
+      "paragraphs": [
+        "Si tus <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">cámaras Wi-Fi exteriores</a> o con <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">foco LED y sirena</a> enfocan exclusivamente dentro de tu propiedad vallada (por ejemplo, el porche trasero o el camino interior del garaje sin salida visual a la calle), se aplica la exención doméstica. En ese escenario no necesitas colocar carteles ni llevar registro de tratamiento.",
+        "En cambio, en el instante en que la cámara capta una franja mínima de vía pública o zonas comunes de acceso, dejas de estar cubierto por la exención doméstica y pasas a ser responsable del tratamiento de datos personales frente a la AEPD."
+      ],
+      "table": {
+        "caption": "Obligaciones legales según la zona que capta la cámara exterior",
+        "headers": [
+          "Escenario de grabación",
+          "Legalidad AEPD",
+          "Cartel zona videovigilada",
+          "Plazo máx. conservación"
+        ],
+        "rows": [
+          [
+            "Solo interior de parcela/jardín cerrado",
+            "Permitido (exención doméstica)",
+            "No obligatorio (recomendable)",
+            "Sin límite estricto (prudencial)"
+          ],
+          [
+            "Fachada + franja mínima imprescindible de acceso",
+            "Permitido con restricciones",
+            "Obligatorio y visible antes de entrar",
+            "Máximo 30 días naturales"
+          ],
+          [
+            "Acera completa, calzada o vehículos aparcados",
+            "Ilegal (solo Fuerzas de Seguridad)",
+            "Sancionable aunque haya cartel",
+            "Ilegal grabar"
+          ],
+          [
+            "Jardín, ventana o puerta de un vecino",
+            "Ilegal (intromisión intimidad)",
+            "Sancionable aunque haya cartel",
+            "Ilegal grabar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mascaras-privacidad-angulos-instalacion",
+      "heading": "Cómo usar máscaras de privacidad y ajustar el ángulo para evitar multas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas una cámara gran angular en la fachada para vigilar la puerta del garaje o el portal, es muy común que la parte superior o lateral del encuadre acabe mostrando la acera de enfrente o la tapia del vecino. La solución técnica que exige la AEPD antes de imponer sanciones es aplicar máscaras de privacidad (privacy zones).",
+        "Casi todas las cámaras IP y grabadores NVR modernos permiten dibujar rectángulos negros fijos directamente sobre la imagen antes de que se grabe en la microSD o el disco duro. Al tapar la vía pública y las fincas colindantes con una máscara negra opaca, garantizas que ningún píxel de la calle queda almacenado. También puedes girar físicamente la cámara hacia abajo o elegir ópticas con menor ángulo de apertura, y cuidar que los LEDs de <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna</a> no deslumbren a conductores o vecinos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Haz una captura de pantalla de la vista en directo de tu cámara ya con las máscaras de privacidad negras activadas cubriendo la acera y las casas vecinas. Guardarla te servirá como prueba rápida ante cualquier inspección o denuncia vecinal."
+      }
+    },
+    {
+      "id": "cartel-informativo-y-plazo-30-dias",
+      "heading": "El cartel de zona videovigilada y la regla de los 30 días de grabación",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cámara capta aunque sea el umbral exterior de entrada, la normativa exige instalar un cartel distintivo amarillo de 'Zona Videovigilada' en un lugar visible antes de que la persona entre en el campo de visión de la cámara. En el cartel debe figurar quién es el responsable del tratamiento (puede ser tu nombre o un teléfono/correo de contacto para ejercer derechos de acceso y supresión, sin necesidad de publicar tu DNI).",
+        "Respecto al almacenamiento en microSD o NVR, la LOPDGDD fija un plazo máximo general de conservación de un mes (30 días) desde que se captan las imágenes, salvo que exista un delito o incidente que deba conservarse a disposición policial o judicial. Configura siempre la grabación en bucle con sobrescritura automática a 15-30 días y calcula el tamaño de disco adecuado en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Además, si la cámara está al alcance de la mano, elige carcasas con protección <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">IP66 e IK10 antivandálica</a>."
+      ]
+    },
+    {
+      "id": "cuantia-sanciones-aepd-particulares",
+      "heading": "Multas habituales de la AEPD a particulares por cámaras mal orientadas",
+      "level": 2,
+      "paragraphs": [
+        "Las denuncias ante la AEPD suelen iniciarse por conflictos entre vecinos o por patrullas municipales que observan cámaras apuntando directamente a la vía pública. Aunque la sanción depende de la gravedad y reincidencia, la AEPD impone habitualmente multas de entre 300 € y 1.500 € a particulares por grabar la calle sin justificación o por no colocar el cartel informativo cuando procede, pudiendo superar los 2.000 € si se demuestra captación continuada de espacios privados de terceros o difusión en redes sociales.",
+        "La buena noticia es que, en muchos expedientes de primera infracción sin difusión de imágenes, la AEPD emite primero un apercibimiento o requerimiento para que reorientes la cámara o acredites el uso de máscaras de privacidad en un plazo determinado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar mi coche aparcado en la calle desde la cámara de mi fachada?",
+      "answer": "No. La AEPD prohíbe expresamente orientar cámaras particulares hacia la vía pública para vigilar vehículos estacionados en la acera o calzada, ya que implica grabar de forma continua a transeúntes y otros vehículos ajenos."
+    },
+    {
+      "question": "¿Es legal grabar audio en el exterior de mi chalet?",
+      "answer": "La AEPD considera desproporcionada la grabación de audio en exteriores si puede captar conversaciones de personas que pasan por la vía pública o de vecinos. Desactiva el micrófono de grabación en cámaras orientadas hacia linderos exteriores."
+    },
+    {
+      "question": "¿Las máscaras de privacidad de la app sirven legalmente ante la AEPD?",
+      "answer": "Sí, siempre que sean máscaras opacas aplicadas en origen (antes de grabar en la tarjeta o NVR) que impidan de forma irreversible captar e identificar personas en la vía pública o propiedades vecinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

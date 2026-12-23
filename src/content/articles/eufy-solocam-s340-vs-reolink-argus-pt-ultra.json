@@ -1,0 +1,192 @@
+{
+  "id": 287,
+  "slug": "eufy-solocam-s340-vs-reolink-argus-pt-ultra",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "Eufy SoloCam S340 vs Reolink Argus PT Ultra: Solar 360°",
+  "metaDescription": "Duelo de las dos cámaras solares motorizadas más buscadas: Eufy SoloCam S340 frente a Reolink Argus PT Ultra. Doble lente vs 4K nativo y microSD.",
+  "primaryKeyword": "eufy solocam s340 vs reolink argus pt ultra",
+  "secondaryKeywords": [
+    "eufy solocam s340 vs reolink argus pt ultra amazon",
+    "eufy solocam s340 vs reolink argus pt ultra espana",
+    "eufy solocam s340 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Eufy SoloCam S340",
+    "Reolink Argus PT Ultra"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Doble lente 3K+2K (Eufy) vs. 4K 8MP (Reolink)",
+    "storageSpec": "8 GB eMMC + HomeBase 3 vs. microSD 128 GB",
+    "connectivitySpec": "Solares Wi-Fi 360° · Cero cuotas mensuales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eufy SoloCam S340 gana por su doble lente con zoom híbrido 8x, panel solar integrado extraíble en el propio cuerpo y almacenamiento interno de 8 GB sin comprar tarjeta microSD (ampliable con HomeBase 3). La Reolink Argus PT Ultra vence si prefieres un sensor 4K 8MP nativo más nítido en plano general, Wi-Fi de doble banda 2,4/5 GHz, ranura microSD estándar y soporte para ecosistemas Reolink sin depender de centralitas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Eufy SoloCam S340 vs. Reolink Argus PT Ultra",
+    "headers": [
+      "Parámetro",
+      "Eufy SoloCam S340",
+      "Reolink Argus PT Ultra"
+    ],
+    "rows": [
+      [
+        "Resolución y Óptica",
+        "Doble lente: 3K gran angular + 2K teleobjetivo (Zoom 8x)",
+        "Lente única 4K UHD (8MP · 3840x2160)"
+      ],
+      [
+        "Almacenamiento Local",
+        "8 GB eMMC internos + HomeBase 3 opcional",
+        "microSD hasta 128 GB (no incluida)"
+      ],
+      [
+        "Panel Solar",
+        "2,2 W desmontable integrado sobre la cámara",
+        "Panel externo 6 W (en kit) con cable de 4 m"
+      ],
+      [
+        "Conectividad Wi-Fi",
+        "Solo Wi-Fi 2,4 GHz",
+        "Doble banda Wi-Fi 2,4 GHz y 5 GHz"
+      ],
+      [
+        "Suscripción mensual",
+        "No (0 €/mes)",
+        "No (0 €/mes)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy SoloCam S340",
+      "badge": "🏆 Mejor Zoom y Todo en Uno",
+      "bestFor": "Fachadas y jardines amplios donde quieres acercar detalles a 15 metros sin cables",
+      "resolutionSpec": "3K gran angular + 2K teleobjetivo · Zoom híbrido 8x · Giro 360°",
+      "storageSpec": "8 GB eMMC integrados (~60–90 días de eventos) + Eufy HomeBase 3",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Panel solar 2,2 W integrado o desmontable",
+      "priceRange": "155–185 € / $",
+      "keySpecs": [
+        "Doble cámara sincronizada: vista general 135° + teleobjetivo para leer matrículas o caras",
+        "Seguimiento automático 360° sin puntos ciegos",
+        "Panel solar montado encima (o separable con cable alargador incluido)",
+        "8 GB de memoria eMMC integrados de serie"
+      ],
+      "pros": [
+        "El teleobjetivo óptico 2K ofrece mucha más nitidez al hacer zoom a 15 m que el zoom digital 4K",
+        "Incluye 8 GB internos cifrados listos para grabar desde el primer minuto",
+        "Instalación muy limpia con un solo taladro si dejas el panel acoplado arriba"
+      ],
+      "cons": [
+        "Solo admite Wi-Fi de 2,4 GHz (sin banda de 5 GHz)",
+        "El panel integrado de 2,2 W es más pequeño que el de 6 W de Reolink si la zona tiene poca luz en invierno"
+      ],
+      "analysis": "La Eufy SoloCam S340 aporta una solución óptica inteligente al mayor problema de las cámaras solares gran angular: cuando alguien entra a 15 metros del porche, una lente abierta lo muestra diminuto. Al combinar un sensor 3K gran angular con un segundo sensor teleobjetivo 2K, la S340 muestra en pantalla partida el plano general y el detalle ampliado a la vez, logrando un zoom híbrido 8x mucho más usable que el recorte digital puro. Además, su diseño compacto integra el panel solar de 2,2 W en la parte superior —pudiendo separarlo con el cable incluido si la cámara queda bajo un alero en sombra— y trae 8 GB de memoria eMMC interna cifrada, lo que evita tener que comprar microSD aparte. Si ya tienes o añades una HomeBase 3, puedes centralizar las grabaciones dentro de casa con reconocimiento facial local.",
+      "queryES": "Eufy SoloCam S340 amazon",
+      "queryUS": "Eufy SoloCam S340 solar security camera"
+    },
+    {
+      "name": "Reolink Argus PT Ultra",
+      "badge": "🎥 Mejor Sensor 4K y Panel 6W",
+      "bestFor": "Usuarios que prefieren 4K nativo en plano general, Wi-Fi 5 GHz y microSD",
+      "resolutionSpec": "4K 8MP (3840x2160) · Pan 355° / Tilt 140° · Focos LED",
+      "storageSpec": "Ranura microSD hasta 128 GB + Reolink Home Hub opcional",
+      "connectivitySpec": "Wi-Fi 2.4 GHz y 5 GHz · Panel Solar Reolink 2 de 6 W",
+      "priceRange": "145–175 € / $ (kit con panel)",
+      "keySpecs": [
+        "Resolución nativa 4K 8MP con excelente definición en toda la escena",
+        "Panel solar externo de 6 W (casi el triple de potencia que el de Eufy)",
+        "Wi-Fi de doble banda 2,4 GHz y 5 GHz",
+        "Detección gratuita de personas, vehículos y animales"
+      ],
+      "pros": [
+        "El panel solar de 6 W recarga mucho más rápido en inviernos nublados",
+        "Wi-Fi 5 GHz para menor latencia si el router está cerca de la fachada",
+        "Permite extraer y cambiar la tarjeta microSD libremente o ver MP4 en PC"
+      ],
+      "cons": [
+        "Sin teleobjetivo óptico: a larga distancia depende de recorte digital 4K",
+        "No incluye la tarjeta microSD en la caja estándar (toca añadir unos 15 €)"
+      ],
+      "analysis": "La Reolink Argus PT Ultra apuesta por la fuerza bruta de un sensor 4K (8 megapíxeles) real combinado con un panel solar externo de 6 vatios de alto rendimiento. Frente a los 2,2 W del panel integrado de Eufy, esos 6 W suponen una diferencia enorme en los meses de diciembre y enero o en fachadas con solo dos o tres horas de sol directo al día, manteniendo la batería cargada sin esfuerzo. Además, la doble banda Wi-Fi (2,4 y 5 GHz) y la ranura microSD estándar de hasta 128 GB te dan total independencia de hubs propietarios: puedes sacar la tarjeta y abrir los vídeos directamente en un ordenador, o enlazarla al Reolink Home Hub si quieres copia interior.",
+      "queryES": "Reolink Argus PT Ultra amazon",
+      "queryUS": "Reolink Argus PT Ultra 4K solar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-lente-3k-vs-4k-nativo",
+      "heading": "Doble lente 3K+2K (Eufy) frente a 4K nativo de lente única (Reolink)",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, el '4K' de Reolink suena superior al '3K' de Eufy, pero en la práctica cada sistema brilla en escenarios distintos. La Reolink Argus PT Ultra reparte 8 millones de píxeles en todo el encuadre panorámico, ofreciendo una imagen muy homogénea y nítida para cubrir un jardín amplio o un patio completo sin distorsiones.",
+        "La Eufy SoloCam S340, en cambio, dedica una lente entera (2K) con distancia focal más cerrada exclusivamente al centro de interés. A 12 o 18 metros de distancia, el teleobjetivo óptico de Eufy captura rasgos faciales y números de matrícula con más claridad que el zoom digital de un sensor 4K gran angular. Si quieres comparar ambas frente a otros modelos sin cables, revisa nuestra guía de <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>."
+      ],
+      "bullets": [
+        "<strong>Visión nocturna en color:</strong> ambas integran focos LED blancos que se encienden al detectar movimiento para grabar a color de noche.",
+        "<strong>Rango vertical:</strong> la Reolink inclina hasta 140° en vertical, algo más cómodo si la montas muy alta buscando el ángulo justo bajo ella."
+      ]
+    },
+    {
+      "id": "panel-solar-invierno-bateria-real",
+      "heading": "Rendimiento solar en invierno: 2,2 W integrados vs. 6 W externos",
+      "level": 2,
+      "paragraphs": [
+        "Aquí está la diferencia técnica más infravalorada de esta comparativa. El panel compacto de 2,2 W de la Eufy S340 luce muy estético acoplado encima de la cámara y basta perfectamente en verano o en zonas soleadas del sur con pocas detecciones diarias. Pero si vives en el norte de España, tienes días muy nublados en invierno o muchas falsas alarmas, 2,2 W pueden ir justos para recuperar el consumo nocturno.",
+        "El panel externo de 6 W de la Reolink Argus PT Ultra genera casi el triple de energía por hora de sol, recuperando la batería en apenas un par de horas de luz despejada. En ambos casos es fundamental orientar la placa hacia el sur (en el hemisferio norte) sin sombras de árboles; tienes todos los ángulos óptimos en <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar el panel solar de una cámara en invierno</a> y datos sobre <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>."
+      ]
+    },
+    {
+      "id": "almacenamiento-emmc-vs-microsd",
+      "heading": "Almacenamiento local: 8 GB eMMC cifrados frente a microSD de 128 GB",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna de las dos cámaras te obliga a pagar suscripción mensual. La Eufy S340 viene lista con 8 GB internos (suficientes para unos 60–90 días de clips por movimiento en H.265) y permite crecer hasta 16 TB si la enlazas con una Eufy HomeBase 3 dentro de casa. La Reolink Argus PT Ultra requiere comprar una microSD High Endurance de 64 GB o 128 GB aparte, pero ofrece más capacidad inmediata en solitario (casi un año de eventos en 128 GB) y archivos MP4 fáciles de copiar en PC.",
+        "Puedes calcular exactamente cuántos meses de clips por eventos te caben en 8 GB o 128 GB utilizando nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>. Y si descubres que en tu parcela ni siquiera llega la señal Wi-Fi de casa, recuerda que existen alternativas con SIM en <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">mejores cámaras de seguridad 4G con tarjeta SIM</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si montas la Eufy SoloCam S340 bajo el alero de un tejado donde no le da el sol directo, no dejes el panel solar pegado encima de la cámara: usa el soporte y el cable USB-C alargador incluidos en la caja para sacar el panel fuera del alero mirando al sur."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar entre Eufy S340 y Reolink Argus PT Ultra",
+    "paragraphs": [
+      "Elige la Eufy SoloCam S340 si quieres un dispositivo todo en uno estético sin cables colgando, si valoras poder hacer zoom nítido a distancia gracias a su doble lente (3K + 2K teleobjetivo) o si ya tienes una Eufy HomeBase 3 en casa para centralizar tus cámaras y timbres con reconocimiento facial local sin pagar microSD aparte.",
+      "Elige la Reolink Argus PT Ultra si buscas la máxima potencia de carga solar en invierno gracias a su panel de 6 W, si necesitas Wi-Fi de 5 GHz para mayor fluidez al abrir el directo o si prefieres la libertad de usar tarjetas microSD estándar de hasta 128 GB sin depender de un ecosistema cerrado. Ambas son excelentes cámaras solares 360° sin cuotas mensuales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Alguna de las dos permite grabación continua 24/7?",
+      "answer": "No. Al ser cámaras inalámbricas alimentadas por batería y panel solar, tanto la Eufy S340 como la Reolink Argus PT Ultra graban únicamente por detección de movimiento (PIR + IA) para no agotar la batería en un solo día."
+    },
+    {
+      "question": "¿Se puede usar la Eufy SoloCam S340 sin HomeBase 3?",
+      "answer": "Sí. Funciona de forma totalmente autónoma conectándose directamente al Wi-Fi de 2,4 GHz de tu router y guardando los clips en sus 8 GB de memoria interna eMMC."
+    },
+    {
+      "question": "¿Qué tarjeta microSD necesito para la Reolink Argus PT Ultra?",
+      "answer": "Cualquier microSD de marca fiable (preferiblemente High Endurance) de entre 32 GB y 128 GB formateada en FAT32/exFAT desde la propia aplicación de Reolink."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno",
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim"
+  ]
+}

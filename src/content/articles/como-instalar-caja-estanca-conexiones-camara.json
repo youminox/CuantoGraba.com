@@ -1,0 +1,136 @@
+{
+  "id": 154,
+  "slug": "como-instalar-caja-estanca-conexiones-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Instalar una Caja Estanca (Junction Box) en Fachadas y Techos",
+  "metaDescription": "Oculta el conector RJ45 y el latiguillo de corriente dentro de una caja impermeable sellada para alargar años la vida de tu cámara.",
+  "primaryKeyword": "instalar caja estanca conexiones camara seguridad",
+  "secondaryKeywords": [
+    "instalar caja estanca conexiones camara seguridad guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Montaje IP66/IP67 limpio",
+    "storageSpec": "Protege latiguillo RJ45 + 12V + Reset",
+    "connectivitySpec": "Aluminio / Policarbonato · Prensaestopas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar una caja estanca (junction box) consiste en atornillar una base impermeable de aluminio o policarbonato a la fachada, introducir por detrás o por un lateral el cable Ethernet/12V mediante prensaestopas, alojar dentro el latiguillo completo de la cámara (incluido el botón reset y los conectores) y fijar la propia cámara sobre la tapa frontal de la caja.",
+  "sections": [
+    {
+      "id": "por-que-mueren-las-camaras-por-el-conector",
+      "heading": "Por qué el 80% de las averías exteriores ocurren en el latiguillo y no en la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las cámaras exteriores PoE o Wi-Fi enchufables salen de fábrica con un latiguillo corto (pigtail) de unos 20 a 30 centímetros terminado en tres ramales: conector Ethernet RJ45, toma de corriente DC 12V y un pequeño botón físico de reset. Aunque el cuerpo de la cámara tenga certificación IP66 o IP67, ese latiguillo colgando al aire es el punto más vulnerable de toda la instalación.",
+        "Si dejas el conector de 12V o el botón de reset expuestos a la lluvia, o los envuelves de forma precaria con cinta aislante que se agrieta al primer verano, la humedad entra por capilaridad y sulfata los pines en cuestión de meses. Además, un cable colgando por fuera invita a que alguien lo corte de un tijeretazo. Una caja estanca específica resuelve ambos problemas de raíz."
+      ],
+      "bullets": [
+        "<strong>Estética limpia:</strong> No quedan mazos de cables ni capuchones negros feos pegados con bridas junto a la cámara.",
+        "<strong>Protección mecánica:</strong> Oculta los empalmes frente a manipulaciones rápidas y roedores."
+      ]
+    },
+    {
+      "id": "tipos-de-cajas-estancas-segun-instalacion",
+      "heading": "Cajas estancas oficiales de marca vs cajas universales IP65",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos opciones principales en el mercado: las cajas metálicas redondas diseñadas por el propio fabricante de la cámara (como las de Reolink, Hikvision o Dahua), cuya tapa ya trae los agujeros exactos para atornillar la base de la cámara encima, y las cajas cuadradas universales de PVC/ABS IP65 de ferretería eléctrica, que cuestan entre 4 y 8 euros y permiten montar la cámara justo al lado o encima de la tapa.",
+        "Si vas a cablear varias cámaras con switches PoE, conviene revisar también nuestros artículos sobre <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a> y <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y cálculo de PoE budget</a>."
+      ],
+      "table": {
+        "caption": "Comparativa de tipos de cajas estancas para cámaras de seguridad",
+        "headers": [
+          "Tipo de Caja Estanca",
+          "Material",
+          "Montaje de la cámara",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Junction Box oficial (ej. Reolink B10)",
+            "Aleación de aluminio",
+            "Atornillada directo sobre la tapa",
+            "Acabado profesional integrado sin cables visibles"
+          ],
+          [
+            "Caja estanca universal redonda",
+            "Policarbonato / ABS",
+            "Taladras la tapa según plantilla",
+            "Más barata y compatible con Tapo/EZVIZ"
+          ],
+          [
+            "Caja de registro IP65 cuadrada",
+            "PVC con conos de goma",
+            "Cámara al lado o sobre tapa reforzada",
+            "Muy económica y con espacio extra para transformador"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas una caja estanca cuadrada de ferretería con conos de goma, entra siempre el cable desde el orificio INFERIOR haciendo una pequeña curva en U (bucle de goteo), nunca por la parte superior de la caja donde la lluvia resbalaría por el cable hacia dentro."
+      }
+    },
+    {
+      "id": "paso-a-paso-instalacion-en-fachada",
+      "heading": "Paso a paso para sellar e instalar una caja estanca en fachada",
+      "level": 2,
+      "paragraphs": [
+        "Primero, marca los cuatro puntos de fijación de la base de la caja sobre la pared o el techo y taladra usando tacos de nylon de 6 mm. Si el cable Ethernet viene desde el interior atravesando el muro, pásalo por el orificio trasero de la caja; si viene por fachada dentro de tubo corrugado o canaleta, utiliza un prensaestopas PG13.5 o M20 en el lateral o parte inferior.",
+        "Segundo, realiza la conexión RJ45 (usando igualmente el capuchón impermeable si cabe, o protegiendo con cinta autovulcanizante el conector 12V si no se usa), enrolla con suavidad el latiguillo dentro de la cavidad sin doblar en ángulo agudo los cables y cierra la tapa asegurándote de que la junta de goma perimetral queda bien asentada. Por último, atornilla la cámara sobre la tapa."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-sellado-y-condensacion",
+      "heading": "Sellado con silicona neutra y drenaje de condensación",
+      "level": 2,
+      "paragraphs": [
+        "Si la fachada es de ladrillo caravista irregular o piedra rugosa y el cable entra por la parte trasera de la caja, aplica un cordón fino de silicona neutra exterior (nunca silicona acética normal, que corroe el cobre y huele a vinagre) alrededor del borde superior y los laterales de la base contra la pared, dejando siempre libre unos milímetros en la parte inferior.",
+        "Dejar ese pequeño respiro inferior sirve como microdrenaje: si alguna vez se genera condensación interna por cambios térmicos bruscos entre el sol de la tarde y la helada nocturna, la gota podrá evacuar por gravedad en lugar de acumularse en el fondo inundando el conector."
+      ]
+    },
+    {
+      "id": "proteccion-electrica-sai-en-el-otro-extremo",
+      "heading": "Protege también el otro extremo del cableado con un SAI",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve proteger al máximo las conexiones exteriores en la fachada si un microcorte eléctrico o una tormenta apagan el switch PoE y el grabador dentro de casa. Para mantener tu sistema grabando incluso si se va la luz, revisa nuestra guía de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS para switches PoE y cámaras sin luz</a> y calcula el tamaño necesario en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, cámaras y NVR</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe el transformador de 12V dentro de una caja estanca redonda pequeña?",
+      "answer": "En las cajas metálicas redondas oficiales de cámara (como las de Reolink) normalmente solo cabe el latiguillo con los conectores RJ45 y DC, no el transformador de enchufe. Si necesitas meter el adaptador de corriente en el exterior, compra una caja de registro cuadrada estanca de al menos 150×110×70 mm."
+    },
+    {
+      "question": "¿Puedo atornillar una cámara TP-Link Tapo o EZVIZ sobre una caja estanca universal?",
+      "answer": "Sí. Solo tienes que usar la plantilla de pegatina que viene con la cámara para marcar los tres o cuatro tornillos sobre la tapa lisa de una caja estanca de policarbonato/ABS resistente, usar tornillos rosca-chapa cortos y sellar el paso del cable con su prensaestopas."
+    },
+    {
+      "question": "¿Hace falta usar el capuchón impermeable del RJ45 si ya va dentro de la caja estanca?",
+      "answer": "Si el conector RJ45 queda holgado dentro de una caja estanca bien cerrada con junta de goma, no es estrictamente obligatorio usar el capuchón, aunque si cabe sin forzar el cable aporta una doble barrera excelente frente a humedad ambiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

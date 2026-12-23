@@ -1,0 +1,143 @@
+{
+  "id": 196,
+  "slug": "proteccion-lluvia-sol-directo-timbre-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "timbres-video-mirillas",
+  "title": "Cómo Proteger un Timbre con Cámara del Sol Directo y la Lluvia",
+  "metaDescription": "Uso de viseras impermeables compatibles y qué temperaturas máximas soportan los timbres a batería expuestos a fachadas soleadas.",
+  "primaryKeyword": "proteger timbre con camara lluvia sol directo",
+  "secondaryKeywords": [
+    "proteger timbre con camara lluvia sol directo guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Viseras IP65 · Protección térmica",
+    "storageSpec": "Rango operativo: -20 °C a 45–50 °C",
+    "connectivitySpec": "Timbres Wi-Fi batería y cableados PoE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1182,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger un timbre con cámara expuesto al sol directo o la lluvia intensa, instala una visera protectora antirreflejos de acero o policarbonato UV que cubra la parte superior y lateral sin invadir el ángulo de la lente. Si la fachada recibe sol de tarde en verano (superando los 45–50 °C), evita los timbres a batería de litio y elige un modelo cableado PoE o de 12–24 V que no sufra apagados térmicos.",
+  "sections": [
+    {
+      "id": "por-que-sol-directo-arruina-timbres-bateria",
+      "heading": "El enemigo silencioso de los timbres: el calor extremo en fachadas al sol",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios se preocupa únicamente por la lluvia al colocar un videotimbre en el portal o la verja de un chalet, pero en España y gran parte de Latinoamérica el verdadero destructor de timbres con cámara es el sol directo de verano. Una carcasa negra u oscura expuesta al sol de poniente puede superar fácilmente los 55 °C o 60 °C en su interior aunque la temperatura ambiente sea de 38 °C.",
+        "Las baterías de iones de litio que montan los timbres inalámbricos tienen un límite térmico estricto: por seguridad, el circuito BMS bloquea la carga por encima de 45 °C y puede apagar por completo el dispositivo al rozar los 50–55 °C para evitar hinchamientos o incendios. Además, la radiación ultravioleta continua degrada las gomas de los botones y opaca la cúpula del sensor PIR, reduciendo el alcance de detección."
+      ],
+      "bullets": [
+        "<strong>Contraluz y quemado del sensor:</strong> el sol directo de frente deslumbra el sensor CMOS y convierte a las personas que llaman en siluetas negras imposibles de reconocer si el timbre no tiene buen HDR/WDR.",
+        "<strong>Falsas detecciones térmicas:</strong> los cambios bruscos de sombra de árboles sobre un muro caliente disparan el sensor infrarrojo PIR cientos de veces al día."
+      ]
+    },
+    {
+      "id": "viseras-impermeables-y-soportes-compatibles",
+      "heading": "Viseras impermeables y capuchas protectoras: qué modelo elegir",
+      "level": 2,
+      "paragraphs": [
+        "Si tu puerta da directamente a la calle sin porche ni tejadillo, añadir una visera metálica o de policarbonato resistente a rayos UV es la mejora más barata y efectiva (cuestan entre 12 y 22 euros). Una buena visera cumple tres funciones a la vez: desvía las gotas de lluvia para que no se queden pegadas en la lente, proyecta sombra sobre el cuerpo del timbre en las horas centrales del día y reduce el deslumbramiento solar lateral.",
+        "Al elegir una visera universal, mide el ancho total de tu timbre (normalmente entre 45 mm y 62 mm) y comprueba que los laterales de la capucha no sean demasiado largos hacia delante, ya que los videotimbres modernos tienen ángulos ultra amplios de 160° a 180° y unas paredes laterales profundas aparecerán tapando los bordes de la imagen."
+      ],
+      "table": {
+        "caption": "Guía de protección climática según ubicación y tipo de timbre con cámara",
+        "headers": [
+          "Exposición de la entrada",
+          "Riesgo principal",
+          "Solución física recomendada",
+          "Tipo de timbre ideal"
+        ],
+        "rows": [
+          [
+            "Portal cubierto o rellano interior",
+            "Ninguno (solo limpieza)",
+            "No requiere visera",
+            "Cualquier timbre (revisar <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa vecinal</a>)"
+          ],
+          [
+            "Puerta exterior con lluvia lateral",
+            "Gotas en lente y humedad en botón",
+            "Visera IP65 + cordón de silicona neutra tras la base",
+            "IP65/IP66 (ej. Reolink Doorbell)"
+          ],
+          [
+            "Verja metálica a pleno sol de tarde",
+            "Sobrecalentamiento (>50 °C) y batería dañada",
+            "Visera metálica blanca/plata + soporte angulado",
+            "Cableado PoE o 12–24V AC (sin batería litio)"
+          ],
+          [
+            "Clima frío extremo (bajo 0 °C)",
+            "Descarga súbita de batería de litio",
+            "Alimentación continua cableada",
+            "Cableado PoE / transformador timbre"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sellado-trasero-y-drenaje-humedad",
+      "heading": "Cómo sellar la placa trasera sin provocar condensación interna",
+      "level": 2,
+      "paragraphs": [
+        "Cuando atornillas la placa de montaje de un timbre sobre ladrillo irregular o piedra natural, suelen quedar pequeños huecos milimétricos por detrás por donde se cuela el agua de lluvia que resbala por la pared. Si esa humedad entra por el hueco de los cables hacia los bornes metálicos traseros, sulfatará los contactos en pocos meses.",
+        "La técnica correcta es aplicar un fino cordón de <strong>silicona neutra</strong> (nunca silicona ácida, que corroe el cobre de los cables) formando una «U» invertida alrededor de los bordes superior y laterales de la placa trasera, dejando siempre abierto el borde inferior. De este modo evitas que entre agua por arriba y, si llegara a formarse condensación por cambios de temperatura, podrá drenar y evaporarse por debajo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu timbre va instalado sobre una columna de hierro hueca o un pilar expuesto al sol, pinta o elige una visera en color blanco o plata mate en lugar de negro. El acabado claro refleja gran parte de la radiación solar y reduce la temperatura interna del timbre entre 6 °C y 10 °C."
+      }
+    },
+    {
+      "id": "timbres-cableados-vs-bateria-bajo-sol",
+      "heading": "Por qué los timbres cableados PoE o 24V resisten mejor la intemperie",
+      "level": 2,
+      "paragraphs": [
+        "Si estás a tiempo de elegir equipo para una entrada muy expuesta al sol o al frío, la diferencia de fiabilidad entre un modelo a batería y uno cableado es enorme. Modelos cableados como el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE/Wi-Fi</a> prescinden de baterías de litio sensibles al calor, trabajan con certificación IP65 real y toleran mejor veranos intensos sin apagarse a media tarde.",
+        "Además, los timbres cableados permiten grabación continua 24/7 en microSD o NVR sin miedo a agotar la carga. Si ya tienes un timbre convencional antiguo en la verja, puedes aprovechar su cableado tal como explicamos en <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo usando los cables del timbre antiguo</a>, o comparar las mejores opciones en nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi y videoporteros</a>."
+      ]
+    },
+    {
+      "id": "impacto-en-almacenamiento-y-deteccion",
+      "heading": "Cómo afecta la lluvia y el sol al consumo de tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "Un efecto secundario poco comentado de no proteger la lente frente a la lluvia o el sol directo es el llenado prematuro de la tarjeta microSD. Las gotas cayendo delante de la cámara por la noche bajo la luz infrarroja o el reflejo brillante de coches pasando bajo el sol activan continuamente la detección de movimiento pixelada, generando cientos de clips inútiles.",
+        "Además de colocar una visera, activa el filtro de detección exclusiva de <strong>personas</strong> y excluye la acera mediante zonas de actividad. Si quieres calcular cuánta capacidad microSD necesitas para conservar varias semanas de visitas reales, usa nuestra <a href=\"/calculadora/\">calculadora de días de grabación</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una visera protectora tapa la visión gran angular del timbre con cámara?",
+      "answer": "Si la visera tiene laterales demasiado profundos (más de 5–6 cm) puede aparecer en las esquinas superiores de la imagen en timbres de 160°–180°. Elige viseras de perfil bajo o con laterales biselados en diagonal diseñadas específicamente para videotimbres."
+    },
+    {
+      "question": "¿Qué temperatura máxima aguanta un timbre con batería bajo el sol directo?",
+      "answer": "La mayoría de timbres a batería (Ring, Eufy, Blink, Tapo) especifican una temperatura ambiente máxima de 45 °C a 50 °C. Bajo sol directo en verano la carcasa supera esa cifra, provocando que el timbre detenga la carga solar o se apague hasta que baje la temperatura."
+    },
+    {
+      "question": "¿Cómo limpio la lente del timbre tras una lluvia de barro sin rayarla?",
+      "answer": "Nunca pases un paño seco sobre polvo o barro porque rayarás el recubrimiento antirreflejos de la lente. Humedece primero la lente con agua limpia o líquido limpiagafas y sécala suavemente con una bayeta de microfibra limpia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis",
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo"
+  ]
+}

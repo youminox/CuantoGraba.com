@@ -1,0 +1,143 @@
+{
+  "id": 278,
+  "slug": "mantenimiento-estacional-camaras-exteriores-checklist",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Checklist de Mantenimiento Semestral para Cámaras Exteriores",
+  "metaDescription": "Revisión en 15 minutos cada 6 meses: limpieza óptica, estado de juntas IP66, prueba de salud de microSD/HDD y verificación de alertas en el móvil.",
+  "primaryKeyword": "mantenimiento camaras seguridad exteriores checklist",
+  "secondaryKeywords": [
+    "mantenimiento camaras seguridad exteriores checklist guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Revisión cada 6 meses (15 minutos)",
+    "storageSpec": "Salud microSD / S.M.A.R.T. en HDD",
+    "connectivitySpec": "Óptica · Juntas IP66 · Conectores RJ45"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento preventivo de cámaras exteriores lleva apenas 15 minutos cada seis meses (primavera y otoño) y evita descubrir que la cámara dejó de grabar justo cuando ocurre un robo. El checklist esencial incluye: limpiar la lente y retirar telarañas que ciegan los infrarrojos, revisar las juntas de goma IP66 y prensaestopas, comprobar que la microSD o disco duro NVR sigue grabando el historial completo y verificar las alertas en el móvil.",
+  "sections": [
+    {
+      "id": "por-que-fallan-camaras-olvidadas-tras-un-ano",
+      "heading": "Por qué las cámaras exteriores «instaladas y olvidadas» fallan en el peor momento",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frustrante en videovigilancia doméstica no es un defecto de fábrica del primer día, sino el deterioro silencioso: instalas un sistema completo en la fachada, funciona de maravilla las primeras semanas y dejas de abrir la aplicación salvo cuando suena el timbre. Dieciocho meses después ocurre un incidente en el jardín y, al ir a buscar el vídeo, descubres que la tarjeta microSD llevaba cuatro meses bloqueada sin grabar o que una telaraña gigante tapaba el objetivo de noche.",
+        "Las cámaras exteriores sufren cambios térmicos extremos entre el invierno y el verano, lluvia con polvo en suspensión, radiación ultravioleta y ciclos continuos de escritura en memoria flash. Dedicar quince minutos cada seis meses (coincidiendo con los cambios de estación en primavera y otoño) garantiza que toda tu inversión de seguridad responda al 100 % cuando la necesites."
+      ],
+      "bullets": [
+        "<strong>Frecuencia recomendada:</strong> cada 6 meses en entornos residenciales, o cada 3 meses en zonas rurales con mucho polvo agrícola, polen o telarañas.",
+        "<strong>Duración total:</strong> unos 15–20 minutos para una casa con 2 a 4 cámaras."
+      ]
+    },
+    {
+      "id": "checklist-completo-mantenimiento-semestral",
+      "heading": "Checklist paso a paso: los 5 puntos críticos a revisar cada 6 meses",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas herramientas complejas: basta una escalera estable, una bayeta de microfibra limpia, líquido limpiagafas (o agua destilada) y tu teléfono móvil para comprobar la grabación en tiempo real.",
+        "Sigue exactamente este orden de inspección en cada una de tus cámaras de exterior:"
+      ],
+      "table": {
+        "caption": "Checklist semestral de mantenimiento para cámaras IP Wi-Fi, PoE y solares",
+        "headers": [
+          "Punto de revisión",
+          "Qué comprobar físicamente / en la app",
+          "Síntoma de alerta y acción"
+        ],
+        "rows": [
+          [
+            "1. Lente, cúpula y anillo IR",
+            "Polvo, cal de lluvia, telarañas y nidos de avispas tras el soporte",
+            "Halos blancos de noche: limpiar con microfibra húmeda y aplicar spray repelente alrededor (nunca sobre el cristal)"
+          ],
+          [
+            "2. Carcasa, juntas y cables",
+            "Grietado por sol UV en prensaestopas, tapas de microSD y cajas estancas",
+            "Humedad o condensación interna: reapretar tapas de goma y sellar juntas con silicona neutra"
+          ],
+          [
+            "3. Salud de microSD / NVR",
+            "Entrar en la línea de tiempo y reproducir un vídeo de hace 5 y 10 días",
+            "Si no carga clips pasados o marca 0 %, formatear o sustituir la microSD / revisar S.M.A.R.T."
+          ],
+          [
+            "4. Batería y panel solar (si aplica)",
+            "Limpiar polvo, polen o excrementos de aves del panel solar",
+            "Pérdida de carga rápida: limpiar placa con paño húmedo y revisar cable USB-C"
+          ],
+          [
+            "5. Notificaciones y hora del sistema",
+            "Pasar delante de la cámara y confirmar aviso push + hora exacta en marca de agua",
+            "Hora desfasada invalidaría pruebas: activar sincronización NTP automática"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-optica-y-truco-contra-telaranas",
+      "heading": "Limpieza correcta de la lente y el truco definitivo contra telarañas",
+      "level": 2,
+      "paragraphs": [
+        "El calor que emiten los LEDs infrarrojos de 850 nm por la noche atrae insectos, y detrás de los insectos llegan las arañas a tejer su red justo delante del cristal. De día ni siquiera notas la tela, pero en cuanto anochece, los infrarrojos iluminan los hilos blancos a centímetros de la lente y sobreexponen toda la imagen, ocultando el jardín detrás de una neblina blanca.",
+        "Para evitar rayar el recubrimiento antirreflejos del cristal de la cámara, humedece primero la lente con agua o limpiagafas antes de pasar la microfibra. Una vez seca la carcasa, aplica una fina pasada de insecticida o aceite esencial de menta/citronela en un paño alrededor del cuerpo plástico y soporte de la cámara (teniendo mucho cuidado de NO pulverizar nunca sobre la lente transparente). Eso mantiene alejadas a las arañas durante meses. Si el problema persiste, valora técnicas de iluminación descritas en <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR, Starlight y ColorX</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "En cámaras domo motorizadas (como Tapo C520WS o EZVIZ H8c), ejecuta desde la app una «Calibración de giro» (Pan/Tilt Calibration) cada 6 meses y limpia suavemente el cuello giratorio donde se acumula arena o polen para que los engranajes trabajen sin esfuerzo."
+      }
+    },
+    {
+      "id": "auditoria-almacenamiento-y-juntas-estancas",
+      "heading": "Auditoría de almacenamiento real y revisión de estanqueidad IP66",
+      "level": 2,
+      "paragraphs": [
+        "El paso más importante del mantenimiento no se hace en la escalera, sino desde el móvil: abre el calendario de grabaciones de cada cámara y reproduce aleatoriamente un clip de ayer y otro de hace una semana. Confirma que la cámara sigue sobrescribiendo en bucle sin huecos y que conserva los días esperados según tus cálculos en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>.",
+        "Si alguna cámara exterior muestra humedad empañada por dentro del cristal al amanecer, revisa de inmediato la tapita de goma que cubre la ranura microSD y la junta del conector RJ45. La exposición al sol cuartea los tapones de goma al cabo de dos o tres años; asegúrate de que las carcasas y cajas de derivación mantienen su estanqueidad tal como detallamos en <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a>."
+      ]
+    },
+    {
+      "id": "actualizaciones-firmware-y-seguridad-cuentas",
+      "heading": "Actualizaciones de firmware y verificación de alertas",
+      "level": 2,
+      "paragraphs": [
+        "Aprovecha esta revisión semestral para comprobar si el fabricante ha publicado actualizaciones de firmware para tus cámaras o grabador NVR. Estas actualizaciones suelen corregir vulnerabilidades de seguridad de red, mejorar la precisión de detección de personas y optimizar la estabilidad Wi-Fi.",
+        "Por último, sal al patio o jardín y camina frente a cada cámara con el móvil en la mano para verificar que las notificaciones push siguen llegando en pocos segundos (muchos teléfonos modernos suspenden las apps en segundo plano tras actualizaciones de Android/iOS) y confirma que las cámaras de nuestra guía de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras Wi-Fi de exterior</a> o <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras con foco LED y sirena</a> mantienen la hora exacta sincronizada por NTP."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo conviene cambiar la tarjeta microSD de una cámara exterior?",
+      "answer": "Si utilizas una tarjeta High Endurance de calidad grabando 24/7, suele durar entre 3 y 5 años sin problemas. Conviene sustituirla preventivamente cada 3–4 años o en cuanto notes errores al reproducir clips antiguos."
+    },
+    {
+      "question": "¿Cómo quitar la condensación de agua por dentro de la lente de una cámara?",
+      "answer": "Desmonta la cámara, llévala al interior, abre la tapa de la microSD y déjala en un lugar seco y templado (o junto a bolsitas de gel de sílice) durante 24 horas hasta que se evapore. Luego revisa qué junta de goma dejó entrar la humedad antes de volver a colgarla."
+    },
+    {
+      "question": "¿Es malo limpiar la lente de la cámara con alcohol o limpiacristales doméstico?",
+      "answer": "Los limpiacristales con amoníaco o alcohol muy fuerte pueden dañar con el tiempo el tratamiento antirreflejos de algunas lentes plásticas o policarbonato de cúpulas. Es más seguro usar agua tibia con una gota de jabón neutro o líquido específico para gafas y una bayeta de microfibra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

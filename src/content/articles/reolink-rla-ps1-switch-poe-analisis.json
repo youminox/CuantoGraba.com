@@ -1,0 +1,247 @@
+{
+  "id": 79,
+  "slug": "reolink-rla-ps1-switch-poe-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "energia-poe-accesorios",
+  "title": "Reolink RLA-PS1: Análisis Switch PoE+ 8 Puertos 120W",
+  "metaDescription": "Probamos el switch oficial Reolink RLA-PS1 diseñado para el NVR RLN36 y cámaras 4K PTZ: 120W de potencia total, diseño sin ventilador e instalación directa.",
+  "primaryKeyword": "reolink rla-ps1 switch poe analisis opiniones",
+  "secondaryKeywords": [
+    "reolink rla-ps1 switch poe analisis opiniones amazon",
+    "reolink rla-ps1 switch poe analisis opiniones espana",
+    "reolink rla-ps1 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink RLA-PS1",
+    "TP-Link TL-SG1008MP",
+    "TP-Link TL-SG1005P"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "8 puertos PoE+ (30W/puerto)",
+    "storageSpec": "Presupuesto total 120W PoE",
+    "connectivitySpec": "2× Uplink Gigabit · Sin ventilador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1649,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Reolink RLA-PS1 es un switch PoE+ de 8 puertos con 120W de potencia total y 2 puertos Uplink Gigabit, diseñado especialmente para alimentar hasta ocho cámaras 4K (incluyendo modelos motorizados PTZ o Duo de doble lente) y conectarlas al grabador NVR RLN36 o al router. Es totalmente silencioso al carecer de ventilador, aunque los puertos PoE son Fast Ethernet (100 Mbps), suficientes para vídeo pero no para ordenadores.",
+  "comparisonTable": {
+    "caption": "Reolink RLA-PS1 frente a switches PoE silenciosos de TP-Link",
+    "headers": [
+      "Switch PoE",
+      "Puertos PoE / Uplink",
+      "Presupuesto PoE total",
+      "Ventilador (Ruido)",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Reolink RLA-PS1",
+        "8 PoE+ (100M) + 2 Uplink (1G)",
+        "120W (hasta 30W/puerto)",
+        "Sin ventilador (0 dB)",
+        "NVR Reolink RLN36 y cámaras PTZ 4K"
+      ],
+      [
+        "TP-Link TL-SG1008MP",
+        "8 PoE+ Gigabit (1000M)",
+        "153W (hasta 30W/puerto)",
+        "Con ventilador activo",
+        "Racks donde el ruido no importa"
+      ],
+      [
+        "TP-Link TL-SG1005P",
+        "4 PoE+ Gigabit + 1 LAN (1G)",
+        "65W (hasta 30W/puerto)",
+        "Sin ventilador (0 dB)",
+        "Instalaciones pequeñas de 2 a 4 cámaras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink RLA-PS1",
+      "badge": "🏆 Mejor para NVR Sin Ruido",
+      "bestFor": "Conectar hasta 8 cámaras PoE al NVR RLN36 o a un NAS",
+      "resolutionSpec": "Puertos 1–8: 10/100 Mbps · Puertos Uplink 9–10: 1000 Mbps",
+      "storageSpec": "Fuente interna integrada · 120W PoE Budget",
+      "connectivitySpec": "IEEE 802.3af/at · Plug & Play no gestionable",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "8 puertos PoE+ (hasta 30W por puerto, 120W totales)",
+        "2 puertos Uplink Gigabit para enlace al NVR y router",
+        "Diseño metálico sin ventilador (0 dB reales)",
+        "Modo Extend (hasta 250 m a 10 Mbps por cable Cat5e/6)"
+      ],
+      "pros": [
+        "Completamente silencioso (0 dB) pese a entregar 120W reales",
+        "Los 120W permiten alimentar 8 cámaras con focos o PTZ sin quedarse corto",
+        "Dos puertos Uplink Gigabit dedicados para no crear cuello de botella hacia el NVR"
+      ],
+      "cons": [
+        "Los 8 puertos PoE son de 100 Mbps (sobra para cámaras, lento para PCs/APs Wi-Fi 6)",
+        "No incluye gestión VLAN ni reinicio remoto por puerto vía web"
+      ],
+      "analysis": "El Reolink RLA-PS1 nació como el compañero oficial del grabador NVR Reolink RLN36 (que no trae puertos PoE traseros), aunque funciona perfectamente con cualquier cámara IP estándar IEEE 802.3af/at de cualquier marca. Su mayor acierto es entregar 120W de presupuesto PoE total dentro de una carcasa metálica sin ventiladores, eliminando por completo el zumbido molesto habitual en otros switches de 8 puertos de alta potencia. Sus ocho puertos PoE+ trabajan a 100 Mbps —más que suficiente para una cámara 4K que consume entre 6 y 10 Mbps—, mientras que los dos puertos Uplink dedicados suben a 1000 Mbps Gigabit para enviar los ocho flujos juntos al NVR o al NAS sin saturar la red. Además, incluye un interruptor frontal \"Extend\" que permite llegar hasta 250 metros en tiradas muy largas.",
+      "queryES": "Reolink RLA-PS1 switch poe 8 puertos",
+      "queryUS": "Reolink RLA-PS1 8-Port PoE+ Switch"
+    },
+    {
+      "name": "TP-Link TL-SG1008MP",
+      "badge": "⚡ Máxima Potencia Gigabit",
+      "bestFor": "Armarios rack o garajes con PCs, APs Wi-Fi y cámaras",
+      "resolutionSpec": "8 puertos Gigabit (10/100/1000 Mbps) todos PoE+",
+      "storageSpec": "153W de potencia PoE total",
+      "connectivitySpec": "IEEE 802.3af/at · Chasis metálico enrackable 19\"",
+      "priceRange": "95–115 € / $",
+      "keySpecs": [
+        "Todos los puertos son Gigabit completos (1000 Mbps)",
+        "153W de presupuesto PoE para 8 dispositivos exigentes",
+        "Incluye orejas para montaje en armario rack",
+        "Priorización automática de puertos ante sobrecarga"
+      ],
+      "pros": [
+        "Sirve tanto para cámaras IP como para puntos de acceso Wi-Fi 6 Gigabit",
+        "33W extra de margen respecto al Reolink RLA-PS1",
+        "Construcción robusta de grado profesional"
+      ],
+      "cons": [
+        "Lleva ventilador interno que se escucha bastante en habitaciones silenciosas",
+        "Más grande y profundo que el RLA-PS1"
+      ],
+      "analysis": "Si vas a instalar el switch dentro de un armario rack en el garaje o en un cuarto técnico donde el ruido del ventilador no molesta, el TP-Link TL-SG1008MP sube la apuesta frente al Reolink RLA-PS1. Sus ocho puertos son Gigabit completos y su presupuesto PoE sube hasta los 153W. Esto te permite conectar en el mismo switch tanto cámaras PoE 4K como puntos de acceso Wi-Fi de techo que requieren 1000 Mbps para no limitar la fibra óptica. Sin embargo, si va en un salón o despacho, su ventilador continuo resulta demasiado ruidoso frente a los 0 dB del Reolink.",
+      "queryES": "TP-Link TL-SG1008MP switch poe 8 puertos",
+      "queryUS": "TP-Link TL-SG1008MP 8-Port Gigabit PoE+ Switch"
+    },
+    {
+      "name": "TP-Link TL-SG1005P",
+      "badge": "🤫 Mejor Compacto 4 Puertos",
+      "bestFor": "Viviendas con 2 a 4 cámaras PoE sin NVR integrado",
+      "resolutionSpec": "4 puertos PoE+ Gigabit + 1 puerto Uplink Gigabit",
+      "storageSpec": "65W de potencia PoE total",
+      "connectivitySpec": "IEEE 802.3af/at · Sin ventilador (0 dB)",
+      "priceRange": "42–52 € / $",
+      "keySpecs": [
+        "Formato ultracompacto de escritorio sin ventilador",
+        "4 puertos PoE+ Gigabit hasta 30W cada uno (65W máx. total)",
+        "Modo Extend y recuperación automática PoE Auto Recovery",
+        "Precio muy económico por debajo de 50 €"
+      ],
+      "pros": [
+        "Cero ruido y tamaño mínimo para esconder junto al router",
+        "Puertos Gigabit completos en todas las bocas",
+        "Cuesta casi la mitad que un switch de 8 puertos"
+      ],
+      "cons": [
+        "Limitado a 4 cámaras PoE (si añades una 5.ª te quedas sin puertos)",
+        "65W totales justos si conectas 4 cámaras PTZ pesadas a la vez"
+      ],
+      "analysis": "Para instalaciones pequeñas de dos, tres o cuatro cámaras PoE estándar (de 5W a 10W cada una), comprar un switch de 8 puertos como el Reolink RLA-PS1 puede ser excesivo. El TP-Link TL-SG1005P ofrece cuatro puertos PoE+ Gigabit sin ventilador con 65W de presupuesto total por menos de 50 euros. Además, su función PoE Auto Recovery reinicia automáticamente un puerto si detecta que una cámara se ha quedado colgada sin responder.",
+      "queryES": "TP-Link TL-SG1005P switch poe 5 puertos",
+      "queryUS": "TP-Link TL-SG1005P 5-Port Gigabit PoE+ Switch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presupuesto-poe-120w-en-la-practica",
+      "heading": "Por qué los 120W del Reolink RLA-PS1 importan más de lo que parece",
+      "level": 2,
+      "paragraphs": [
+        "Muchos switches económicos de 8 puertos anuncian soporte PoE pero tienen un presupuesto total (PoE Budget) de apenas 55W o 65W. Eso basta para cuatro cámaras fijas básicas, pero si conectas ocho cámaras 4K y varias de ellas encienden focos LED blancos o mueven motores PTZ durante la noche, superan los 80W–90W y el switch empieza a apagar puertos aleatoriamente.",
+        "Con 120W totales y soporte PoE+ (802.3at, hasta 30W por puerto), el RLA-PS1 alimenta sin despeinarse ocho cámaras estándar de 8W–12W o una combinación de cámaras fijas con unidades motorizadas PTZ exigentes. Si quieres aprender a sumar el consumo exacto de tus equipos, consulta nuestra guía sobre <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y cómo calcular el PoE Budget</a>."
+      ],
+      "bullets": [
+        "<strong>Cámara bala fija 4K:</strong> Consume unos 4–6 W de día y 7–10 W de noche con IR.",
+        "<strong>Cámara PTZ con foco LED:</strong> Puede demandar picos de 18–24 W al girar de noche (requiere 802.3at)."
+      ]
+    },
+    {
+      "id": "puertos-100mbps-vs-gigabit",
+      "heading": "Puertos PoE de 100 Mbps con Uplink Gigabit: ¿limita la calidad 4K?",
+      "level": 2,
+      "paragraphs": [
+        "Al leer la ficha técnica del Reolink RLA-PS1, algunos usuarios dudan al ver que los puertos 1 al 8 son Fast Ethernet (10/100 Mbps) y solo los puertos 9 y 10 son Gigabit (1000 Mbps). En videovigilancia pura, esta arquitectura no supone ningún cuello de botella: incluso una cámara 4K de gama alta a bitrate máximo rara vez supera los 8 o 10 Mbps, lo que deja el 90% del puerto libre.",
+        "Sin embargo, al sumar ocho cámaras enviando vídeo simultáneamente hacia el grabador NVR RLN36 o un servidor NAS, el tráfico agregado ronda los 60–80 Mbps, momento en el que los dos puertos Uplink de 1000 Mbps aseguran una transmisión holgada sin pérdida de fotogramas. Si buscas otros modelos sin ventilador con todos los puertos Gigabit, revisa <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos para cámaras IP</a>."
+      ],
+      "table": {
+        "caption": "Consumo eléctrico y ancho de banda típico en el Reolink RLA-PS1",
+        "headers": [
+          "Escenario de cámaras conectadas",
+          "Consumo PoE nocturno estimado",
+          "Tráfico total hacia NVR",
+          "Margen restante en RLA-PS1"
+        ],
+        "rows": [
+          [
+            "4 cámaras fijas 4K (RLC-810A)",
+            "~32 W",
+            "~28 Mbps",
+            "88 W libres (73% margen)"
+          ],
+          [
+            "8 cámaras fijas 4K",
+            "~64 W",
+            "~56 Mbps",
+            "56 W libres (46% margen)"
+          ],
+          [
+            "4 fijas 4K + 2 PTZ motorizadas",
+            "~78 W",
+            "~44 Mbps",
+            "42 W libres (35% margen)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proteccion-sai-y-corte-luz",
+      "heading": "Cómo proteger el switch PoE y tus cámaras frente a cortes eléctricos",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja enorme de centralizar todas tus cámaras en un único switch como el Reolink RLA-PS1 es que puedes enchufar el switch y el NVR a un único sistema de alimentación ininterrumpida (SAI/UPS). De este modo, si salta el diferencial o alguien corta el suministro eléctrico, las ocho cámaras exteriores seguirán grabando en el NVR sin interrupción.",
+        "Puedes calcular exactamente cuántos VA o vatios hora necesita tu SAI según la potencia de tus cámaras y grabador en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI/UPS para router, cámaras y NVR</a> o elegir equipo en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI y UPS para cámaras sin luz</a>. Y si deseas proyectar los días de grabación del NVR conectado al switch, utiliza la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Deja el interruptor frontal \"Extend\" en posición desactivada (Standard) salvo que tengas un cable Ethernet de más de 100 metros hasta una cámara lejana, ya que en modo Extend la velocidad de los puertos baja a 10 Mbps."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: para quién es el Reolink RLA-PS1 y cuándo buscar otro switch",
+    "paragraphs": [
+      "El Reolink RLA-PS1 es la elección perfecta si vas a montar un grabador NVR sin puertos PoE (como el Reolink RLN36 o un servidor NAS Synology) en un despacho, pasillo o salón donde el silencio absoluto de 0 dB sea prioritario y necesites alimentar entre 5 y 8 cámaras 4K o PTZ con total holgura eléctrica.",
+      "Por el contrario, si solo necesitas conectar hasta 4 cámaras fijas y quieres gastar menos dinero, el compacto TP-Link TL-SG1005P de 65W cumple perfectamente por la mitad de precio. Y si el switch va guardado en un garaje o armario rack y también planeas conectar ordenadores o puntos de acceso Wi-Fi de alta velocidad, un modelo 100% Gigabit como el TP-Link TL-SG1008MP será más versátil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Reolink RLA-PS1 funciona con cámaras de otras marcas como Hikvision, Dahua o Tapo?",
+      "answer": "Sí. Aunque lleva el logotipo de Reolink, es un switch Ethernet no gestionable estándar compatible con los protocolos IEEE 802.3af (PoE hasta 15,4W) y IEEE 802.3at (PoE+ hasta 30W). Alimentará y transmitirá datos de cualquier cámara PoE estándar de cualquier fabricante."
+    },
+    {
+      "question": "¿Cómo se conecta el Reolink RLA-PS1 a un grabador NVR RLN36 y al router?",
+      "answer": "Conecta tus cámaras a los puertos PoE numerados del 1 al 8. Después, usa un cable Ethernet desde uno de los dos puertos Uplink Gigabit (9 o 10) hacia el router de tu casa, y otro cable desde el segundo puerto Uplink Gigabit directamente hacia uno de los puertos LAN del grabador RLN36."
+    },
+    {
+      "question": "¿Se calienta mucho al no tener ventilador interno?",
+      "answer": "La carcasa metálica actúa como disipador pasivo: con 4 a 8 cámaras conectadas se nota templada al tacto (unos 38–45 °C en verano), algo completamente normal en switches fanless de 120W. Conviene dejar al menos 5 centímetros libres alrededor sin tapar las rejillas laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

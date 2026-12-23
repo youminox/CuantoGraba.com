@@ -1,0 +1,141 @@
+{
+  "id": 214,
+  "slug": "raid-1-raid-5-videovigilancia-nvr-nas-vale-la-pena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "RAID 1 y RAID 5 en Videovigilancia: Cuándo Compensa en Casa o Negocio",
+  "metaDescription": "Diferencia entre duplicar capacidad (JBOD) y proteger las grabaciones ante la rotura súbita de un disco en grabadores multibahía y NAS.",
+  "primaryKeyword": "raid 1 raid 5 videovigilancia nvr nas",
+  "secondaryKeywords": [
+    "raid 1 raid 5 videovigilancia nvr nas guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "JBOD vs RAID 1 vs RAID 5",
+    "storageSpec": "Redundancia ante fallo HDD",
+    "connectivitySpec": "NVR 2–4 bahías / NAS Synology"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En videovigilancia doméstica con un NVR de 1 o 2 bahías, montar RAID 1 no suele compensar porque sacrificas el 50 % de la capacidad total (dos discos de 4 TB te dejan solo 4 TB útiles) para proteger vídeo circular de unos pocos días. En cambio, en comercios, naves o comunidades de vecinos con NVR/NAS de 4 o más bahías donde perder una semana de pruebas es crítico, usar RAID 5 ofrece tolerancia al fallo de 1 disco aprovechando el 75 % del espacio.",
+  "sections": [
+    {
+      "id": "que-es-jbod-raid-1-y-raid-5-en-nvr",
+      "heading": "JBOD (sin RAID), RAID 1 y RAID 5 explicados para grabadores de vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un grabador NVR de 2 o 4 bahías o un NAS Synology para grabar tus cámaras IP, el asistente inicial te preguntará cómo quieres agrupar los discos duros. En modo estándar sin redundancia (JBOD o volúmenes independientes), si instalas dos discos de 4 TB sumas 8 TB completos para guardar el doble de días de vídeo, pero si uno de los dos discos se avería físicamente, pierdes las grabaciones almacenadas en esa unidad.",
+        "El modo RAID 1 (espejo) escribe exactamente los mismos bloques de vídeo de forma simultánea en ambos discos: si uno muere de repente, el sistema sigue funcionando y conservas el 100 % de las grabaciones intactas en el otro, pero pagas el doble por cada terabyte útil. Por su parte, RAID 5 requiere un mínimo de 3 discos y reparte información de paridad entre ellos: si falla cualquiera de los discos, las grabaciones siguen disponibles y solo pierdes la capacidad equivalente a un disco."
+      ],
+      "bullets": [
+        "<strong>JBOD / Independiente:</strong> 100 % de capacidad aprovechada, 0 tolerancia a fallos de disco.",
+        "<strong>RAID 1 (mín. 2 discos):</strong> 50 % de capacidad útil, tolera el fallo de 1 disco.",
+        "<strong>RAID 5 (mín. 3 discos):</strong> (N-1)/N de capacidad útil (ej. 75 % con 4 discos), tolera el fallo de 1 disco."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-capacidad-y-coste",
+      "heading": "Impacto real en días de grabación y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Para valorar si merece la pena invertir en redundancia RAID, conviene ver los números en un escenario real: 4 cámaras 4K grabando en continuo 24/7 en H.265 consumen unos 172 GB diarios. Con discos de 4 TB (3,63 TB útiles cada uno), la diferencia de días retenidos según la configuración elegida es considerable.",
+        "Puedes calcular cuántos días pierdes o ganas según el tamaño de tus discos en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisar las tablas base en <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a>."
+      ],
+      "table": {
+        "caption": "Capacidad útil y retención (4 cámaras 4K 24/7) con discos de 4 TB",
+        "headers": [
+          "Configuración",
+          "Discos instalados",
+          "Espacio útil real",
+          "Días aprox. (4 cam 4K)",
+          "¿Resiste rotura de 1 disco?"
+        ],
+        "rows": [
+          [
+            "JBOD (2 bahías)",
+            "2 × 4 TB",
+            "7,27 TB",
+            "~42 días",
+            "No (pierdes mitad de días)"
+          ],
+          [
+            "RAID 1 (2 bahías)",
+            "2 × 4 TB",
+            "3,63 TB",
+            "~21 días",
+            "Sí (conservas todo)"
+          ],
+          [
+            "RAID 5 (4 bahías)",
+            "4 × 4 TB",
+            "10,9 TB",
+            "~63 días",
+            "Sí (conservas todo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-compensa-en-casa-vs-negocio",
+      "heading": "Cuándo NO compensa usar RAID en casa y cuándo es obligatorio en un negocio",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda particular con 4 u 8 cámaras, casi nunca compensa montar RAID 1. La probabilidad de que el disco duro muera justo el mismo día que ocurre un robo es bajísima si utilizas un disco específico CMR 24/7 (como los analizados en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>) protegido por un SAI eléctrico. Suele ser más práctico invertir ese segundo disco en ampliar los días de historial o en guardar clips clave en la nube/NAS.",
+        "Por el contrario, en joyerías, farmacias, naves logísticas, comunidades de propietarios o locales con obligación legal de custodia de imágenes, quedarse sin grabaciones por la avería de un disco puede acarrear problemas legales o pérdidas económicas graves. En esos entornos, un NVR de 4 bahías o un NAS Synology configurado en RAID 5 es el estándar profesional recomendado."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si montas RAID 1 o RAID 5, es absolutamente obligatorio usar discos CMR con sensores de vibración rotacional (como Seagate SkyHawk 4TB+, WD Purple Pro o SkyHawk AI). Un disco SMR en RAID 5 puede expulsarse del arreglo durante la reconstrucción y hacerte perder todo el volumen."
+      }
+    },
+    {
+      "id": "por-que-nunca-usar-smr-en-raid",
+      "heading": "El peligro oculto de reconstruir un RAID con discos inadecuados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un disco falla dentro de un RAID 1 o RAID 5 y lo sustituyes por uno nuevo, el grabador inicia un proceso llamado reconstrucción (rebuild) que lee intensivamente todos los sectores de los discos sanos durante 10 a 24 horas seguidas mientras sigue grabando las cámaras en directo. Si instalaste discos de escritorio o unidades SMR, ese estrés térmico y de lectura suele provocar errores en un segundo disco durante la reconstrucción.",
+        "Para evitar este desastre, revisa nuestra explicación de <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros de videovigilancia</a> y compara las opciones fiables en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>."
+      ]
+    },
+    {
+      "id": "alternativa-inteligente-al-raid-1",
+      "heading": "La alternativa inteligente en casa: copia selectiva o doble grabación",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un NVR de 1 bahía en casa pero quieres redundancia frente a un fallo del disco sin gastar en un grabador de 4 bahías, activa la grabación dual en las propias cámaras IP: instala una tarjeta microSD High Endurance de 128 GB dentro de tus dos o tres cámaras críticas (puerta principal y garaje) para guardar eventos mientras el NVR graba 24/7 en el disco de 4 TB. Así tendrás doble copia física independiente por apenas treinta euros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El RAID 1 protege si entra un ladrón y se lleva el NVR entero?",
+      "answer": "No. El RAID solo protege frente a la avería mecánica o electrónica de un disco duro dentro del grabador. Si roban el NVR completo o hay un incendio, se pierden todos los discos; para eso necesitas esconder el NVR en un armario bajo llave o enviar copias de eventos a un NAS oculto o a la nube."
+    },
+    {
+      "question": "¿Puedo usar un WD Purple normal de 4 TB en RAID 5?",
+      "answer": "Western Digital recomienda los WD Purple estándar (sin sensores RV hasta 6 TB) solo para 1 o 2 bahías. Para arreglos RAID 5 de 4 o más bahías debes usar unidades con sensores de vibración rotacional como Seagate SkyHawk (desde 4 TB), WD Purple Pro o SkyHawk AI."
+    },
+    {
+      "question": "¿Soportan RAID todos los grabadores NVR domésticos de 2 bahías?",
+      "answer": "No todos. Muchos NVR económicos de 2 bahías solo permiten usar los discos de forma independiente (JBOD) para sumar capacidad. Verifica en la ficha técnica que el grabador soporte explícitamente RAID 1 o RAID 5 si necesitas redundancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 289,
+  "slug": "reolink-rlc-810a-vs-rlc-811a-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Reolink RLC-810A vs RLC-811A: Zoom Óptico 5x frente a Precio",
+  "metaDescription": "Comparativa directa entre las dos cámaras PoE 4K más populares de Reolink: RLC-810A y RLC-811A. Cuándo merece la pena pagar por zoom óptico y foco.",
+  "primaryKeyword": "reolink rlc-810a vs rlc-811a comparativa",
+  "secondaryKeywords": [
+    "reolink rlc-810a vs rlc-811a comparativa amazon",
+    "reolink rlc-810a vs rlc-811a comparativa espana",
+    "reolink rlc-810a opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Reolink RLC-810A",
+    "Reolink RLC-811A"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "4K 8MP (3840x2160) · PoE 802.3af · H.265",
+    "storageSpec": "microSD hasta 256 GB + NVR Reolink / ONVIF",
+    "connectivitySpec": "Lente fija (810A) vs. Zoom óptico 5x + Focos (811A)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1336,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la Reolink RLC-810A como la RLC-811A comparten el mismo sensor 4K de 8 megapíxeles, sellado IP66/IP67, detección IA gratuita y grabación 24/7 en microSD o NVR. La RLC-810A es la mejor opción económica y discreta para cubrir porches o perímetros cortos (hasta 10–12 m), mientras que la RLC-811A justifica su sobrecoste cuando necesitas zoom óptico motorizado 5x para enfocar portones o matrículas a 20–30 metros, focos LED a color y audio bidireccional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Reolink RLC-810A vs. Reolink RLC-811A",
+    "headers": [
+      "Característica",
+      "Reolink RLC-810A",
+      "Reolink RLC-811A"
+    ],
+    "rows": [
+      [
+        "Resolución y Códec",
+        "4K 8MP (3840x2160) · H.265",
+        "4K 8MP (3840x2160) · H.265"
+      ],
+      [
+        "Lente y Zoom",
+        "Fija 4.0 mm (87° H) · Solo zoom digital",
+        "Varifocal 2.7–13.5 mm · Zoom óptico 5x"
+      ],
+      [
+        "Visión Nocturna",
+        "Infrarrojos B/N hasta 30 m",
+        "IR 30 m + 5 Focos LED (color nocturno)"
+      ],
+      [
+        "Audio y Sirena",
+        "Solo micrófono (sin altavoz)",
+        "Audio bidireccional (micrófono + altavoz/sirena)"
+      ],
+      [
+        "Almacenamiento Local",
+        "microSD hasta 256 GB + NVR/ONVIF",
+        "microSD hasta 256 GB + NVR/ONVIF"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reolink RLC-810A",
+      "badge": "💸 Mejor Calidad-Precio PoE 4K",
+      "bestFor": "Perímetros de vivienda, garajes y fachadas a menos de 12 metros",
+      "resolutionSpec": "4K 8MP (3840x2160) a 25 fps · Lente fija 4.0 mm · IP67",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / Synology / ONVIF / RTSP",
+      "connectivitySpec": "PoE IEEE 802.3af (< 12 W) · Cable Ethernet único",
+      "priceRange": "75–92 € / $",
+      "keySpecs": [
+        "Cuerpo compacto y discreto de aluminio con sellado IP67",
+        "Detección inteligente gratuita de personas, vehículos y animales",
+        "Grabación continua 24/7 en microSD o grabador NVR sin cuotas",
+        "Micrófono integrado para grabar audio ambiental"
+      ],
+      "pros": [
+        "Cuesta alrededor de 35–45 € menos que la RLC-811A con idéntico sensor 4K diurno",
+        "Tamaño mucho más compacto y discreto en fachadas residenciales",
+        "Menor consumo PoE (~7 W de noche), ideal para switches PoE de 65 W"
+      ],
+      "cons": [
+        "Sin altavoz: no puedes hablar con visitas ni hacer sonar una sirena",
+        "Sin focos blancos (de noche graba en infrarrojo blanco y negro)"
+      ],
+      "analysis": "La Reolink RLC-810A es el caballo de batalla de la videovigilancia doméstica PoE. Ofrece un sensor 4K real a 25 fotogramas por segundo en un cuerpo cilíndrico pequeño y discreto con protección IP67 frente a lluvia intensa. En distancias de entre 3 y 12 metros —como el acceso a un garaje, la puerta trasera o un pasillo lateral—, su lente fija de 87 grados encuadra la escena sin deformaciones y permite distinguir rostros con claridad. Como carece de focos blancos y altavoz, su consumo eléctrico por PoE es muy bajo y su precio en Amazon resulta imbatible cuando necesitas instalar cuatro o seis unidades alrededor de un chalet conectadas a un NVR.",
+      "queryES": "Reolink RLC-810A amazon",
+      "queryUS": "Reolink RLC-810A 4K PoE"
+    },
+    {
+      "name": "Reolink RLC-811A",
+      "badge": "🔭 Zoom Óptico 5x + Focos",
+      "bestFor": "Entradas largas (15–30 m), cancelas, lectura de matrículas y disuasión activa",
+      "resolutionSpec": "4K 8MP · Lente varifocal motorizada 2.7–13.5 mm (Zoom óptico 5x) · IP67",
+      "storageSpec": "microSD hasta 256 GB + NVR Reolink / Synology / ONVIF / RTSP",
+      "connectivitySpec": "PoE IEEE 802.3af (< 12 W) · Cable Ethernet único",
+      "priceRange": "115–138 € / $",
+      "keySpecs": [
+        "Zoom óptico motorizado 5x con enfoque automático desde la app móvil",
+        "5 focos LED cálidos de 450 lúmenes para visión nocturna a color",
+        "Audio bidireccional real (micrófono y altavoz) + sirena disuasoria",
+        "Ángulo variable desde gran angular de 105° hasta teleobjetivo de 31°"
+      ],
+      "pros": [
+        "El zoom óptico 5x acerca portones lejanos sin pixelar la imagen 4K",
+        "Focos nocturnos y sirena muy efectivos para disuadir intrusos en tiempo real",
+        "En posición 1x (105°) ofrece un campo más ancho que la RLC-810A (87°)"
+      ],
+      "cons": [
+        "Chasis notablemente más grande, pesado y llamativo en la pared",
+        "Cuesta en torno a un 40–50 % más que la RLC-810A"
+      ],
+      "analysis": "La Reolink RLC-811A justifica cada euro extra cuando la cámara no puede colocarse cerca del objetivo que quieres vigilar. Gracias a su óptica varifocal motorizada de 2,7 a 13,5 mm, puedes abrir el ángulo hasta 105 grados (más abierto que la 810A) o aplicar un zoom óptico real de 5 aumentos desde el móvil para encuadrar una cancela situada a 25 metros manteniendo intactos los 8 megapíxeles del sensor. Además, añade cinco focos LED para grabar a color de noche y un altavoz integrado con sirena y audio bidireccional para advertir a cualquiera que entre en tu parcela.",
+      "queryES": "Reolink RLC-811A amazon",
+      "queryUS": "Reolink RLC-811A 4K 5X optical zoom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-importa-zoom-optico-5x",
+      "heading": "Zoom digital 4K (810A) frente a zoom óptico 5x (811A) a distancia",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que, como ambas cámaras son 4K (3840x2160), basta con ampliar con los dedos en la pantalla sobre la imagen de la RLC-810A. A 5 metros de distancia eso funciona bien; sin embargo, a 18 o 25 metros, el zoom digital simplemente agranda píxeles ya existentes y la cara o la matrícula salen borrosas.",
+        "La RLC-811A mueve físicamente los cristales de su lente varifocal para proyectar el objeto lejano sobre todo el sensor de 8 millones de píxeles. Es una herramienta clave cuando vigila la entrada de vehículos desde la fachada de la casa. Si estás montando un sistema completo por cable, revisa <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a> y <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE y cómo funciona en cámaras de seguridad</a>."
+      ],
+      "bullets": [
+        "<strong>Regla de distancia:</strong> hasta 10–12 metros -> RLC-810A. Entre 15 y 30 metros o para leer placas -> RLC-811A.",
+        "<strong>Tamaño físico:</strong> la RLC-811A mide 24 cm de largo (es voluminosa y disuasoria); la 810A es mucho más discreta."
+      ]
+    },
+    {
+      "id": "vision-nocturna-disuasion-activa",
+      "heading": "Infrarrojo discreto (810A) vs. focos LED y sirena (811A)",
+      "level": 2,
+      "paragraphs": [
+        "De noche, la RLC-810A pasa automáticamente a modo infrarrojo en blanco y negro (hasta 30 metros). No emite luz blanca visible salvo el tenue brillo rojo de sus LEDs de 850 nm, lo que resulta ideal si apunta hacia una zona donde unos focos encendiéndose molestarían a los vecinos o atraerían insectos.",
+        "La RLC-811A incorpora además cinco focos LED blancos que pueden programarse para encenderse únicamente cuando su IA detecta a una persona o vehículo, capturando el color real de la ropa o del coche mientras activa una sirena o mensaje de voz por su altavoz."
+      ]
+    },
+    {
+      "id": "almacenamiento-24-7-microsd-nvr",
+      "heading": "Consumo de almacenamiento en microSD (256 GB) y NVR PoE",
+      "level": 2,
+      "paragraphs": [
+        "En almacenamiento, ambas cámaras consumen exactamente lo mismo porque codifican el flujo 4K en H.265 a unos 6 Mbps (alrededor de 65 GB diarios en grabación continua 24/7). En una tarjeta microSD High Endurance de 256 GB retienen unos 3,5 a 4 días continuos (o varias semanas si graban solo eventos de personas/vehículos).",
+        "Para retener 2 a 4 semanas de grabación continua 24/7 en varias cámaras 4K, lo recomendable es conectarlas a un grabador NVR con disco CMR de 4 TB. Calcula el espacio exacto de tu instalación con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> y revisa las mejores opciones en <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Una instalación muy inteligente en chalets es combinar ambas: pon una RLC-811A apuntando al portón de entrada o carretera de acceso (para aprovechar el zoom 5x y los focos) y usa RLC-810A más económicas y discretas en los laterales y terraza."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar: Reolink RLC-810A o Reolink RLC-811A",
+    "paragraphs": [
+      "Compra la Reolink RLC-810A si buscas equipar varias zonas de tu casa al menor coste posible, si las zonas a vigilar están a menos de 12 metros de la cámara y si prefieres un formato compacto que pase desapercibido en la fachada sin encender focos blancos por la noche. Es la cámara fija 4K PoE con mejor relación calidad-precio del catálogo de Reolink.",
+      "Compra la Reolink RLC-811A si necesitas ajustar el encuadre con precisión mediante zoom óptico 5x hacia una cancela, garaje lejano o camino de entrada, o si quieres disuasión activa con focos LED a color y altavoz para hablar con repartidores o espantar intrusos. Ambas funcionan con un único cable PoE sin cuotas mensuales, soportan tarjetas microSD High Endurance de hasta 256 GB para grabación continua o por eventos y se integran sin licencias en grabadores NVR Reolink o Synology."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Ambas cámaras funcionan con el mismo grabador NVR Reolink?",
+      "answer": "Sí. Tanto la RLC-810A como la RLC-811A son 100 % compatibles con los NVR de Reolink (RLN8-410, RLN16-410) y también con Synology, QNAP o cualquier grabador ONVIF."
+    },
+    {
+      "question": "¿La Reolink RLC-811A gira 360 grados con motor?",
+      "answer": "No. La RLC-811A es una cámara fija tipo bullet; lo que está motorizado es su lente varifocal interna para hacer zoom óptico 5x y autoenfoque, no el soporte de la pared."
+    },
+    {
+      "question": "¿Necesitan fuente de alimentación aparte si las conecto a un switch PoE?",
+      "answer": "No. Si las conectas a un switch PoE estándar 802.3af/at o a un NVR PoE, reciben datos y electricidad por el mismo cable Ethernet sin usar el conector de 12V."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir",
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales"
+  ]
+}

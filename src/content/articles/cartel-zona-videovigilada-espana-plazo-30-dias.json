@@ -1,0 +1,149 @@
+{
+  "id": 142,
+  "slug": "cartel-zona-videovigilada-espana-plazo-30-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Cartel de Zona Videovigilada y Límite de 30 Días de Grabación",
+  "metaDescription": "Cuándo es obligatorio colocar el cartel amarillo informativo en España, qué datos exige la ley y cómo configurar el borrado automático antes de 30 días.",
+  "primaryKeyword": "cartel zona videovigilada espana plazo 30 dias",
+  "secondaryKeywords": [
+    "cartel zona videovigilada espana plazo 30 dias guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Normativa RGPD y LOPDGDD (España)",
+    "storageSpec": "Retención máxima legal: 30 días",
+    "connectivitySpec": "Señalización obligatoria + bucle"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1069,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, cualquier cámara que pueda captar imágenes en zonas de acceso público, portales, fachadas o áreas comunes exige colocar un cartel de zona videovigilada visible antes de entrar en el campo de visión, indicando el responsable del tratamiento y dónde ejercer los derechos. Además, la LOPDGDD limita el almacenamiento de las grabaciones a un máximo estricto de 30 días naturales, salvo requerimiento judicial o policial por un incidente concreto.",
+  "sections": [
+    {
+      "id": "cuando-es-obligatorio-el-cartel",
+      "heading": "Cuándo es obligatorio colocar el cartel de zona videovigilada",
+      "level": 2,
+      "paragraphs": [
+        "La Agencia Española de Protección de Datos (AEPD) distingue entre el ámbito estrictamente doméstico y cualquier espacio donde puedan acceder terceros o se capte vía pública. Si instalas una cámara únicamente dentro de tu vivienda privada sin enfocar zonas comunes ni la calle, te ampara la excepción doméstica. Sin embargo, en cuanto la cámara apunta a un jardín exterior accesible para repartidores, a la entrada de un chalet, a un garaje comunitario o a un negocio, el deber de informar mediante el distintivo amarillo pasa a ser obligatorio.",
+        "El cartel debe situarse en un lugar suficientemente visible, tanto en espacios abiertos como cerrados, antes de que la persona quede expuesta al ángulo de grabación. Si dispones de varios accesos al recinto, cada entrada debe contar con su propio distintivo homologado. Cuando selecciones <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">cámaras de seguridad Wi-Fi para exterior</a>, ten en cuenta también el ajuste físico del ángulo o las máscaras de privacidad para no invadir la acera pública más allá de lo estrictamente imprescindible."
+      ],
+      "bullets": [
+        "<strong>Interior de vivienda particular sin terceros:</strong> no requiere cartel si solo capta el ámbito privado familiar.",
+        "<strong>Fachada, acceso a chalet o local comercial:</strong> cartel obligatorio antes de entrar en el plano de la cámara.",
+        "<strong>Comunidades de propietarios:</strong> obligatorio en cada acceso común y con acuerdo previo de la junta."
+      ]
+    },
+    {
+      "id": "datos-que-debe-incluir-el-cartel",
+      "heading": "Qué datos exige la normativa en el distintivo informativo",
+      "level": 2,
+      "paragraphs": [
+        "No basta con pegar una pegatina genérica comprada sin rellenar. El modelo oficial de la AEPD exige informar por capas: la primera capa es el cartel físico visible, que debe mostrar de forma clara la existencia del tratamiento (el pictograma de la cámara), la identidad del responsable (nombre completo o razón social del titular o comunidad) y la dirección física o electrónica ante la que el ciudadano puede ejercer sus derechos de acceso, supresión o limitación.",
+        "La segunda capa informativa (un documento completo disponible en recepción, tablón o enlace QR/web indicado en el cartel) detalla la finalidad de seguridad, la base jurídica del tratamiento y el plazo exacto de conservación de las imágenes. Dejar los campos en blanco en el cartel amarillo invalida el deber de información y puede derivar en sanción administrativa."
+      ],
+      "callout": {
+        "label": "Detalle práctico de instalación",
+        "text": "Rellena el campo de responsable y el correo o dirección de contacto con rotulador permanente resistente al sol o imprime una etiqueta plastificada antes de fijar el cartel en la fachada."
+      }
+    },
+    {
+      "id": "limite-30-dias-grabacion",
+      "heading": "El plazo máximo de 30 días de conservación y cómo aplicarlo",
+      "level": 2,
+      "paragraphs": [
+        "El artículo 22 de la Ley Orgánica 3/2018 (LOPDGDD) establece que los datos captados con fines de videovigilancia deben suprimirse en el plazo máximo de un mes (30 días) desde su captación. La única excepción legal se produce cuando las imágenes acreditan la comisión de un delito o infracción y deben bloquearse para ponerse a disposición de las Fuerzas y Cuerpos de Seguridad o de los juzgados en un plazo máximo de 72 horas.",
+        "Este límite legal tiene una implicación directa en cómo configuras tus tarjetas microSD o grabadores NVR. Si utilizas tarjetas de gran capacidad o discos duros de varios terabytes que almacenan 45 o 60 días de historial, estás incumpliendo el principio de limitación del plazo de conservación salvo que actives la regla de borrado automático por antigüedad en el firmware."
+      ],
+      "table": {
+        "caption": "Relación entre capacidad de almacenamiento, días reales y cumplimiento del límite de 30 días",
+        "headers": [
+          "Escenario de grabación",
+          "Soporte habitual",
+          "Días sin límite",
+          "Configuración recomendada"
+        ],
+        "rows": [
+          [
+            "1 cámara 2K · Eventos",
+            "microSD 128 GB",
+            "35 – 60 días",
+            "Activar auto-borrado a 30 días en app"
+          ],
+          [
+            "1 cámara 4K · 24/7 H.265",
+            "microSD 512 GB",
+            "6 – 12 días",
+            "Cumple por capacidad (sobrescritura < 30 días)"
+          ],
+          [
+            "4 cámaras 2K · 24/7",
+            "NVR con 4 TB",
+            "38 – 45 días",
+            "Fijar 'Expired Time: 30 days' en NVR"
+          ],
+          [
+            "1 cámara interior con foco/sirena",
+            "microSD 64 GB",
+            "15 – 25 días",
+            "Cumple por rotación natural en bucle"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configurar-borrado-automatico-app-nvr",
+      "heading": "Cómo configurar el borrado automático antes de 30 días",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de grabadores NVR profesionales (Hikvision, Dahua, Reolink, Uniview) incluyen dentro del menú de almacenamiento una opción llamada Tiempo de expiración (Expired Time) o Días máximos de retención. Al fijar este parámetro en 30 días, el sistema elimina automáticamente cualquier archivo que supere esa antigüedad incluso si todavía queda espacio libre en el disco duro.",
+        "En cámaras domésticas Wi-Fi con tarjeta microSD (TP-Link Tapo, EZVIZ, Imou, Xiaomi), no todas las aplicaciones permiten fijar un número exacto de días. Si tu app no ofrece límite de días y grabas solo por eventos en una tarjeta muy grande, puedes reducir la capacidad de la tarjeta o activar la grabación continua, de modo que la sobrescritura cíclica natural ocurra cada 10 o 20 días. También puedes comprobar cuántos días exactos retendrá tu equipo en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>."
+      ],
+      "bullets": [
+        "<strong>NVR / VMS:</strong> busca Almacenamiento > Avanzado > Días de conservación y ajusta a 30.",
+        "<strong>Cámaras Wi-Fi sin límite por días:</strong> dimensiona la microSD para que se llene y sobrescriba entre 15 y 28 días.",
+        "<strong>Grabación en nube:</strong> elige planes de 7, 14 o 30 días; evita planes de 60 días si operas en España."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-fachadas-y-noche",
+      "heading": "Errores frecuentes al enfocar fachadas y usar iluminación nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Además del cartel y del límite de 30 días, muchas incidencias legales nacen de enfocar accidentalmente la acera completa o la puerta de un vecino. Las cámaras de exterior actuales permiten dibujar zonas de máscara de privacidad negras directamente sobre el vídeo para ocultar ventanas ajenas o carriles de circulación. Asimismo, al instalar <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">cámaras exteriores con foco LED y sirena</a>, evita que el reflector apunte directamente hacia viviendas colindantes cada vez que pase un peatón por la calle.",
+        "Si necesitas revisar cómo proteger físicamente el equipo frente a lluvia o manipulación en fachada, revisa los <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">grados de protección IP65, IP66, IP67 e IK10</a> y elige el tipo de <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna infrarroja o Starlight</a> adecuado para tu entrada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar la calle desde la fachada de mi casa si pongo el cartel amarillo?",
+      "answer": "No de forma indiscriminada. La normativa española solo permite captar la porción mínima e imprescindible de vía pública para vigilar el acceso inmediato a tu propiedad (puerta, garaje o valla). Si necesitas mayor ángulo para proteger la entrada, debes aplicar máscaras de privacidad sobre el resto de la acera o calzada."
+    },
+    {
+      "question": "¿El límite de 30 días aplica también a cámaras que graban solo en tarjeta microSD?",
+      "answer": "Sí. La ley regula el tratamiento de datos personales con independencia del soporte físico donde se guarden (disco duro NVR, servidor local, nube o tarjeta microSD). El titular debe garantizar que ninguna imagen ordinaria permanezca almacenada más de 30 días."
+    },
+    {
+      "question": "¿Qué ocurre si ocurre un robo y necesito conservar el vídeo más de un mes?",
+      "answer": "En ese caso debes exportar el fragmento concreto del incidente a un soporte seguro y bloquear el resto de copias, manteniéndolo únicamente a disposición de la policía o autoridad judicial tras presentar la correspondiente denuncia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}

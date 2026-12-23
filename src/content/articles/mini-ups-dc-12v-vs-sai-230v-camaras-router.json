@@ -1,0 +1,226 @@
+{
+  "id": 223,
+  "slug": "mini-ups-dc-12v-vs-sai-230v-camaras-router",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "energia-poe-accesorios",
+  "title": "Mini UPS DC 12V vs SAI 230V: Qué Respaldo Dura Más Sin Luz",
+  "metaDescription": "Comparamos la eficiencia real en un apagón de un Mini UPS DC directo (Marsriva KP3) frente a un SAI convencional AC (APC/Salicru) para router y cámaras.",
+  "primaryKeyword": "mini ups dc 12v vs sai 230v camaras router",
+  "secondaryKeywords": [
+    "mini ups dc 12v vs sai 230v camaras router amazon",
+    "mini ups dc 12v vs sai 230v camaras router espana",
+    "marsriva kp3 mini ups opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "Marsriva KP3 Mini UPS",
+    "APC Back-UPS BX750MI",
+    "Salicru SPS One 900VA"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "DC 12V directo vs Inversor AC 230V",
+    "storageSpec": "Autonomía: 4–8 h (Mini UPS) vs 1–3 h (SAI)",
+    "connectivitySpec": "0 dB Silencioso · Router + Cámaras + NVR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1783,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener encendido un router de fibra, la ONT y una o dos cámaras Wi-Fi durante un apagón, un Mini UPS DC 12V (como el Marsriva KP3) dura entre 2 y 3 veces más que un SAI convencional de 230V de tamaño similar, porque evita las pérdidas del inversor AC y del transformador. Sin embargo, si necesitas respaldar un grabador NVR con disco de 3,5\" y un switch PoE de 48V, el SAI 230V tradicional (APC o Salicru) sigue siendo obligatorio.",
+  "comparisonTable": {
+    "caption": "Comparativa de eficiencia y uso: Mini UPS DC 12V frente a SAI 230V tradicional",
+    "headers": [
+      "Parámetro técnico",
+      "Mini UPS DC (Marsriva KP3)",
+      "SAI 230V (APC / Salicru)",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Eficiencia energética en apagón",
+        "85–92 % (DC a DC directo)",
+        "55–70 % (pérdidas de inversor AC)",
+        "Mini UPS DC"
+      ],
+      [
+        "Autonomía con router + 1 cámara (15W)",
+        "4 – 6 horas reales",
+        "1,5 – 2,5 horas (con batería nueva)",
+        "Mini UPS DC"
+      ],
+      [
+        "Soporte Switch PoE 48V / NVR",
+        "Limitado (solo si usa 12V DC)",
+        "Total (enchufes Schuko 230V)",
+        "SAI 230V"
+      ],
+      [
+        "Ruido y tamaño",
+        "0 dB · Tamaño router pequeño",
+        "Zumbido ocasional · Pesado (4–6 kg)",
+        "Mini UPS DC"
+      ],
+      [
+        "Vida útil de baterías",
+        "3–5 años (Litio LiFePO4 / Li-ion)",
+        "2–3 años (Plomo-ácido AGM)",
+        "Mini UPS DC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Marsriva KP3 Mini UPS",
+      "badge": "🏆 Máxima Eficiencia para Router + Cámaras",
+      "bestFor": "Mantener el router de fibra, ONT y cámaras 12V/5V encendidos durante horas sin ruido",
+      "resolutionSpec": "Salidas DC 12V, 9V, 5V USB y PoE pasivo",
+      "storageSpec": "Batería 10.000 mAh (37 Wh) · 4–6 h para router",
+      "connectivitySpec": "Silencioso 0 dB · Carga automática sin cortes",
+      "priceRange": "35–48 € / $",
+      "keySpecs": [
+        "Batería interna de 10.000 mAh (3,7V / 37 Wh) de alta eficiencia",
+        "Múltiples salidas simultáneas: 12V/2A, 9V/2A, 5V USB y puerto PoE 24V/48V",
+        "Cero tiempo de conmutación (0 ms): el router no se reinicia al irse la luz",
+        "Refrigeración pasiva totalmente silenciosa (0 dB) y tamaño compacto"
+      ],
+      "pros": [
+        "Duplica la autonomía frente a un SAI de plomo para cargas pequeñas de 10–18W",
+        "Sin pitidos molestos en mitad de la noche cuando salta el diferencial",
+        "No desperdicia energía convirtiendo 12V a 230V y de vuelta a 12V"
+      ],
+      "cons": [
+        "Potencia máxima limitada a unos 30W totales (no sirve para NVR con varios discos o switches PoE grandes)",
+        "Requiere usar cables barril DC (incluidos) en lugar de enchufes estándar"
+      ],
+      "analysis": "El Marsriva KP3 Mini UPS resuelve el mayor defecto de los SAI tradicionales en entornos domésticos: la enorme ineficiencia de alimentar un router de 12 vatios mediante un inversor de 230 voltios. Un SAI de oficina consume entre 10 y 15 vatios solo por mantener encendido su inversor interno, lo que agota su batería de plomo en apenas un par de horas aunque solo tengas enchufado el router. El Marsriva KP3 trabaja directamente en corriente continua: su batería de litio alimenta tus dispositivos a 12V, 9V o 5V USB con una eficiencia superior al 88 %. Con un router de fibra + ONT consumiendo unos 10–12W, logra mantener la conexión activa entre 3 y 4 horas reales (y hasta 6 horas si solo alimentas un router sencillo), permitiendo que tus cámaras Wi-Fi con tarjeta microSD sigan enviando alertas al móvil durante un corte eléctrico o intento de sabotaje del cuadro de luz.",
+      "queryES": "Marsriva KP3 Mini UPS 12V",
+      "queryUS": "Marsriva KP3 Mini UPS 12V"
+    },
+    {
+      "name": "APC Back-UPS BX750MI",
+      "badge": "🔌 Mejor SAI 230V para NVR y PoE",
+      "bestFor": "Sistemas cableados completos con grabador NVR, monitor HDMI y switch PoE 802.3af/at",
+      "resolutionSpec": "750VA / 410W · Onda sinusoidal aproximada",
+      "storageSpec": "Batería 12V 7Ah (~84 Wh) · 45–90 min para NVR+PoE",
+      "connectivitySpec": "4 o 6 tomas Schuko / IEC · Protección picos",
+      "priceRange": "85–110 € / $",
+      "keySpecs": [
+        "Capacidad de 750VA / 410W para alimentar NVR, switch PoE y router",
+        "Regulación automática de voltaje (AVR) contra subidas y bajadas de tensión",
+        "Tomas protegidas contra sobretensiones eléctricas y puerto USB de gestión",
+        "Alarma sonora configurable (silenciable mediante botón o software)"
+      ],
+      "pros": [
+        "Compatible con cualquier equipo estándar mediante enchufe Schuko convencional",
+        "Potencia sobrada (410W) para NVR, disco duro, switch PoE de 8 cámaras y router",
+        "Protege eficazmente las fuentes de alimentación contra tormentas y picos de red"
+      ],
+      "cons": [
+        "Pérdidas por conversión DC-AC reducen la autonomía en cargas muy bajas",
+        "Batería de plomo-ácido pesada que conviene reemplazar cada 2–3 años"
+      ],
+      "analysis": "Cuando tu instalación de videovigilancia da el salto de cámaras Wi-Fi sueltas a un sistema cableado con switch PoE de 48V y un grabador NVR con disco duro SATA de 3,5 pulgadas, un Mini UPS de 12V ya no tiene potencia ni tomas suficientes. Ahí es donde el APC Back-UPS BX750MI resulta imprescindible. Sus 410 vatios reales permiten conectar el router, el switch PoE con 4 u 8 cámaras exteriores y el grabador NVR sin sobrecargas, evitando que el disco duro sufra cortes bruscos de escritura durante microcortes eléctricos. Además, su estabilizador AVR corrige fluctuaciones de voltaje sin gastar batería, alargando la vida de las fuentes de alimentación de tus cámaras y del propio grabador.",
+      "queryES": "APC Back-UPS BX750MI Schuko",
+      "queryUS": "APC Back-UPS 750VA"
+    },
+    {
+      "name": "Salicru SPS One 900VA",
+      "badge": "💡 Alternativa SAI 230V Calidad-Precio",
+      "bestFor": "Instalaciones con NVR + switch PoE que buscan mayor reserva de vatios a precio ajustado",
+      "resolutionSpec": "900VA / 480W · Tecnología Line-Interactive",
+      "storageSpec": "Batería 12V 9Ah (~108 Wh) · 60–110 min para NVR+PoE",
+      "connectivitySpec": "Tomas Schuko protegidas · USB HID",
+      "priceRange": "75–95 € / $",
+      "keySpecs": [
+        "Potencia de 900VA / 480W con batería interna de 9Ah (mayor que los 7Ah básicos)",
+        "Estabilizador AVR integrado y protección contra cortocircuitos",
+        "Tomas Schuko directas sin necesidad de regletas adaptadoras",
+        "Función Cold Start para encender equipos sin red eléctrica"
+      ],
+      "pros": [
+        "Excelente relación potencia/batería/precio gracias a su celda de 9Ah",
+        "Muy fácil de encontrar repuestos de batería estándar 12V 9Ah en el futuro",
+        "Soporta NVR de 16 canales, discos múltiples y switch PoE sin despeinarse"
+      ],
+      "cons": [
+        "Algo más voluminoso y pesado que un Mini UPS",
+        "En cargas de menos de 15W sigue teniendo el consumo parásito propio del inversor AC"
+      ],
+      "analysis": "El Salicru SPS One 900VA es una alternativa muy popular en España frente a APC gracias a su equilibrio entre coste y capacidad de batería: monta una batería de 9Ah (frente a los 7Ah habituales de modelos de 600–750VA) por un precio muy contenido. En una instalación típica de videovigilancia compuesta por router, grabador NVR de 8 canales y 4 cámaras PoE (unos 45W de consumo real combinado), este Salicru ofrece entre 65 y 85 minutos de grabación ininterrumpida tras un apagón, tiempo más que suficiente para cubrir la mayoría de cortes eléctricos urbanos o recibir las alertas antes de que caiga la red.",
+      "queryES": "Salicru SPS One 900VA Schuko",
+      "queryUS": "Salicru SPS One 900VA UPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-mini-ups-dura-mas",
+      "heading": "La razón física: doble conversión frente a corriente continua directa",
+      "level": 2,
+      "paragraphs": [
+        "Todos los routers domésticos, las ONT de fibra óptica y la mayoría de cámaras Wi-Fi de interior funcionan internamente con corriente continua (DC) a 12V, 9V o 5V. Cuando conectas el transformador de tu router a un SAI tradicional de 230V, la electricidad sufre un viaje absurdo durante un apagón: la batería de 12V del SAI se convierte a 230V alterna mediante un inversor (perdiendo un 20–25 % en calor), y acto seguido el adaptador de enchufe del router vuelve a transformar esos 230V a 12V continuos (perdiendo otro 15 %).",
+        "Un Mini UPS DC elimina por completo ese doble peaje energético. Alimenta el router y la cámara directamente a 12V desde su batería interna, aprovechando cerca del 90 % de la energía almacenada. Si quieres calcular exactamente cuántos minutos u horas aguantará tu combinación concreta de equipos, puedes usar nuestra guía sobre <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router y cámaras</a>."
+      ],
+      "bullets": [
+        "<strong>SAI 230V con carga de 12W:</strong> gran parte de la batería se pierde solo manteniendo el inversor despierto.",
+        "<strong>Mini UPS DC con carga de 12W:</strong> prácticamente toda la capacidad de la batería va directa al router y cámara."
+      ]
+    },
+    {
+      "id": "cuando-es-obligatorio-el-sai-230v",
+      "heading": "Cuándo necesitas obligatoriamente un SAI 230V en lugar de un Mini UPS",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de su eficiencia, un Mini UPS DC de 30W tiene límites claros. Si utilizas un switch PoE estándar 802.3af/at (que trabaja a 48V–54V DC y suele traer fuente de alimentación interna de 65W a 120W) o un grabador NVR profesional con discos duros de 3,5 pulgadas (que necesitan 12V de arranque fuerte y 5V), un Mini UPS doméstico se apagará por sobrecarga.",
+        "Para instalaciones PoE completas, consulta nuestra selección de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS para switches PoE y cámaras sin luz</a>, verifica el consumo real de tus puertos en la guía de <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y PoE budget</a> y acompáñalo de <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switches PoE silenciosos</a>."
+      ],
+      "callout": {
+        "label": "Combinación ganadora en viviendas grandes",
+        "text": "Si tienes el router en el salón y el NVR PoE en el garaje o trastero, pon un Mini UPS DC silencioso en el router del salón (para mantener internet 5 horas) y un SAI 230V de 750–900VA junto al NVR del garaje."
+      }
+    },
+    {
+      "id": "compatibilidad-conectores-y-voltaje",
+      "heading": "Cómo comprobar el voltaje y conector antes de conectar un Mini UPS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enchufar un router o una cámara a un Mini UPS DC, mira la etiqueta de su cargador original: si indica 'Output: 12V ⎓ 1.5A' o '12V ⎓ 2A', puedes conectarlo a la salida de 12V del Mini UPS usando el cable barril (habitualmente 5,5 x 2,1 mm o 5,5 x 2,5 mm) incluido en la caja. Si tu cámara interior funciona por USB (5V), conéctala directamente al puerto USB-A del Mini UPS.",
+        "Nunca conectes un equipo de 5V o 9V en la salida de 12V del Mini UPS o quemarás su placa al instante. En el caso de los SAI 230V, no existe riesgo de equivocarse de voltaje porque simplemente conectas los enchufes originales de cada equipo en las tomas Schuko traseras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Mini UPS DC 12V y SAI 230V según tu sistema",
+    "paragraphs": [
+      "Elige un Mini UPS DC 12V como el Marsriva KP3 si tu sistema de seguridad se basa en cámaras Wi-Fi con tarjeta microSD o una centralita compacta (como eufy HomeBase o Tapo Hub) y tu objetivo principal es que el router de fibra y las cámaras no se queden sin conexión ni grabación durante un corte de luz nocturno de varias horas. Su tamaño diminuto, cero ruido y bajo coste lo convierten en la opción más práctica para el salón.",
+      "Opta sin dudarlo por un SAI 230V Line-Interactive como el APC BX750MI o el Salicru SPS One 900VA si tienes un grabador NVR con disco duro mecánico, un switch PoE con varias cámaras exteriores cableadas o un NAS doméstico. Aunque su eficiencia con cargas mínimas sea inferior, ofrece la potencia de arranque, los enchufes estándar y la protección eléctrica contra tormentas que exige un sistema cableado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El router se reinicia cuando se va la luz usando un Mini UPS?",
+      "answer": "No. Tanto los Mini UPS DC como los SAI de calidad conmutan de forma instantánea (0 ms en DC directo y < 8 ms en SAI Line-Interactive), manteniendo el router encendido sin cortes ni pérdida de conexión Wi-Fi."
+    },
+    {
+      "question": "¿Cuántos amperios soporta la salida de 12V de un Mini UPS como el Marsriva KP3?",
+      "answer": "Habitualmente entrega hasta 2A en 12V (24W), suficiente para un router de fibra moderno más una ONT usando un cable divisor en Y, o un router más una cámara IP de 12V."
+    },
+    {
+      "question": "¿Puedo conectar una regleta de enchufes normal a un SAI 230V?",
+      "answer": "Sí, puedes conectar una regleta estándar (sin protección de sobretensión activa conflictiva) a una toma del SAI para agrupar router, ONT y adaptadores pequeños, siempre que la suma total de vatios no supere la capacidad del SAI."
+    }
+  ],
+  "relatedSlugs": [
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch",
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip"
+  ]
+}

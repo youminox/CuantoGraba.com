@@ -1,0 +1,133 @@
+{
+  "id": 106,
+  "slug": "proteger-camaras-exteriores-rayos-sobretensiones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Protección Contra Rayos y Sobretensiones en Cámaras PoE Exteriores",
+  "metaDescription": "Cómo instalar descargadores RJ45 PoE (surge protectors) y toma de tierra para que una tormenta eléctrica no queme tu NVR ni tu router.",
+  "primaryKeyword": "proteger camaras poe exteriores rayos sobretensiones",
+  "secondaryKeywords": [
+    "proteger camaras poe exteriores rayos sobretensiones guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Descargadores SPD RJ45 Gigabit PoE+ (802.3at)",
+    "storageSpec": "Protección de NVR, switch PoE y discos duros",
+    "connectivitySpec": "Toma de tierra obligatoria < 10 ohmios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1084,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger cámaras PoE exteriores contra rayos y sobretensiones inducidas por tormentas debes instalar un protector de sobretensión Ethernet PoE (SPD RJ45) lo más cerca posible del switch o grabador NVR y conectarlo a una toma de tierra real. Sin conexión a tierra física, el descargador no puede derivar los picos de voltaje y la descarga destruirá igualmente los puertos del switch, el NVR y los discos duros.",
+  "sections": [
+    {
+      "id": "por-que-cables-poe-atraen-sobretensiones",
+      "heading": "Por qué un cable Ethernet exterior actúa como antena en tormentas",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta que un rayo caiga directamente sobre una cámara para freír toda tu instalación de videovigilancia. Cuando una descarga atmosférica impacta a cientos de metros de distancia, el campo electromagnético induce miles de voltios transitorios en cualquier conductor largo tendido por fachadas, muros de jardín o postes metálicos. Ese pico viaja por el cable Cat6 directamente hacia el interior de la casa.",
+        "La consecuencia habitual tras una tormenta de verano es un puerto muerto en el switch PoE, un grabador NVR que no enciende o el router del operador quemado por el cable de enlace. Si además alimentas el sistema desde un equipo centralizado, conviene revisar cómo proteger también la entrada eléctrica general en nuestra guía de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI/UPS y switches PoE para cámaras sin luz</a>."
+      ],
+      "bullets": [
+        "<strong>Fallo en cascada:</strong> la sobretensión entra por la cámara exterior, quema el puerto PoE del switch, salta por el uplink al router y puede dañar ordenadores conectados por cable.",
+        "<strong>Riesgo en postes metálicos:</strong> atornillar una cámara directamente a una farola o mástil metálico sin aislante aumenta el riesgo de derivación eléctrica."
+      ]
+    },
+    {
+      "id": "como-funciona-descargador-rj45-poe",
+      "heading": "Cómo funciona un protector de sobretensión Ethernet PoE (SPD)",
+      "level": 2,
+      "paragraphs": [
+        "Un protector SPD (Surge Protection Device) para Ethernet PoE es una pequeña caja metálica con dos puertos RJ45 (IN/OUT) y un cable verde-amarillo de puesta a tierra. En condiciones normales, deja pasar tanto los datos Gigabit (1000 Mbps) como la corriente continua de 48V del estándar 802.3af/at sin pérdidas perceptibles.",
+        "En el instante en que detecta un pulso de voltaje peligroso (por encima de unos 60–90 V entre pares o respecto a tierra), sus tubos de descarga de gas (GDT) y diodos TVS actúan en nanosegundos derivando esa energía sobrante hacia el cable de tierra antes de que alcance el switch o NVR. Asegúrate de elegir un protector compatible con PoE+ y Gigabit para no limitar la velocidad ni el <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE Budget de tu switch</a>."
+      ]
+    },
+    {
+      "id": "donde-colocar-protectores-toma-tierra",
+      "heading": "Dónde instalar los descargadores y cómo conectar la toma de tierra",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones profesionales de largo recorrido (cámaras en postes a 40–80 metros de la vivienda) se colocan dos protectores por línea: uno junto a la cámara en una caja estanca exterior y otro justo antes de entrar al switch PoE o NVR. En chalets convencionales con cámaras bajo alero, instalar el descargador justo en el punto de entrada del cable al interior (a menos de 1 metro del switch) ofrece una protección muy eficaz.",
+        "El requisito innegociable es el cable de tierra: el terminal de tierra del SPD debe unirse al conductor de protección (cable verde/amarillo) del cuadro eléctrico de la vivienda o a una pica de tierra independiente con la menor longitud y sin curvas cerradas. Nunca conectes el cable de tierra a una tubería de plástico ni lo dejes suelto al aire, porque dejaría el protector completamente inoperativo."
+      ],
+      "table": {
+        "caption": "Requisitos del protector SPD según el tipo de instalación PoE",
+        "headers": [
+          "Escenario de instalación",
+          "Tipo de SPD recomendado",
+          "Ubicación y cableado clave"
+        ],
+        "rows": [
+          [
+            "Cámara bajo alero en fachada",
+            "1x SPD Gigabit PoE+ (802.3at)",
+            "Junto al switch PoE / NVR conectado a tierra del cuadro"
+          ],
+          [
+            "Cámara en poste o muro a > 25 m",
+            "2x SPD Gigabit PoE+ (extremo y base)",
+            "Cable Cat6 apantallado (FTP) enterrado en tubo"
+          ],
+          [
+            "Switch PoE + NVR en interior",
+            "SAI con protección RJ45/enchufe",
+            "Enchufado a toma con tierra verificada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cable-ftp-apantallado-vs-utp",
+      "heading": "Cable FTP apantallado frente a UTP y aislamiento de soportes",
+      "level": 2,
+      "paragraphs": [
+        "Para tiradas enterradas o exteriores largas, utilizar cable de red exterior apantallado (FTP/STP con cubierta PE resistente a rayos UV) ayuda a evacuar interferencias electromagnéticas a lo largo del recorrido. Sin embargo, el apantallamiento solo funciona si utilizas conectores RJ45 metálicos apantallados y si el switch o el protector SPD aterrizan esa malla en un extremo.",
+        "También es muy recomendable intercalar una caja de conexiones de PVC o policarbonato IP66 entre un soporte metálico y la cámara cuando ésta se atornilla sobre chapa galvanizada o postes de hierro. Ese sencillo aislamiento galvánico evita bucles de masa y corrosión electrolítica en ambientes húmedos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu instalación usa un SAI económico con conectores RJ45 traseros marcados como 'Surge Protection', comprueba antes sus especificaciones: la mayoría de SAIs domésticos solo protegen líneas de datos sin PoE y pueden bloquear los 48V de las cámaras o limitar la red a 100 Mbps."
+      }
+    },
+    {
+      "id": "proteccion-electrica-completa-sai",
+      "heading": "Combinar SPD Ethernet con SAI y regletas con varistor",
+      "level": 2,
+      "paragraphs": [
+        "La descarga atmosférica puede entrar tanto por el cable de red exterior como por la acometida eléctrica de 230V/120V de la compañía. Por eso la protección ideal tiene dos barreras: descargadores RJ45 PoE en los cables que vienen de la calle y un SAI interactivo con regulación AVR (y protección contra picos en enchufes) alimentando al NVR, al router y al <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE silencioso</a>.",
+        "De este modo proteges la electrónica y evitas cortes de grabación durante apagones breves. Puedes calcular qué capacidad de batería necesitas según tus cámaras y grabador en nuestra guía sobre <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular la autonomía de un SAI para router, cámaras y NVR</a> y dimensionar el almacenamiento necesario en la <a href=\"/calculadora/\">calculadora de CuantoGraba</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un protector de sobretensión PoE reduce la velocidad o la potencia de la cámara?",
+      "answer": "No, siempre que compres un modelo certificado para Gigabit (1000 Mbps) y PoE+ (802.3af/at). La pérdida de inserción es mínima y la cámara recibirá la imagen y alimentación con normalidad."
+    },
+    {
+      "question": "¿Qué pasa si pongo el descargador RJ45 sin conectarlo a tierra?",
+      "answer": "No servirá prácticamente de nada frente a picos de modo común inducidos por tormentas. El cable verde-amarillo necesita una vía física hacia la toma de tierra de la vivienda para evacuar la energía."
+    },
+    {
+      "question": "¿Sirve un SAI normal para proteger las cámaras PoE de los rayos?",
+      "answer": "El SAI protege el switch y el NVR de los picos que entran por el enchufe de la pared, pero no detiene la sobretensión que entra directamente por los cables Ethernet de las cámaras exteriores hacia el switch."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

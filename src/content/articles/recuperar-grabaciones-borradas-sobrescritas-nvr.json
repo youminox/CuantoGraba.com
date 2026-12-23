@@ -1,0 +1,137 @@
+{
+  "id": 260,
+  "slug": "recuperar-grabaciones-borradas-sobrescritas-nvr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "discos-duros-videovigilancia",
+  "title": "¿Se Pueden Recuperar Grabaciones Sobrescritas de un Disco NVR?",
+  "metaDescription": "La verdad técnica sobre la sobrescritura circular en CCTV, qué casos sí tienen recuperación y cómo actuar sin destruir sectores.",
+  "primaryKeyword": "recuperar grabaciones borradas sobrescritas nvr",
+  "secondaryKeywords": [
+    "recuperar grabaciones borradas sobrescritas nvr guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "CCTV / NVR / DVR · Grabación circular",
+    "storageSpec": "HDD CMR · Protocolo de emergencia",
+    "connectivitySpec": "Recuperación lógica vs Física"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1067,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No es posible recuperar grabaciones de vídeo que hayan sido sobrescritas físicamente por el bucle circular de un NVR o DVR: una vez que el grabador escribe nuevos fotogramas encima de los sectores magnéticos antiguos, los datos previos desaparecen de forma irreversible. Sin embargo, si el vídeo desapareció por un formateo rápido accidental, corrupción de partición o fallo electrónico del disco, sí es recuperable apagando el NVR de inmediato.",
+  "sections": [
+    {
+      "id": "por-que-sobrescritura-circular-es-irreversible",
+      "heading": "La verdad técnica: por qué un vídeo sobrescrito no se puede recuperar",
+      "level": 2,
+      "paragraphs": [
+        "En informática convencional, cuando borras un archivo de tu ordenador y vacías la papelera, el sistema operativo solo elimina la entrada del índice dejando los datos intactos hasta que algo nuevo ocupe ese espacio. En un grabador de videovigilancia (NVR o DVR), la grabación circular funciona de manera implacable: cuando el disco duro de 2 TB o 4 TB se llena al 100 %, el sistema empieza a escribir el vídeo de hoy exactamente encima de los sectores físicos donde estaba el vídeo más antiguo.",
+        "Ningún software milagroso ni laboratorio forense puede leer los datos magnéticos que existían debajo de una nueva escritura física en un disco duro moderno (y menos aún en unidades SSD donde entra en juego el comando TRIM). Por eso es tan importante dimensionar bien los terabytes desde el primer día revisando <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1 TB a 8 TB</a>."
+      ],
+      "bullets": [
+        "<strong>Sobrescritura física real:</strong> irrecuperable al 100 % en discos duros mecánicos y SSD.",
+        "<strong>Formateo rápido accidental o error de tabla de particiones:</strong> altamente recuperable si desconectas el disco en el acto sin volver a grabar encima."
+      ]
+    },
+    {
+      "id": "casos-donde-si-hay-recuperacion-posible",
+      "heading": "Qué casos sí tienen solución y cómo saber en cuál estás",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por perdida una grabación crítica tras un robo o accidente, distingue entre un disco que se ha sobrescrito por falta de capacidad y un disco que ha sufrido un fallo lógico o mecánico. Muchas veces el usuario ve la línea de tiempo vacía y cree que se borró todo, cuando en realidad el NVR ha sufrido una corrupción del sistema de archivos propietario tras un apagón o un cambio de configuración."
+      ],
+      "table": {
+        "caption": "Probabilidad real de recuperación en discos duros de videovigilancia NVR/DVR",
+        "headers": [
+          "Causa de la pérdida",
+          "Probabilidad de éxito",
+          "Acción inmediata obligatoria"
+        ],
+        "rows": [
+          [
+            "El disco se llenó y grabó encima (bucle circular)",
+            "0 % (Imposible)",
+            "Ampliar capacidad HDD para el futuro"
+          ],
+          [
+            "Formateo rápido accidental en el menú del NVR",
+            "80 % – 95 %",
+            "Apagar el NVR ya y extraer el disco"
+          ],
+          [
+            "Fallo de placa o cabezales en disco CMR",
+            "60 % – 85 % (Laboratorio)",
+            "No abrir el disco; enviar a laboratorio"
+          ],
+          [
+            "Archivo de sistema NVR corrupto tras apagón",
+            "70 % – 90 %",
+            "Clonar sector a sector y usar software CCTV"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-emergencia-si-necesitas-recuperar-video",
+      "heading": "Protocolo de emergencia: qué hacer en los primeros 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de descubrir que ocurrió un incidente y no ves las grabaciones por un formateo accidental o fallo del grabador, cada minuto que el NVR siga encendido es mortal para tus datos: seguirá grabando vídeo nuevo encima de los sectores recuperables. Apaga el grabador desenchufándolo de la corriente al instante y extrae el disco duro.",
+        "Ten en cuenta que los NVR y DVR no usan formatos estándar de Windows como NTFS o exFAT, sino sistemas de archivos propietarios en crudo (como DHFS en Dahua o formatos propios de Hikvision/Reolink) que Windows no reconoce e incluso te pedirá «Formatear disco» si lo enchufas por USB. Jamás aceptes formatearlo en Windows; necesitarás herramientas forenses especializadas en CCTV (como DVR Examiner o Recuperación de vídeo por firma de flujo H.264/H.265) trabajando sobre una imagen clonada."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas discos Seagate SkyHawk AI o IronWolf con servicio Rescue incluido, no intentes pasar programas gratuitos agresivos sobre un disco con ruidos mecánicos: envíalo directamente al laboratorio oficial. Y para no quedarte nunca corto de días, calcula el tamaño óptimo de disco en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      }
+    },
+    {
+      "id": "prevenir-perdidas-cmr-vs-smr-y-capacidad",
+      "heading": "Cómo evitar volver a perder grabaciones: discos CMR y margen de 30 días",
+      "level": 2,
+      "paragraphs": [
+        "La única vacuna real contra la sobrescritura es contar con margen suficiente de almacenamiento y discos fiables. Si un incidente ocurre un viernes por la noche y no lo revisas hasta dos semanas después tras volver de viaje, un disco de 1 TB en 4K ya habrá borrado las pruebas. Asegúrate de usar discos profesionales CMR analizados en <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia</a>, <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a> y evita unidades SMR (<a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">CMR vs SMR</a>).",
+        "Asimismo, activa en el menú de salud del NVR las alertas por correo electrónico o notificación push ante fallo S.M.A.R.T. del disco duro: te avisará días o semanas antes de que el disco deje de grabar definitivamente."
+      ]
+    },
+    {
+      "id": "copias-seguridad-y-bloqueo-clips-importantes",
+      "heading": "Cómo proteger clips críticos antes de que el bucle los alcance",
+      "level": 2,
+      "paragraphs": [
+        "Si ocurre un incidente en tu vivienda o negocio y necesitas conservar las pruebas para la policía o el seguro, no confíes en que «todavía quedan diez días de disco». Exporta inmediatamente el tramo horario afectado (incluyendo 15 minutos antes y 15 minutos después) a un pendrive USB en formato MP4 nativo o descárgalo al ordenador desde la interfaz web del NVR.",
+        "Una vez descargado, guarda una copia en la nube personal o en otro dispositivo distinto al grabador. De este modo, aunque el disco duro siga grabando en bucle las siguientes semanas o sufra una avería eléctrica posterior, tendrás la prueba íntegra asegurada y lista para reproducir en cualquier reproductor estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si conecto el disco duro del NVR a mi ordenador Windows podré ver los vídeos?",
+      "answer": "En la mayoría de grabadores NVR/DVR dedicados no directamente, porque utilizan sistemas de archivos propios de Linux o formatos propietarios de CCTV. Si Windows te muestra un mensaje pidiendo formatear el disco, pulsa Cancelar inmediatamente."
+    },
+    {
+      "question": "¿Los programas gratuitos como Recuva sirven para recuperar vídeos de un NVR?",
+      "answer": "Casi nunca. Recuva busca tablas de archivos FAT32 o NTFS de Windows; en discos de videovigilancia con sistemas propietarios y flujos fragmentados H.264/H.265 suele ser necesario software específico de extracción de vídeo CCTV en crudo."
+    },
+    {
+      "question": "¿Puedo bloquear un clip importante en el NVR para que no se sobrescriba?",
+      "answer": "Sí. Casi todos los grabadores NVR permiten marcar un tramo horario como «Protegido» o «Bloqueado» desde el menú de reproducción, o exportarlo al instante en MP4 a un pendrive USB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa",
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia"
+  ]
+}

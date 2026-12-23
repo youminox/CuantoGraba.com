@@ -1,0 +1,253 @@
+{
+  "id": 155,
+  "slug": "discos-duros-cmr-silenciosos-nvr-salon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "discos-duros-videovigilancia",
+  "title": "Mejores Discos Duros Silenciosos para NVR en Salón o Dormitorio",
+  "metaDescription": "Qué discos 5400 RPM CMR y SSD SATA elegir si tu grabador NVR está cerca del sofá o la cama para evitar zumbidos y vibraciones nocturnas.",
+  "primaryKeyword": "discos duros cmr silenciosos nvr salon",
+  "secondaryKeywords": [
+    "discos duros cmr silenciosos nvr salon amazon",
+    "discos duros cmr silenciosos nvr salon espana",
+    "wd purple 4tb 5400 rpm opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "WD Purple 4TB 5400 RPM",
+    "Seagate SkyHawk 4TB",
+    "Samsung 870 EVO 2TB SATA",
+    "WD Red Plus 4TB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "CMR 5400 RPM · SSD SATA 2.5\"",
+    "storageSpec": "2 TB a 4 TB · 22–24 dBA máx.",
+    "connectivitySpec": "SATA 6 Gb/s · Escritura 24/7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "10 min de lectura",
+  "wordCount": 1989,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes el grabador NVR o NAS en el salón o cerca de un dormitorio, debes evitar los discos duros de 7200 RPM y alta capacidad (8 TB+) rellenos de helio o aire por su chasquido acústico constante. Las opciones más silenciosas con tecnología CMR fiable 24/7 son el WD Purple 4TB (5400 RPM, ~23 dBA), el Seagate SkyHawk 4TB o, para silencio absoluto de 0 dB, un SSD SATA como el Samsung 870 EVO de 2 TB/4 TB.",
+  "comparisonTable": {
+    "caption": "Comparativa acústica de discos CMR y SSD silenciosos para NVR en estancias habitadas",
+    "headers": [
+      "Modelo",
+      "Tecnología / RPM",
+      "Nivel de ruido (Carga)",
+      "Resistencia 24/7",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "WD Purple 4TB (WD43PURZ)",
+        "CMR · 5400 RPM",
+        "~23–24 dBA (Muy bajo)",
+        "180 TB/año · AllFrame",
+        "NVR en muebles de salón sin zumbidos"
+      ],
+      [
+        "Seagate SkyHawk 4TB (ST4000VX016)",
+        "CMR · 5400/5900 RPM",
+        "~24–25 dBA (Bajo)",
+        "180 TB/año · ImagePerfect",
+        "Alternativa silenciosa de 3 años garantía"
+      ],
+      [
+        "Samsung 870 EVO 2TB / 4TB SATA",
+        "SSD TLC SATA 2.5\"",
+        "0 dBA (Silencio absoluto)",
+        "1.200–2.400 TBW",
+        "Dormitorios o despachos exigentes (0 ruido)"
+      ],
+      [
+        "WD Red Plus 4TB (WD40EFPX)",
+        "CMR · 5400 RPM",
+        "~23–27 dBA",
+        "180 TB/año · NASware",
+        "NAS Synology/QNAP en salón con cámaras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WD Purple 4TB 5400 RPM",
+      "badge": "🏆 Mejor HDD Silencioso para NVR",
+      "bestFor": "Grabadores NVR colocados junto al televisor del salón donde buscas fiabilidad 24/7 sin ruidos molestos",
+      "resolutionSpec": "CMR 5400 RPM · Caché 256 MB",
+      "storageSpec": "4 TB (hasta ~35 días con 4 cámaras 2K)",
+      "connectivitySpec": "SATA 3.5\" 6 Gb/s · Consumo ~4,7 W",
+      "priceRange": "105–125 € / $",
+      "keySpecs": [
+        "Velocidad de giro contenida a 5400 RPM que reduce drásticamente el zumbido y el calor",
+        "Grabación magnética convencional CMR sin caídas de escritura",
+        "Firmware AllFrame optimizado para hasta 64 flujos de vídeo HD simultáneos",
+        "Carga de trabajo certificada de 180 TB/año para operar 24 horas al día"
+      ],
+      "pros": [
+        "Uno de los discos de 3,5\" más silenciosos del mercado en escritura continua (23–24 dBA)",
+        "Consume menos de 5 vatios en funcionamiento, manteniendo fresco el NVR sin ventiladores rápidos",
+        "Precio muy equilibrado por terabyte con tecnología CMR garantizada"
+      ],
+      "cons": [
+        "Si necesitas 8 TB o más en un solo disco, los modelos superiores suelen girar a 7200 RPM y suenan mucho más",
+        "En silencio nocturno total dentro de un dormitorio muy quieto aún puede oírse un leve clic de cabezal"
+      ],
+      "analysis": "El WD Purple de 4 TB a 5400 RPM (referencia actual WD43PURZ) es la solución más equilibrada cuando el router y el grabador NVR comparten mueble con el televisor del salón. A diferencia de los discos empresariales o de gran capacidad (8 TB, 10 TB o 16 TB) que giran a 7200 RPM y producen un golpeteo grave característico cada cinco segundos al posicionar los cabezales, este modelo de 5400 RPM mantiene un perfil acústico de apenas 23–24 dBA que queda completamente enmascarado por el ruido ambiente de una vivienda. Mantiene grabación magnética CMR pura —fundamental para que no se pierdan fotogramas cuando escriben varias cámaras a la vez— y soporta sin pestañear un uso continuo 24/7 con 3 años de garantía.",
+      "queryES": "WD Purple 4TB 5400 RPM disco duro amazon",
+      "queryUS": "WD Purple 4TB surveillance hard drive"
+    },
+    {
+      "name": "Seagate SkyHawk 4TB",
+      "badge": "🎯 Alternativa Silenciosa 5400 RPM",
+      "bestFor": "Quienes buscan una unidad silenciosa con servicio de recuperación de datos Rescue incluido",
+      "resolutionSpec": "CMR 5400 RPM · Caché 256 MB",
+      "storageSpec": "4 TB · 180 TB/año",
+      "connectivitySpec": "SATA 3.5\" 6 Gb/s · Consumo ~3,7 W",
+      "priceRange": "102–122 € / $",
+      "keySpecs": [
+        "Firmware ImagePerfect diseñado para minimizar saltos de vídeo en NVR/DVR",
+        "Consumo eléctrico ultrabajo (~3,7 W en operación) y baja emisión térmica",
+        "Incluye 3 años de servicio Rescue Data Recovery Services en la mayoría de packs",
+        "Sensores de vibración rotacional (RV) en versiones de 4 TB o más"
+      ],
+      "pros": [
+        "Consumo eléctrico incluso ligeramente inferior al WD Purple, generando menos calor",
+        "Nivel acústico muy contenido en muebles cerrados",
+        "Plan de recuperación de datos en laboratorio incluido durante 3 años"
+      ],
+      "cons": [
+        "Algunas variantes antiguas de SkyHawk de menor capacidad usaban velocidades variables; verifica la ficha ST4000VX016",
+        "Ligeramente más audible en búsquedas aleatorias que en escritura secuencial"
+      ],
+      "analysis": "El Seagate SkyHawk de 4 TB (modelo ST4000VX016 de 5400 RPM) compite milímetro a milímetro con el WD Purple en silencio y eficiencia energética. Con un consumo en carga activa de apenas 3,7 vatios, resulta ideal para grabadores NVR compactos sin ventilación forzada o carcasas pequeñas colocadas dentro de un mueble de salón. Su firmware ImagePerfect prioriza la escritura secuencial fluida de hasta 64 cámaras, evitando los molestos ruidos de reintento mecánico. Puedes ver la comparativa completa entre ambas gamas en <a href=\"/wd-purple-vs-seagate-skyhawk-comparativa/\">WD Purple vs Seagate SkyHawk</a>.",
+      "queryES": "Seagate SkyHawk 4TB ST4000VX016 amazon",
+      "queryUS": "Seagate SkyHawk 4TB surveillance hard drive"
+    },
+    {
+      "name": "Samsung 870 EVO 2TB SATA",
+      "badge": "🤫 Silencio Absoluto (0 dBA)",
+      "bestFor": "NVR o NAS situados literalmente en el dormitorio o junto a la cabecera donde cualquier disco mecánico molesta",
+      "resolutionSpec": "SSD SATA 2.5\" · Memoria NAND TLC",
+      "storageSpec": "2 TB (1.200 TBW) o 4 TB (2.400 TBW)",
+      "connectivitySpec": "SATA 6 Gb/s (requiere adaptador 2.5\" a 3.5\" en NVR)",
+      "priceRange": "155–185 € / $ (2 TB)",
+      "keySpecs": [
+        "Cero piezas móviles: emite exactamente 0 decibelios de ruido y cero vibraciones",
+        "Resistencia oficial de 1.200 TB escritos (2 TB) o 2.400 TBW (4 TB)",
+        "Consumo mínimo (~2,2 W) y temperatura muy baja",
+        "Velocidad instantánea al buscar grabaciones en la línea temporal del NVR"
+      ],
+      "pros": [
+        "Silencio total real: imposible distinguir si el grabador está encendido o apagado de noche",
+        "No sufre vibraciones que resuenen en estanterías de madera o muebles huecos",
+        "La carga de vídeos pasados en el móvil o monitor es mucho más ágil que en un HDD"
+      ],
+      "cons": [
+        "Precio por terabyte aproximadamente el doble que un disco duro de 3,5 pulgadas",
+        "Requiere un adaptador metálico barato (2,5\" a 3,5\") para atornillarlo en la mayoría de NVR"
+      ],
+      "analysis": "Si eres muy sensible al ruido nocturno y el grabador NVR tiene que dormir obligatoriamente en tu habitación o en un estudio silencioso, ningún disco duro mecánico —por muy 5400 RPM que sea— logrará el silencio absoluto que ofrece una unidad de estado sólido (SSD). El Samsung 870 EVO de 2 TB o 4 TB cuenta con una durabilidad oficial altísima (1.200 TBW y 2.400 TBW respectivamente), lo que equivale a grabar 4 cámaras 2K las 24 horas durante más de 10 años antes de acercarse a su límite de escritura. Al carecer de motor y brazos lectores, elimina el 100% de zumbidos y vibraciones.",
+      "queryES": "Samsung 870 EVO 2TB SSD SATA amazon",
+      "queryUS": "Samsung 870 EVO 2TB SATA SSD"
+    },
+    {
+      "name": "WD Red Plus 4TB",
+      "badge": "💻 Mejor para NAS Silenciosos (Synology/QNAP)",
+      "bestFor": "Usuarios que graban sus cámaras IP en un NAS Synology o QNAP colocado en el salón",
+      "resolutionSpec": "CMR 5400 RPM · NASware 3.0",
+      "storageSpec": "4 TB · 180 TB/año",
+      "connectivitySpec": "SATA 3.5\" 6 Gb/s · 23 dBA reposo",
+      "priceRange": "115–135 € / $",
+      "keySpecs": [
+        "Tecnología CMR específica para sistemas NAS en RAID 1/5 en el hogar",
+        "Velocidad de 5400 RPM con equilibrado de vibración para bahías múltiples",
+        "Compatible con acceso mixto (copias de seguridad de fotos + vídeo de cámaras)",
+        "Garantía de 3 años y bajo consumo térmico"
+      ],
+      "pros": [
+        "Más versátil que un Purple si el NAS también guarda tus documentos y copias de PC",
+        "Igual de silencioso (5400 RPM) que la gama de videovigilancia",
+        "Evita los problemas de las versiones WD Red antiguas que eran SMR"
+      ],
+      "cons": [
+        "Ligeramente más caro que el WD Purple de idéntica capacidad",
+        "En un NVR dedicado puro, el WD Purple ofrece mejor optimización AllFrame para vídeo"
+      ],
+      "analysis": "Cuando en lugar de un grabador NVR dedicado utilizas un servidor NAS (como Synology Surveillance Station) en el salón para grabar tus cámaras IP y además guardar tus copias de seguridad personales, el WD Red Plus de 4 TB (versión CMR a 5400 RPM) es el compañero ideal. Comparte el bajo nivel acústico de los discos de videovigilancia pero está ajustado para responder rápido tanto a las escrituras continuas de vídeo como a las lecturas aleatorias de archivos de tu ordenador.",
+      "queryES": "WD Red Plus 4TB CMR amazon",
+      "queryUS": "WD Red Plus 4TB NAS hard drive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenan-los-discos-duros-en-nvr",
+      "heading": "Por qué un disco duro de NVR suena más de noche (RPM y vibración)",
+      "level": 2,
+      "paragraphs": [
+        "Los discos duros mecánicos producen dos tipos de ruido distintos: el zumbido constante del motor haciendo girar los platos (que depende directamente de las revoluciones por minuto: 5400 RPM frente a 7200 RPM) y el golpeteo seco del brazo actuador al mover los cabezales magnéticos. En un PC normal el disco descansa cuando no haces nada; en un NVR de videovigilancia, el disco escribe bloques de vídeo cada segundo las 24 horas del día.",
+        "Además, el propio mueble del salón suele actuar como una caja de resonancia de guitarra si apoyas el NVR directamente sobre madera hueca. Por eso, elegir un disco de 5400 RPM con tecnología CMR (como explicamos en <a href=\"/tecnologia-cmr-vs-smr-discos-duros-videovigilancia/\">tecnología CMR vs SMR en discos duros</a>) es solo la mitad de la solución; la otra mitad es aislar las patas del grabador."
+      ],
+      "bullets": [
+        "<strong>Evita discos de 8 TB o más si buscas silencio:</strong> Casi todos los WD Purple Pro y SkyHawk de 8 TB, 10 TB o 16 TB giran a 7200 RPM y suenan bastante más fuerte.",
+        "<strong>Ojo al ventilador del NVR:</strong> A veces el zumbido molesto no viene del disco duro, sino de un mini ventilador de 40 mm dentro del grabador."
+      ]
+    },
+    {
+      "id": "trucos-para-silenciar-tu-nvr-en-casa",
+      "heading": "3 trucos gratuitos para reducir un 50% el ruido de tu NVR en el salón",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un WD Purple silencioso de 5400 RPM, puedes bajar la percepción acústica a la mitad aplicando tres ajustes sencillos en el mueble. El primero es colocar cuatro tacos de espuma densa, silicona o goma EVA bajo las patas del NVR para cortar la transmisión de vibraciones hacia la balda de madera.",
+        "El segundo consiste en configurar la grabación por detección de movimiento (o bajar los FPS a 15) para reducir los picos de escritura continua si usas un NAS compartido. Y el tercero es comprobar cuántos días de historial te da un disco de 2 TB o 4 TB en nuestra guía de <a href=\"/cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb/\">cuántos días graba un disco duro NVR de 1TB a 8TB</a> o en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si decides instalar un SSD SATA de 2,5 pulgadas como el Samsung 870 EVO dentro de un NVR de 3,5 pulgadas, compra un soporte adaptador metálico (cuesta unos 5 €) para que quede atornillado con firmeza al chasis."
+      }
+    },
+    {
+      "id": "ssd-sata-en-videovigilancia-durabilidad",
+      "heading": "Mito o realidad: ¿se quema un SSD rápido si graba cámaras 24/7?",
+      "level": 2,
+      "paragraphs": [
+        "Hace diez años, usar un SSD para grabar cámaras 24/7 era una mala idea por el alto precio y la baja resistencia de las memorias MLC/TLC antiguas. Hoy en día, las cifras demuestran que un buen SSD SATA TLC con DRAM (como el Samsung 870 EVO o el Crucial MX500) aguanta años sin problemas en instalaciones domésticas de 2 a 4 cámaras.",
+        "Hagamos números reales: 4 cámaras 2K grabando a 2,5 Mbps cada una generan unos 108 GB de datos al día (39 TB al año). Un Samsung 870 EVO de 2 TB garantiza 1.200 TB escritos (TBW), lo que equivale a más de 30 años de escritura continua antes de agotar su garantía de celdas. Si buscas más opciones mecánicas tradicionales, puedes revisar también los <a href=\"/mejores-discos-duros-videovigilancia-nvr-dvr/\">mejores discos duros para videovigilancia NVR y DVR</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el disco silencioso adecuado según dónde esté tu grabador",
+    "paragraphs": [
+      "Si tu grabador NVR está en el salón dentro de un mueble bajo la televisión (a 2 o 3 metros del sofá), un disco duro CMR de 5400 RPM como el WD Purple de 4 TB o el Seagate SkyHawk de 4 TB ofrece el mejor equilibrio entre precio, capacidad y silencio. A esa distancia y con unas simples patas de goma bajo el NVR, apenas notarás que está funcionando.",
+      "En cambio, si el NVR o NAS tiene que estar obligatoriamente dentro de tu dormitorio o a menos de un metro de tu mesa de estudio silenciosa, invierte en un SSD SATA de 2 TB o 4 TB (como el Samsung 870 EVO). Pagarás más por cada terabyte, pero disfrutarás de 0 decibelios reales durante toda la noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el disco duro de 3,5\" más silencioso para un NVR?",
+      "answer": "Los modelos de 5400 RPM y capacidad media (2 TB a 4 TB) de las gamas WD Purple (WD43PURZ) y Seagate SkyHawk (ST4000VX016), que rondan los 23–24 dBA en operación continua frente a los 30–36 dBA de los discos de 7200 RPM."
+    },
+    {
+      "question": "¿Puedo poner un SSD SATA normal en un grabador NVR Reolink, Hikvision o Dahua?",
+      "answer": "Sí. Cualquier grabador NVR con puerto SATA estándar reconoce un SSD SATA de 2,5\" exactamente igual que un disco duro mecánico. Solo necesitarás un adaptador de bahía de 2,5\" a 3,5\" para poder atornillarlo a la base metálica."
+    },
+    {
+      "question": "¿Por qué los discos duros de 8 TB o 12 TB hacen tanto ruido cada pocos segundos?",
+      "answer": "Además de girar a 7200 RPM, los discos de alta capacidad tienen muchos platos magnéticos y realizan calibraciones térmicas y movimientos de cabezales más enérgicos (Preventive Wear Leveling) que producen un característico clic o golpe seco perceptible en silencio."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-disco-duro-nvr-1tb-2tb-4tb-8tb",
+    "tecnologia-cmr-vs-smr-discos-duros-videovigilancia",
+    "mejores-discos-duros-videovigilancia-nvr-dvr",
+    "wd-purple-vs-seagate-skyhawk-comparativa"
+  ]
+}

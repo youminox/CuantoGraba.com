@@ -1,0 +1,193 @@
+{
+  "id": 273,
+  "slug": "tapo-d235-vs-aqara-doorbell-g4-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "timbres-video-mirillas",
+  "title": "TP-Link Tapo D235 vs Aqara Video Doorbell G4: 180° vs HomeKit",
+  "metaDescription": "Enfrentamos Tapo D235 (2K 180°, batería 10.000 mAh) frente a Aqara G4 (HomeKit Secure Video y microSD interior): cuál elegir en casa.",
+  "primaryKeyword": "tapo d235 vs aqara doorbell g4 comparativa",
+  "secondaryKeywords": [
+    "tapo d235 vs aqara doorbell g4 comparativa amazon",
+    "tapo d235 vs aqara doorbell g4 comparativa espana",
+    "tp-link tapo d235 opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "TP-Link Tapo D235",
+    "Aqara Smart Video Doorbell G4"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "Tapo D235 (2K 5MP 180°) vs Aqara G4 (1080p)",
+    "storageSpec": "microSD 512 GB (en timbre vs en chime interior)",
+    "connectivitySpec": "Batería / Cableado · Sin cuotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TP-Link Tapo D235 gana en calidad óptica, campo de visión de 180° de cabeza a pies (ideal para ver paquetes en el suelo) y autonomía gracias a su enorme batería de 10.000 mAh. El Aqara Video Doorbell G4, en cambio, es el ganador indiscutible si usas Apple HomeKit Secure Video, ofrece reconocimiento facial local y guarda la tarjeta microSD dentro del repetidor interior (a salvo si roban el timbre).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: TP-Link Tapo D235 vs Aqara Video Doorbell G4",
+    "headers": [
+      "Parámetro",
+      "TP-Link Tapo D235",
+      "Aqara Video Doorbell G4"
+    ],
+    "rows": [
+      [
+        "Resolución y ángulo",
+        "2K 5MP (2560×1920) · 180° diagonal 4:3",
+        "1080p Full HD · 162° diagonal 16:9"
+      ],
+      [
+        "Alimentación",
+        "Batería 10.000 mAh o cableado 8–24V AC",
+        "6 pilas AA o cableado 12–24V AC / 8–24V DC"
+      ],
+      [
+        "Ubicación de la microSD",
+        "Hasta 512 GB en el timbre (o Hub Tapo H200)",
+        "Hasta 512 GB dentro del Chime interior (más seguro)"
+      ],
+      [
+        "Apple HomeKit Secure Video",
+        "No compatible",
+        "Sí (nativo, con iCloud+ y Apple TV/HomePod)"
+      ],
+      [
+        "Detección IA gratuita",
+        "Personas, mascotas, vehículos y paquetes",
+        "Reconocimiento facial local + personas"
+      ],
+      [
+        "Grabación continua 24/7",
+        "Sí (si va cableado 8–24V AC)",
+        "Sí en microSD (si va cableado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TP-Link Tapo D235",
+      "badge": "🏆 Mejor Óptica 2K 180° y Batería",
+      "bestFor": "Quien busca máxima cobertura vertical y autonomía sin HomeKit",
+      "resolutionSpec": "2K 5MP (2560×1920) · 180° ultra angular",
+      "storageSpec": "microSD hasta 512 GB + Tapo Hub H200 opcional",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · Batería 10.000 mAh o 8–24V AC",
+      "priceRange": "109–129 € / $",
+      "keySpecs": [
+        "Lente 4:3 de 180° que muestra desde la cara hasta el felpudo del suelo",
+        "Batería gigante integrada de 10.000 mAh (hasta 210 días por carga)",
+        "Detección gratuita de personas, paquetes, coches y mascotas",
+        "Carcasa resistente IP66 con timbre interior (Chime) incluido"
+      ],
+      "pros": [
+        "Ángulo vertical enorme (180°) para ver paquetes dejados junto a la puerta",
+        "Resolución 2K de 5 MP muy superior al 1080p del Aqara G4",
+        "Batería de 10.000 mAh casi el doble de duradera que la media"
+      ],
+      "cons": [
+        "No es compatible con Apple HomeKit",
+        "La batería es interna no extraíble (tienes que descolgar el timbre para cargarlo por USB-C)"
+      ],
+      "analysis": "El TP-Link Tapo D235 eleva el listón en videotimbres sin cuotas atacando justo donde suelen fallar los demás: el ángulo de visión vertical y la autonomía. Su sensor 2K de 5 MP en formato cuadrado/4:3 ofrece 180° reales, permitiéndote ver simultáneamente el rostro de quien llama y el paquete que acaba de dejar en el suelo. Además, incluye gratis detección de paquetes, mascotas, vehículos y personas sin pagar Tapo Care. Si lo conectas al cableado antiguo de tu timbre (8–24 V AC), desbloquea la grabación continua 24/7 en microSD de hasta 512 GB (o en un Hub H200 dentro de casa para mayor seguridad física). Si lo usas sin cables, su batería de 10.000 mAh aguanta entre 4 y 7 meses reales según el tránsito.",
+      "queryES": "TP-Link Tapo D235 amazon",
+      "queryUS": "TP-Link Tapo D235 video doorbell"
+    },
+    {
+      "name": "Aqara Smart Video Doorbell G4",
+      "badge": "🍏 Rey de Apple HomeKit y Seguridad SD",
+      "bestFor": "Usuarios de iPhone / Apple HomeKit y quienes quieren la SD dentro de casa",
+      "resolutionSpec": "1080p Full HD · 162° gran angular",
+      "storageSpec": "microSD hasta 512 GB (dentro del Chime interior) + iCloud",
+      "connectivitySpec": "Wi-Fi 2.4 GHz · 6× pilas AA o cableado 12–24V AC/DC",
+      "priceRange": "105–129 € / $",
+      "keySpecs": [
+        "Certificado oficial Apple HomeKit Secure Video (HSV)",
+        "Ranura microSD en el repetidor Chime interior (inviolable desde la calle)",
+        "Reconocimiento facial local gratuito para identificar familiares",
+        "Funciona con 6 pilas AA estándar o transformador cableado"
+      ],
+      "pros": [
+        "El mejor videotimbre relación calidad-precio para Apple HomeKit",
+        "La tarjeta microSD está dentro de casa en el Chime, nunca en el módulo exterior",
+        "Reconocimiento facial gratuito integrado sin pagar nube"
+      ],
+      "cons": [
+        "Resolución 1080p en formato 16:9 horizontal (no ves el suelo junto a la puerta)",
+        "En modo pilas AA (6 unidades) la autonomía ronda solo 2–4 meses"
+      ],
+      "analysis": "El Aqara Video Doorbell G4 es un producto único en su especie por dos razones técnicas de peso. La primera es su compatibilidad nativa con Apple HomeKit Secure Video: si ya pagas iCloud+, los vídeos se cifran localmente a través de tu Apple TV o HomePod y aparecen en la app Casa de tu iPhone sin contar contra tu espacio de iCloud. La segunda ventaja es brillante: Aqara no pone la ranura microSD en el timbre de la calle, sino dentro del timbre repetidor interior (Chime) que enchufas en el pasillo por USB-C. Así, aunque alguien arranque el módulo exterior de la pared, tus grabaciones en la microSD de hasta 512 GB están 100 % a salvo dentro de casa. Su punto flojo frente al Tapo D235 es que se queda en 1080p apaisado y traga 6 pilas AA bastante rápido si no lo cableas.",
+      "queryES": "Aqara Video Doorbell G4 amazon",
+      "queryUS": "Aqara Video Doorbell G4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-imagen-180-grados-vs-1080p-apaisado",
+      "heading": "Cobertura visual: 2K 180° de cabeza a pies vs 1080p panorámico",
+      "level": 2,
+      "paragraphs": [
+        "En un timbre con cámara, la resolución en megapíxeles es solo la mitad de la historia; la proporción del encuadre es igual de importante. El <strong>Tapo D235</strong> monta una lente de 180° en formato 4:3 que cubre desde la cabeza de una persona alta pegada a la puerta hasta el felpudo del suelo, algo imprescindible para vigilar entregas de paquetería.",
+        "El <strong>Aqara G4</strong> utiliza un formato panorámico 16:9 a 1080p (162°). Para ver bien una calle ancha o un porche horizontal funciona correctamente, pero si el repartidor deja una caja justo debajo del timbre, quedará fuera del ángulo vertical inferior. Además, el salto a 5 MP del Tapo D235 ofrece mucha más nitidez al hacer zoom sobre rostros o matrículas en la acera."
+      ]
+    },
+    {
+      "id": "almacenamiento-seguro-y-apple-homekit",
+      "heading": "Almacenamiento en microSD (dónde va la tarjeta) y HomeKit Secure Video",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos permiten grabar sin pagar cuotas mensuales en tarjetas microSD de hasta 512 GB, pero resuelven la seguridad física de forma distinta. En el Aqara G4, la tarjeta va insertada de serie en el Chime interior que va enchufado dentro de casa; además, si tienes Apple TV o HomePod mini, integra HomeKit Secure Video.",
+        "En el Tapo D235, la microSD se inserta en el propio timbre exterior (aunque queda bloqueada mediante tornillo de seguridad y cifrada para esa cuenta); si quieres llevar el almacenamiento al interior de la vivienda como hace Aqara, puedes vincularlo opcionalmente a un Hub Tapo H200. En ambos casos, si los instalas cableados con grabación 24/7, puedes calcular los días de retención exactos de una tarjeta de 128 GB o 256 GB en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas el Aqara G4 en HomeKit Secure Video, ten en cuenta que Apple limita la resolución enviada a iCloud a 1080p y solo graba eventos de movimiento; pero si pones una microSD en el Chime interior y cableas el Aqara a 12–24V, podrás grabar 24/7 en paralelo."
+      }
+    },
+    {
+      "id": "autonomia-bateria-vs-instalacion-cableada",
+      "heading": "Batería de 10.000 mAh vs 6 pilas AA y uso con cables antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes cables en la puerta y vas a depender de alimentación autónoma, el Tapo D235 gana por goleada: su batería interna de 10.000 mAh dura entre 4 y 7 meses por carga (solo debes descolgarlo con la llave incluida y cargarlo por USB-C durante unas horas). El Aqara G4 utiliza 6 pilas AA que en entradas con paso frecuente se agotan en apenas 6 a 10 semanas, convirtiéndose en un gasto recurrente si no usas pilas recargables.",
+        "Si sí tienes los cables de un timbre convencional, ambos permiten conectarse al transformador existente siguiendo nuestra guía sobre <a href=\"/como-instalar-timbre-video-cables-timbre-antiguo/\">cómo instalar un timbre con vídeo con los cables del timbre antiguo</a>. Recuerda también revisar la <a href=\"/normativa-mirilla-digital-timbre-comunidad-vecinos/\">normativa de timbres en comunidades de vecinos</a> si vives en un bloque de pisos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo comprar el Tapo D235 y cuándo el Aqara G4",
+    "paragraphs": [
+      "Elige el <strong>TP-Link Tapo D235</strong> si usas Android o iOS sin necesidad de Apple HomeKit, si no tienes cables en la puerta y quieres la máxima autonomía posible (10.000 mAh), o si buscas la mejor calidad 2K y visión vertical de 180° para ver paquetes en el suelo. Es uno de los modelos más equilibrados de nuestra guía de <a href=\"/mejores-timbres-camara-wifi-videoporteros/\">mejores timbres con cámara Wi-Fi</a>.",
+      "Elige el <strong>Aqara Video Doorbell G4</strong> si tu hogar gira en torno a Apple HomeKit, si tienes toma de corriente cableada (para olvidarte de las 6 pilas AA) y si valoras tener la tarjeta microSD a salvo dentro de casa en el Chime sin comprar un hub adicional. Y si buscas una alternativa cableada PoE pura con resolución 2K+ y máxima estabilidad Ethernet, revisa también el <a href=\"/reolink-video-doorbell-poe-wifi-analisis/\">Reolink Video Doorbell PoE/Wi-Fi</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Tapo D235 y el Aqara G4 funcionan sin pagar suscripción?",
+      "answer": "Sí. Ambos permiten grabación gratuita en tarjetas microSD de hasta 512 GB y envían notificaciones inteligentes (personas en ambos, además de paquetes/vehículos en Tapo y reconocimiento facial en Aqara) sin ninguna cuota mensual."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables en el Aqara Video Doorbell G4?",
+      "answer": "Sí, aunque debido a que las pilas recargables NiMH trabajan a 1,2 V frente a 1,5 V de las alcalinas, el indicador de porcentaje de batería en la app puede bajar antes de tiempo; las pilas de litio AA 1,5 V ofrecen el mejor rendimiento."
+    },
+    {
+      "question": "¿Qué distancia máxima soporta el Aqara G4 entre el timbre exterior y el Chime interior?",
+      "answer": "El Chime actúa como puente Wi-Fi/radio para el timbre exterior y debe colocarse en un enchufe USB interior a menos de 5 metros de la puerta de entrada (preferiblemente sin muros de hormigón gruesos de por medio) para mantener una señal fluida."
+    }
+  ],
+  "relatedSlugs": [
+    "normativa-mirilla-digital-timbre-comunidad-vecinos",
+    "como-instalar-timbre-video-cables-timbre-antiguo",
+    "mejores-timbres-camara-wifi-videoporteros",
+    "reolink-video-doorbell-poe-wifi-analisis"
+  ]
+}

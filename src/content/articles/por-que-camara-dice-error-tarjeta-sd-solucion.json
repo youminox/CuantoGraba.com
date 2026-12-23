@@ -1,0 +1,148 @@
+{
+  "id": 58,
+  "slug": "por-que-camara-dice-error-tarjeta-sd-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Por Qué tu Cámara Dice 'Error de Tarjeta SD' y Cómo Solucionarlo",
+  "metaDescription": "Diagnóstico de los 6 fallos más comunes: tarjeta en modo solo lectura por desgaste, formato incorrecto, falso contacto o falsificación.",
+  "primaryKeyword": "error tarjeta sd camara seguridad no graba solucion",
+  "secondaryKeywords": [
+    "error tarjeta sd camara seguridad no graba solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Diagnóstico microSD",
+    "storageSpec": "Solo lectura · FAT32 / exFAT",
+    "connectivitySpec": "Tapo, EZVIZ, Reolink, Imou"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una cámara muestra 'Error de tarjeta SD' o pide inicializarla en bucle, el 80% de las veces se debe a dos causas: una tarjeta estándar cuyas celdas NAND han entrado en modo solo lectura por desgaste 24/7, o un formato de archivos incompatible (exFAT en cámaras que solo leen FAT32). Prueba a formatearla en la propia app; si el fallo vuelve, toca sustituirla por una High Endurance.",
+  "sections": [
+    {
+      "id": "diagnostico-rapido-6-fallos",
+      "heading": "Los 6 fallos más comunes detrás del error de tarjeta SD",
+      "level": 2,
+      "paragraphs": [
+        "Que una cámara deje de reconocer la memoria de un día para otro no siempre significa que el lector interno esté roto. Las tarjetas microSD sufren un estrés térmico y de escritura mucho mayor en videovigilancia que en un teléfono móvil, y además muchas cámaras económicas son exigentes con la tabla de particiones.",
+        "Antes de tirar la tarjeta o tramitar la garantía de la cámara, identifica qué síntoma exacto aparece en tu aplicación móvil usando la tabla de diagnóstico inferior."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de errores de tarjeta microSD en cámaras Wi-Fi y PoE",
+        "headers": [
+          "Síntoma en la app",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Pide formatear cada pocos días",
+            "Tarjeta en modo solo lectura por desgaste",
+            "Sustituir por tarjeta High Endurance"
+          ],
+          [
+            "No la detecta al insertarla (128/256 GB)",
+            "Sistema de archivos exFAT no soportado",
+            "Formatear a FAT32 desde PC o revisar tope"
+          ],
+          [
+            "Graba 2 horas y se borra o corrompe",
+            "Tarjeta falsificada de capacidad trucada",
+            "Verificar capacidad real y devolverla"
+          ],
+          [
+            "Desaparece tras un corte de luz",
+            "Corrupción lógica de archivos al cortar",
+            "Formateo completo desde la app de la cámara"
+          ],
+          [
+            "Error intermitente con calor o frío",
+            "Falso contacto o memoria no industrial",
+            "Limpiar pines y usar Endurance (-25 °C a 85 °C)"
+          ],
+          [
+            "La cámara dice 'Tarjeta lenta'",
+            "Clase inferior a U1 / V10 en vídeo 2K/4K",
+            "Cambiar a tarjeta U3 / V30"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "modo-solo-lectura-desgaste",
+      "heading": "El fallo número uno: tarjeta bloqueada en modo solo lectura",
+      "level": 2,
+      "paragraphs": [
+        "Las memorias flash tienen un número limitado de ciclos de borrado y escritura. Cuando colocas una tarjeta convencional en una cámara grabando 24/7, puedes reescribirla por completo decenas de veces al año. Para evitar que pierdas las grabaciones ya guardadas cuando las celdas llegan al final de su vida útil, el controlador interno de la tarjeta activa un bloqueo irreversible de solo lectura.",
+        "La prueba definitiva es muy rápida: saca la microSD, métela en un ordenador e intenta copiar un archivo pequeño o formatearla. Si Windows o Mac devuelven 'El disco está protegido contra escritura' o si tras borrar archivos vuelven a aparecer al reconectarla, la tarjeta ha muerto por desgaste. La única solución es reemplazarla por una de las <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance para cámaras</a> (o revisar nuestras <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas recomendadas para TP-Link Tapo</a>)."
+      ]
+    },
+    {
+      "id": "formato-fat32-exfat-y-capacidad",
+      "heading": "Formato incorrecto (exFAT vs FAT32) o capacidad superior al límite",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, todas las tarjetas de 64 GB, 128 GB, 256 GB y 512 GB vienen formateadas en exFAT. Aunque la mayoría de cámaras recientes lo aceptan sin problema, muchos modelos veteranos o económicos solo entienden el sistema FAT32. Si insertas una tarjeta de 128 GB en exFAT en una de estas cámaras, la app mostrará 'Tarjeta no compatible' o 'Sin tarjeta'.",
+        "Por otro lado, asegúrate de no superar el límite de gigabytes del fabricante (por ejemplo, meter 512 GB en una cámara que solo admite 128 GB). Para resolver este punto paso a paso, sigue nuestra guía sobre <a href=\"/como-formatear-microsd-128gb-256gb-fat32-exfat/\">cómo formatear una microSD de 128 GB o 256 GB en FAT32 o exFAT</a>, y comprueba la autonomía esperada en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD en cámaras</a> o en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Nunca insertes o saques la tarjeta microSD con la cámara encendida. Desenchufa siempre la alimentación antes de manipular la ranura para evitar picos de tensión que quemen el controlador de la memoria."
+      }
+    },
+    {
+      "id": "tarjetas-falsas-y-alimentacion",
+      "heading": "Tarjetas falsificadas y caídas de tensión por cables largos",
+      "level": 2,
+      "paragraphs": [
+        "Si compraste una tarjeta de 256 GB o 512 GB a precio de ganga en marketplaces de terceros y la cámara empieza a dar error en cuanto pasa de los primeros 16 o 32 GB grabados, es casi seguro que se trata de una memoria falsificada con el chip reprogramado para mentir al sistema.",
+        "También conviene revisar el cable de alimentación si usas alargadores USB de 5 metros o más en cámaras Wi-Fi. La caída de voltaje hace que la cámara tenga energía suficiente para mantenerse conectada al Wi-Fi, pero no para alimentar los picos de escritura continua de la ranura microSD, generando desconexiones aleatorias de la tarjeta."
+      ],
+      "bullets": [
+        "<strong>Limpia los contactos dorados:</strong> Si la cámara está en exterior o en un garaje húmedo, limpia suavemente los pines de la tarjeta con un paño seco sin pelusa.",
+        "<strong>Usa el cargador original:</strong> Sustituye cargadores de móvil viejos de 1A por fuentes estables de al menos 2A si la cámara sufre reinicios."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-recuperar",
+      "heading": "Protocolo en 4 pasos para intentar recuperar la grabación",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden antes de dar la tarjeta por perdida: primero, apaga la cámara y extrae la microSD. Segundo, conéctala a un ordenador para comprobar si puedes leer las carpetas de vídeo antiguas (y haz copia si necesitas algún clip). Tercero, realiza un formateo lento no rápido en el PC para verificar si marca sectores dañados.",
+        "Por último, vuelve a insertarla en la cámara apagada, enciende el equipo y ejecuta un nuevo formateo desde el menú de Almacenamiento de la propia aplicación oficial. Si el error reaparece en menos de 48 horas, sustituye la tarjeta de inmediato para no quedarte sin respaldo ante una intrusión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cámara Tapo o EZVIZ pide formatear la tarjeta SD todo el tiempo?",
+      "answer": "Cuando la app solicita inicializar o formatear la tarjeta de manera repetida después de haberla formateado ya una vez, suele ser el aviso inequívoco de que la memoria flash se ha degradado por escritura continua o tiene sectores defectuosos. Cambiar a una tarjeta High Endurance suele resolverlo."
+    },
+    {
+      "question": "¿Es mejor formatear la tarjeta microSD en el ordenador o desde la cámara?",
+      "answer": "Siempre es mejor formatearla desde la propia aplicación de la cámara. Además de elegir el sistema de archivos correcto (FAT32 o exFAT), la cámara crea de inmediato los archivos índice y carpetas de grabación en bucle que necesita su firmware."
+    },
+    {
+      "question": "¿Puedo recuperar los vídeos si la cámara dice error de tarjeta SD?",
+      "answer": "Si la tarjeta entró en modo solo lectura por desgaste, los vídeos grabados hasta ese momento suelen seguir intactos. Sácala de la cámara, insértala en un lector de tarjetas en tu ordenador y copia la carpeta de grabaciones antes de sustituirla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "como-formatear-microsd-128gb-256gb-fat32-exfat"
+  ]
+}

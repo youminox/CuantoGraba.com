@@ -1,0 +1,133 @@
+{
+  "id": 286,
+  "slug": "cada-cuanto-cambiar-tarjeta-microsd-camara-24-7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Cada Cuánto Conviene Reemplazar la MicroSD de tus Cámaras 24/7",
+  "metaDescription": "Calendario preventivo según capacidad y tipo de tarjeta para evitar descubrir un fallo justo el día que necesitas una grabación.",
+  "primaryKeyword": "cada cuanto cambiar tarjeta microsd camara vigilancia",
+  "secondaryKeywords": [
+    "cada cuanto cambiar tarjeta microsd camara vigilancia guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Ciclos P/E en microSD estándar vs. High Endurance",
+    "storageSpec": "Calendario de reemplazo preventivo (1 a 5 años)",
+    "connectivitySpec": "Validación mensual de grabaciones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1019,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En grabación continua 24/7, una tarjeta microSD convencional debe reemplazarse cada 6 a 12 meses, mientras que una tarjeta High Endurance de 128 GB o 256 GB (como Samsung PRO Endurance o SanDisk MAX Endurance) aguanta entre 3 y 5 años antes de requerir sustitución preventiva. Si tu cámara graba únicamente por detección de movimiento, la vida útil se alarga por encima de los 5–7 años.",
+  "sections": [
+    {
+      "id": "por-que-mueren-las-microsd-en-24-7",
+      "heading": "Por qué las tarjetas microSD tienen fecha de caducidad en videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un disco duro magnético CMR que puede girar durante años escribiendo sin desgaste físico de la superficie, las tarjetas microSD utilizan memoria flash NAND con un número finito de ciclos de borrado y escritura (ciclos P/E). Cada vez que la cámara llena la tarjeta y empieza a borrar el día más antiguo para grabar el nuevo, consume un ciclo completo.",
+        "Cuanto más pequeña es la tarjeta, más veces se sobrescribe al año: una tarjeta de 32 GB en una cámara 2K continua se llena entera cada 3 días (más de 120 ciclos completos al año), mientras que una de 256 GB solo se sobrescribe unas 15 veces al año. Por eso invertir en mayor capacidad y en gamas específicas de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">tarjetas microSD High Endurance para cámaras</a> multiplica literalmente su esperanza de vida."
+      ],
+      "bullets": [
+        "<strong>Fallo silencioso:</strong> muchas tarjetas dañadas pasan a modo 'Solo lectura' para proteger datos; la cámara sigue encendida en directo pero deja de guardar nuevos clips sin avisar.",
+        "<strong>Factor calor:</strong> una cámara exterior al sol en verano degrada las celdas NAND el doble de rápido que una cámara interior climatizada."
+      ]
+    },
+    {
+      "id": "calendario-reemplazo-segun-capacidad",
+      "heading": "Calendario preventivo: cada cuántos años cambiar tu microSD",
+      "level": 2,
+      "paragraphs": [
+        "No esperes a que ocurra un robo para descubrir que la tarjeta dejó de grabar hace tres meses. La tabla inferior resume los intervalos recomendados de sustitución preventiva según el tipo de tarjeta, su capacidad y el modo de grabación de tu cámara.",
+        "Si utilizas cámaras TP-Link Tapo, EZVIZ o Reolink grabando 24/7, puedes estimar primero cuánto tarda en llenarse un ciclo completo de tu tarjeta con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento</a> o revisar <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD de 32GB a 512GB</a>."
+      ],
+      "table": {
+        "caption": "Intervalo recomendado de sustitución preventiva en cámaras de seguridad",
+        "headers": [
+          "Tipo y capacidad de microSD",
+          "Modo Continuo 24/7 (2K/4K)",
+          "Solo eventos de movimiento"
+        ],
+        "rows": [
+          [
+            "MicroSD estándar (Ultra / Evo) 64–128 GB",
+            "Cada 6 – 12 meses",
+            "Cada 2 – 3 años"
+          ],
+          [
+            "High Endurance básica (64–128 GB)",
+            "Cada 2 – 2,5 años",
+            "Cada 4 – 5 años"
+          ],
+          [
+            "PRO / MAX Endurance (128–256 GB)",
+            "Cada 4 – 5 años",
+            "Más de 6 – 7 años"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-tempranas-desgaste-sd",
+      "heading": "Cinco señales de que tu microSD está a punto de fallar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de morir del todo, las tarjetas desgastadas suelen dar pistas claras en la aplicación móvil. Presta atención si notas que la línea temporal tarda mucho más de lo normal en cargar clips de ayer, si aparecen huecos aleatorios de 10 o 20 minutos sin grabar en modo continuo, o si la cámara se reinicia sola cada pocos días.",
+        "También es síntoma inequívoco recibir avisos intermitentes de 'Tarjeta SD no reconocida' o 'Necesita formatear'. Si ya estás viendo ese mensaje, sigue nuestro protocolo de diagnóstico en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué la cámara dice error de tarjeta SD y cómo solucionarlo</a> y comprueba qué modelos resisten mejor en <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">mejores tarjetas microSD para cámaras TP-Link Tapo</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Adopta una rutina de 30 segundos el primer día de cada mes: abre la aplicación de tus cámaras, ve a la línea temporal de ayer y reproduce 10 segundos de vídeo al azar. Así confirmas que la escritura real sigue activa."
+      }
+    },
+    {
+      "id": "como-hacer-el-cambio-sin-perder-datos",
+      "heading": "Cómo reemplazar la tarjeta de forma segura sin dañar la ranura",
+      "level": 2,
+      "paragraphs": [
+        "Nunca extraigas ni insertes la microSD con la cámara encendida (en caliente). Desenchufa primero la cámara de la corriente eléctrica —o apágala desde la app si es de batería—, espera cinco segundos a que se descarguen los condensadores y presiona suavemente la tarjeta para que salga el resorte.",
+        "Si necesitas conservar los últimos días de la tarjeta vieja, guárdala etiquetada en un cajón durante un par de semanas por si acaso. Al insertar la nueva tarjeta High Endurance, vuelve a dar corriente a la cámara, comprueba que la luz de estado queda en verde estable y formatéala directamente desde los ajustes de la aplicación móvil para inicializar correctamente el bucle continuo."
+      ]
+    },
+    {
+      "id": "alternativa-nvr-si-tienes-muchas-camaras",
+      "heading": "Cuándo conviene pasar de microSD a un grabador NVR con disco CMR",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una o dos cámaras domésticas, cambiar una tarjeta Endurance de 20 euros cada cuatro años es barato y sencillo. Sin embargo, si gestionas 4, 6 u 8 cámaras exteriores grabando 24/7 en 2K o 4K, mantener múltiples tarjetas microSD expuestas al calor del verano acaba siendo más caro y menos fiable que centralizar la grabación.",
+        "En esos casos, un grabador NVR con un disco duro mecánico CMR de 4 TB (WD Purple o Seagate SkyHawk) ofrece entre 4 y 6 años de servicio continuo sin desgaste por ciclos flash y con todo el historial protegido dentro de casa. Además, al centralizar la grabación en un único disco duro dentro del hogar evitas que un intruso pueda arrancar una cámara exterior para llevarse la tarjeta con las pruebas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si formateo la tarjeta microSD cada mes dura más tiempo?",
+      "answer": "No. Formatear de forma rápida solo borra la tabla de archivos; no rejuvenece las celdas físicas NAND ni reduce los ciclos de escritura ya consumidos por la grabación continua."
+    },
+    {
+      "question": "¿Por qué una tarjeta de 256 GB dura más años que una de 64 GB en la misma cámara?",
+      "answer": "Porque reparte los datos entre cuatro veces más celdas de memoria. Al tardar cuatro veces más en dar una vuelta completa de sobrescritura, cada bloque sufre cuatro veces menos desgaste al año."
+    },
+    {
+      "question": "¿Puedo reutilizar en el móvil o cámara de fotos una microSD jubilada de videovigilancia?",
+      "answer": "No es recomendable para archivos importantes: si ha cumplido varios años de escritura 24/7, sus celdas están cerca del fin de vida útil y podrían perder tus fotos sin previo aviso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo",
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion"
+  ]
+}

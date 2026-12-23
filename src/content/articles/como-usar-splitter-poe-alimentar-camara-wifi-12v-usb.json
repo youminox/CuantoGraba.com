@@ -1,0 +1,143 @@
+{
+  "id": 90,
+  "slug": "como-usar-splitter-poe-alimentar-camara-wifi-12v-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "Cómo Alimentar Cámaras Wi-Fi o 12V con un Splitter PoE",
+  "metaDescription": "Convierte un cable de red PoE en salida DC 12V o USB-C 5V junto a la cámara para evitar llevar enchufes de 230V al exterior.",
+  "primaryKeyword": "usar splitter poe alimentar camara wifi 12v usb",
+  "secondaryKeywords": [
+    "usar splitter poe alimentar camara wifi 12v usb guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "PoE 802.3af/at -> 12V / 5V",
+    "storageSpec": "Hasta 100 metros por cable",
+    "connectivitySpec": "Activo (48V) vs Pasivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1092,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un splitter PoE activo recibe 48V por el cable de red Ethernet desde un switch o inyector PoE 802.3af y los separa junto a la cámara en dos salidas: datos RJ45 (opcional) y alimentación regulada de 12V DC o 5V USB-C/Micro-USB. Así puedes alimentar cámaras Wi-Fi o de 12V a hasta 100 metros sin instalar enchufes de 230V en la fachada.",
+  "sections": [
+    {
+      "id": "que-es-splitter-poe-activo",
+      "heading": "Qué es un splitter PoE activo y qué problema resuelve",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras domésticas populares (como las Tapo, EZVIZ o Imou de exterior) no integran PoE nativo, sino que traen un alimentador de pared con conector cilíndrico DC de 12V o un cable USB de 5V. Si quieres colocarlas en una fachada, un garaje o una pérgola a 25 metros de casa, llevar corriente alterna de 230V por tubo corrugado requiere boletín eléctrico o un enchufe exterior estanco.",
+        "La solución limpia y segura es tirar un único cable de red Cat5e o Cat6 desde un switch PoE interior hasta la cámara y colocar en el extremo un splitter PoE activo (48V a 12V o 5V). El cable viaja a bajo voltaje seguro (48V DC) hasta 100 metros y, justo dentro de la caja estanca de la cámara, el splitter entrega exactamente el voltaje que pide el fabricante."
+      ],
+      "bullets": [
+        "<strong>Cero obras eléctricas de 230V:</strong> Trabajas con baja tensión segura (SELV) en exterior.",
+        "<strong>Doble ventaja en cámaras con RJ45:</strong> Si tu cámara Wi-Fi incluye puerto Ethernet (como muchas Tapo o EZVIZ de exterior), el splitter le da a la vez corriente y conexión por cable estable."
+      ]
+    },
+    {
+      "id": "tipos-splitter-12v-5v-usb",
+      "heading": "Tipos de splitter PoE según el voltaje de tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "No todos los splitters sirven para cualquier cámara. Elegir un voltaje incorrecto quemará la placa base de la cámara al instante, mientras que elegir una versión pasiva barata con un switch PoE estándar 802.3af directamente no encenderá el equipo. Revisa siempre la pegatina del cargador original de tu cámara antes de comprar.",
+        "Para dimensionar correctamente la potencia total del switch que alimentará estos splitters, consulta nuestra guía de <a href=\"/poe-802-3af-vs-802-3at-poe-budget-switch/\">PoE 802.3af vs 802.3at y presupuesto PoE</a>."
+      ],
+      "table": {
+        "caption": "Guía de selección de splitter PoE activo (entrada 48V 802.3af/at)",
+        "headers": [
+          "Tipo de cámara",
+          "Voltaje de salida del splitter",
+          "Potencia máxima típica",
+          "Ejemplo de uso"
+        ],
+        "rows": [
+          [
+            "Cámara Wi-Fi interior/compacta",
+            "5V DC (Micro-USB o USB-C)",
+            "10W – 12W (2A – 2.4A)",
+            "Tapo C100/C110, Xiaomi, Eufy USB"
+          ],
+          [
+            "Cámara Wi-Fi exterior 12V",
+            "12V DC (conector 5.5×2.1 mm)",
+            "12W – 15.4W (802.3af)",
+            "Tapo C310/C320WS, EZVIZ C3WN"
+          ],
+          [
+            "Cámara 12V con foco LED o PTZ",
+            "12V DC (2A / 24W)",
+            "24W – 25.5W (requiere 802.3at)",
+            "Cámaras motorizadas o con foco potente"
+          ],
+          [
+            "Cámara Tapo C200 / C210",
+            "9V DC (o 12V según revisión)",
+            "9W (1A)",
+            "Revisar etiqueta del adaptador original"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "activo-vs-pasivo-peligro",
+      "heading": "Splitter PoE activo (802.3af) vs pasivo: el error que quema cámaras",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás kits muy baratos de dos cables llamados 'inyector y splitter PoE pasivo' por unos 6 euros. Estos adaptadores no negocian voltaje ni tienen ningún transformador interno: simplemente meten los 12V del cargador original por cuatro hilos libres del cable Ethernet y los sacan al otro lado.",
+        "El problema del PoE pasivo a 12V es la caída de tensión: a partir de 15 o 20 metros de cable fino, la cámara recibe 9V o 10V en lugar de 12V y se reinicia cada vez que enciende los LED infrarrojos por la noche. En cambio, un splitter PoE activo estándar 802.3af trabaja a 48V por el cable (sufriendo pérdidas mínimas incluso a 80 metros) y regula una salida limpia y exacta de 12V o 5V junto a la cámara."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas un splitter PoE activo en exterior, guárdalo siempre dentro de una caja estanca IP65 junto con las conexiones de la cámara. La gran mayoría de splitters PoE no son impermeables y la lluvia oxidaría el conector RJ45 en pocas semanas."
+      }
+    },
+    {
+      "id": "conexion-paso-a-paso-y-sai",
+      "heading": "Cómo conectarlo paso a paso y respaldarlo ante cortes de luz",
+      "level": 2,
+      "paragraphs": [
+        "La instalación lleva menos de cinco minutos: conecta un puerto de tu switch PoE (o un inyector PoE 802.3af) al cable Ethernet que va hasta la cámara. En el extremo de la cámara, enchufa ese cable Ethernet en la entrada 'PoE IN' del splitter. Después, conecta la clavija DC de 12V (o USB-C de 5V) del splitter a la toma de corriente de la cámara. Si la cámara tiene puerto Ethernet, conecta también el latiguillo RJ45 del splitter; si es solo Wi-Fi, deja ese conector RJ45 tapado con cinta aislante dentro de la caja estanca.",
+        "Una ventaja adicional de alimentar tus cámaras Wi-Fi mediante splitter PoE desde un switch central es que puedes proteger todas ellas frente a apagones desde un único punto. Basta con enchufar el switch PoE y el router a un SAI dimensionado siguiendo nuestra guía sobre <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular cuántas horas aguanta un SAI</a>, o elegir equipos en <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI para cámaras sin luz</a> y <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">mejores switches PoE silenciosos</a>."
+      ]
+    },
+    {
+      "id": "velocidad-red-100mbps-vs-gigabit",
+      "heading": "Splitters 10/100 Mbps frente a Gigabit: cuál necesitas realmente",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar splitters PoE verás modelos económicos etiquetados como Fast Ethernet (10/100 Mbps) y otros algo más caros Gigabit (1000 Mbps). Para una cámara de seguridad IP, incluso un sensor 4K UHD consume entre 4 y 8 Mbps, por lo que un splitter 10/100 Mbps va sobrado al 90% de margen.",
+        "Solo necesitarás un splitter PoE Gigabit si planeas usar ese mismo cable para alimentar un punto de acceso Wi-Fi 6, un pequeño switch secundario o una Raspberry Pi con mucho tráfico de red local."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un splitter PoE para alimentar una cámara que solo tiene Wi-Fi y no tiene puerto RJ45?",
+      "answer": "Sí. El splitter tomará los 48V del cable Ethernet para entregar 12V o 5V USB limpios a la cámara. Simplemente deja sin conectar el latiguillo de datos RJ45 del splitter (protegido dentro de la caja estanca) y la cámara seguirá enviando vídeo por Wi-Fi."
+    },
+    {
+      "question": "¿Qué distancia máxima soporta un splitter PoE activo 802.3af?",
+      "answer": "Al trabajar bajo el estándar IEEE 802.3af a 48V sobre cable Cat5e o Cat6 de cobre puro (evita cables CCA de aluminio), alcanza hasta 100 metros completos manteniendo 12V o 5V estables en el extremo de la cámara."
+    },
+    {
+      "question": "¿Un splitter PoE 802.3af sirve para cámaras motorizadas PTZ de exterior?",
+      "answer": "Solo si el consumo máximo de la cámara con motores y focos encendidos no supera los 12–15W. Si la cámara lleva focos LED potentes o motores grandes (consumo de 18W a 25W), necesitarás un switch y un splitter PoE+ 802.3at de 24W."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "poe-802-3af-vs-802-3at-poe-budget-switch"
+  ]
+}

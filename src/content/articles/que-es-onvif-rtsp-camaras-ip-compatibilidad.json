@@ -1,0 +1,148 @@
+{
+  "id": 47,
+  "slug": "que-es-onvif-rtsp-camaras-ip-compatibilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Qué Son ONVIF y RTSP en Cámaras IP (y Qué Marcas los Tienen)",
+  "metaDescription": "Aprende a verificar perfiles ONVIF S/T y URLs RTSP para mezclar marcas en un mismo NVR o grabar en NAS sin ataduras propietarias.",
+  "primaryKeyword": "que es onvif y rtsp en camaras ip",
+  "secondaryKeywords": [
+    "que es onvif y rtsp en camaras ip guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Perfiles ONVIF S / T · H.265",
+    "storageSpec": "Grabación en NVR, NAS o Frigate",
+    "connectivitySpec": "Red local IP · Sin nube obligatoria"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "ONVIF es un estándar internacional de comunicación que permite que cámaras IP y grabadores NVR de distintas marcas se entiendan entre sí (vídeo, movimiento y giro PTZ), mientras que RTSP es el protocolo de red que entrega el flujo de vídeo directo mediante una dirección tipo rtsp:// para verlo en VLC, un NAS o Home Assistant. Gracias a ambos puedes grabar sin ataduras propietarias.",
+  "sections": [
+    {
+      "id": "diferencia-practica-entre-onvif-y-rtsp",
+      "heading": "Diferencia práctica entre ONVIF y RTSP en tu red doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque suelen mencionarse juntos, ONVIF y RTSP cumplen funciones complementarias. RTSP (Real Time Streaming Protocol) es únicamente la tubería de vídeo: si una cámara lo soporta, te proporciona una URL en red local (por ejemplo, rtsp://usuario:clave@192.168.1.50:554/stream1) que puedes abrir desde reproductores como VLC, grabadores Frigate o software de terceros para capturar audio y vídeo en directo.",
+        "ONVIF va un paso más allá y actúa como lenguaje completo de gestión. Cuando añades una cámara por ONVIF a un NVR o a un NAS Synology, el grabador descubre automáticamente la cámara en la red, configura la resolución y tasa de fotogramas, recibe las alertas de detección de movimiento y, si la cámara es motorizada, te permite moverla en 360° desde la app del grabador. Si estás montando un sistema cableado, conviene entender primero <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">qué es PoE en videovigilancia</a> y <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">la diferencia entre NVR y DVR</a>."
+      ],
+      "bullets": [
+        "<strong>RTSP:</strong> ideal para visualizar o grabar el flujo bruto de vídeo/audio en VLC, OBS, Frigate o servidores propios.",
+        "<strong>ONVIF:</strong> necesario para que un NVR de una marca controle parámetros, eventos y motores PTZ de una cámara de otra marca."
+      ]
+    },
+    {
+      "id": "perfiles-onvif-s-t-g-que-significan",
+      "heading": "Perfiles ONVIF S, T y G: cuál necesitas comprobar antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "No todas las certificaciones ONVIF ofrecen lo mismo. La organización ONVIF divide sus capacidades en perfiles por letras. El Perfil S es el básico y universal para transmisión de vídeo IP y audio en H.264; casi cualquier cámara compatible lo incluye. Sin embargo, si quieres aprovechar la compresión moderna H.265 en 2K o 4K, metadatos avanzados y audio bidireccional estandarizado entre marcas, debes buscar compatibilidad con el Perfil T.",
+        "El Perfil G, por su parte, está pensado para recuperar grabaciones guardadas en la tarjeta microSD interna de la cámara desde un NVR tras un corte temporal de red, aunque es menos común en cámaras económicas de Amazon."
+      ],
+      "table": {
+        "caption": "Soporte habitual de ONVIF y RTSP en las marcas más vendidas de Amazon",
+        "headers": [
+          "Marca de cámara",
+          "Soporte ONVIF",
+          "Soporte RTSP",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Reolink (PoE y Wi-Fi enchufe)",
+            "Sí (Perfil S/T según modelo)",
+            "Sí (H.264 / H.265)",
+            "Hay que activarlo en ajustes de red"
+          ],
+          [
+            "TP-Link Tapo (enchufe)",
+            "Sí (en mayoría de gamas)",
+            "Sí (stream1 y stream2)",
+            "Requiere crear Cuenta de Cámara en la app"
+          ],
+          [
+            "Imou / Dahua / EZVIZ",
+            "Sí (Imou/Dahua completo)",
+            "Sí (puerto 554)",
+            "EZVIZ limita ONVIF en modelos recientes"
+          ],
+          [
+            "Eufy (enchufe e interior)",
+            "No (salvo excepciones)",
+            "Sí (limitado a 1080p en varios)",
+            "No controla PTZ desde NVR externos"
+          ],
+          [
+            "Ring / Blink / Arlo / Xiaomi*",
+            "No",
+            "No (cerradas)",
+            "Ecosistema cerrado a su app o nube"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "marcas-abiertas-vs-ecosistemas-cerrados",
+      "heading": "Qué marcas permiten mezclar equipos y cuáles te atan a su app",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en cuatro o cinco cámaras para tu casa, revisa si el fabricante bloquea el acceso local. Marcas orientadas a ecosistemas cerrados como Blink, Ring o la mayoría de modelos recientes de Xiaomi eliminan RTSP y ONVIF para obligarte a usar exclusivamente su aplicación y sus planes en la nube. Tampoco esperes ONVIF en cámaras a batería o solares, ya que permanecen dormidas para ahorrar energía y no pueden mantener un flujo RTSP activo 24/7.",
+        "En cambio, marcas como Reolink, TP-Link Tapo (modelos cableados/enchufe), Dahua, Hikvision, Amcrest e Imou permiten habilitar ONVIF/RTSP sin costes extra. Así puedes combinar un grabador robusto de nuestra guía de <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">mejores grabadores NVR y centralitas locales</a> o elegir un paquete unificado en <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Aunque una cámara soporte ONVIF, las funciones de inteligencia artificial muy específicas (como reconocimiento facial propietario o conteo de personas) suelen requerir cámara y NVR de la misma marca. El ONVIF estándar transmite sin problemas vídeo, audio, movimiento básico y giro PTZ."
+      }
+    },
+    {
+      "id": "como-activar-onvif-rtsp-tapo-reolink",
+      "heading": "Cómo activar RTSP y ONVIF paso a paso en cámaras domésticas",
+      "level": 2,
+      "paragraphs": [
+        "Por seguridad informática, muchos fabricantes modernos traen estos puertos desactivados de fábrica. En TP-Link Tapo, por ejemplo, debes entrar en Ajustes de la cámara > Ajustes avanzados > Cuenta de cámara y crear un usuario y contraseña locales distintos a los de tu cuenta en la nube; en ese instante se abren los puertos 554 (RTSP) y 2020 (ONVIF).",
+        "En Reolink es necesario acceder desde el cliente de escritorio o web a Configuración > Red > Avanzado > Configuración de puertos y marcar las casillas RTSP y ONVIF. Una vez activos, asigna siempre una IP local fija (reserva DHCP en tu router) para que el NVR o NAS no pierda la conexión si se reinicia el router."
+      ]
+    },
+    {
+      "id": "dimensionar-almacenamiento-grabacion-rtsp",
+      "heading": "Impacto en el almacenamiento al grabar flujos RTSP en NAS o NVR",
+      "level": 2,
+      "paragraphs": [
+        "Al grabar el flujo principal RTSP de forma continua en un servidor NAS o un grabador NVR, el consumo de disco duro depende directamente de la resolución, los fotogramas por segundo y el códec configurado en la cámara. Muchas cámaras permiten entregar dos flujos RTSP simultáneos: el principal en 2K/4K para guardar pruebas con nitidez y un sub-stream ligero en VGA/720p para detectar movimiento en sistemas como Frigate sin ahogar el procesador. Calcula exactamente cuántos terabytes necesitarás por semana con nuestra <a href=\"/calculadora/\">calculadora de almacenamiento de videovigilancia</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito internet para que funcionen ONVIF y RTSP en mi casa?",
+      "answer": "No. Tanto ONVIF como RTSP funcionan íntegramente dentro de tu red local (LAN). Aunque se caiga la fibra óptica de tu operador, las cámaras seguirán grabando en el NVR o NAS sin interrupción."
+    },
+    {
+      "question": "¿Por qué las cámaras a batería o solares no suelen tener RTSP ni ONVIF?",
+      "answer": "Porque mantener un flujo de vídeo RTSP o responder peticiones ONVIF exige tener el procesador y el chip Wi-Fi encendidos continuamente, lo que agotaría la batería en pocas horas."
+    },
+    {
+      "question": "¿Es seguro activar RTSP en mis cámaras IP?",
+      "answer": "Sí, siempre que mantengas el puerto 554 cerrado en tu router (sin abrir puertos hacia internet) y uses una contraseña robusta en la cuenta local de la cámara. Para ver las cámaras desde fuera de casa, usa la app cifrada del NVR o una VPN como WireGuard."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

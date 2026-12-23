@@ -1,0 +1,257 @@
+{
+  "id": 205,
+  "slug": "tarjetas-sandisk-camaras-ultra-extreme-endurance",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "tarjetas-microsd-camaras",
+  "title": "Tarjetas SanDisk para Cámaras: Ultra, Extreme, High y MAX",
+  "metaDescription": "Guía definitiva para no equivocarte con las gamas de SanDisk en videovigilancia: por qué Ultra pierde garantía en CCTV y cuándo elegir High o MAX Endurance.",
+  "primaryKeyword": "tarjetas sandisk camaras ultra extreme high max endurance",
+  "secondaryKeywords": [
+    "tarjetas sandisk camaras ultra extreme high max endurance amazon",
+    "tarjetas sandisk camaras ultra extreme high max endurance espana",
+    "sandisk high endurance 256gb opiniones",
+    "grabacion sin cuotas"
+  ],
+  "amazonBrandsModels": [
+    "SanDisk High Endurance 256GB",
+    "SanDisk MAX Endurance 256GB",
+    "SanDisk Extreme 512GB",
+    "SanDisk Ultra 128GB"
+  ],
+  "specsBadge": {
+    "resolutionSpec": "U1/U3 · V30 · Alta Resistencia",
+    "storageSpec": "20,000h a 120,000h de vídeo",
+    "connectivitySpec": "24/7 vs Grabación por eventos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1635,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cámaras de seguridad grabando 24/7 debes elegir SanDisk High Endurance (hasta 20,000h en 256 GB, calidad-precio) o SanDisk MAX Endurance (hasta 120,000h y 15 años de garantía para calor/frío extremo). Evita la gama SanDisk Ultra en grabación continua porque anula la garantía en videovigilancia y se bloquea en modo solo lectura tras pocos meses.",
+  "comparisonTable": {
+    "caption": "Comparativa de gamas SanDisk para cámaras de vigilancia Wi-Fi y PoE",
+    "headers": [
+      "Modelo SanDisk",
+      "Velocidad / Clase",
+      "Resistencia vídeo 24/7",
+      "Garantía CCTV",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "SanDisk High Endurance 256GB",
+        "U3 / V30 · 100/40 MB/s",
+        "Hasta 20,000 horas",
+        "Sí (2 años)",
+        "Cámaras 2K/4K domésticas 24/7 calidad-precio"
+      ],
+      [
+        "SanDisk MAX Endurance 256GB",
+        "U3 / V30 · 100/40 MB/s",
+        "Hasta 120,000 horas",
+        "Sí (hasta 15 años)",
+        "Cámaras exteriores, calor extremo o uso crítico"
+      ],
+      [
+        "SanDisk Extreme 512GB",
+        "U3 / V30 / A2 · 190/130 MB/s",
+        "No certificada 24/7",
+        "No cubre CCTV continuo",
+        "Solo grabación puntual por eventos en 512 GB"
+      ],
+      [
+        "SanDisk Ultra 128GB",
+        "U1 / A1 · 140 MB/s lectura",
+        "No apta para 24/7",
+        "Anulada si se usa en CCTV",
+        "Móviles y tablets (evitar en cámaras)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SanDisk High Endurance 256GB",
+      "badge": "🏆 Mejor Calidad-Precio 24/7",
+      "bestFor": "Cámaras Wi-Fi y PoE 1080p, 2K o 4K grabando de forma continua todo el año",
+      "resolutionSpec": "UHS-I U3 · V30 · Lectura 100 MB/s · Escritura 40 MB/s",
+      "storageSpec": "256 GB (~238 GB útiles) · 20,000 horas",
+      "connectivitySpec": "-25 °C a 85 °C · Adaptador SD incluido",
+      "priceRange": "26–35 € / $",
+      "keySpecs": [
+        "Certificada para 20,000 horas (~2.2 años continuos) en 256 GB",
+        "Clase V30/U3 apta para cámaras 4K UHD sin caídas de escritura",
+        "Resistente a agua, temperaturas extremas y rayos X",
+        "2 años de garantía oficial cubriendo videovigilancia"
+      ],
+      "pros": [
+        "Excelente equilibrio entre precio, 256 GB y resistencia real 24/7",
+        "Soporta bitrates 4K sin problemas gracias a sus 40 MB/s de escritura",
+        "Muy fácil de encontrar en Amazon con envío rápido"
+      ],
+      "cons": [
+        "Garantía limitada a 2 años frente a los 15 años de la MAX Endurance",
+        "La versión de 512 GB suele tener un precio por GB peor que dos de 256 GB"
+      ],
+      "analysis": "La SanDisk High Endurance de 256 GB (color blanco) es la opción más equilibrada dentro del catálogo de SanDisk para cámaras de vigilancia domésticas. Al contar con certificación de vídeo V30 y 40 MB/s de escritura sostenida, maneja sin despeinarse desde una Tapo C200 de 1080p hasta una Reolink 4K UHD. Con sus 238 GB útiles reales, una cámara 2K en H.265 graba alrededor de 13 a 15 días continuos las 24 horas antes de empezar a sobrescribir los archivos antiguos. Sus 20,000 horas certificadas equivalen a más de dos años completos de grabación ininterrumpida, cubiertos expresamente por la garantía del fabricante.",
+      "queryES": "SanDisk High Endurance 256GB microSD amazon",
+      "queryUS": "SanDisk High Endurance 256GB microSD"
+    },
+    {
+      "name": "SanDisk MAX Endurance 256GB",
+      "badge": "🛡️ Máxima Vida Útil (15 Años)",
+      "bestFor": "Cámaras exteriores bajo sol directo, ubicaciones de difícil acceso o uso profesional continuo",
+      "resolutionSpec": "UHS-I U3 · V30 · Lectura 100 MB/s · Escritura 40 MB/s",
+      "storageSpec": "256 GB (~238 GB útiles) · 120,000 horas",
+      "connectivitySpec": "-25 °C a 85 °C · Garantía de 15 años",
+      "priceRange": "42–55 € / $",
+      "keySpecs": [
+        "Hasta 120,000 horas de grabación continua en versión de 256 GB",
+        "15 años de garantía oficial para la capacidad de 256 GB",
+        "Celdas NAND seleccionadas de ultra alta durabilidad",
+        "Rendimiento V30/U3 para vídeo Full HD y 4K"
+      ],
+      "pros": [
+        "Dura seis veces más horas de escritura que la High Endurance estándar",
+        "Ideal si la cámara está en un tejado o fachada alta donde cambiar la SD cuesta trabajo",
+        "Protección total contra humedad, golpes y calor extremo"
+      ],
+      "cons": [
+        "Cuesta aproximadamente un 50% más que la High Endurance",
+        "Capacidad máxima de la serie limitada a 256 GB"
+      ],
+      "analysis": "La gama MAX Endurance juega en otra liga en cuanto a longevidad de celdas flash. Mientras la High Endurance de 256 GB garantiza 20,000 horas, la MAX Endurance multiplica esa cifra por seis hasta alcanzar unas impresionantes 120,000 horas (más de 13 años teóricos de grabación 24/7) respaldadas por 15 años de garantía oficial en la versión de 256 GB. Si vas a montar una cámara en una fachada alta donde necesitas escalera o en una segunda residencia que visitas pocas veces al año, pagar esa diferencia extra evita desplazamientos y fallos prematuros.",
+      "queryES": "SanDisk MAX Endurance 256GB microSD amazon",
+      "queryUS": "SanDisk MAX Endurance 256GB microSD"
+    },
+    {
+      "name": "SanDisk Extreme 512GB",
+      "badge": "⚡ Solo Eventos / Drones",
+      "bestFor": "Cámaras que admiten 512 GB pero solo graban clips cortos por detección de movimiento",
+      "resolutionSpec": "UHS-I U3 · V30 · A2 · 190/130 MB/s",
+      "storageSpec": "512 GB (~476 GB útiles) · Uso general",
+      "connectivitySpec": "Alta velocidad para drones, GoPro y foto",
+      "priceRange": "45–58 € / $",
+      "keySpecs": [
+        "Velocidad de escritura muy alta (hasta 130 MB/s)",
+        "Disponible en 512 GB y 1 TB a buen precio por gigabyte",
+        "Soporta temperaturas de -25 °C a 85 °C",
+        "No está garantizada para sobrescritura 24/7 en CCTV"
+      ],
+      "pros": [
+        "Permite alcanzar 512 GB a un coste menor que las gamas Endurance",
+        "Velocidad sobresaliente al exportar clips grandes en el PC"
+      ],
+      "cons": [
+        "La garantía de SanDisk excluye explícitamente el uso continuo en videovigilancia",
+        "Menor resistencia a ciclos de borrado/reescritura constante que MAX Endurance"
+      ],
+      "analysis": "Muchos usuarios ven la SanDisk Extreme de 512 GB (roja y dorada) al mismo precio que una MAX Endurance de 256 GB y se sienten tentados por tener el doble de espacio. Su velocidad bruta es muy superior, pero está pensada para cámaras de acción o drones donde grabas una tarde y vacías la tarjeta, no para sobrescribir en bucle las 24 horas. Solo tiene sentido en una cámara de seguridad si grabas únicamente por detección de movimiento con poca actividad diaria.",
+      "queryES": "SanDisk Extreme 512GB microSD amazon",
+      "queryUS": "SanDisk Extreme 512GB microSD"
+    },
+    {
+      "name": "SanDisk Ultra 128GB",
+      "badge": "⚠️ No Usar en Cámaras 24/7",
+      "bestFor": "Teléfonos móviles, consolas Nintendo Switch o tablets (evitar en cámaras de seguridad)",
+      "resolutionSpec": "UHS-I U1 · A1 · 140 MB/s lectura",
+      "storageSpec": "128 GB · Uso doméstico ligero",
+      "connectivitySpec": "No diseñada para escritura continua",
+      "priceRange": "11–15 € / $",
+      "keySpecs": [
+        "Tarjeta económica gris y roja enfocada en lectura rápida",
+        "Escritura real baja en archivos continuos largos",
+        "Sin protección para ciclos masivos de sobrescritura",
+        "Excluida de garantía en sistemas CCTV y dashcams"
+      ],
+      "pros": [
+        "Muy barata y rápida abriendo fotos en un teléfono Android"
+      ],
+      "cons": [
+        "Se degrada rápidamente en grabación 24/7 entrando en modo solo lectura",
+        "Ahorrar 5 euros frente a una High Endurance acaba costando el doble al fallar"
+      ],
+      "analysis": "La SanDisk Ultra es la tarjeta más vendida de Amazon y, por desgracia, el origen de la mayoría de mensajes de 'Error de tarjeta SD' en cámaras Tapo y EZVIZ. Sus celdas no están preparadas para la escritura continua de vídeo 24/7; al cabo de cuatro a ocho meses, el controlador bloquea la tarjeta en modo solo lectura para proteger los datos y la cámara deja de grabar justo cuando más la necesitas.",
+      "queryES": "SanDisk Ultra 128GB microSD",
+      "queryUS": "SanDisk Ultra 128GB microSD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ultra-pierde-garantia",
+      "heading": "Por qué SanDisk Ultra anula la garantía en videovigilancia",
+      "level": 2,
+      "paragraphs": [
+        "Si lees la letra pequeña de la garantía oficial de Western Digital / SanDisk, verás una cláusula muy clara: las gamas estándar (Ultra y Extreme) pierden la cobertura si se utilizan en cámaras de videovigilancia o dashcams de grabación continua. El motivo es técnico: una tarjeta de móvil está pensada para leer miles de veces y escribir poco; una cámara de seguridad hace exactamente lo contrario.",
+        "Cuando una SanDisk Ultra agota sus ciclos de escritura, se bloquea irreversiblemente en modo solo lectura, provocando el clásico fallo que analizamos en <a href=\"/por-que-camara-dice-error-tarjeta-sd-solucion/\">por qué tu cámara dice error de tarjeta SD</a>. Si buscas más opciones fuera de SanDisk, consulta nuestra comparativa de <a href=\"/mejores-tarjetas-microsd-high-endurance-camaras/\">mejores tarjetas microSD High Endurance</a> o las <a href=\"/mejores-tarjetas-microsd-camaras-tp-link-tapo/\">tarjetas recomendadas para TP-Link Tapo</a>."
+      ]
+    },
+    {
+      "id": "cuantos-dias-graba-cada-capacidad",
+      "heading": "Cuántos días graba cada capacidad de SanDisk en tu cámara",
+      "level": 2,
+      "paragraphs": [
+        "A igualdad de gigabytes, todas las gamas de SanDisk graban exactamente los mismos días porque la duración depende del bitrate de la cámara, no de la velocidad máxima de la tarjeta. Una cámara 1080p en H.264 consume unos 10–12 GB diarios (alrededor de 20–24 días en 256 GB), mientras que una cámara 2K en H.265 consume unos 17–20 GB al día (12–14 días en 256 GB).",
+        "Puedes ver la tabla completa por capacidades desde 32 GB hasta 512 GB en <a href=\"/cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb/\">cuántos días graba una microSD en cámaras</a> o simular tu configuración exacta en la <a href=\"/calculadora/\">calculadora de almacenamiento</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Desconfía de las tarjetas SanDisk vendidas a mitad de precio por vendedores externos desconocidos: verifica siempre que el vendedor sea Amazon directamente para evitar copias falsificadas con capacidad real de apenas 16 GB."
+      }
+    },
+    {
+      "id": "high-vs-max-endurance-diferencias",
+      "heading": "Diferencia real entre High Endurance (blanca) y MAX Endurance (blanca/roja)",
+      "level": 2,
+      "paragraphs": [
+        "Ambas tarjetas comparten exactamente la misma velocidad de lectura (100 MB/s), escritura (40 MB/s) y certificación V30/U3 para vídeo 4K. La única diferencia reside en la calidad de la memoria NAND interna y el nivel de resistencia al desgaste: High Endurance soporta hasta 20,000 horas (en 256 GB) y MAX Endurance alcanza 120,000 horas."
+      ],
+      "bullets": [
+        "<strong>High Endurance (256 GB):</strong> ~2.2 años de grabación 24/7 continua.",
+        "<strong>MAX Endurance (256 GB):</strong> ~13.6 años teóricos de grabación 24/7 continua."
+      ]
+    },
+    {
+      "id": "formateo-en-camaras-antiguas",
+      "heading": "Límites de capacidad y formateo al estrenar tu tarjeta SanDisk",
+      "level": 2,
+      "paragraphs": [
+        "Al insertar una High o MAX Endurance de 128 GB o 256 GB por primera vez, apaga la cámara, introduce la tarjeta y formatéala desde la aplicación oficial. Si tu cámara es antigua y solo acepta FAT32, la app se encargará de prepararla o te indicará si el tope máximo del equipo es de 128 GB."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tarjeta SanDisk comprar según tu tipo de cámara y presupuesto",
+    "paragraphs": [
+      "Para la inmensa mayoría de cámaras IP domésticas en interior o porches protegidos, la SanDisk High Endurance de 128 GB o 256 GB ofrece la mejor relación calidad-precio: te asegura años de grabación estable con garantía oficial para CCTV y velocidad V30 de sobra incluso en 4K.",
+      "Reserva la inversión en la SanDisk MAX Endurance de 256 GB para cámaras exteriores expuestas a veranos muy calurosos o colocadas en puntos altos donde subir a cambiar la tarjeta cada dos años sea engorroso, y descarta por completo la serie SanDisk Ultra para cualquier cámara de vigilancia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para una cámara TP-Link Tapo o EZVIZ: SanDisk High Endurance o MAX Endurance?",
+      "answer": "Ambas funcionan exactamente igual en rendimiento y compatibilidad. La High Endurance (128 GB o 256 GB) es suficiente y más barata para interiores; la MAX Endurance merece la pena en exteriores con mucho calor o cámaras de difícil acceso."
+    },
+    {
+      "question": "¿La SanDisk High Endurance sirve para grabar vídeo en 4K?",
+      "answer": "Sí. Cuenta con certificación U3 y V30 (mínimo 30 MB/s sostenidos, con picos de 40 MB/s), mientras que una cámara de vigilancia 4K estándar apenas consume entre 0.5 y 1 MB/s."
+    },
+    {
+      "question": "¿Cuánto dura una SanDisk Ultra en una cámara de seguridad antes de fallar?",
+      "answer": "En grabación continua 24/7 suele durar entre 4 y 9 meses dependiendo de la resolución de la cámara antes de bloquearse en modo solo lectura y mostrar error de tarjeta SD."
+    }
+  ],
+  "relatedSlugs": [
+    "cuantos-dias-graba-microsd-32gb-64gb-128gb-256gb-512gb",
+    "por-que-camara-dice-error-tarjeta-sd-solucion",
+    "mejores-tarjetas-microsd-high-endurance-camaras",
+    "mejores-tarjetas-microsd-camaras-tp-link-tapo"
+  ]
+}

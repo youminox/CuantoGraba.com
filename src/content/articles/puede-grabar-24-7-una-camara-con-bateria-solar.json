@@ -1,0 +1,143 @@
+{
+  "id": 144,
+  "slug": "puede-grabar-24-7-una-camara-con-bateria-solar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-solares-bateria-4g",
+  "title": "¿Puede Grabar 24/7 una Cámara con Batería y Panel Solar?",
+  "metaDescription": "Por qué el 95% de cámaras a batería solo graban clips por eventos, qué consumo diario exige el modo continuo y qué excepciones existen hoy.",
+  "primaryKeyword": "puede grabar 24 7 camara bateria solar",
+  "secondaryKeywords": [
+    "puede grabar 24 7 camara bateria solar guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Modo PIR vs Grabación Continua",
+    "storageSpec": "Consumo: 0,2W reposo vs 4–6W 24/7",
+    "connectivitySpec": "Batería Li-ion + Panel 3W–10W"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el 95 % de los casos, una cámara con batería y panel solar estándar (3W–6W) no puede grabar 24/7 de forma continua. Para ahorrar energía, estas cámaras duermen en reposo y solo despiertan cuando el sensor PIR detecta movimiento. Grabar vídeo continuo requiere mantener encendido el sensor, el procesador y el Wi-Fi, consumiendo unos 100 Wh diarios, algo inviable para un panel compacto de 5W.",
+  "sections": [
+    {
+      "id": "por-que-no-graban-continuo",
+      "heading": "Por qué las cámaras a batería solo graban clips por eventos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas una cámara enchufada a la corriente con una cámara inalámbrica de batería, la arquitectura electrónica es completamente distinta. Una cámara cableada mantiene activos las 24 horas el sensor CMOS, el chip de compresión H.265, la antena Wi-Fi o el módulo Ethernet y, de noche, los diodos infrarrojos. Todo ese conjunto consume entre 3 y 6 vatios de forma constante.",
+        "Una cámara a batería, en cambio, apaga el sensor de imagen y el procesador de vídeo casi todo el día. Únicamente deja alimentado un sensor infrarrojo pasivo (PIR) de ultrabajo consumo que gasta menos de 0,1 vatios. Solo cuando ese sensor detecta un cambio térmico de una persona o vehículo, despierta a la cámara en menos de un segundo para grabar un clip de 10 a 60 segundos en la tarjeta microSD. Si quieres profundizar en la autonomía real de estos equipos, revisa <a href=\"/cuanto-dura-bateria-camara-seguridad-realmente/\">cuánto dura realmente la batería de una cámara de seguridad</a>."
+      ],
+      "bullets": [
+        "<strong>Consumo en reposo (PIR):</strong> entre 0,05 W y 0,2 W; permite meses de autonomía.",
+        "<strong>Consumo grabando 24/7:</strong> entre 3,5 W y 6 W continuos (de noche sube por los LED IR).",
+        "<strong>Limitación térmica:</strong> grabar y cargar simultáneamente a pleno sol sobrecalienta las celdas de litio."
+      ]
+    },
+    {
+      "id": "matematicas-consumo-solar-24-7",
+      "heading": "Las matemáticas del consumo: por qué un panel de 5W no alcanza",
+      "level": 2,
+      "paragraphs": [
+        "Hacer el cálculo eléctrico aclara de inmediato por qué los fabricantes bloquean el modo 24/7 en el firmware. Una cámara IP media consumiendo 4 vatios de forma ininterrumpida durante 24 horas necesita 96 vatios-hora (Wh) diarios. Si sumamos las pérdidas de conversión y carga de la batería, hablamos de unos 110 Wh al día.",
+        "Un panel solar típico de cámara de vigilancia (5W o 6W) en un día despejado de primavera recibe unas 5 horas equivalentes de sol pico, generando apenas entre 20 y 25 Wh reales en todo el día. Eso representa menos de una cuarta parte de la energía que exige la grabación continua. En invierno o días nublados, la batería de 10.000 mAh (unos 37 Wh) se agotaría por completo en menos de 10 horas."
+      ],
+      "table": {
+        "caption": "Balance energético diario: grabación por eventos vs grabación continua 24/7",
+        "headers": [
+          "Modo de funcionamiento",
+          "Consumo diario",
+          "Batería necesaria",
+          "Panel solar mínimo en invierno"
+        ],
+        "rows": [
+          [
+            "Solo eventos PIR (25 clips/día)",
+            "3 – 6 Wh/día",
+            "5.200 – 10.000 mAh",
+            "Panel compacto 3W – 6W"
+          ],
+          [
+            "Pre-grabación inteligente (AOV)",
+            "18 – 30 Wh/día",
+            "10.000 – 15.000 mAh",
+            "Panel 8W – 12W"
+          ],
+          [
+            "Grabación continua 24/7 real",
+            "96 – 130 Wh/día",
+            "30.000+ mAh (12V LiFePO4)",
+            "Panel 40W – 60W + controlador MPPT"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "excepciones-actuales-aov-y-kits-12v",
+      "heading": "Qué excepciones reales existen hoy (tecnología AOV y kits solares 12V)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la regla general sigue vigente, en el mercado han aparecido dos soluciones intermedias capaces de acercarse a una vigilancia continua sin cables de red eléctrica:",
+        "La primera es la tecnología AOV (Always-On Video) o grabación por fotogramas bajos (time-lapse inteligente) que incorporan modelos recientes de Reolink (como la línea Altas PT Ultra) o algunas cámaras EZVIZ/Imou solares. En lugar de dormir por completo, capturan 1 o 2 fotogramas por segundo cuando no hay movimiento —consumiendo muy poca energía— y pasan automáticamente a 15-25 fps en cuanto detectan una persona. La segunda opción son las instalaciones aisladas con batería LiFePO4 de 12V (20–50 Ah) y panel solar grande de 50W, habituales en fincas rústicas con <a href=\"/mejores-camaras-seguridad-4g-tarjeta-sim/\">cámaras 4G con tarjeta SIM</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si necesitas grabación continua 24/7 real y puedes llevar un cable de red o corriente hasta un punto cercano, una cámara PoE o Wi-Fi enchufada siempre será más barata, fiable y duradera que sobredimensionar un sistema solar."
+      }
+    },
+    {
+      "id": "como-optimizar-una-camara-solar",
+      "heading": "Cómo evitar perder eventos importantes en una cámara solar",
+      "level": 2,
+      "paragraphs": [
+        "El miedo principal de quien busca grabación 24/7 en una cámara solar es que el sensor PIR reaccione tarde y grabe solo la espalda de quien entra. Para minimizar ese retraso sin agotar la batería, conviene colocar la cámara en ángulo diagonal respecto al paso (los sensores PIR detectan mucho mejor el movimiento lateral que el frontal) y ajustar la sensibilidad en la app.",
+        "También es fundamental maximizar la captación energética siguiendo nuestra guía sobre <a href=\"/como-orientar-panel-solar-camara-seguridad-invierno/\">cómo orientar un panel solar en invierno</a> y elegir equipos contrastados dentro de las <a href=\"/mejores-camaras-vigilancia-solares-sin-cables/\">mejores cámaras de vigilancia solares sin cables</a>. Si quieres estimar cuántos gigabytes ocuparán tus clips diarios en microSD, puedes comprobarlo en la <a href=\"/calculadora/\">calculadora de almacenamiento de CuantoGraba</a>."
+      ],
+      "bullets": [
+        "<strong>Ángulo diagonal:</strong> coloca la cámara a 30–45° respecto al camino de entrada para disparar el PIR antes.",
+        "<strong>Altura óptima:</strong> instala entre 2,3 y 2,8 metros; más arriba reduce el alcance útil del sensor térmico.",
+        "<strong>Zonas de actividad:</strong> excluye ramas de árboles o carreteras para no desperdiciar batería en falsas alarmas."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cable-en-vez-de-solar",
+      "heading": "Cuándo conviene descartar la batería y optar por cable",
+      "level": 2,
+      "paragraphs": [
+        "Si vigilas la entrada de un comercio, un garaje comunitario o una calle con tránsito frecuente de personas y coches, una cámara a batería con panel solar no es la herramienta adecuada. Con más de 80 o 100 activaciones diarias, la cámara permanecerá despierta horas enteras y acabará descargándose en los meses fríos, además de degradar su batería de litio antes de tiempo.",
+        "En esos escenarios, la grabación 24/7 continua mediante una cámara Wi-Fi enchufada o un sistema PoE conectado a un grabador NVR te dará historial ininterrumpido, pre-grabación real de varios segundos antes de cada evento y cero preocupaciones por los días nublados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las cámaras solares de marcas como Tapo, Eufy o Ring graban 24/7?",
+      "answer": "No. Todas las cámaras a batería de Tapo, Eufy (salvo la eufyCam S3 Pro conectada por USB-C a corriente continua) y Ring graban exclusivamente clips activados por detección de movimiento para preservar la batería."
+    },
+    {
+      "question": "¿Qué diferencia hay entre grabación AOV y grabación 24/7 tradicional?",
+      "answer": "La grabación 24/7 tradicional guarda vídeo fluido a 15–30 fotogramas por segundo todo el día. La tecnología AOV graba a 1–2 fotogramas por segundo en reposo (como un time-lapse continuo) y salta a vídeo fluido normal cuando detecta movimiento, reduciendo el consumo eléctrico."
+    },
+    {
+      "question": "¿Puedo conectar una cámara de batería a un enchufe con cable USB para que grabe 24/7?",
+      "answer": "En la mayoría de modelos, no. El firmware de la cámara sigue funcionando en modo evento aunque la dejes enchufada permanentemente, y mantener una batería de litio al 100 % enchufada de forma continua puede reducir su vida útil si el fabricante no contempla ese modo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-vigilancia-solares-sin-cables",
+    "mejores-camaras-seguridad-4g-tarjeta-sim",
+    "cuanto-dura-bateria-camara-seguridad-realmente",
+    "como-orientar-panel-solar-camara-seguridad-invierno"
+  ]
+}

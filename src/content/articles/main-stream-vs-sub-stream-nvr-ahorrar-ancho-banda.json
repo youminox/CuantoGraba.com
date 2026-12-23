@@ -1,0 +1,144 @@
+{
+  "id": 48,
+  "slug": "main-stream-vs-sub-stream-nvr-ahorrar-ancho-banda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-poe-grabadores-nvr",
+  "title": "Main Stream vs Sub Stream en NVR: Cómo Optimizar Grabación y Fluidez",
+  "metaDescription": "Por qué tu grabador genera dos flujos de vídeo simultáneos, cómo impactan en el espacio del disco duro y cómo acelerar la vista remota en 4G.",
+  "primaryKeyword": "main stream vs sub stream nvr camaras ip",
+  "secondaryKeywords": [
+    "main stream vs sub stream nvr camaras ip guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Main: 4K/2K · Sub: D1/VGA",
+    "storageSpec": "Control de bitrate CBR / VBR",
+    "connectivitySpec": "RTSP Dual Stream · 4G/5G fluido"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Main Stream (flujo principal) es la señal de máxima resolución (2K o 4K) que el grabador NVR guarda en el disco duro para obtener detalles nítidos de matrículas o rostros. El Sub Stream (flujo secundario) es una copia ligera en baja resolución (480p o 360p) que la cámara genera en paralelo para abrir las vistas en cuadrícula desde el móvil rápidamente, ahorrar datos 4G y alimentar algoritmos de detección sin saturar la red.",
+  "sections": [
+    {
+      "id": "que-son-main-stream-y-sub-stream",
+      "heading": "Qué es el Main Stream y qué es el Sub Stream en una cámara IP",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente todas las cámaras IP modernas y los <a href=\"/mejores-grabadores-nvr-centralitas-locales/\">grabadores NVR y centralitas locales</a> trabajan con codificación de doble flujo (Dual Stream). Esto significa que el procesador interno de la cámara comprime la imagen captada por el sensor en dos vídeos independientes al mismo tiempo, cada uno con su propia resolución, tasa de fotogramas (fps) y bitrate.",
+        "El flujo principal o Main Stream conserva toda la calidad del sensor (por ejemplo, 3840 × 2160 en una cámara 4K a 4096–6144 kbps) y se envía directamente al disco duro del NVR o a la tarjeta microSD. Por su parte, el Sub Stream reduce la resolución a formatos como D1 (704 × 576) o VGA (640 × 480) con un consumo mínimo de entre 256 y 512 kbps. De este modo, cuando abres la app en tu teléfono para ver 4 o 8 cámaras a la vez en pantalla dividida, el NVR solo te envía los flujos secundarios, logrando que la vista en directo cargue en menos de un segundo incluso con cobertura 4G débil."
+      ],
+      "bullets": [
+        "<strong>Main Stream (Flujo Principal):</strong> Alta resolución (1080p, 2K, 4K), 20–25 fps, bitrate de 2.000 a 8.000 kbps. Pensado para grabación y pantalla completa.",
+        "<strong>Sub Stream (Flujo Secundario):</strong> Baja resolución (360p–576p), 10–15 fps, bitrate de 256 a 512 kbps. Pensado para multivista y redes lentas.",
+        "<strong>Third Stream (Tercer flujo):</strong> Presente en gamas profesionales para integraciones RTSP o servidores de analítica externos."
+      ]
+    },
+    {
+      "id": "impacto-en-disco-duro-y-ancho-banda",
+      "heading": "Cómo afecta cada flujo al disco duro del NVR y al ancho de banda",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente es si activar el Sub Stream duplica el consumo de disco duro en el grabador. La respuesta depende de cómo esté configurado el NVR. Por defecto, los grabadores almacenan únicamente el Main Stream en el disco duro SATA (o graban en Sub Stream continuo y conmutan a Main Stream solo cuando salta una detección de movimiento para ahorrar espacio).",
+        "Sin embargo, en la red local sí circulan ambos flujos si estás visualizando la cuadrícula en un monitor conectado al NVR o en la app. En sistemas cableados mediante <a href=\"/que-es-poe-como-funciona-camaras-seguridad/\">tecnología PoE</a>, sumar 4 Mbps del Main Stream más 0,5 Mbps del Sub Stream por cámara apenas ocupa una fracción minúscula de un enlace de 100 Mbps o Gigabit. El verdadero cuello de botella aparece en la subida de internet de tu router cuando sales de casa: si intentas ver 8 cámaras en directo usando el Main Stream, necesitarías más de 32 Mbps de subida sostenida y consumirías casi 15 GB de datos móviles por hora. Con el Sub Stream, esas 8 cámaras apenas consumen 3 Mbps en total."
+      ],
+      "table": {
+        "caption": "Comparativa de consumo real por cámara entre Main Stream y Sub Stream (H.265)",
+        "headers": [
+          "Parámetro",
+          "Main Stream (4K 8 MP)",
+          "Main Stream (2K 4 MP)",
+          "Sub Stream (VGA / D1)"
+        ],
+        "rows": [
+          [
+            "Resolución habitual",
+            "3840 × 2160",
+            "2560 × 1440",
+            "640 × 480 / 704 × 576"
+          ],
+          [
+            "Fotogramas (fps)",
+            "20 – 25 fps",
+            "20 – 25 fps",
+            "10 – 15 fps"
+          ],
+          [
+            "Bitrate recomendado",
+            "4096 – 6144 kbps",
+            "2048 – 3072 kbps",
+            "256 – 512 kbps"
+          ],
+          [
+            "Consumo diario (24 h)",
+            "43 – 64 GB/día",
+            "21 – 32 GB/día",
+            "2,7 – 5,4 GB/día"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-grabacion-dual-para-ahorrar-espacio",
+      "heading": "Estrategia de grabación mixta: Sub Stream 24/7 + Main Stream por eventos",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un disco duro pequeño (por ejemplo de 1 TB o 2 TB) o muchas cámaras en un comercio y quieres retener más de 30 días de historial, muchos NVR modernos (Hikvision, Dahua, Reolink o Uniview) permiten habilitar la grabación dual por horario y evento. Con esta regla, el grabador guarda continuamente las 24 horas en Sub Stream (apenas 3 GB diarios por cámara) y, en el instante en que detecta una persona o vehículo, conmuta automáticamente al Main Stream 4K durante el evento.",
+        "De este modo nunca pierdes la continuidad temporal si algo ocurre fuera de la zona de detección, pero multiplicas por cinco o por seis los días totales de almacenamiento. Puedes simular exactamente cuántos días ganarías ajustando el bitrate en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para videovigilancia</a>."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si usas programas externos como Frigate NVR o Scrypted en Home Assistant, asigna siempre el Sub Stream para la detección de objetos con IA (consumirá un 80 % menos de CPU) y reserva el Main Stream únicamente para grabar los clips finales en alta definición."
+      }
+    },
+    {
+      "id": "configuracion-optima-en-nvr-y-app",
+      "heading": "Ajustes recomendados en el NVR para no perder calidad ni fluidez",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr el equilibrio perfecto entre nitidez al exportar pruebas y rapidez al consultar el móvil, entra en el menú de Vídeo / Codificación de tu grabador o de cada cámara. En el Main Stream, selecciona siempre el códec H.265 (o H.265+ si todas tus cámaras y el grabador son de la misma marca), fija la tasa de bits en VBR (Variable Bitrate) o CBR moderado (2048 kbps en 2K, 4096 kbps en 4K) y mantén el intervalo de fotogramas clave (I-Frame / Keyframe) igual o al doble de los fps (por ejemplo, 25 fps y Keyframe cada 50).",
+        "En el Sub Stream, baja la resolución a 640 × 360 o 640 × 480, limita los fotogramas a 12 o 15 fps y fija un bitrate máximo de 384 a 512 kbps. En la aplicación móvil (como Reolink App, Hik-Connect, DMSS o Tapo), deja activado el modo «Fluido / Sub Stream» por defecto para la vista múltiple y pulsa «Claro / HD» solo cuando abras una cámara concreta en pantalla completa para ampliar un detalle."
+      ]
+    },
+    {
+      "id": "diferencias-en-nvr-vs-dvr-y-kits",
+      "heading": "Cómo cambia la gestión de flujos entre kits NVR PoE y antiguos DVR",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los grabadores analógicos HD (DVR) también generan dos flujos digitales tras codificar la señal coaxial en su placa base, la gestión es más rígida y consume recursos del propio chip del DVR. En cambio, en los <a href=\"/mejores-kits-camaras-poe-nvr-24-7/\">mejores kits de cámaras PoE con NVR 24/7</a>, cada cámara IP codifica sus dos flujos con su propio procesador antes de enviarlos por el cable de red.",
+        "Si estás valorando actualizar un sistema antiguo o elegir arquitectura desde cero, revisa nuestra comparativa sobre la <a href=\"/diferencia-nvr-vs-dvr-que-sistema-elegir/\">diferencia entre NVR y DVR y qué sistema elegir</a> para entender cómo influye el procesamiento distribuido en la estabilidad de la imagen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si veo el Sub Stream en el móvil, se graba también en baja calidad?",
+      "answer": "No. La visualización remota y la grabación en el disco duro son independientes. Aunque tú estés viendo las cámaras en modo Fluido (Sub Stream) desde el móvil para ahorrar datos, el NVR sigue grabando en el disco duro el Main Stream en máxima resolución 2K o 4K."
+    },
+    {
+      "question": "¿Por qué algunas cámaras no me dejan cambiar el bitrate del Sub Stream?",
+      "answer": "Algunos kits cerrados económicos bloquean el Sub Stream en valores fijos (como 640×480 a 512 kbps) para garantizar compatibilidad con su app en la nube. Si accedes a la cámara por IP mediante navegador o desde el menú avanzado del NVR suele desbloquearse."
+    },
+    {
+      "question": "¿Qué flujo debo usar si añado mi cámara a VLC o Home Assistant por RTSP?",
+      "answer": "Depende del objetivo: para un panel de control (dashboard) en una tablet o móvil con varias cámaras a la vez, usa la URL RTSP del Sub Stream (suele terminar en /h264Preview_01_sub o stream2) para que no se congele la pantalla; para grabar en un NAS, usa siempre la URL del Main Stream."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-camaras-poe-nvr-24-7",
+    "mejores-grabadores-nvr-centralitas-locales",
+    "que-es-poe-como-funciona-camaras-seguridad",
+    "diferencia-nvr-vs-dvr-que-sistema-elegir"
+  ]
+}

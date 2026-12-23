@@ -1,0 +1,149 @@
+{
+  "id": 62,
+  "slug": "poe-802-3af-vs-802-3at-poe-budget-switch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "energia-poe-accesorios",
+  "title": "PoE 802.3af vs PoE+ 802.3at: Cómo Calcular el PoE Budget",
+  "metaDescription": "Aprende a sumar el consumo pico nocturno (con LEDs infrarrojos y motor PTZ activos) de tus cámaras IP para no saturar tu switch PoE ni sufrir reinicios.",
+  "primaryKeyword": "poe 802.3af vs 802.3at calcular poe budget switch",
+  "secondaryKeywords": [
+    "poe 802.3af vs 802.3at calcular poe budget switch guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "IEEE 802.3af (15,4 W) / 802.3at (30 W)",
+    "storageSpec": "Dimensionado de switches y NVRs PoE",
+    "connectivitySpec": "PoE Budget · Consumo IR y PTZ"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El estándar PoE 802.3af entrega hasta 15,4 W por puerto (12,95 W útiles en la cámara) y basta para cámaras fijas estándar, mientras que PoE+ 802.3at sube a 30 W (25,5 W útiles) para cámaras PTZ motorizadas o con focos LED potentes. Para calcular el PoE Budget de tu switch, suma el consumo pico nocturno de todas las cámaras y añade un 20 % de margen de seguridad para evitar reinicios al anochecer.",
+  "sections": [
+    {
+      "id": "diferencias-entre-802-3af-802-3at-y-802-3bt",
+      "heading": "Diferencias reales entre PoE 802.3af, PoE+ 802.3at y PoE++ 802.3bt",
+      "level": 2,
+      "paragraphs": [
+        "La tecnología Power over Ethernet (PoE) permite enviar datos de red y alimentación eléctrica continua (entre 44 V y 57 V DC) a través de un único cable de par trenzado Cat5e o Cat6. Sin embargo, no todos los puertos PoE entregan la misma potencia. El estándar original IEEE 802.3af, conocido simplemente como PoE, suministra un máximo de 15,4 W en la salida del switch, de los cuales unos 12,95 W llegan limpios a la cámara tras descontar las pérdidas resistivas en tiradas largas de cable.",
+        "Cuando las cámaras incorporaron motores de giro e inclinación (PTZ), calefactores anti-hielo o potentes focos LED de visión nocturna a color, esos 12,95 W se quedaron cortos. Así nació IEEE 802.3at (PoE+), que duplica la entrega hasta 30 W en el puerto del switch (25,5 W disponibles en la cámara). Existe además un tercer estándar superior, 802.3bt (PoE++), capaz de alcanzar 60 W o 90 W para domos PTZ profesionales con zoom óptico 30x e iluminadores láser de largo alcance."
+      ],
+      "table": {
+        "caption": "Especificaciones técnicas de los estándares PoE según IEEE",
+        "headers": [
+          "Estándar IEEE",
+          "Nombre comercial",
+          "Potencia en switch (PSE)",
+          "Potencia útil en cámara (PD)",
+          "Uso típico en videovigilancia"
+        ],
+        "rows": [
+          [
+            "802.3af",
+            "PoE estándar",
+            "15,4 W",
+            "12,95 W",
+            "Cámaras fijas bullet/domo 2K–4K con IR normal"
+          ],
+          [
+            "802.3at",
+            "PoE+",
+            "30,0 W",
+            "25,50 W",
+            "Cámaras PTZ, doble lente 180°, focos LED disuasorios"
+          ],
+          [
+            "802.3bt (Tipo 3)",
+            "PoE++ / UPoE",
+            "60,0 W",
+            "51,00 W",
+            "Domos PTZ exteriores con calefactor y zoom 25x–30x"
+          ],
+          [
+            "PoE Pasivo (24V)",
+            "No estándar",
+            "Variable (12–24 W)",
+            "Sin negociación",
+            "Equipos antiguos o radioenlaces; peligroso si se mezcla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-el-poe-budget-y-por-que-importa",
+      "heading": "Qué es el PoE Budget de un switch y la trampa de la potencia por puerto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un switch de 8 puertos que anuncia «Compatible con PoE+ 802.3at de hasta 30 W por puerto» dando por hecho que pueden conectar ocho cámaras de 20 W cada una. Ese es el error número uno en instalaciones PoE: la capacidad máxima de un puerto individual casi nunca se puede multiplicar por todos los puertos a la vez.",
+        "Cada switch o grabador NVR tiene un límite global llamado <strong>PoE Budget</strong> (presupuesto total de potencia PoE), dictado por su fuente de alimentación interna. Por ejemplo, un <a href=\"/mejores-switches-poe-silenciosos-camaras-ip/\">switch PoE silencioso de 8 puertos</a> económico suele tener un PoE Budget de 60 W o 65 W. Eso significa que puedes conectar un único equipo de 30 W, o bien ocho cámaras de 7 W cada una, pero si conectas seis cámaras PTZ de 15 W (90 W en total), el switch cortará la energía de los puertos con menor prioridad en cuanto las cámaras demanden su pico máximo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu switch PoE se queda corto de PoE Budget, las cámaras funcionarán perfectamente durante todo el día bajo el sol, pero empezarán a reiniciarse en bucle al caer la noche justo en el segundo en que todas activan sus LEDs infrarrojos a la vez."
+      }
+    },
+    {
+      "id": "como-calcular-consumo-pico-nocturno",
+      "heading": "Cómo calcular paso a paso el PoE Budget necesario para tus cámaras",
+      "level": 2,
+      "paragraphs": [
+        "Para dimensionar correctamente tu switch PoE o NVR sin gastar de más ni sufrir caídas nocturnas, debes ignorar el consumo medio diurno y trabajar siempre con el escenario más exigente: noche cerrada, visión nocturna infrarroja o focos encendidos, audio bidireccional y motores PTZ en movimiento simultáneo.",
+        "Consulta la ficha técnica de cada cámara (el apartado «Max. Power Consumption» suele estar en las especificaciones eléctricas) y sigue este método:"
+      ],
+      "bullets": [
+        "<strong>1. Suma el consumo máximo (W) de cada cámara:</strong> una cámara fija Reolink o Hikvision de 5MP/8MP suele declarar un máximo de 8 W a 12 W; una cámara con focos blancos o doble lente sube a 15–18 W; una PTZ motorizada puede alcanzar picos de 22–25 W.",
+        "<strong>2. Añade las pérdidas de cableado si hay tiradas largas:</strong> si tienes cámaras a 70–100 metros (como explicamos en <a href=\"/distancia-maxima-cable-ethernet-poe-100-metros/\">distancia máxima de un cable Ethernet PoE</a>), el cable disipa parte de la energía en calor, aumentando la demanda en el puerto del switch.",
+        "<strong>3. Aplica un margen de seguridad del 20 %:</strong> multiplica la suma total por 1,20. Así evitas que la fuente de alimentación del switch trabaje al 100 % de carga continua, reduciendo la temperatura interna y alargando la vida de los condensadores."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-8-camaras-y-respaldo-sai",
+      "heading": "Ejemplo práctico con 6 cámaras y su impacto en el SAI",
+      "level": 2,
+      "paragraphs": [
+        "Imagina una vivienda con 4 cámaras fijas exteriores de 4K con visión nocturna estándar (máximo 9,5 W cada una) y 2 cámaras PTZ con seguimiento automático y foco disuasorio (máximo 18 W cada una). La suma bruta de picos nocturnos es: (4 × 9,5 W) + (2 × 18 W) = 38 W + 36 W = <strong>74 W</strong>.",
+        "Al aplicar el 20 % de margen de seguridad (74 × 1,20), obtenemos <strong>88,8 W</strong>. Un switch PoE de 8 puertos con 65 W de PoE Budget se quedaría corto y provocaría cortes nocturnos; en cambio, un switch con 120 W o 130 W de PoE Budget resolverá la instalación con total holgura. Además, conocer este consumo real de 74 W pico (más unos 5 W propios del switch) es imprescindible si planeas proteger la instalación frente a cortes eléctricos, tal como detallamos en <a href=\"/calcular-autonomia-sai-ups-router-camaras-nvr/\">cómo calcular cuántas horas aguanta un SAI con tu router y NVR</a> o en nuestra selección de <a href=\"/mejores-sai-ups-switches-poe-camaras-sin-luz/\">mejores SAI para cámaras sin luz</a>."
+      ]
+    },
+    {
+      "id": "compatibilidad-inversa-y-peligros-poe-pasivo",
+      "heading": "Compatibilidad inversa y por qué evitar el PoE pasivo",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente es si conectar una cámara PoE 802.3af (que solo pide 10 W) a un puerto PoE+ 802.3at (capaz de dar 30 W) puede quemarla. La respuesta es no: ambos estándares son activos y utilizan un protocolo de negociación previo. El switch envía un pulso de detección de baja tensión para comprobar la firma resistiva de la cámara y solo entrega la clase de potencia que el dispositivo solicita.",
+        "El verdadero peligro reside en los antiguos inyectores de «PoE pasivo» de 24 V o 48 V, habituales en antenas Wi-Fi antiguas y kits baratos sin certificación IEEE. El PoE pasivo inyecta voltaje permanente por los pines sin preguntar qué hay al otro lado; si lo enchufas por error a un puerto de red normal de un router, un ordenador o una cámara incompatible, puedes quemar la placa de red al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar una cámara PoE 802.3af en un puerto PoE+ 802.3at?",
+      "answer": "Sí, sin ningún riesgo. El estándar 802.3at es totalmente retrocompatible con 802.3af. El switch negocia la potencia con la cámara antes de enviar corriente y solo le suministrará los vatios que necesite (hasta 15,4 W), protegiendo el circuito."
+    },
+    {
+      "question": "¿Qué ocurre si conecto una cámara PoE+ (22 W) a un puerto PoE 802.3af (15,4 W)?",
+      "answer": "La cámara encenderá y funcionará durante el día mientras consuma menos de 13 W, pero en cuanto active el motor PTZ o los focos nocturnos superará el límite del puerto y el switch cortará la alimentación por sobrecorriente, reiniciando la cámara constantemente."
+    },
+    {
+      "question": "¿Un switch PoE Gigabit consume más PoE Budget que uno Fast Ethernet?",
+      "answer": "No afecta a la potencia entregada a las cámaras, pero la electrónica interna de un switch Gigabit consume entre 2 y 4 W más que la de un switch 10/100 Mbps. Para cámaras IP individuales sobra con 100 Mbps, aunque el enlace Uplink hacia el NVR o router siempre conviene que sea Gigabit."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sai-ups-switches-poe-camaras-sin-luz",
+    "mejores-switches-poe-silenciosos-camaras-ip",
+    "calcular-autonomia-sai-ups-router-camaras-nvr",
+    "distancia-maxima-cable-ethernet-poe-100-metros"
+  ]
+}

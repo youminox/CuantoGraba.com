@@ -1,0 +1,142 @@
+{
+  "id": 266,
+  "slug": "por-que-camara-exterior-graba-saltos-tirones-wifi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "camaras-exterior-wifi",
+  "title": "Por Qué tu Cámara Exterior Graba a Saltos o Pierde Segundos",
+  "metaDescription": "Identifica si el cuello de botella está en el RSSI Wi-Fi (menor a -70 dBm), una tarjeta microSD lenta clase U1 o un bitrate CBR excesivo.",
+  "primaryKeyword": "camara exterior graba a saltos tirones solucion",
+  "secondaryKeywords": [
+    "camara exterior graba a saltos tirones solucion guia",
+    "cuanto graba camara seguridad",
+    "almacenamiento videovigilancia"
+  ],
+  "amazonBrandsModels": [],
+  "specsBadge": {
+    "resolutionSpec": "Bitrate VBR vs CBR · 2K/4K",
+    "storageSpec": "microSD U3/V30 vs desgaste NAND",
+    "connectivitySpec": "RSSI Wi-Fi > -65 dBm · Ethernet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 873,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una cámara exterior graba a saltos o pierde segundos en los clips, el fallo suele venir de tres cuellos de botella: señal Wi-Fi débil en la fachada (RSSI peor que -70 dBm) si graba hacia la nube o NVR, una tarjeta microSD desgastada que no sostiene la escritura continua, o un bitrate CBR demasiado alto para el ancho de banda disponible.",
+  "sections": [
+    {
+      "id": "diagnostico-rapido-wifi-vs-microsd",
+      "heading": "Paso 1: Cómo saber si el fallo es de tu Wi-Fi o de la tarjeta microSD",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar cables o comprar un repetidor, haz una prueba de descarte muy sencilla: reproduce el mismo tramo de vídeo problemático desde la memoria local (tarjeta microSD) y comprueba si los saltos ocurren exactamente en los mismos segundos tanto en la app como al meter la tarjeta en un ordenador.",
+        "Si el archivo descargado directamente de la microSD también tiene cortes o segundos congelados, el problema es local: una tarjeta microSD estándar agotada o falsificada, o un procesador saturado. En cambio, si el archivo en la microSD está perfecto pero el vídeo se corta al verlo en directo, al subirlo a la nube o al grabarlo en un NVR remoto, el culpable al 100% es la conexión Wi-Fi entre la fachada y tu router."
+      ],
+      "bullets": [
+        "<strong>Mide el RSSI real:</strong> Entra en 'Información del dispositivo' en tu app (Tapo, Reolink o EZVIZ). Entre -45 y -65 dBm es excelente; por debajo de -72 dBm empezarán los cortes.",
+        "<strong>Muros de hormigón y persianas metálicas:</strong> Reducen drásticamente la señal exterior, sobre todo si intentas usar Wi-Fi de 5 GHz."
+      ]
+    },
+    {
+      "id": "tabla-causas-y-soluciones-saltos-video",
+      "heading": "Los 4 culpables habituales y cómo resolver cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Identificado el origen del problema, aplica la corrección exacta de la tabla siguiente. Si necesitas renovar tu cámara por un modelo con doble antena o puerto Ethernet RJ45 para estabilizar la fachada, consulta nuestras guías de <a href=\"/mejores-camaras-seguridad-wifi-exterior/\">mejores cámaras de seguridad Wi-Fi exterior</a> y <a href=\"/mejores-camaras-exterior-foco-led-sirena/\">mejores cámaras de exterior con foco LED y sirena</a>."
+      ],
+      "table": {
+        "caption": "Diagnóstico técnico de saltos y pérdidas de fotogramas en cámaras exteriores",
+        "headers": [
+          "Síntoma observado",
+          "Causa técnica probable",
+          "Cómo comprobarlo",
+          "Solución definitiva"
+        ],
+        "rows": [
+          [
+            "Directo congelado / NVR pierde paquetes",
+            "Señal Wi-Fi débil (RSSI < -72 dBm)",
+            "Ver intensidad Wi-Fi en la app",
+            "Cambiar a 2.4 GHz, acercar nodo Mesh o tirar Ethernet"
+          ],
+          [
+            "Clips en microSD pierden 3–5 segundos",
+            "Tarjeta microSD degradada o falsa",
+            "Probar otra tarjeta High Endurance",
+            "Sustituir por Samsung PRO o SanDisk MAX Endurance"
+          ],
+          [
+            "Imagen fluida de día, a saltos de noche",
+            "Obturación lenta o bitrate insuficiente",
+            "Ocurre solo al pasar gente con poca luz",
+            "Mejorar iluminación o ajustar WDR/FPS"
+          ],
+          [
+            "Saltos al grabar varias cámaras a la vez",
+            "Router saturado / Bitrate CBR muy alto",
+            "Bajar bitrate o FPS mejora al instante",
+            "Cambiar CBR a VBR y bajar de 30 fps a 15 fps"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Técnico CuantoGraba",
+        "text": "Si tu cámara exterior tiene puerto Ethernet RJ45 (como las Tapo C310/C520WS o EZVIZ H9c), aunque la compraras por su Wi-Fi, tirar un cable de red o usar un adaptador PLC hasta el garaje eliminará para siempre los tirones de señal."
+      }
+    },
+    {
+      "id": "el-papel-del-bitrate-cbr-vs-vbr-y-fps",
+      "heading": "Bitrate CBR vs VBR y fotogramas por segundo en redes Wi-Fi justas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cámaras 2K y 4K permiten elegir entre tasa de bits constante (CBR) y variable (VBR), además de ajustar el límite máximo de Mbps (por ejemplo, 6 Mbps u 8 Mbps). En modo CBR, la cámara fuerza el envío continuo del máximo ancho de banda incluso cuando el patio está completamente quieto, saturando el canal inalámbrico en cuanto se acumulan dos o tres cámaras compartiendo el mismo punto de acceso.",
+        "Cambiar a tasa variable (VBR) y reducir la velocidad de captura de 25/30 fps a 15 fps reduce el tráfico de red en casi un 40% manteniendo intacta la nitidez de cada fotograma. Asimismo, activar el códec H.265 en lugar de H.264 recorta el peso de cada paquete transmitido por Wi-Fi sin sacrificar detalle en rostros o matrículas. Además, optimizarás el espacio ocupado en tu tarjeta microSD, algo que puedes comprobar en nuestra <a href=\"/calculadora/\">calculadora de almacenamiento para cámaras</a>."
+      ]
+    },
+    {
+      "id": "interferencias-y-proteccion-climatica-del-equipo",
+      "heading": "Interferencias electromagnéticas y humedad en las conexiones",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones una cámara que funcionaba perfecta empieza a grabar a saltos tras una semana de lluvias intensas. Si el equipo no tiene el grado de estanqueidad adecuado para esa pared o entró condensación en la ranura microSD o en el conector, la electrónica sufre microcortes. Revisa siempre <a href=\"/grados-proteccion-ip65-ip66-ip67-ik10-camaras/\">qué significan IP65, IP66, IP67 e IK10 en cámaras exteriores</a>.",
+        "Por último, recuerda que de noche las cámaras con sensores débiles bajan automáticamente la velocidad de obturación para captar más luz, generando un efecto fantasma o 'a saltos' cuando alguien corre. Para mejorar la fluidez nocturna lee nuestra guía sobre <a href=\"/vision-nocturna-ir-850nm-940nm-starlight-colorx/\">visión nocturna IR 850nm, 940nm, Starlight y ColorX</a>."
+      ]
+    },
+    {
+      "id": "checklist-final-para-estabilizar-tu-camara",
+      "heading": "Checklist en 3 minutos para dejar tu cámara fluida",
+      "level": 2,
+      "paragraphs": [
+        "Empieza verificando la señal Wi-Fi en la app: si es inferior a -70 dBm, acerca un nodo Mesh dentro de casa junto a la ventana que mira a esa fachada y fija un canal Wi-Fi limpio (1, 6 u 11 en 2.4 GHz con ancho de canal de 20 MHz, nunca 40 MHz en exteriores) para esquivar las interferencias de los routers vecinos y ganar penetración a través del ladrillo.",
+        "Después, formatea o renueva la tarjeta microSD por una gama Endurance U3/V30 certificada para escritura continua y ajusta los FPS a 15 en modo H.265 con tasa de bits variable (VBR). Si la cámara sigue perdiendo fotogramas en directo al abrirla desde el móvil, revisa también que el adaptador de corriente entregue el amperaje nominal de 12V o 5V sin alargadores USB de baja calidad. Con estos pasos desaparecen el 95% de los tirones y recuperarás una línea temporal fluida tanto de día como de noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cámara graba bien en directo pero los vídeos guardados van a saltos?",
+      "answer": "Eso indica casi con total seguridad un problema en la tarjeta microSD (tarjeta lenta, falsificada o con celdas NAND agotadas por escritura continua), o bien un problema de cobertura al subir los clips si usas grabación en la nube."
+    },
+    {
+      "question": "¿Es mejor usar Wi-Fi de 2.4 GHz o de 5 GHz en una cámara exterior?",
+      "answer": "En exteriores casi siempre es más estable 2.4 GHz, porque atraviesa mucho mejor los muros de ladrillo y hormigón de la fachada. La banda de 5 GHz es más rápida, pero cae en picado en cuanto hay dos paredes de por medio."
+    },
+    {
+      "question": "¿Puede un cable USB o adaptador de corriente defectuoso provocar tirones?",
+      "answer": "Sí. Si alargaste el cable de corriente original con un alargador barato de poca sección, la caída de voltaje provoca microcortes en el chip Wi-Fi o reinicios de la cámara cuando enciende los LEDs infrarrojos por la noche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-camaras-seguridad-wifi-exterior",
+    "mejores-camaras-exterior-foco-led-sirena",
+    "grados-proteccion-ip65-ip66-ip67-ik10-camaras",
+    "vision-nocturna-ir-850nm-940nm-starlight-colorx"
+  ]
+}
